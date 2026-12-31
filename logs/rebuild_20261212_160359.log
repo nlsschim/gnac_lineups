@@ -1,0 +1,1972 @@
+GNAC history rebuild, Sat Dec 12 16:03:59 PST 2026
+python: python (Python 3.13.18)
+steps: recent old current analyze
+recent: 2021-22 2022-23 2023-24 2024-25 2025-26 | old: 2017-18 2018-19 2019-20 | current: 2026-27
+log: logs/rebuild_20261212_160359.log
+
+==================================================================
+== Season 2021-22 (all games)
+== 2026-12-12 16:03:59
+==================================================================
+
+--- discover 2021-22
+$ gl discover --season 2021-22 --all-games --delay 1.5
+Finding 2021-22 games (all games)...
+  Alaska: 23 box scores, kept 23
+  Alaska Anchorage: 27 box scores, kept 27
+  Central Washington: 32 box scores, kept 32
+  MSU Billings: 31 box scores, kept 31
+  Northwest Nazarene: 30 box scores, kept 30
+  Saint Martin's: 27 box scores, kept 27
+  Seattle Pacific: 30 box scores, kept 30
+  Simon Fraser: 26 box scores, kept 26
+  Western Oregon: 28 box scores, kept 28
+  Western Washington: 32 box scores, kept 32
+286 box score links -> data/2021-22/games.csv
+
+--- fetch 2021-22
+$ gl fetch --season 2021-22 --all-games --delay 1.5
+Fetching 286 box scores from 10 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 23 pages
+  athletics.sfu.ca: 26 pages
+  goseawolves.com: 27 pages
+  msubsports.com: 31 pages
+  nnusports.com: 30 pages
+  smusaints.com: 27 pages
+  spufalcons.com: 30 pages
+  wildcatsports.com: 32 pages
+  wouwolves.com: 28 pages
+  wwuvikings.com: 32 pages
+
+--- build 2021-22
+$ gl build --season 2021-22 --all-games --delay 1.5
+Read 286 pages = 191 games (95 duplicate copies from the other school's site): 166 used, 25 excluded -> data/2021-22/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: Western Washington 32, Central Washington 32, MSU Billings 31, Seattle Pacific 30, Northwest Nazarene 30, Western Oregon 28, Alaska Anchorage 27, Saint Martin's 27, Simon Fraser 26, Alaska 23, Westminster (UT) 4, Hawaii Pacific 4, Cal St. East Bay 4, West Tex. A&M 3, Corban 3, Stanislaus St. 3, CUI 3, Holy Names 3, Tex. Permian Basin 2, Hillsdale 2, Winston-Salem 2, MSU Denver 2, San Fran. St. 2, Lincoln (CA) 2, Sonoma State 2, Humboldt St. 2, Azusa Pacific 2, Chico State 2, Point Loma 2, Tex. A&M Int'l 2, Cal St. San Marcos 2, Academy of Art 2, Tampa 1, Northwood 1, Southern Nazarene 1, Concord 1, Whitworth 1, Montana Tech 1, Minot St. 1, Lubbock Christian 1, Kutztown 1, South Dakota Mines 1, Carroll (MT) 1, MSU Moorhead 1, Rocky Mountain 1, Pacific Lutheran 1, Evergreen St. 1, Pacific (OR) 1, Simpson (CA) 1, Puget Sound 1, Seton Hill 1, Montevallo 1, Capilano 1, Lewis & Clark 1, Johnson & Wales (NC) 1, Hawaii Hilo 1, Cal State LA 1, Northern St. 1, Montana St. 1, Wis.-Parkside 1, Washington St. 1, Montana 1, College of Idaho 1, St. Mary's (TX) 1, Nova Southeastern 1, Willamette 1, Tex. A&M-Kingsville 1, Seattle U 1, Regis (CO) 1, Colo. Christian 1, Valdosta St. 1, North Georgia 1, Glenville St. 1
+Excluded games (run `inspect` on one to see why):
+  Alaska @ Western Oregon 68-80: 7% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/4163
+  Alaska @ MSU Billings 61-59: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/3948
+  Alaska @ Simon Fraser 58-83: 4 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/3953
+  Alaska Anchorage @ Johnson & Wales (NC) 100-43: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2021-22/johnson-wales-n-c-/boxscore/5906
+  Alaska Anchorage @ Western Washington 64-76: 9% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5935
+  Central Washington @ Northwest Nazarene 59-61: 7% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/6619
+  Montana Tech @ MSU Billings 54-67: 4 players' minutes differ from box score by >4; 18 substitutions name no known player
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/montana-tech-exh-/boxscore/8744
+  Minot St. @ MSU Billings 66-72: 8% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/minot-state-university/boxscore/8745
+  Lubbock Christian @ MSU Billings 67-61: 5% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/-1-lubbock-christian-university/boxscore/8746
+  San Fran. St. @ MSU Billings 51-64: no play-by-play found
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/san-francisco-state-university/boxscore/8749
+  South Dakota Mines @ MSU Billings 44-81: 3 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/south-dakota-mines/boxscore/8750
+  Rocky Mountain @ MSU Billings 73-65: 3 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2021-22/rocky-mountain-college/boxscore/8757
+  Northwest Nazarene @ Cal St. East Bay 54-60: 14% of time without exactly 5 per side
+     https://nnusports.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/7388
+  Northwest Nazarene @ Stanislaus St. 67-76: 5% of time without exactly 5 per side
+     https://nnusports.com/sports/womens-basketball/stats/2021-22/stanislaus-state/boxscore/7389
+  Lincoln (CA) @ Northwest Nazarene 47-99: running score not found
+     https://nnusports.com/sports/womens-basketball/stats/2021-22/lincoln-university-ca/boxscore/7488
+  Northwest Nazarene @ Saint Martin's 66-58: 4 players' minutes differ from box score by >4
+     https://smusaints.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/4753
+  Northwest Nazarene @ Western Washington 87-76: 8% of time without exactly 5 per side
+     https://wwuvikings.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/8882
+  Simon Fraser @ Point Loma 75-81: 3 players' minutes differ from box score by >4
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/point-loma-calif-/boxscore/3282
+  Capilano @ Simon Fraser 45-111: 2 players' minutes differ from box score by >4
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/capilano/boxscore/594
+  Western Oregon @ Simon Fraser 71-84: 7% of time without exactly 5 per side
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/3285
+
+--- check 2021-22
+$ gl check --season 2021-22
+Checking 286 games for 2021-22...
+  25/286
+  50/286
+  75/286
+  100/286
+  125/286
+  150/286
+  175/286
+  200/286
+  225/286
+  250/286
+  275/286
+
+Status: OK 197, CHECK 52, EXCLUDED 37   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+msubsports.com        31   4     18         9       0                  3.8                   0
+wouwolves.com         28  12      9         7       0                  1.9                   0
+nnusports.com         30  19      5         6       0                  1.2                  84
+athletics.sfu.ca      26  17      5         4       0                  1.3                   0
+wwuvikings.com        32  25      3         4       0                  1.2                   0
+alaskananooks.com     23  19      1         3       0                  1.3                   0
+goseawolves.com       27  20      5         2       0                  1.2                   0
+smusaints.com         27  23      3         1       0                  1.1                   0
+wildcatsports.com     32  29      2         1       0                  1.1                   0
+spufalcons.com        30  29      1         0       0                  1.2                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+    82  nnusports.com                 F-1274 0-2 (+2)
+     2  nnusports.com                 F-506551 2-2 (0)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: msubsports.com 18, nnusports.com 2, wouwolves.com 1
+     6  msubsports.com                SUB IN by 05
+     4  msubsports.com                SUB IN by 02
+     4  msubsports.com                SUB OUT by 02
+     4  msubsports.com                SUB OUT by 05
+     2  nnusports.com                 SUB IN by SALISBURY,ELLIE
+     1  wouwolves.com                 SUB IN by COLOMBO,KEARA
+
+Excluded / failed games:
+  EXCLUDED 7% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/4163
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/3948
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/3953
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2021-22/johnson-wales-n-c-/boxscore/5906
+  EXCLUDED 9% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5935
+  EXCLUDED 7% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/6619
+  EXCLUDED 4 players' minutes differ from box score by >4; 18 substitutions name no known player
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/montana-tech-exh-/boxscore/8744
+  EXCLUDED 8% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/minot-state-university/boxscore/8745
+  EXCLUDED 5% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/-1-lubbock-christian-university/boxscore/8746
+  EXCLUDED no play-by-play found
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/san-francisco-state-university/boxscore/8749
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/south-dakota-mines/boxscore/8750
+  EXCLUDED 5% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/8754
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/rocky-mountain-college/boxscore/8757
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/8765
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/8768
+  EXCLUDED 14% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/7388
+  EXCLUDED 5% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/stanislaus-state/boxscore/7389
+  EXCLUDED 7% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/7359
+  EXCLUDED running score not found
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/lincoln-university-ca/boxscore/7488
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/7371
+  EXCLUDED 8% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2021-22/western-washington-university/boxscore/7363
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://smusaints.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/4753
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/point-loma-calif-/boxscore/3282
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/capilano/boxscore/594
+  EXCLUDED 7% of time without exactly 5 per side
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/3285
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   39.0 min  Western Washington @ Central Washington  https://wwuvikings.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/8665
+   36.0 min  San Fran. St. @ MSU Billings  https://msubsports.com/sports/womens-basketball/stats/2021-22/san-francisco-state-university/boxscore/8749
+   23.8 min  Simon Fraser @ Point Loma  https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/point-loma-calif-/boxscore/3282
+   10.3 min  Chico State @ Western Oregon  https://wouwolves.com/sports/womens-basketball/stats/2021-22/chico-state/boxscore/5614
+    9.7 min  Alaska Anchorage @ Johnson & Wales (NC)  https://goseawolves.com/sports/womens-basketball/stats/2021-22/johnson-wales-n-c-/boxscore/5906
+
+-> data/2021-22/check_games.csv (one row per game), data/2021-22/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2022-23 (all games)
+== 2026-12-12 16:13:28
+==================================================================
+
+--- discover 2022-23
+$ gl discover --season 2022-23 --all-games --delay 1.5
+Finding 2022-23 games (all games)...
+  Alaska: 25 box scores, kept 25
+  Alaska Anchorage: 32 box scores, kept 32
+  Central Washington: 30 box scores, kept 30
+  MSU Billings: 36 box scores, kept 36
+  Northwest Nazarene: 28 box scores, kept 28
+  Saint Martin's: 28 box scores, kept 28
+  Seattle Pacific: 28 box scores, kept 28
+  Simon Fraser: 23 box scores, kept 23
+  Western Oregon: 26 box scores, kept 26
+  Western Washington: 29 box scores, kept 29
+285 box score links -> data/2022-23/games.csv
+
+--- fetch 2022-23
+$ gl fetch --season 2022-23 --all-games --delay 1.5
+Fetching 285 box scores from 11 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 25 pages
+  athletics.sfu.ca: 23 pages
+  goseawolves.com: 30 pages
+  msubsports.com: 36 pages
+  nnusports.com: 28 pages
+  pepperdinewaves.com: 2 pages
+  smusaints.com: 28 pages
+  spufalcons.com: 28 pages
+  wildcatsports.com: 30 pages
+  wouwolves.com: 26 pages
+  wwuvikings.com: 29 pages
+
+--- build 2022-23
+$ gl build --season 2022-23 --all-games --delay 1.5
+Read 285 pages = 190 games (95 duplicate copies from the other school's site): 180 used, 10 excluded -> data/2022-23/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: MSU Billings 35, Alaska Anchorage 30, Central Washington 30, Western Washington 29, Seattle Pacific 28, Northwest Nazarene 28, Saint Martin's 28, Western Oregon 26, Alaska 25, Simon Fraser 23, Azusa Pacific 4, Hawaii Pacific 4, Stanislaus St. 3, Point Loma 3, Cal Poly Humboldt 3, Cal St. San Marcos 3, Dominican (CA) 3, Chaminade 3, Cal St. Dom. Hills 3, Post 2, Salem (WV) 2, Multnomah 2, La Salle 2, UC Riverside 2, Pepperdine 2, Biola 2, William Jewell 2, MSU Denver 2, Colo. Sch. of Mines 2, Rocky Mountain 2, Cal St. East Bay 2, CUI 2, Capilano (CAN) 2, Sonoma St. 2, Bemidji St. 2, Westminster (UT) 2, Regis (CO) 2, Chico St. 2, Colo. Christian 1, Northwest (WA) 1, Whitman 1, Walla Walla 1, Montana State University Billi 1, Montana Tech 1, Minot St. 1, Black Hills St. 1, Mont. St.-Northern 1, Tex. A&M-Kingsville 1, Cal State LA 1, Northwest Chrst. 1, Evergreen St. 1, Lincoln (CA) 1, Willamette 1, UC-Colo. Springs 1, CSU Pueblo 1, La Sierra 1, Bethesda (Calif.) 1, Carroll 1, Hawaii Hilo 1, Lubbock Christian 1, Utah 1, Utah Valley 1, San Fran. St. 1, Seattle U 1, Holy Names 1, Corban 1, Cal St. San B'dino 1, Gonzaga 1, Fairmont St. 1
+Excluded games (run `inspect` on one to see why):
+  La Salle @ Pepperdine 83-81: no play-by-play found
+     https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/la-salle/boxscore/13720
+  Pepperdine @ UC Riverside 67-58: no play-by-play found
+     https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/uc-riverside/boxscore/13605
+  Alaska Anchorage @ Bethesda (Calif.) 110-29: no play-by-play found
+     https://goseawolves.com/sports/womens-basketball/stats/2022-23/bethesda/boxscore/6893
+  Central Washington @ Alaska Anchorage 71-47: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2022-23/central-washington/boxscore/6897
+  MSU Denver @ Central Washington 76-95: 6% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2022-23/metro-state/boxscore/6920
+  Saint Martin's @ Central Washington 54-74: 3 players' minutes differ from box score by >4
+     https://wildcatsports.com/sports/womens-basketball/stats/2022-23/saint-martin-s/boxscore/6925
+  Northwest Nazarene @ Westminster (UT) 69-64: 7% of time without exactly 5 per side
+     https://nnusports.com/sports/womens-basketball/stats/2022-23/westminster-college-utah-/boxscore/7652
+  Azusa Pacific @ Seattle Pacific 64-70: 5% of time without exactly 5 per side
+     https://spufalcons.com/sports/womens-basketball/stats/2022-23/azusa-pacific/boxscore/4180
+  Lincoln (CA) @ Seattle Pacific 44-65: running score not found
+     https://spufalcons.com/sports/womens-basketball/stats/2022-23/lincoln-university-ca/boxscore/4185
+  Western Washington @ Western Oregon 87-58: 5% of time without exactly 5 per side
+     https://wouwolves.com/sports/womens-basketball/stats/2022-23/western-washington-university/boxscore/5954
+
+--- check 2022-23
+$ gl check --season 2022-23
+Checking 285 games for 2022-23...
+  25/285
+  50/285
+  75/285
+  100/285
+  125/285
+  150/285
+  175/285
+  200/285
+  225/285
+  250/285
+  275/285
+
+Status: OK 259, CHECK 13, EXCLUDED 13   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                     games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                            
+wildcatsports.com       30  26      1         3       0                  1.2                   0
+goseawolves.com         30  26      2         2       0                  1.2                   0
+pepperdinewaves.com      2   0      0         2       0                 40.5                   0
+spufalcons.com          28  26      0         2       0                  1.0                  53
+nnusports.com           28  25      2         1       0                  1.2                   0
+wouwolves.com           26  24      1         1       0                  1.1                   0
+wwuvikings.com          29  27      1         1       0                  1.1                   0
+smusaints.com           28  27      0         1       0                  1.1                   0
+msubsports.com          36  31      5         0       0                  1.2                   0
+alaskananooks.com       25  24      1         0       0                  1.2                   0
+athletics.sfu.ca        23  23      0         0       0                  1.1                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+    51  spufalcons.com                F-634 3-4 (+1)
+     2  spufalcons.com                F-506551 3-0 (-3)
+
+Excluded / failed games:
+  EXCLUDED no play-by-play found
+           https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/la-salle/boxscore/13720
+  EXCLUDED no play-by-play found
+           https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/uc-riverside/boxscore/13605
+  EXCLUDED no play-by-play found
+           https://goseawolves.com/sports/womens-basketball/stats/2022-23/bethesda/boxscore/6893
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2022-23/central-washington/boxscore/6897
+  EXCLUDED 6% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2022-23/metro-state/boxscore/6920
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2022-23/saint-martin-s/boxscore/6925
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2022-23/alaska-anchorage/boxscore/6934
+  EXCLUDED 7% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2022-23/westminster-college-utah-/boxscore/7652
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://smusaints.com/sports/womens-basketball/stats/2022-23/central-washington/boxscore/5294
+  EXCLUDED 5% of time without exactly 5 per side
+           https://spufalcons.com/sports/womens-basketball/stats/2022-23/azusa-pacific/boxscore/4180
+  EXCLUDED running score not found
+           https://spufalcons.com/sports/womens-basketball/stats/2022-23/lincoln-university-ca/boxscore/4185
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2022-23/western-washington-university/boxscore/5954
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2022-23/western-oregon/boxscore/9071
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   43.0 min  La Salle @ Pepperdine  https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/la-salle/boxscore/13720
+   38.0 min  Pepperdine @ UC Riverside  https://pepperdinewaves.com/sports/womens-basketball/stats/2022-23/uc-riverside/boxscore/13605
+   31.0 min  Alaska Anchorage @ Bethesda (Calif.)  https://goseawolves.com/sports/womens-basketball/stats/2022-23/bethesda/boxscore/6893
+    9.7 min  MSU Billings @ Hawaii Pacific  https://msubsports.com/sports/womens-basketball/stats/2022-23/hawaii-pacific-university/boxscore/9217
+    8.6 min  Saint Martin's @ Central Washington  https://smusaints.com/sports/womens-basketball/stats/2022-23/central-washington/boxscore/5294
+
+-> data/2022-23/check_games.csv (one row per game), data/2022-23/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2023-24 (all games)
+== 2026-12-12 16:22:46
+==================================================================
+
+--- discover 2023-24
+$ gl discover --season 2023-24 --all-games --delay 1.5
+Finding 2023-24 games (all games)...
+  Alaska: 27 box scores, kept 27
+  Alaska Anchorage: 31 box scores, kept 31
+  Central Washington: 31 box scores, kept 31
+  MSU Billings: 36 box scores, kept 36
+  Northwest Nazarene: 26 box scores, kept 26
+  Saint Martin's: 25 box scores, kept 25
+  Seattle Pacific: 30 box scores, kept 30
+  Simon Fraser: 31 box scores, kept 31
+  Western Oregon: 23 box scores, kept 23
+  Western Washington: 35 box scores, kept 35 (incl. 3 with opponent not shown in the link; checked at build)
+295 box score links -> data/2023-24/games.csv
+
+--- fetch 2023-24
+$ gl fetch --season 2023-24 --all-games --delay 1.5
+Fetching 294 box scores from 11 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 27 pages
+  athletics.sfu.ca: 31 pages
+  ekusports.com: 1 pages
+  goseawolves.com: 30 pages
+  msubsports.com: 36 pages
+  nnusports.com: 26 pages
+  smusaints.com: 25 pages
+  spufalcons.com: 31 pages
+  wildcatsports.com: 33 pages
+  wouwolves.com: 23 pages
+  wwuvikings.com: 31 pages
+
+--- build 2023-24
+$ gl build --season 2023-24 --all-games --delay 1.5
+Read 294 pages = 203 games (91 duplicate copies from the other school's site): 193 used, 10 excluded -> data/2023-24/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: MSU Billings 36, Western Washington 32, Simon Fraser 31, Central Washington 31, Alaska Anchorage 30, Seattle Pacific 30, Alaska 27, Northwest Nazarene 26, Saint Martin's 25, Western Oregon 23, Stanislaus St. 5, Westmont 4, Westminster (UT) 4, Sonoma St. 4, Biola 4, Hawaii Pacific 4, Cal St. East Bay 4, Azusa Pacific 4, Cal St. San Marcos 4, Tex. A&M Int'l 3, UT Tyler 3, Colorado Mesa 3, CUI 3, Cal State LA 3, Chico St. 3, MSU Moorhead 3, Cal St. San B'dino 2, Hawaii Hilo 2, UAB 2, Utah 2, Adams St. 2, Clarion 2, Linfield 2, Evergreen St. 2, Point Loma 2, Academy of Art 2, Pacific (OR) 2, George Fox 2, Cal St. Dom. Hills 2, Covenant 1, Texas Woman's 1, Mary 1, Florida Tech 1, Montana State University Billi 1, Regis (CO) 1, Montana Western 1, Rocky Mountain 1, Col. of Idaho 1, Cal Poly Humboldt 1, Whitworth 1, San Francisco St. 1, Oregon Tech 1, Lewis & Clark 1, Cal Poly Pomona 1, Southern Utah 1, Eastern Ky. 1, San Fran. St. 1, Rocky Mountain (MT) 1, Minot St. 1, Colo. Sch. of Mines 1, West Tex. A&M 1, St. Mary's (Tex.) 1, Idaho 1, Colo. Christian 1, MSU Denver 1, Fresno Pacific 1, Cal St. Monterey Bay 1, Willamette 1, Dominican 1, Cal State San Marcos 1
+Excluded games (run `inspect` on one to see why):
+  Alaska @ Westminster (UT) 69-74: 7% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2023-24/westminster-university-utah-/boxscore/4554
+  Western Washington @ Alaska Anchorage 54-61: 10% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/7179
+  Western Oregon @ Alaska Anchorage 73-53: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2023-24/western-oregon/boxscore/7184
+  Northwest Nazarene @ Alaska Anchorage 59-70: final PBP score doesn't match box score
+     https://goseawolves.com/sports/womens-basketball/stats/2023-24/northwest-nazarene/boxscore/7189
+  Central Washington @ Western Washington 75-100: 2 players' minutes differ from box score by >4; 11% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/7583
+  Montana State University Billi @ Rocky Mountain (MT) 80-65: 7% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2023-24/rocky-mountain-college-mont-exh-/boxscore/9690
+  Northwest Nazarene @ Western Washington 60-88: 6% of time without exactly 5 per side
+     https://nnusports.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/8034
+  Academy of Art @ Saint Martin's 66-63: 2 players' minutes differ from box score by >4
+     https://smusaints.com/sports/womens-basketball/stats/2023-24/academy-of-art/boxscore/5630
+  Seattle Pacific @ Fresno Pacific 46-62: 5% of time without exactly 5 per side
+     https://spufalcons.com/sports/womens-basketball/stats/2023-24/fresno-pacific/boxscore/4458
+  Western Washington @ Cal St. San Marcos 68-73: 2 players' minutes differ from box score by >4
+     https://wwuvikings.com/sports/womens-basketball/stats/2023-24/cal-state-san-marcos/boxscore/9444
+
+--- check 2023-24
+$ gl check --season 2023-24
+Checking 294 games for 2023-24...
+  25/294
+  50/294
+  75/294
+  100/294
+  125/294
+  150/294
+  175/294
+  200/294
+  225/294
+  250/294
+  275/294
+
+Status: OK 259, CHECK 18, EXCLUDED 17   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+goseawolves.com       30  23      3         4       0                  1.2                   0
+wwuvikings.com        31  25      2         4       0                  1.3                   0
+nnusports.com         26  23      1         2       0                  1.2                   0
+smusaints.com         25  22      1         2       0                  1.2                   0
+msubsports.com        36  31      4         1       0                  1.0                   1
+spufalcons.com        31  28      2         1       0                  1.2                   0
+wildcatsports.com     33  30      2         1       0                  1.1                   0
+wouwolves.com         23  21      1         1       0                  1.2                   0
+alaskananooks.com     27  26      0         1       0                  1.0                   0
+athletics.sfu.ca      31  29      2         0       0                  1.1                   0
+ekusports.com          1   1      0         0       0                  1.0                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+     1  msubsports.com                MISS by DYKSTRA,RILEY
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: athletics.sfu.ca 1
+     1  athletics.sfu.ca              SUB OUT by THOMPSON,AALIYAH
+
+Excluded / failed games:
+  EXCLUDED 7% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2023-24/westminster-university-utah-/boxscore/4554
+  EXCLUDED 10% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/7179
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2023-24/western-oregon/boxscore/7184
+  EXCLUDED 6 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2023-24/alaska-fairbanks/boxscore/7188
+  EXCLUDED final PBP score doesn't match box score
+           https://goseawolves.com/sports/womens-basketball/stats/2023-24/northwest-nazarene/boxscore/7189
+  EXCLUDED 2 players' minutes differ from box score by >4; 11% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/7583
+  EXCLUDED 7% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2023-24/rocky-mountain-college-mont-exh-/boxscore/9690
+  EXCLUDED 6% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/8034
+  EXCLUDED final PBP score doesn't match box score
+           https://nnusports.com/sports/womens-basketball/stats/2023-24/alaska-anchorage/boxscore/8042
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://smusaints.com/sports/womens-basketball/stats/2023-24/academy-of-art/boxscore/5630
+  EXCLUDED 12 players' minutes differ from box score by >4; 12% of time without exactly 5 per side
+           https://smusaints.com/sports/womens-basketball/stats/2023-24/simon-fraser/boxscore/5648
+  EXCLUDED 5% of time without exactly 5 per side
+           https://spufalcons.com/sports/womens-basketball/stats/2023-24/fresno-pacific/boxscore/4458
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://wouwolves.com/sports/womens-basketball/stats/2023-24/university-of-alaska-anchorage/boxscore/6282
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://wwuvikings.com/sports/womens-basketball/stats/2023-24/cal-state-san-marcos/boxscore/9444
+  EXCLUDED 10% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2023-24/alaska-anchorage/boxscore/9382
+  EXCLUDED 2 players' minutes differ from box score by >4; 11% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2023-24/central-washington/boxscore/9384
+  EXCLUDED 6% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2023-24/northwest-nazarene/boxscore/9385
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   30.7 min  Saint Martin's @ Simon Fraser  https://smusaints.com/sports/womens-basketball/stats/2023-24/simon-fraser/boxscore/5648
+   10.4 min  Alaska Anchorage @ Alaska  https://goseawolves.com/sports/womens-basketball/stats/2023-24/alaska-fairbanks/boxscore/7188
+    9.7 min  Alaska Anchorage @ Hawaii Pacific  https://goseawolves.com/sports/womens-basketball/stats/2023-24/hawaii-pacific/boxscore/7165
+    9.6 min  Central Washington @ Western Washington  https://wwuvikings.com/sports/womens-basketball/stats/2023-24/central-washington/boxscore/9384
+    9.6 min  Central Washington @ Western Washington  https://wildcatsports.com/sports/womens-basketball/stats/2023-24/western-washington/boxscore/7583
+
+-> data/2023-24/check_games.csv (one row per game), data/2023-24/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2024-25 (all games)
+== 2026-12-12 16:32:05
+==================================================================
+
+--- discover 2024-25
+$ gl discover --season 2024-25 --all-games --delay 1.5
+Finding 2024-25 games (all games)...
+  Alaska: 26 box scores, kept 26
+  Alaska Anchorage: 37 box scores, kept 37
+  Central Washington: 31 box scores, kept 31
+  MSU Billings: 34 box scores, kept 34
+  Northwest Nazarene: 30 box scores, kept 30
+  Saint Martin's: 30 box scores, kept 30
+  Seattle Pacific: 31 box scores, kept 31
+  Simon Fraser: 27 box scores, kept 27
+  Western Oregon: 26 box scores, kept 26
+  Western Washington: 29 box scores, kept 29
+301 box score links -> data/2024-25/games.csv
+
+--- fetch 2024-25
+$ gl fetch --season 2024-25 --all-games --delay 1.5
+Fetching 301 box scores from 12 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 26 pages
+  athletics.sfu.ca: 27 pages
+  gobison.com: 1 pages
+  goseawolves.com: 35 pages
+  msubsports.com: 34 pages
+  nnusports.com: 30 pages
+  smusaints.com: 30 pages
+  spufalcons.com: 31 pages
+  troytrojans.com: 1 pages
+  wildcatsports.com: 31 pages
+  wouwolves.com: 26 pages
+  wwuvikings.com: 29 pages
+
+--- build 2024-25
+$ gl build --season 2024-25 --all-games --delay 1.5
+Read 301 pages = 205 games (96 duplicate copies from the other school's site): 186 used, 19 excluded -> data/2024-25/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: Alaska Anchorage 35, MSU Billings 33, Central Washington 31, Seattle Pacific 31, Saint Martin's 30, Northwest Nazarene 30, Western Washington 29, Simon Fraser 27, Alaska 26, Western Oregon 26, Cal St. Dom. Hills 6, Biola 5, Cal Poly Humboldt 4, Cal St. East Bay 4, Westmont 4, Vanguard 4, Point Loma 4, MSU Denver 4, Stanislaus St. 3, Cal St. San Marcos 3, Cal State LA 3, Western Colo. 2, Corban 2, Simpson (CA) 2, Vermont 2, Troy 2, South Dakota Mines 2, Westminster (UT) 2, Colo. Christian 2, Multnomah 2, Tampa 2, Azusa Pacific 2, Jessup 2, Chaminade 2, Hawaii Pacific 2, North Dakota St. 2, CUI 2, Daemen 1, Chico St. 1, Tex. A&M Int'l 1, Grand Valley St. 1, Findlay 1, Chadron St. 1, Colo. Sch. of Mines 1, Montana State University Billi 1, Minot St. 1, Rocky Mountain 1, Montana Western 1, Lubbock Christian 1, Evergreen St. 1, Dominican (CA) 1, Pacific Lutheran 1, St. Edward's 1, Dominican (Calif.) 1, Colorado Mines 1, Concordia (Calif.) 1, Point Loma Nazarene 1, Willamette 1, Pacific (OR) 1, Westminster 1, Stanton 1, Rocky Mountain (MT) 1, Cal Poly Pomona 1, UT Tyler 1, College of Idaho 1, Idaho St. 1, Oregon St. 1, Washington St. 1, Gannon 1, Chadron State 1, Hawaii Hilo 1, Hawai'i Hilo 1, Quincy 1
+Excluded games (run `inspect` on one to see why):
+  Alaska @ Jessup 66-48: running score not found
+     https://alaskananooks.com/sports/womens-basketball/stats/2024-25/jessup-university-calif-/boxscore/4787
+  Corban @ Alaska 67-92: no play-by-play found
+     https://alaskananooks.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/4786
+  Alaska @ Hawaii Pacific 65-75: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2024-25/hawaii-pacific-university/boxscore/4791
+  Alaska Anchorage @ Jessup 69-57: running score not found
+     https://goseawolves.com/sports/womens-basketball/stats/2024-25/jessup/boxscore/7369
+  Alaska Anchorage @ Stanton 139-22: running score not found
+     https://goseawolves.com/sports/womens-basketball/stats/2024-25/stanton/boxscore/7371
+  Vermont @ North Dakota St. 50-58: no play-by-play found
+     https://gobison.com/sports/womens-basketball/stats/2024-25/vermont/boxscore/16760
+  Troy @ North Dakota St. 86-69: no play-by-play found
+     https://troytrojans.com/sports/womens-basketball/stats/2024-25/north-dakota-state/boxscore/10334
+  Daemen @ Alaska Anchorage 37-68: 7% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2024-25/daemen/boxscore/7382
+  Cal St. East Bay @ Central Washington 57-92: 4 players' minutes differ from box score by >4
+     https://wildcatsports.com/sports/womens-basketball/stats/2024-25/cal-state-east-bay/boxscore/9636
+  Central Washington @ Vanguard 70-66: final PBP score doesn't match box score
+     https://wildcatsports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/9606
+  Central Washington @ Westmont 66-55: 2 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2024-25/westmont/boxscore/9607
+  MSU Billings @ Vanguard 68-48: final PBP score doesn't match box score
+     https://msubsports.com/sports/womens-basketball/stats/2024-25/vanguard-university-calif-/boxscore/9969
+  Seattle Pacific @ MSU Billings 57-97: final PBP score doesn't match box score
+     https://msubsports.com/sports/womens-basketball/stats/2024-25/seattle-pacific-university/boxscore/9981
+  Saint Martin's @ MSU Billings 63-75: 2 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2024-25/saint-martins-university/boxscore/9983
+  Northwest Nazarene @ College of Idaho 78-75: 6 players' minutes differ from box score by >4; 13% of time without exactly 5 per side
+     https://nnusports.com/sports/womens-basketball/stats/2024-25/college-of-idaho/boxscore/8474
+  Vanguard @ Northwest Nazarene 53-56: final PBP score doesn't match box score
+     https://nnusports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/8479
+  Western Oregon @ Saint Martin's 53-59: 7% of time without exactly 5 per side
+     https://smusaints.com/sports/womens-basketball/stats/2024-25/western-oregon/boxscore/5972
+  Dominican (Calif.) @ Simon Fraser 67-77: 5% of time without exactly 5 per side
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/dominican-calif-/boxscore/5983
+  Vanguard @ Simon Fraser 71-77: final PBP score doesn't match box score
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/vanguard-calif-/boxscore/5947
+
+--- check 2024-25
+$ gl check --season 2024-25
+Checking 301 games for 2024-25...
+  25/301
+  50/301
+  75/301
+  100/301
+  125/301
+  150/301
+  175/301
+  200/301
+  225/301
+  250/301
+  275/301
+  300/301
+
+Status: OK 262, EXCLUDED 22, CHECK 17   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+goseawolves.com       35  30      2         3       0                  1.2                 147
+wildcatsports.com     31  26      2         3       0                  1.1                  65
+alaskananooks.com     26  22      1         3       0                  1.1                  60
+msubsports.com        34  30      1         3       0                  1.1                  66
+smusaints.com         30  26      2         2       0                  1.1                   0
+nnusports.com         30  27      1         2       0                  1.3                  59
+athletics.sfu.ca      27  25      0         2       0                  1.1                  79
+spufalcons.com        31  27      3         1       0                  1.1                   0
+wouwolves.com         26  22      3         1       0                  1.0                   0
+gobison.com            1   0      0         1       0                 36.0                   0
+troytrojans.com        1   0      0         1       0                 34.0                   0
+wwuvikings.com        29  27      2         0       0                  1.0                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+   145  goseawolves.com               F-11 2-0 (+2)
+    62  msubsports.com                F-205 2-5 (-3)
+    62  athletics.sfu.ca              F-30127 12-15 (+3)
+    60  alaskananooks.com             F-12 3-0 (+3)
+    60  wildcatsports.com             F-1010 3-0 (+3)
+    39  nnusports.com                 F-1274 0-2 (+2)
+    11  nnusports.com                 F-30263 10-9 (-1)
+    11  athletics.sfu.ca              F-30263 2-0 (-2)
+     9  nnusports.com                 F-30263 7-7 (0)
+     6  athletics.sfu.ca              F-30127 2-2 (0)
+     3  wildcatsports.com             F-30263 17-18 (-1)
+     2  wildcatsports.com             F-30263 23-23 (0)
+
+Most common plays not tied to a team:
+     8  alaskananooks.com             REBOUND DEF by TEAM
+     5  alaskananooks.com             TIMEOUT MEDIA by TEAM
+     5  alaskananooks.com             REBOUND DEADB by TEAM
+     4  alaskananooks.com             REBOUND OFF by TEAM
+     3  alaskananooks.com             TIMEOUT 30SEC by TEAM
+     1  alaskananooks.com             TIMEOUT TEAM by TEAM
+
+Excluded / failed games:
+  EXCLUDED running score not found
+           https://alaskananooks.com/sports/womens-basketball/stats/2024-25/jessup-university-calif-/boxscore/4787
+  EXCLUDED no play-by-play found
+           https://alaskananooks.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/4786
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2024-25/hawaii-pacific-university/boxscore/4791
+  EXCLUDED running score not found
+           https://goseawolves.com/sports/womens-basketball/stats/2024-25/jessup/boxscore/7369
+  EXCLUDED running score not found
+           https://goseawolves.com/sports/womens-basketball/stats/2024-25/stanton/boxscore/7371
+  EXCLUDED no play-by-play found
+           https://gobison.com/sports/womens-basketball/stats/2024-25/vermont/boxscore/16760
+  EXCLUDED no play-by-play found
+           https://troytrojans.com/sports/womens-basketball/stats/2024-25/north-dakota-state/boxscore/10334
+  EXCLUDED 7% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2024-25/daemen/boxscore/7382
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2024-25/cal-state-east-bay/boxscore/9636
+  EXCLUDED final PBP score doesn't match box score
+           https://wildcatsports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/9606
+  EXCLUDED 2 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2024-25/westmont/boxscore/9607
+  EXCLUDED final PBP score doesn't match box score
+           https://msubsports.com/sports/womens-basketball/stats/2024-25/vanguard-university-calif-/boxscore/9969
+  EXCLUDED final PBP score doesn't match box score
+           https://msubsports.com/sports/womens-basketball/stats/2024-25/seattle-pacific-university/boxscore/9981
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2024-25/saint-martins-university/boxscore/9983
+  EXCLUDED 6 players' minutes differ from box score by >4; 13% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2024-25/college-of-idaho/boxscore/8474
+  EXCLUDED final PBP score doesn't match box score
+           https://nnusports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/8479
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://smusaints.com/sports/womens-basketball/stats/2024-25/montana-state-billings/boxscore/5971
+  EXCLUDED 7% of time without exactly 5 per side
+           https://smusaints.com/sports/womens-basketball/stats/2024-25/western-oregon/boxscore/5972
+  EXCLUDED final PBP score doesn't match box score
+           https://spufalcons.com/sports/womens-basketball/stats/2024-25/-6-montana-state-billings/boxscore/4751
+  EXCLUDED 5% of time without exactly 5 per side
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/dominican-calif-/boxscore/5983
+  EXCLUDED final PBP score doesn't match box score
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/vanguard-calif-/boxscore/5947
+  EXCLUDED 7% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2024-25/saint-martins-university/boxscore/6587
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   36.0 min  Vermont @ North Dakota St.  https://gobison.com/sports/womens-basketball/stats/2024-25/vermont/boxscore/16760
+   34.0 min  Troy @ North Dakota St.  https://troytrojans.com/sports/womens-basketball/stats/2024-25/north-dakota-state/boxscore/10334
+   28.0 min  Corban @ Alaska  https://alaskananooks.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/4786
+    9.9 min  Northwest Nazarene @ College of Idaho  https://nnusports.com/sports/womens-basketball/stats/2024-25/college-of-idaho/boxscore/8474
+    7.4 min  Corban @ Western Oregon  https://wouwolves.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/6599
+
+-> data/2024-25/check_games.csv (one row per game), data/2024-25/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2025-26 (all games)
+== 2026-12-12 16:41:47
+==================================================================
+
+--- discover 2025-26
+$ gl discover --season 2025-26 --all-games --delay 1.5
+Finding 2025-26 games (all games)...
+  Alaska: 28 box scores, kept 28
+  Alaska Anchorage: 31 box scores, kept 31
+  Central Washington: 32 box scores, kept 32
+  MSU Billings: 38 box scores, kept 38
+  Northwest Nazarene: 27 box scores, kept 27
+  Saint Martin's: 29 box scores, kept 29
+  Seattle Pacific: 28 box scores, kept 28
+  Simon Fraser: 29 box scores, kept 29
+  Western Oregon: 28 box scores, kept 28
+  Western Washington: 33 box scores, kept 33
+303 box score links -> data/2025-26/games.csv
+
+--- fetch 2025-26
+$ gl fetch --season 2025-26 --all-games --delay 1.5
+Fetching 303 box scores from 11 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 28 pages
+  athletics.sfu.ca: 29 pages
+  goseawolves.com: 30 pages
+  msubsports.com: 38 pages
+  nnusports.com: 27 pages
+  smusaints.com: 29 pages
+  spufalcons.com: 28 pages
+  ucirvinesports.com: 1 pages
+  wildcatsports.com: 32 pages
+  wouwolves.com: 28 pages
+  wwuvikings.com: 33 pages
+
+--- build 2025-26
+$ gl build --season 2025-26 --all-games --delay 1.5
+Read 303 pages = 207 games (96 duplicate copies from the other school's site): 191 used, 16 excluded -> data/2025-26/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: MSU Billings 37, Western Washington 33, Central Washington 32, Alaska Anchorage 30, Simon Fraser 29, Saint Martin's 29, Alaska 28, Seattle Pacific 28, Western Oregon 28, Northwest Nazarene 27, Colorado Mesa 6, Vanguard 5, Westmont 4, Point Loma 4, Cal Poly Humboldt 4, Cal Poly Pomona 3, Mary 3, Westminster (UT) 3, Minot St. 3, Cal State LA 3, Azusa Pacific 3, Cal St. San Marcos 3, Hawaii Hilo 2, Northwest (WA) 2, Bowling Green 2, UC Merced 2, Colo. Sch. of Mines 2, Cal St. East Bay 2, Walla Walla 2, Jamestown 2, Adams St. 2, Evergreen St. 2, Wis.-Parkside 2, San Fran. St. 2, George Fox 2, Oregon St. 2, Hawaii Pacific 2, Chaminade 2, Master's 1, St. Thomas (MN) 1, Montana Tech 1, Montana State-Northern (MT) 1, Carroll (MT) 1, CSU Pueblo 1, Rocky Mountain 1, Lethbridge (CAN) 1, Montana State University Billi 1, Tampa 1, Cal St. Dom. Hills 1, Palm Beach Atl. 1, N.M. Highlands 1, Corban 1, Warner Pacific 1, # Colorado Mesa 1, Parkside 1, # Cal St. Dom. Hills 1, Eastern New Mexico 1, MSU Moorhead 1, St. Cloud St. 1, Biola 1, UC Irvine 1, Ferris St. 1, Rocky Mountain (MT) 1, Daemen 1, Hawaii 1, Chico St. 1, Occidental 1, CUI 1, Nova Southeastern 1, Fort Lewis 1, Eastern N.M. 1, Willamette 1, Minot State 1, Concordia Irvine 1, New Mexico Highlands 1
+Excluded games (run `inspect` on one to see why):
+  Alaska @ Oregon St. 27-104: 44% of time without exactly 5 per side; 10 substitutions name no known player
+     https://alaskananooks.com/sports/womens-basketball/stats/2025-26/oregon-state-university-exhibition-/boxscore/5268
+  Bowling Green @ UC Irvine 50-75: no play-by-play found
+     https://ucirvinesports.com/sports/womens-basketball/stats/2025-26/bowling-green/boxscore/13922
+  UC Merced @ Alaska Anchorage 80-93: running score not found
+     https://goseawolves.com/sports/womens-basketball/stats/2025-26/uc-merced/boxscore/7765
+  UC Merced @ Alaska Anchorage 58-100: running score not found
+     https://goseawolves.com/sports/womens-basketball/stats/2025-26/uc-merced/boxscore/7766
+  MSU Billings @ Vanguard 54-65: 6% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/vanguard-university-calif-/boxscore/10276
+  Jamestown @ MSU Billings 56-72: running score not found
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/university-of-jamestown/boxscore/10278
+  Adams St. @ MSU Billings 67-52: 2 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/adams-state-university/boxscore/10279
+  Simon Fraser @ MSU Billings 76-61: 5% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/simon-fraser-university-b-c-/boxscore/10283
+  Lethbridge (CAN) @ MSU Billings 42-89: running score not found
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/lethbridge-polytechnic/boxscore/10417
+  Montana State University Billi @ Rocky Mountain (MT) 60-41: 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2025-26/rocky-mountain-college-mont-/boxscore/10284
+  Cal St. Dom. Hills @ Seattle Pacific 61-64: 6% of time without exactly 5 per side
+     https://spufalcons.com/sports/womens-basketball/stats/2025-26/dominguez-hills/boxscore/4991
+  Vanguard @ Simon Fraser 76-41: 5% of time without exactly 5 per side
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2025-26/vanguard-calif-/boxscore/6712
+  Jamestown @ Simon Fraser 45-55: final PBP score doesn't match box score
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2025-26/jamestown-n-d-/boxscore/6881
+  Corban @ Western Oregon 82-79: 3 players' minutes differ from box score by >4
+     https://wouwolves.com/sports/womens-basketball/stats/2025-26/corban-university-ore-/boxscore/6907
+  Western Oregon @ Willamette 88-81: 6 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+     https://wouwolves.com/sports/womens-basketball/stats/2025-26/willamette-university/boxscore/6909
+  Cal State LA @ Western Washington 79-78: 6% of time without exactly 5 per side
+     https://wwuvikings.com/sports/womens-basketball/stats/2025-26/cal-state-la/boxscore/10216
+
+--- check 2025-26
+$ gl check --season 2025-26
+Checking 303 games for 2025-26...
+  25/303
+  50/303
+  75/303
+  100/303
+  125/303
+  150/303
+  175/303
+  200/303
+  225/303
+  250/303
+  275/303
+  300/303
+
+Status: OK 278, EXCLUDED 17, CHECK 8   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                    games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                           
+msubsports.com         38  32      0         6       0                  1.3                 141
+athletics.sfu.ca       29  26      0         3       0                  1.2                  51
+wouwolves.com          28  23      3         2       0                  1.3                   0
+goseawolves.com        30  28      0         2       0                  1.1                 165
+wwuvikings.com         33  30      2         1       0                  1.2                   0
+alaskananooks.com      28  26      1         1       0                  1.2                   0
+spufalcons.com         28  26      1         1       0                  1.1                   0
+ucirvinesports.com      1   0      0         1       0                 33.0                   0
+smusaints.com          29  28      1         0       0                  1.2                   0
+nnusports.com          27  27      0         0       0                  1.1                   0
+wildcatsports.com      32  32      0         0       0                  1.2                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+   164  goseawolves.com               F-11 0-2 (+2)
+   140  msubsports.com                F-205 0-2 (+2)
+    48  athletics.sfu.ca              F-30127 0-2 (+2)
+     2  athletics.sfu.ca              F-30267 2-2 (0)
+     1  goseawolves.com               F-30266 2-2 (0)
+     1  msubsports.com                F-506429 3-3 (0)
+     1  athletics.sfu.ca              F-30267 5-4 (-1)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: alaskananooks.com 10, nnusports.com 1
+     5  alaskananooks.com             SUB IN by ALONSO-BASURTO CUMPL
+     5  alaskananooks.com             SUB OUT by ALONSO-BASURTO CUMPL
+     1  nnusports.com                 SUB OUT by HERBER,ALY
+
+Excluded / failed games:
+  EXCLUDED 44% of time without exactly 5 per side; 10 substitutions name no known player
+           https://alaskananooks.com/sports/womens-basketball/stats/2025-26/oregon-state-university-exhibition-/boxscore/5268
+  EXCLUDED no play-by-play found
+           https://ucirvinesports.com/sports/womens-basketball/stats/2025-26/bowling-green/boxscore/13922
+  EXCLUDED running score not found
+           https://goseawolves.com/sports/womens-basketball/stats/2025-26/uc-merced/boxscore/7765
+  EXCLUDED running score not found
+           https://goseawolves.com/sports/womens-basketball/stats/2025-26/uc-merced/boxscore/7766
+  EXCLUDED 6% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/vanguard-university-calif-/boxscore/10276
+  EXCLUDED running score not found
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/university-of-jamestown/boxscore/10278
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/adams-state-university/boxscore/10279
+  EXCLUDED 5% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/simon-fraser-university-b-c-/boxscore/10283
+  EXCLUDED running score not found
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/lethbridge-polytechnic/boxscore/10417
+  EXCLUDED 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2025-26/rocky-mountain-college-mont-/boxscore/10284
+  EXCLUDED 6% of time without exactly 5 per side
+           https://spufalcons.com/sports/womens-basketball/stats/2025-26/dominguez-hills/boxscore/4991
+  EXCLUDED 5% of time without exactly 5 per side
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2025-26/vanguard-calif-/boxscore/6712
+  EXCLUDED final PBP score doesn't match box score
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2025-26/jamestown-n-d-/boxscore/6881
+  EXCLUDED 5% of time without exactly 5 per side
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2025-26/montana-state-billings/boxscore/6186
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://wouwolves.com/sports/womens-basketball/stats/2025-26/corban-university-ore-/boxscore/6907
+  EXCLUDED 6 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2025-26/willamette-university/boxscore/6909
+  EXCLUDED 6% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2025-26/cal-state-la/boxscore/10216
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   37.0 min  Corban @ Western Oregon  https://wouwolves.com/sports/womens-basketball/stats/2025-26/corban-university-ore-/boxscore/6907
+   33.0 min  Bowling Green @ UC Irvine  https://ucirvinesports.com/sports/womens-basketball/stats/2025-26/bowling-green/boxscore/13922
+   32.0 min  Western Oregon @ Willamette  https://wouwolves.com/sports/womens-basketball/stats/2025-26/willamette-university/boxscore/6909
+   18.0 min  Alaska @ Oregon St.  https://alaskananooks.com/sports/womens-basketball/stats/2025-26/oregon-state-university-exhibition-/boxscore/5268
+    7.0 min  Seattle Pacific @ CUI  https://spufalcons.com/sports/womens-basketball/stats/2025-26/cui/boxscore/4994
+
+-> data/2025-26/check_games.csv (one row per game), data/2025-26/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2017-18 (all games)
+== 2026-12-12 16:52:04
+==================================================================
+
+--- discover 2017-18
+$ gl discover --season 2017-18 --all-games --delay 1.5
+Finding 2017-18 games (all games)...
+  Alaska: 27 box scores, kept 27
+  Alaska Anchorage: 31 box scores, kept 31
+  Central Washington: 31 box scores, kept 31
+  MSU Billings: 40 box scores, kept 40
+  Northwest Nazarene: 28 box scores, kept 28
+  Saint Martin's: 30 box scores, kept 30
+  Seattle Pacific: 32 box scores, kept 32
+  Simon Fraser: 29 box scores, kept 29
+  Western Oregon: 26 box scores, kept 26
+  Western Washington: 30 box scores, kept 30
+304 box score links -> data/2017-18/games.csv
+
+--- fetch 2017-18
+$ gl fetch --season 2017-18 --all-games --delay 1.5
+Fetching 304 box scores from 10 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 27 pages
+  athletics.sfu.ca: 29 pages
+  goseawolves.com: 31 pages
+  msubsports.com: 40 pages
+  nnusports.com: 28 pages
+  smusaints.com: 30 pages
+  spufalcons.com: 32 pages
+  wildcatsports.com: 31 pages
+  wouwolves.com: 26 pages
+  wwuvikings.com: 30 pages
+
+--- build 2017-18
+$ gl build --season 2017-18 --all-games --delay 1.5
+Read 304 pages = 210 games (94 duplicate copies from the other school's site): 161 used, 49 excluded -> data/2017-18/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: MSU Billings 40, Central Washington 32, Alaska Anchorage 32, Saint Martin's 31, Seattle Pacific 31, Western Washington 30, Alaska 29, Simon Fraser 29, Northwest Nazarene 28, Western Oregon 26, Concordia (Ore.) 12, Concordia 6, UC San Diego 5, Humboldt State 4, Holy Names 3, Hawaii Pacific 3, Biola 3, Academy of Art 3, Hawaii Hilo 2, Western State 2, Multnomah 2, Cal State LA 2, Pacific Lutheran 2, CSU San Bernardino 2, Dixie State 2, Oklahoma Christian 2, California Baptist 2, Valdosta State 2, Tex. A&M International 2, West Texas A&M 2, Academy of Art University 2, Hawai'i Pacific 2, Concordia (Ore) 2, Fresno Pacific 2, Azusa Pacific 2, Maryland Eastern Shore 1, Tulsa 1, Northwest Univ. 1, Eastern Ore. 1, Seattle Pacific - W 1, Montana Western 1, Chadron State 1, South Dakota Mines 1, Rocky Mountain Colle 1, Providence 1, Harding (Ark.) 1, College of Idaho 1, Point Loma 1, Pacific 1, Montana State Billin 1, George Fox 1, Concordia-Portland 1, Trinity Western 1, Corban 1, Johnson & Wales (NC) 1, Sonoma State 1, Seattle U 1, Colo. Sch. of Mines 1, MSU Denver 1, Dominican University of California 1, Rocky Mountain 1, Montana State 1, Drury (Mo.) 1, Ashland 1, Stanislaus State 1, Cal State Monterey Bay 1, Cal State L.A. 1, The Evergreen State College 1, Puget Sound 1, Concordia Irvine 1, Cal State San Marcos 1, Notre Dame de Namur 1, Oregon Tech Lady Owls 1, Southern Oregon 1
+Excluded games (run `inspect` on one to see why):
+  Hawaii Hilo @ Alaska 62-49: 12% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/university-of-hawaii-at-hilo/boxscore/3121
+  Multnomah @ Alaska 42-90: 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/multnomah/boxscore/3128
+  Alaska @ MSU Billings 56-86: 9% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/montana-state-university-billings/boxscore/3132
+  Simon Fraser @ Alaska 77-61: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/simon-fraser-university-b-c-/boxscore/3137
+  Western Washington @ Alaska 46-38: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/western-washington-university/boxscore/3138
+  MSU Billings @ Alaska 74-59: 8% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/montana-state-university-billings/boxscore/3140
+  Alaska @ Central Washington 74-84: 6% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2017-18/central-washington-university/boxscore/3145
+  Alaska Anchorage @ Johnson & Wales (NC) 95-45: 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/johnson-wales-n-c-/boxscore/2185
+  Central Washington @ Alaska Anchorage 58-70: 11 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/central-washington/boxscore/2197
+  Alaska Anchorage @ Sonoma State 58-68: 4 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/sonoma-state/boxscore/2201
+  Alaska Anchorage @ Concordia (Ore.) 73-69: 6% of time without exactly 5 per side; 5 substitutions name no known player
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/concordia-portland/boxscore/2213
+  Saint Martin's @ Alaska Anchorage 60-95: 7 substitutions name no known player
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/saint-martin-s/boxscore/2216
+  Alaska Anchorage @ Northwest Nazarene 65-63: 6% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/northwest-nazarene/boxscore/2224
+  Humboldt State @ Alaska Anchorage 73-81: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2017-18/humboldt-state/boxscore/2225
+  Northwest Univ. @ Central Washington 51-97: 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2017-18/northwest-university-ex-/boxscore/5336
+  Pacific Lutheran @ Central Washington 55-74: 2 players' minutes differ from box score by >4
+     https://wildcatsports.com/sports/womens-basketball/stats/2017-18/pacific-lutheran/boxscore/5343
+  Central Washington @ Seattle Pacific 43-62: 6% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2017-18/seattle-pacific/boxscore/5351
+  Central Washington @ MSU Billings 84-86: 5% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2017-18/montana-state-billings/boxscore/5353
+  Central Washington @ Western Oregon 79-67: 8% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2017-18/western-oregon/boxscore/5357
+  Montana Western @ MSU Billings 75-80: 11% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2017-18/university-of-montana-western-exh-/boxscore/2991
+
+--- check 2017-18
+$ gl check --season 2017-18
+Checking 304 games for 2017-18...
+  25/304
+  50/304
+  75/304
+  100/304
+  125/304
+  150/304
+  175/304
+  200/304
+  225/304
+  250/304
+  275/304
+  300/304
+
+Status: OK 139, CHECK 101, EXCLUDED 64   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+msubsports.com        40  21      7        12       0                  1.6                   0
+wouwolves.com         26   6     13         7       0                  2.7                   0
+goseawolves.com       31  12     12         7       0                  2.1                   0
+alaskananooks.com     27  10     10         7       0                  2.5                  40
+wildcatsports.com     31  14     10         7       0                  2.0                   0
+nnusports.com         28  16      6         6       0                  1.8                   0
+spufalcons.com        32  12     15         5       0                  2.0                   0
+athletics.sfu.ca      29  15      9         5       0                  1.5                   0
+smusaints.com         30  18      7         5       0                  1.4                   0
+wwuvikings.com        30  15     12         3       0                  1.9                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+    31  alaskananooks.com             W_UAF 7-8 (+1)
+     9  alaskananooks.com             W_UAF 2-0 (-2)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: goseawolves.com 13, nnusports.com 13, smusaints.com 10, spufalcons.com 2, wouwolves.com 2, alaskananooks.com 1
+     5  nnusports.com                 SUB IN by 04
+     4  goseawolves.com               SUB IN by 25
+     4  smusaints.com                 SUB IN by 25
+     3  goseawolves.com               SUB IN by 20
+     3  goseawolves.com               SUB OUT by 25
+     3  nnusports.com                 SUB OUT by 04
+     3  nnusports.com                 SUB IN by 33
+     3  smusaints.com                 SUB OUT by 25
+     2  goseawolves.com               SUB OUT by 20
+     1  alaskananooks.com             SUB IN by 3
+
+Excluded / failed games:
+  EXCLUDED 12% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/university-of-hawaii-at-hilo/boxscore/3121
+  EXCLUDED 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/multnomah/boxscore/3128
+  EXCLUDED 9% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/montana-state-university-billings/boxscore/3132
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/simon-fraser-university-b-c-/boxscore/3137
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/western-washington-university/boxscore/3138
+  EXCLUDED 8% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/montana-state-university-billings/boxscore/3140
+  EXCLUDED 6% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2017-18/central-washington-university/boxscore/3145
+  EXCLUDED 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/johnson-wales-n-c-/boxscore/2185
+  EXCLUDED 11 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/central-washington/boxscore/2197
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/sonoma-state/boxscore/2201
+  EXCLUDED 6% of time without exactly 5 per side; 5 substitutions name no known player
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/concordia-portland/boxscore/2213
+  EXCLUDED 7 substitutions name no known player
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/saint-martin-s/boxscore/2216
+  EXCLUDED 6% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/northwest-nazarene/boxscore/2224
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2017-18/humboldt-state/boxscore/2225
+  EXCLUDED 4 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/northwest-university-ex-/boxscore/5336
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/pacific-lutheran/boxscore/5343
+  EXCLUDED 11 players' minutes differ from box score by >4; 8% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/alaska-anchorage/boxscore/5344
+  EXCLUDED 6% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/seattle-pacific/boxscore/5351
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/montana-state-billings/boxscore/5353
+  EXCLUDED 8% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/western-oregon/boxscore/5357
+  EXCLUDED 6% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2017-18/alaska-fairbanks/boxscore/5364
+  EXCLUDED 11% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2017-18/university-of-montana-western-exh-/boxscore/2991
+  EXCLUDED 8 players' minutes differ from box score by >4; 23% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2017-18/montana-state-university-exh-/boxscore/2999
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2017-18/rocky-mountain-college/boxscore/3002
+  EXCLUDED 8% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2017-18/-7-drury-university/boxscore/3004
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   10.8 min  Central Washington @ Alaska Anchorage  https://goseawolves.com/sports/womens-basketball/stats/2017-18/central-washington/boxscore/2197
+   10.8 min  Central Washington @ Alaska Anchorage  https://wildcatsports.com/sports/womens-basketball/stats/2017-18/alaska-anchorage/boxscore/5344
+   10.5 min  MSU Billings @ Montana State  https://msubsports.com/sports/womens-basketball/stats/2017-18/montana-state-university-exh-/boxscore/2999
+   10.3 min  Western Washington @ Alaska  https://alaskananooks.com/sports/womens-basketball/stats/2017-18/western-washington-university/boxscore/3138
+   10.3 min  Western Washington @ Alaska  https://wwuvikings.com/sports/womens-basketball/stats/2017-18/alaska-fairbanks/boxscore/2559
+
+-> data/2017-18/check_games.csv (one row per game), data/2017-18/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2018-19 (all games)
+== 2026-12-12 17:03:06
+==================================================================
+
+--- discover 2018-19
+$ gl discover --season 2018-19 --all-games --delay 1.5
+Finding 2018-19 games (all games)...
+  Alaska: 28 box scores, kept 28
+  Alaska Anchorage: 30 box scores, kept 30
+  Central Washington: 30 box scores, kept 30
+  MSU Billings: 29 box scores, kept 29
+  Northwest Nazarene: 32 box scores, kept 32
+  Saint Martin's: 29 box scores, kept 29
+  Seattle Pacific: 30 box scores, kept 30
+  Simon Fraser: 28 box scores, kept 28
+  Western Oregon: 26 box scores, kept 26
+  Western Washington: 31 box scores, kept 31
+293 box score links -> data/2018-19/games.csv
+
+--- fetch 2018-19
+$ gl fetch --season 2018-19 --all-games --delay 1.5
+Fetching 293 box scores from 10 sites in parallel (1.5s between requests per site)...
+[271/293] FAILED (500 Server Error: Internal Server Error for url: https://alaskananooks.com/sorry.ashx) https://alaskananooks.com/sports/womens-basketball/stats/2018-19/gannon-vs-tampa/boxscore/3315
+  alaskananooks.com: 28 pages, 1 FAILED
+  athletics.sfu.ca: 28 pages
+  goseawolves.com: 30 pages
+  msubsports.com: 29 pages
+  nnusports.com: 32 pages
+  smusaints.com: 29 pages
+  spufalcons.com: 30 pages
+  wildcatsports.com: 30 pages
+  wouwolves.com: 26 pages
+  wwuvikings.com: 31 pages
+
+--- build 2018-19
+$ gl build --season 2018-19 --all-games --delay 1.5
+Read 292 pages = 199 games (93 duplicate copies from the other school's site): 142 used, 57 excluded -> data/2018-19/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: Alaska Anchorage 33, Northwest Nazarene 33, Western Washington 31, Central Washington 30, Saint Martin's 29, Simon Fraser 28, MSU Billings 28, Seattle Pacific 28, Alaska 27, Western Oregon 27, Concordia (Ore.) 13, Concordia 6, Azusa Pacific 4, Stanislaus State 4, Cal State East Bay 3, Holy Names 3, Humboldt State 3, UC San Diego 3, Holy Names University 2, CSU Dominguez Hills 2, Florida Tech 2, Hawaii Pacific 2, Concordia-Portland 2, Hawai'i Pacific 2, Monterey Bay 2, Rocky Mountain College 2, Northwest Christian 2, Colorado Mesa 2, Fresno Pacific 2, UMary 2, Minnesota Crookston 2, Lubbock Christian 2, San Francisco State 2, Hawai'i Hilo 2, Dixie State 2, Oregon 1, Gannon 1, Tampa 1, Whitman 1, SCSUWBB 1, Cal State San Bernardino 1, Montana State Billin 1, University of Providence 1, Valley City State 1, Carroll College 1, Angelo State 1, CSU Los Angeles 1, Whitworth 1, Pacific Lutheran 1, George Fox 1, Academy of Art 1, Notre Dame de Namur 1, Trinity Western 1, Cal Poly Pomona 1, Cal State Dominguez Hills 1, Chadron State 1, South Dakota Mines 1, Maryville 1, Colorado Christian 1, Westminster (UT) 1, Biola 1, Chaminade 1, Cal State LA 1, Concordia (CA) 1, Cal State San Marcos 1, Point Loma 1
+Excluded games (run `inspect` on one to see why):
+  Oregon @ Alaska 115-36: 11% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-oregon/boxscore/3310
+  Alaska @ San Francisco State 68-65: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/san-francisco-state-university/boxscore/3311
+  Holy Names University @ Alaska 72-79: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/holy-names-university-calif-/boxscore/3312
+  Tampa @ Alaska 67-49: 10 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-tampa/boxscore/3320
+  Western Washington @ Alaska 59-57: 10% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/western-washington-university/boxscore/3323
+  Simon Fraser @ Alaska 59-46: 3 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/simon-fraser-university-b-c-/boxscore/3324
+  Seattle Pacific @ Alaska 62-55: 9% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/seattle-pacific-university/boxscore/3329
+  Saint Martin's @ Alaska 83-74: 6% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/saint-martins-university/boxscore/3330
+  Alaska @ Simon Fraser 48-85: 8% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/simon-fraser-university-b-c-/boxscore/3331
+  Alaska Anchorage @ Alaska 88-43: 2 players' minutes differ from box score by >4; 19% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-alaska-anchorage/boxscore/3333
+  Alaska @ MSU Billings 65-84: 2 players' minutes differ from box score by >4; 12% of time without exactly 5 per side
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/montana-state-university-billings/boxscore/3334
+  Western Oregon @ Alaska 65-68: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2018-19/western-oregon-university/boxscore/3335
+  Holy Names University @ Alaska Anchorage 52-92: 13 players' minutes differ from box score by >4; 14% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/holy-names/boxscore/2234
+  Alaska Anchorage @ San Francisco State 86-54: 8 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/san-francisco-state/boxscore/2235
+  Cal State East Bay @ Alaska Anchorage 50-66: 3 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/cal-state-east-bay/boxscore/2237
+  Alaska Anchorage @ Northwest Nazarene 68-84: 7% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/northwest-nazarene/boxscore/2245
+  Alaska Anchorage @ Western Oregon 74-56: 6% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/western-oregon/boxscore/2252
+  Central Washington @ Alaska Anchorage 51-69: 2 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/central-washington/boxscore/2265
+  Hawai'i Pacific @ Alaska Anchorage 69-76: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/hawaii-pacific/boxscore/2268
+  Alaska Anchorage @ Northwest Nazarene 69-67: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2018-19/northwest-nazarene/boxscore/2269
+
+--- check 2018-19
+$ gl check --season 2018-19
+(1 games in games.csv aren't downloaded yet; run `fetch --season 2018-19` to include them)
+Checking 292 games for 2018-19...
+  25/292
+  50/292
+  75/292
+  100/292
+  125/292
+  150/292
+  175/292
+  200/292
+  225/292
+  250/292
+  275/292
+
+Status: OK 117, CHECK 89, EXCLUDED 86   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+alaskananooks.com     27  10      5        12       0                  3.0                   0
+goseawolves.com       30   9     10        11       0                  2.8                   0
+msubsports.com        29  11      7        11       0                  2.1                  56
+wildcatsports.com     30   9     11        10       0                  2.2                 130
+nnusports.com         32  12     11         9       0                  2.2                   0
+athletics.sfu.ca      28  10     10         8       0                  2.4                   0
+smusaints.com         29  14      8         7       0                  2.1                   0
+wouwolves.com         26  12      7         7       0                  1.8                   0
+spufalcons.com        30  14     10         6       0                  1.5                  74
+wwuvikings.com        31  16     10         5       0                  1.7                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+   104  wildcatsports.com             CWUWBX19 1-2 (+1)
+    71  spufalcons.com                F-30199 2-3 (-1)
+    24  wildcatsports.com             CWUWBX19 18-17 (-1)
+    22  msubsports.com                F-205 2-1 (+1)
+    21  msubsports.com                MARYVI~1 2-3 (-1)
+     8  msubsports.com                F-30139 0-1 (-1)
+     3  msubsports.com                MARYVI~1 18-18 (0)
+     2  wildcatsports.com             CWUWBX19 50-50 (0)
+     2  msubsports.com                MARYVI~1 2-1 (+1)
+     2  spufalcons.com                F-634 2-0 (+2)
+     1  spufalcons.com                F-30199 2-2 (0)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: nnusports.com 11, spufalcons.com 3, msubsports.com 2, wildcatsports.com 1, athletics.sfu.ca 1
+     4  nnusports.com                 SUB IN by 3
+     4  nnusports.com                 SUB IN by 4
+     3  spufalcons.com                SUB IN by 25
+     2  nnusports.com                 SUB OUT by 4
+     1  wildcatsports.com             SUB IN by 13
+     1  msubsports.com                SUB IN by 01
+     1  msubsports.com                SUB IN by MCCREA,MICALANN
+     1  nnusports.com                 SUB OUT by 3
+     1  athletics.sfu.ca              SUB IN by MCCREA,MICALANN
+
+Excluded / failed games:
+  EXCLUDED 11% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-oregon/boxscore/3310
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/san-francisco-state-university/boxscore/3311
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/holy-names-university-calif-/boxscore/3312
+  EXCLUDED 10 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-tampa/boxscore/3320
+  EXCLUDED 10% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/western-washington-university/boxscore/3323
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/simon-fraser-university-b-c-/boxscore/3324
+  EXCLUDED 9% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/seattle-pacific-university/boxscore/3329
+  EXCLUDED 6% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/saint-martins-university/boxscore/3330
+  EXCLUDED 8% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/simon-fraser-university-b-c-/boxscore/3331
+  EXCLUDED 2 players' minutes differ from box score by >4; 19% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/university-of-alaska-anchorage/boxscore/3333
+  EXCLUDED 2 players' minutes differ from box score by >4; 12% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/montana-state-university-billings/boxscore/3334
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2018-19/western-oregon-university/boxscore/3335
+  EXCLUDED 13 players' minutes differ from box score by >4; 14% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/holy-names/boxscore/2234
+  EXCLUDED 8 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/san-francisco-state/boxscore/2235
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/cal-state-east-bay/boxscore/2237
+  EXCLUDED 7% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/northwest-nazarene/boxscore/2245
+  EXCLUDED 6% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/western-oregon/boxscore/2252
+  EXCLUDED 3 players' minutes differ from box score by >4; 17% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/alaska-fairbanks/boxscore/2258
+  EXCLUDED 2 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/central-washington/boxscore/2265
+  EXCLUDED 8 players' minutes differ from box score by >4; 78% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/central-washington/boxscore/2266
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/hawaii-pacific/boxscore/2268
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/northwest-nazarene/boxscore/2269
+  EXCLUDED 10 players' minutes differ from box score by >4; 49% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2018-19/azusa-pacific/boxscore/2270
+  EXCLUDED final PBP score doesn't match box score
+           https://wildcatsports.com/sports/womens-basketball/stats/2018-19/whitman-exh-/boxscore/5678
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2018-19/stanislaus-state/boxscore/5679
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   39.0 min  Western Washington @ Azusa Pacific  https://spufalcons.com/sports/womens-basketball/stats/2018-19/azusa-pacific-vs-western-washington/boxscore/3217
+   36.0 min  Azusa Pacific @ Alaska Anchorage  https://goseawolves.com/sports/womens-basketball/stats/2018-19/azusa-pacific/boxscore/2270
+   35.0 min  Western Washington @ UC San Diego  https://spufalcons.com/sports/womens-basketball/stats/2018-19/uc-san-diego-vs-western-washington/boxscore/3216
+   28.0 min  Central Washington @ Alaska Anchorage  https://goseawolves.com/sports/womens-basketball/stats/2018-19/central-washington/boxscore/2266
+   26.0 min  Holy Names University @ Alaska Anchorage  https://goseawolves.com/sports/womens-basketball/stats/2018-19/holy-names/boxscore/2234
+
+-> data/2018-19/check_games.csv (one row per game), data/2018-19/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Season 2019-20 (all games)
+== 2026-12-12 17:13:41
+==================================================================
+
+--- discover 2019-20
+$ gl discover --season 2019-20 --all-games --delay 1.5
+Finding 2019-20 games (all games)...
+  Alaska: 29 box scores, kept 29
+  Alaska Anchorage: 33 box scores, kept 33
+  Central Washington: 31 box scores, kept 31
+  MSU Billings: 33 box scores, kept 33
+  Northwest Nazarene: 30 box scores, kept 30
+  Saint Martin's: 28 box scores, kept 28
+  Seattle Pacific: 29 box scores, kept 29
+  Simon Fraser: 31 box scores, kept 31
+  Western Oregon: 27 box scores, kept 27
+  Western Washington: 31 box scores, kept 31
+302 box score links -> data/2019-20/games.csv
+
+--- fetch 2019-20
+$ gl fetch --season 2019-20 --all-games --delay 1.5
+Fetching 302 box scores from 10 sites in parallel (1.5s between requests per site)...
+[279/302] FAILED (500 Server Error: Internal Server Error for url: https://alaskananooks.com/sorry.ashx) https://alaskananooks.com/sports/womens-basketball/stats/2019-20/parkside/boxscore/3537
+[288/302] FAILED (500 Server Error: Internal Server Error for url: https://alaskananooks.com/sorry.ashx) https://alaskananooks.com/sports/womens-basketball/stats/2019-20/central-washington-university/boxscore/3549
+  alaskananooks.com: 29 pages, 2 FAILED
+  athletics.sfu.ca: 31 pages
+  goseawolves.com: 33 pages
+  msubsports.com: 33 pages
+  nnusports.com: 30 pages
+  smusaints.com: 28 pages
+  spufalcons.com: 29 pages
+  wildcatsports.com: 31 pages
+  wouwolves.com: 27 pages
+  wwuvikings.com: 31 pages
+
+--- build 2019-20
+$ gl build --season 2019-20 --all-games --delay 1.5
+Read 300 pages = 206 games (94 duplicate copies from the other school's site): 177 used, 29 excluded -> data/2019-20/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: Alaska Anchorage 33, MSU Billings 33, Western Washington 31, Simon Fraser 31, Central Washington 31, Northwest Nazarene 30, Alaska 28, Seattle Pacific 28, Saint Martin's 28, Western Oregon 27, Concordia Portland 9, Concordia 9, Westminster 4, Hawaii Pacific 3, Cal State LA 3, Academy of Art 3, UC San Diego 3, San Francisco State 2, Chaminade 2, Stanislaus St. 2, Colorado Christian 2, Cal Poly Pomona 2, Colorado Mesa 2, Tex. A&M Int'l 2, Fresno Pacific 2, University of Mary 2, Western Colorado 2, Seattle U 2, Drury University 2, Dixie State 2, Humboldt St. 2, Azusa Pacific 2, Chadron St. 1, Converse 1, Lake Erie 1, Wisconsin-Parkside 1, Concordia (Ore.) 1, Menlo 1, Providence 1, South Dakota Mines 1, Corban University 1, Chadron State 1, Rocky 1, Dickinson State University 1, Whitworth 1, College of Idaho 1, Pacific Lutheran 1, Warner Pacific 1, Northwest Chrst. 1, Vancouver Island 1, Puget Sound 1, Colorado Mines 1, Regis University 1, Cal State Los Angeles 1, Seatlle Pacific 1, Concordia-Portland 1, Colorado Springs Uni 1, Cal St. East Bay 1, Chico St. 1, Southwest Minn. St. 1, Corban 1, UC-Colo. Springs 1, Biola University 1, Point Loma 1, St. Andrews (N.C.) 1, Lynn 1, Barry 1, Nova Southeastern 1, Northwest Mo. St. 1, Hawaii Hilo 1, Colo. Christian 1, MSU Denver 1, Rocky Mountain College 1, Black Hills St. 1, Montana 1, Montana Western 1, Cal St. San Marcos 1, Sonoma St. 1, UPR Bayamon 1, UPR Rio Piedras 1
+Excluded games (run `inspect` on one to see why):
+  Alaska @ Northwest Nazarene 72-93: 2 players' minutes differ from box score by >4
+     https://alaskananooks.com/sports/womens-basketball/stats/2019-20/northwest-nazarene-university/boxscore/3557
+  Alaska @ MSU Billings 59-103: 11 players' minutes differ from box score by >4; 20% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/university-of-alaska-fairbanks/boxscore/7720
+  Saint Martin's @ Alaska Anchorage 56-59: 9 players' minutes differ from box score by >4; 23% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2019-20/saint-martin-s/boxscore/3094
+  Seattle Pacific @ Alaska Anchorage 49-69: 2 players' minutes differ from box score by >4
+     https://goseawolves.com/sports/womens-basketball/stats/2019-20/seattle-pacific/boxscore/3095
+  Alaska Anchorage @ Northwest Nazarene 68-54: 5% of time without exactly 5 per side
+     https://goseawolves.com/sports/womens-basketball/stats/2019-20/northwest-nazarene/boxscore/3096
+  Western Washington @ Alaska Anchorage 68-89: 2 players' minutes differ from box score by >4
+     https://wwuvikings.com/sports/womens-basketball/stats/2019-20/alaska-anchorage/boxscore/6571
+  Central Washington @ Seattle U 65-75: 4 players' minutes differ from box score by >4
+     https://wildcatsports.com/sports/womens-basketball/stats/2019-20/seattle/boxscore/6028
+  Central Washington @ Seattle Pacific 81-65: 7% of time without exactly 5 per side
+     https://wildcatsports.com/sports/womens-basketball/stats/2019-20/seattle-pacific/boxscore/6052
+  MSU Billings @ Rocky Mountain College 65-66: 3 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/rocky-mountain-college-exh-/boxscore/7696
+  MSU Billings @ Black Hills St. 42-60: 14% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/black-hills-state-university/boxscore/7698
+  Chadron State @ MSU Billings 54-68: 2 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/chadron-state-college/boxscore/7701
+  Rocky @ MSU Billings 65-69: 3 players' minutes differ from box score by >4; 28% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/rocky-mountain-college/boxscore/7704
+  MSU Billings @ Montana 53-70: 3 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/university-of-montana-exh-/boxscore/7706
+  Northwest Nazarene @ MSU Billings 80-48: 5% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/northwest-nazarene-university/boxscore/7708
+  Saint Martin's @ MSU Billings 64-72: 3 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/saint-martins-university/boxscore/7714
+  Concordia Portland @ MSU Billings 50-74: 3 players' minutes differ from box score by >4; 6% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/concordia-university/boxscore/7718
+  Western Washington @ MSU Billings 76-72: 2 players' minutes differ from box score by >4
+     https://msubsports.com/sports/womens-basketball/stats/2019-20/western-washington-university/boxscore/7723
+  Whitworth @ Northwest Nazarene 61-90: 2 players' minutes differ from box score by >4
+     https://nnusports.com/sports/womens-basketball/stats/2019-20/whitworth-university/boxscore/5715
+  College of Idaho @ Northwest Nazarene 72-100: 3 players' minutes differ from box score by >4
+     https://nnusports.com/sports/womens-basketball/stats/2019-20/college-of-idaho/boxscore/5718
+  Northwest Nazarene @ Simon Fraser 99-91: 2 players' minutes differ from box score by >4
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2019-20/northwest-nazarene-idaho-/boxscore/2809
+
+--- check 2019-20
+$ gl check --season 2019-20
+(2 games in games.csv aren't downloaded yet; run `fetch --season 2019-20` to include them)
+Checking 300 games for 2019-20...
+  25/300
+  50/300
+  75/300
+  100/300
+  125/300
+  150/300
+  175/300
+  200/300
+  225/300
+  250/300
+  275/300
+  300/300
+
+Status: OK 165, CHECK 88, EXCLUDED 47   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+msubsports.com        33   8     15        10       0                  2.7                   0
+nnusports.com         30   6     16         8       0                  3.9                 109
+goseawolves.com       33  15     11         7       0                  1.8                 122
+athletics.sfu.ca      31  17      8         6       0                  1.7                   0
+spufalcons.com        29  17      7         5       0                  1.3                   0
+wwuvikings.com        31  19      7         5       0                  1.5                   0
+smusaints.com         28  20      6         2       0                  1.3                   0
+wildcatsports.com     31  23      6         2       0                  1.3                   0
+alaskananooks.com     27  20      5         2       0                  1.4                   0
+wouwolves.com         27  20      7         0       0                  1.4                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+    43  goseawolves.com               MISS 2PTR by VOLIVA,TENNAE
+    40  goseawolves.com               SUB STARTER by ROWE,COURTNEY
+    40  nnusports.com                 SUB STARTER by FITZGERALD,BRYNLEY
+    39  goseawolves.com               GOOD 2PTR by VOLIVA,TENNAE
+    38  nnusports.com                 MISS 2PTR by KING,MESA
+    31  nnusports.com                 GOOD 2PTR by WORSTER,SHANNON(in the paint)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: nnusports.com 4, alaskananooks.com 3, wildcatsports.com 1, smusaints.com 1, spufalcons.com 1, athletics.sfu.ca 1, wwuvikings.com 1
+     3  nnusports.com                 SUB IN by SALISBURY,ELLIE
+     2  alaskananooks.com             SUB IN by 15
+     1  alaskananooks.com             SUB OUT by 15
+     1  wildcatsports.com             SUB IN by BOSTON,KAPRICE
+     1  nnusports.com                 SUB IN by SIMPSON,JAMELLA
+     1  smusaints.com                 SUB IN by DOMGAARD,SAVANNAH
+     1  spufalcons.com                SUB IN by BOSTON,KAPRICE
+     1  athletics.sfu.ca              SUB IN by PITMAN,ERICA
+     1  wwuvikings.com                SUB IN by MARTINEZ,VALERIE
+
+Excluded / failed games:
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://alaskananooks.com/sports/womens-basketball/stats/2019-20/northwest-nazarene-university/boxscore/3557
+  EXCLUDED 9 players' minutes differ from box score by >4; 23% of time without exactly 5 per side
+           https://alaskananooks.com/sports/womens-basketball/stats/2019-20/montana-state-university-billings/boxscore/3559
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/saint-martin-s/boxscore/3086
+  EXCLUDED 5% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/western-washington/boxscore/3092
+  EXCLUDED 9 players' minutes differ from box score by >4; 23% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/saint-martin-s/boxscore/3094
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/seattle-pacific/boxscore/3095
+  EXCLUDED 5% of time without exactly 5 per side
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/northwest-nazarene/boxscore/3096
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/central-washington/boxscore/3097
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://goseawolves.com/sports/womens-basketball/stats/2019-20/western-washington/boxscore/3161
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://wildcatsports.com/sports/womens-basketball/stats/2019-20/seattle/boxscore/6028
+  EXCLUDED 7% of time without exactly 5 per side
+           https://wildcatsports.com/sports/womens-basketball/stats/2019-20/seattle-pacific/boxscore/6052
+  EXCLUDED 3 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/rocky-mountain-college-exh-/boxscore/7696
+  EXCLUDED 14% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/black-hills-state-university/boxscore/7698
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/chadron-state-college/boxscore/7701
+  EXCLUDED 3 players' minutes differ from box score by >4; 28% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/rocky-mountain-college/boxscore/7704
+  EXCLUDED 3 players' minutes differ from box score by >4; 7% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/university-of-montana-exh-/boxscore/7706
+  EXCLUDED 5% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/northwest-nazarene-university/boxscore/7708
+  EXCLUDED 3 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/saint-martins-university/boxscore/7714
+  EXCLUDED 3 players' minutes differ from box score by >4; 6% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/concordia-university/boxscore/7718
+  EXCLUDED 11 players' minutes differ from box score by >4; 20% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/university-of-alaska-fairbanks/boxscore/7720
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://msubsports.com/sports/womens-basketball/stats/2019-20/western-washington-university/boxscore/7723
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://nnusports.com/sports/womens-basketball/stats/2019-20/whitworth-university/boxscore/5715
+  EXCLUDED 4 players' minutes differ from box score by >4
+           https://nnusports.com/sports/womens-basketball/stats/2019-20/college-of-idaho/boxscore/5718
+  EXCLUDED 3 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+           https://nnusports.com/sports/womens-basketball/stats/2019-20/montana-state-billings/boxscore/5720
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://nnusports.com/sports/womens-basketball/stats/2019-20/university-of-alaska/boxscore/5721
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   23.0 min  Alaska @ Northwest Nazarene  https://nnusports.com/sports/womens-basketball/stats/2019-20/university-of-alaska/boxscore/5730
+   22.2 min  Western Washington @ UPR Rio Piedras  https://wwuvikings.com/sports/womens-basketball/stats/2019-20/university-of-puerto-rico-rio-piedras/boxscore/6319
+   22.0 min  Northwest Nazarene @ Seattle Pacific  https://nnusports.com/sports/womens-basketball/stats/2019-20/seattle-pacific/boxscore/5735
+   21.0 min  Northwest Nazarene @ Alaska  https://nnusports.com/sports/womens-basketball/stats/2019-20/university-of-alaska/boxscore/5721
+   21.0 min  Northwest Nazarene @ Alaska Anchorage  https://nnusports.com/sports/womens-basketball/stats/2019-20/alaska-anchorage/boxscore/5722
+
+-> data/2019-20/check_games.csv (one row per game), data/2019-20/check_details.txt (full inspect report for every game not OK)
+
+Older seasons: look at the 'check' output above for each one (CHECK / EXCLUDED games, unmatched subs).
+Seasons before 2021 use the older StatCrew play-by-play text more often.
+
+==================================================================
+== Season 2026-27 (all games)
+== 2026-12-12 17:24:20
+==================================================================
+
+--- discover 2026-27
+$ gl discover --season 2026-27 --all-games --delay 1.5
+Finding 2026-27 games (all games)...
+  Alaska: 11 box scores, kept 11
+  Alaska Anchorage: 14 box scores, kept 14
+  Central Washington: 11 box scores, kept 11
+  MSU Billings: 14 box scores, kept 14
+  Northwest Nazarene: 10 box scores, kept 10
+  Saint Martin's: 10 box scores, kept 10
+  Seattle Pacific: 8 box scores, kept 8
+  Simon Fraser: 9 box scores, kept 9
+  Western Oregon: 9 box scores, kept 9
+  Western Washington: 11 box scores, kept 11
+107 box score links -> data/2026-27/games.csv
+
+--- fetch 2026-27
+$ gl fetch --season 2026-27 --all-games --delay 1.5
+Fetching 107 box scores from 11 sites in parallel (1.5s between requests per site)...
+  alaskananooks.com: 10 pages
+  athletics.sfu.ca: 9 pages
+  goseawolves.com: 14 pages
+  msubsports.com: 14 pages
+  nnusports.com: 10 pages
+  nueagles.com: 1 pages
+  smusaints.com: 10 pages
+  spufalcons.com: 8 pages
+  wildcatsports.com: 11 pages
+  wouwolves.com: 9 pages
+  wwuvikings.com: 11 pages
+
+--- build 2026-27
+$ gl build --season 2026-27 --all-games --delay 1.5
+Read 107 pages = 97 games (10 duplicate copies from the other school's site): 87 used, 10 excluded -> data/2026-27/games_parsed.csv, issues.csv, segments.csv, events.csv, player_box.csv
+Conference games found per team: Alaska Anchorage 14, MSU Billings 14, Central Washington 11, Western Washington 11, Alaska 10, Northwest Nazarene 10, Saint Martin's 10, Western Oregon 9, Simon Fraser 9, Seattle Pacific 8, Westmont 7, Vanguard 4, MSU Moorhead 3, UT Tyler 3, Cal Poly Humboldt 3, Cal St. San Marcos 3, Chaminade 3, Pacific Union 2, Stanton 2, Col. of Idaho 2, Benedictine Mesa 2, Midwestern State 2, Black Hills St. 2, Tampa 2, Walla Walla 2, Cal St. East Bay 2, Chico St. 2, Point Loma 2, Adams St. 2, N.M. Highlands 2, Eastern N.M. 2, Cal St. Dom. Hills 2, Hawaii Hilo 2, Hawaii Pacific 2, Colo. Sch. of Mines 2, Cal State LA 2, Northwest (WA) 1, Colorado Mesa 1, Lubbock Christian 1, Louisville 1, Chicago St. 1, Midwestern St. 1, Montana Tech 1, Minot St. 1, Rocky Mountain 1, Willamette 1, Fresno Pacific 1, UC Merced 1, Pacific (OR) 1, Linfield 1, Concordia Irvine 1, Cal State East Bay 1, Rocky Mountain (MT) 1, Carroll (MT) 1, Oregon St. 1, Idaho 1, Cal Poly Pomona 1, San Fran. St. 1, Menlo 1, Cal St. Monterey Bay 1
+Excluded games (run `inspect` on one to see why):
+  Stanton @ Alaska 78-97: running score not found
+     https://alaskananooks.com/sports/womens-basketball/stats/2026-27/stanton-university/boxscore/5516
+  Stanton @ Alaska 70-111: running score not found
+     https://alaskananooks.com/sports/womens-basketball/stats/2026-27/stanton-university/boxscore/5517
+  MSU Billings @ Rocky Mountain (MT) 70-54: 7% of time without exactly 5 per side
+     https://msubsports.com/sports/womens-basketball/stats/2026-27/rocky-mountain-college-mont-/boxscore/10602
+  Cal St. East Bay @ Northwest Nazarene 68-81: 2 players' minutes differ from box score by >4
+     https://nnusports.com/sports/womens-basketball/stats/2026-27/cal-state-east-bay/boxscore/9539
+  Simon Fraser @ Cal St. Monterey Bay 64-52: 8 players' minutes differ from box score by >4
+     https://athletics.sfu.ca/sports/womens-basketball/stats/2026-27/california-state-monterey-bay/boxscore/8875
+  UC Merced @ Western Oregon 55-74: final PBP score doesn't match box score
+     https://wouwolves.com/sports/womens-basketball/stats/2026-27/university-of-california-merced/boxscore/7243
+  Point Loma @ Western Oregon 71-64: 5% of time without exactly 5 per side
+     https://wouwolves.com/sports/womens-basketball/stats/2026-27/point-loma/boxscore/7246
+  Western Oregon @ Chico St. 79-71: 9% of time without exactly 5 per side
+     https://wouwolves.com/sports/womens-basketball/stats/2026-27/chico-state/boxscore/7247
+  Linfield @ Western Oregon 40-76: 5% of time without exactly 5 per side
+     https://wouwolves.com/sports/womens-basketball/stats/2026-27/linfield-university/boxscore/7249
+  Midwestern State @ Western Washington 48-59: 5% of time without exactly 5 per side
+     https://wwuvikings.com/sports/womens-basketball/stats/2026-27/midwestern-state/boxscore/10570
+
+--- check 2026-27
+$ gl check --season 2026-27
+Checking 107 games for 2026-27...
+  25/107
+  50/107
+  75/107
+  100/107
+
+Status: OK 89, EXCLUDED 10, CHECK 8   (OK = clean; CHECK = used, but worth a look; EXCLUDED = left out of rankings; FAILED = couldn't parse)
+
+By site (a site with many CHECK/EXCLUDED games usually has a layout or wording the parser misses):
+                   games  ok  check  excluded  failed  median_max_min_diff  unclassified_plays
+site                                                                                          
+wouwolves.com          9   4      1         4       0                  1.6                  67
+alaskananooks.com     10   6      2         2       0                  1.3                 183
+msubsports.com        14  10      3         1       0                  1.3                   2
+athletics.sfu.ca       9   8      0         1       0                  1.0                   0
+nnusports.com         10   9      0         1       0                  1.2                   0
+wwuvikings.com        11  10      0         1       0                  1.3                   0
+goseawolves.com       14  13      1         0       0                  1.1                   0
+smusaints.com         10   9      1         0       0                  1.4                   0
+nueagles.com           1   1      0         0       0                  1.0                   0
+spufalcons.com         8   8      0         0       0                  1.1                   0
+wildcatsports.com     11  11      0         0       0                  1.1                   0
+
+Most common unrecognized play wording (add these to classify() in pbp.py, or send them to me):
+   182  alaskananooks.com             F-12 0-1 (+1)
+    39  wouwolves.com                 F-1446 28-29 (+1)
+    27  wouwolves.com                 F-30266 2-0 (-2)
+     1  alaskananooks.com             F-506567 1-0 (-1)
+     1  msubsports.com                GOOD by MACADAMS,JULIA
+     1  msubsports.com                MISS by BAUMANN,LAYLA
+     1  wouwolves.com                 F-30266 32-32 (0)
+
+Substitution lines naming no known player (the usual cause of missing subs), by site: msubsports.com 1, smusaints.com 1
+     1  msubsports.com                SUB OUT by DENNY,ELLIE
+     1  smusaints.com                 SUB OUT by TRAVIS,JADA
+
+Excluded / failed games:
+  EXCLUDED running score not found
+           https://alaskananooks.com/sports/womens-basketball/stats/2026-27/stanton-university/boxscore/5516
+  EXCLUDED running score not found
+           https://alaskananooks.com/sports/womens-basketball/stats/2026-27/stanton-university/boxscore/5517
+  EXCLUDED 7% of time without exactly 5 per side
+           https://msubsports.com/sports/womens-basketball/stats/2026-27/rocky-mountain-college-mont-/boxscore/10602
+  EXCLUDED 2 players' minutes differ from box score by >4
+           https://nnusports.com/sports/womens-basketball/stats/2026-27/cal-state-east-bay/boxscore/9539
+  EXCLUDED 8 players' minutes differ from box score by >4
+           https://athletics.sfu.ca/sports/womens-basketball/stats/2026-27/california-state-monterey-bay/boxscore/8875
+  EXCLUDED final PBP score doesn't match box score
+           https://wouwolves.com/sports/womens-basketball/stats/2026-27/university-of-california-merced/boxscore/7243
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2026-27/point-loma/boxscore/7246
+  EXCLUDED 9% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2026-27/chico-state/boxscore/7247
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wouwolves.com/sports/womens-basketball/stats/2026-27/linfield-university/boxscore/7249
+  EXCLUDED 5% of time without exactly 5 per side
+           https://wwuvikings.com/sports/womens-basketball/stats/2026-27/midwestern-state/boxscore/10570
+
+Largest minutes gaps vs the box score (over ~4 usually means a parsing problem):
+   15.2 min  Simon Fraser @ Cal St. Monterey Bay  https://athletics.sfu.ca/sports/womens-basketball/stats/2026-27/california-state-monterey-bay/boxscore/8875
+    5.7 min  Cal St. East Bay @ Northwest Nazarene  https://nnusports.com/sports/womens-basketball/stats/2026-27/cal-state-east-bay/boxscore/9539
+    3.9 min  Western Oregon @ Chico St.  https://wouwolves.com/sports/womens-basketball/stats/2026-27/chico-state/boxscore/7247
+    2.9 min  MSU Billings @ Rocky Mountain (MT)  https://msubsports.com/sports/womens-basketball/stats/2026-27/rocky-mountain-college-mont-/boxscore/10602
+    2.9 min  Alaska @ Hawaii Pacific  https://alaskananooks.com/sports/womens-basketball/stats/2026-27/hawaii-pacific-university/boxscore/5521
+
+-> data/2026-27/check_games.csv (one row per game), data/2026-27/check_details.txt (full inspect report for every game not OK)
+
+==================================================================
+== Analyses on every built season
+== 2026-12-12 17:28:18
+==================================================================
+
+--- team-game table (conference games only, for the mixed models)
+$ gl teamgames
+Building the team-game table (with talent measures)...
+  2017-18: reading games...
+  2018-19: reading games...
+  2019-20: reading games...
+  2021-22: reading games...
+  2022-23: reading games...
+  2023-24: reading games...
+  2024-25: reading games...
+  2025-26: reading games...
+  2026-27: reading games...
+  rating players for 2017-18 (for next season's talent measures)...
+  rating players for 2018-19 (for next season's talent measures)...
+  rating players for 2019-20 (for next season's talent measures)...
+  rating players for 2021-22 (for next season's talent measures)...
+  rating players for 2022-23 (for next season's talent measures)...
+  rating players for 2023-24 (for next season's talent measures)...
+  rating players for 2024-25 (for next season's talent measures)...
+  rating players for 2025-26 (for next season's talent measures)...
+  rating players for 2026-27 (for next season's talent measures)...
+  leaving out 786 non-conference games (use --all-games to keep them)
+
+1393 team-game rows (697 games, 90 team-seasons) -> data/teamgames.csv
+Games per season: 2017-18 83, 2018-19 72, 2019-20 81, 2021-22 87, 2022-23 92, 2023-24 85, 2024-25 93, 2025-26 95, 2026-27 9 | tournament games: 38
+Talent measures: 70 team-seasons have them; 20 don't (their previous season isn't built, e.g. the first season)
+Flagged: Western Oregon 2023-24: season cancelled Feb 16, 2024 (internal team challenges); last 6 GNAC games forfeited
+
+Columns: outcome margin_per100 (and win); style pace, three_rate, rim_rate, paint_rate, mid_rate, ft_rate, oreb_pct, dreb_pct, ast_rate, stl_rate, fb_share, bench_share, players_used, top5_share; neutral-state versions *_n (pace, three_rate, rim_rate, ...); each style column also as *_season (between) and *_within; execution exec_efg, exec_tov_pct, exec_opp_efg, exec_opp_tov_pct, exec_dreb_pct; talent talent_returning, returning_min_pct, talent_roster, prev_team_net. See README 'Team-game table'.
+
+--- pooled BPM (weights + year-to-year test)
+$ gl bpm
+  leaving out 2026-27: 9 conference games so far (a full season has about 85)
+Fitting the GNAC box plus-minus on 8 seasons: 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26
+  2017-18: lineup RAPM and box rates...
+  2018-19: lineup RAPM and box rates...
+  2019-20: lineup RAPM and box rates...
+  2021-22: lineup RAPM and box rates...
+  2022-23: lineup RAPM and box rates...
+  2023-24: lineup RAPM and box rates...
+  2024-25: lineup RAPM and box rates...
+  2025-26: lineup RAPM and box rates...
+
+Points of impact per 100 possessions for +1 of each stat per 100 possessions on the floor:
+  offense: pts +0.50, fga -0.43, fg3a +0.14, fta -0.11, ast +0.64, tov -0.68, oreb +0.27
+  defense: dreb +0.16, stl +0.76, blk +0.51, pf -0.00
+  (fitted on 848 player-seasons with 300+ possessions)
+
+Leave-one-season-out: BPM from the other seasons' weights vs that season's lineup RAPM (correlation, possession-weighted):
+ season  players  r_bpm  r_bpm_raw  r_off  r_def
+2017-18      102   0.73       0.68   0.71   0.39
+2018-19      100   0.65       0.57   0.67   0.46
+2019-20      109   0.81       0.77   0.74   0.52
+2021-22      114   0.71       0.57   0.67   0.30
+2022-23      109   0.67       0.60   0.77   0.26
+2023-24      106   0.70       0.68   0.69   0.37
+2024-25      101   0.81       0.75   0.62   0.52
+2025-26      107   0.70       0.63   0.70   0.44
+
+Year to year: how well each rating predicts the same player's lineup RAPM next season (same team, consecutive seasons):
+            pair  players  rapm  bpm  bpm_raw  rapm25_bpm_raw75  rapm25_bpm75  rapm50_bpm_raw50  rapm50_bpm50
+2017-18->2018-19       69  0.58 0.56     0.49              0.58          0.61              0.61          0.62
+2018-19->2019-20       72  0.46 0.64     0.55              0.60          0.65              0.56          0.60
+2021-22->2022-23       80  0.43 0.57     0.43              0.47          0.58              0.50          0.57
+2022-23->2023-24       68  0.50 0.62     0.60              0.61          0.62              0.59          0.59
+2023-24->2024-25       66  0.34 0.70     0.65              0.60          0.65              0.50          0.54
+2024-25->2025-26       58  0.43 0.54     0.47              0.50          0.54              0.49          0.52
+  average: rapm25_bpm75 0.61, bpm 0.61, rapm50_bpm50 0.58, rapm25_bpm_raw75 0.56, rapm50_bpm_raw50 0.54, bpm_raw 0.53, rapm 0.46
+  -> best predictor of next season: rapm25_bpm75 (r = 0.61). Use it for preseason projections.
+  (bpm = team-adjusted, bpm_raw = box score only, rapmXX_bpmYY = blends. Next season's lineup RAPM is itself noisy, so even a perfect rating would score well below 1.)
+
+Using team-adjusted BPM (bpm) as the headline rating: it predicted next season better in the year-to-year test.
+
+Top bpm in 2025-26 (300+ possessions):
+          player               team  possessions  bpm  o_bpm  d_bpm  bpm_raw  rapm
+       Asher Cai Central Washington       3775.0  7.3    6.6    0.7      5.8  10.6
+   Olivia Hodges Western Washington       3466.0  6.2    4.1    2.1      3.7   4.5
+     Libby Stump Western Washington       3547.0  5.9    4.6    1.3      3.4  12.4
+  Fiona Snashall Central Washington       3291.0  5.8    3.6    2.2      4.3  10.5
+  Taylor Searcey   Alaska Anchorage       1644.0  5.1    3.6    1.5      5.1   2.3
+      Capri Sims Central Washington       3279.0  5.1    4.1    1.1      3.6   9.6
+    Avery Oaster     Saint Martin's       2823.0  4.6    2.0    2.7      3.5   2.9
+  Cassie Chesnut       MSU Billings       3033.0  4.5    1.2    3.3      3.5   3.2
+     Jada Travis     Saint Martin's       3124.0  3.9    2.1    1.8      2.8   4.6
+      Kiana Rios     Saint Martin's       2560.0  3.8    3.0    0.8      2.6  10.4
+    Sadi Clemons Northwest Nazarene       2177.0  3.8    1.4    2.4      3.2  11.4
+      Joy Haltom Western Washington       2446.0  3.5    1.6    1.9      0.9   5.8
+    Chloe Deharo Northwest Nazarene        588.0  3.3    2.5    0.9      2.8  -0.4
+    Demi Dykstra Western Washington       3730.0  3.1    1.9    1.2      0.6   2.4
+Trinidie Nichols Northwest Nazarene       2925.0  2.6    0.8    1.7      2.0   6.0
+
+-> data/bpm_model.json (the fitted weights), data/bpm_player_seasons.csv (every player-season)
+   Season(s) in progress left out of the fit: 2026-27. Score them with the saved weights: bpm --apply-season 2026-27
+
+--- backtest: projections + games so far vs the rest of each season
+$ gl backtest --targets 2023-24 2024-25 2025-26
+Backtesting 2023-24: rate players from the first part of the season, predict the rest
+  fitting BPM and projections on 2017-18, 2018-19, 2019-20, 2021-22, 2022-23 only...
+  projection: offense next season = +1.28 + 0.82 x last season's BPM; defense = +0.46 + 0.93 x last season's BPM (197 returning player-seasons)
+Backtesting 2024-25: rate players from the first part of the season, predict the rest
+  fitting BPM and projections on 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24 only...
+  projection: offense next season = +1.09 + 0.86 x last season's BPM; defense = +0.36 + 0.95 x last season's BPM (257 returning player-seasons)
+Backtesting 2025-26: rate players from the first part of the season, predict the rest
+  fitting BPM and projections on 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25 only...
+  projection: offense next season = +1.12 + 0.79 x last season's BPM; defense = +0.36 + 0.90 x last season's BPM (317 returning player-seasons)
+
+Error predicting the margin of each remaining game (RMSE, points; lower is better), by share of the season already played:
+fraction                     0.10   0.20   0.35   0.50   0.75
+method                                                       
+RAPM + in-season box prior  18.70  18.28  15.76  14.12  12.65
+history, K=1000             16.88  16.46  14.81  13.28  12.59
+history, K=2000             16.80  16.38  14.78  13.23  12.56
+history, K=250              17.19  16.70  14.92  13.41  12.63
+history, K=500              17.01  16.56  14.86  13.35  12.61
+plain lineup RAPM           18.58  18.43  15.99  14.28  12.55
+projection only             16.92  16.95  16.09  14.96  13.85
+
+Correlation of predicted and actual margins (higher is better):
+fraction                    0.10  0.20  0.35  0.50  0.75
+method                                                  
+RAPM + in-season box prior  0.32  0.44  0.59  0.67  0.68
+history, K=1000             0.51  0.55  0.64  0.70  0.69
+history, K=2000             0.51  0.56  0.64  0.71  0.69
+history, K=250              0.48  0.53  0.63  0.70  0.69
+history, K=500              0.50  0.54  0.64  0.70  0.69
+plain lineup RAPM           0.33  0.46  0.59  0.67  0.68
+projection only             0.52  0.53  0.57  0.61  0.58
+
+Winner picked correctly (%):
+fraction                    0.10  0.20  0.35  0.50  0.75
+method                                                  
+RAPM + in-season box prior  61.2  64.2  68.6  71.2  76.1
+history, K=1000             69.2  68.8  70.5  73.7  77.5
+history, K=2000             69.2  69.9  70.8  74.4  77.5
+history, K=250              67.9  67.1  70.2  73.7  77.5
+history, K=500              68.6  68.9  70.5  74.0  77.5
+plain lineup RAPM           61.2  62.9  68.1  70.1  76.1
+projection only             69.8  69.1  70.6  70.9  70.6
+
+-> best history setting: history, K=2000. Use it with: players --history --season <current> --K 2000
+-> data/backtest.csv
+
+--- team trends across seasons (offense/defense, defense breakdown, style)
+$ gl teamtrends
+Reading team games from every built season...
+  2017-18: reading games...
+  2018-19: reading games...
+  2019-20: reading games...
+  2021-22: reading games...
+  2022-23: reading games...
+  2023-24: reading games...
+  2024-25: reading games...
+  2025-26: reading games...
+  2026-27: reading games...
+  1483 games in 9 seasons; focus season 2025-26
+Fitting opponent-adjusted team models (program level + season deviation, offense and defense):
+  Offensive rating (pts/100): off spread program 9.91 / season 5.70 (75% lasting), def spread program 7.00 / season 4.03 (75% lasting)
+  eFG%: off spread program 3.23 / season 2.02 (72% lasting), def spread program 1.98 / season 1.34 (68% lasting)
+  Turnover %: off spread program 3.25 / season 2.03 (72% lasting), def spread program 2.76 / season 2.30 (59% lasting)
+  Off. rebound %: off spread program 4.45 / season 2.76 (72% lasting), def spread program 3.61 / season 2.26 (72% lasting)
+  FTA per 100 FGA: off spread program 2.14 / season 2.77 (37% lasting), def spread program 3.96 / season 2.80 (67% lasting)
+  Fouls by the defense per 100 poss: off spread program 1.36 / season 1.41 (48% lasting), def spread program 2.34 / season 1.70 (66% lasting)
+  3PA share of shots %: off spread program 3.61 / season 4.25 (42% lasting), def spread program 3.72 / season 2.65 (66% lasting)
+  Rim share of shots %: off spread program 4.39 / season 3.79 (57% lasting), def spread program 2.89 / season 3.86 (36% lasting)
+  Midrange share of shots %: off spread program 3.63 / season 3.00 (59% lasting), def spread program 1.57 / season 1.63 (48% lasting)
+  Pace (poss/40, close games): tempo spread program 2.92 / season 2.50 (58% lasting)
+
+Points per 100 per +1 of each factor (from past games, R^2 0.96): shooting +1.40, turnovers -1.21, rebounding +0.61, fouling +0.18
+
+Defenses in 2025-26: opponents' offensive rating vs their usual (negative = holds them below), and where it comes from (points per 100):
+              team  def_rtg_effect  def_rtg_se  shooting  turnovers  rebounding  fouling  factors_total  games
+Western Washington            -8.1         3.2      -6.6        2.8        -2.6      0.6           -5.8     32
+    Saint Martin's            -4.8         3.2      -0.2       -4.3         0.7      0.0           -3.8     29
+Central Washington            -4.2         3.2      -3.5        4.5        -2.2     -1.0           -2.2     32
+      MSU Billings            -2.3         3.2      -2.1        2.9        -2.3     -0.3           -1.8     32
+Northwest Nazarene            -2.2         3.2       2.0       -6.2         1.7      0.5           -2.1     27
+  Alaska Anchorage            -2.1         3.2       0.6       -1.2        -0.9      0.0           -1.4     28
+    Western Oregon             1.2         3.2      -1.0        4.7        -1.5     -0.4            1.7     26
+      Simon Fraser             1.8         3.2       2.7       -2.1         0.9      0.0            1.4     26
+   Seattle Pacific             4.6         3.2       0.7        0.7         1.9      0.1            3.3     27
+            Alaska            18.0         3.2       7.3        4.8         5.4     -0.4           17.1     27
+
+Offense / defense / net in 2025-26 (per 100 vs an average GNAC team, opponent-adjusted):
+              team   off  def   net  games
+Western Washington   7.6 -8.1  15.7     32
+Central Washington  10.1 -4.2  14.3     32
+    Saint Martin's   1.5 -4.8   6.2     29
+Northwest Nazarene   3.0 -2.2   5.2     27
+  Alaska Anchorage   1.6 -2.1   3.6     28
+      MSU Billings   1.0 -2.3   3.2     32
+    Western Oregon  -1.1  1.2  -2.3     26
+      Simon Fraser  -5.9  1.8  -7.7     26
+   Seattle Pacific -11.3  4.6 -15.9     27
+            Alaska -20.6 18.0 -38.6     27
+
+How lasting is each trait (share of team differences that carry over between seasons):
+                            label  side  lasting_share
+       Offensive rating (pts/100)   off           0.75
+       Offensive rating (pts/100)   def           0.75
+                             eFG%   off           0.72
+                             eFG%   def           0.68
+                       Turnover %   off           0.72
+                       Turnover %   def           0.59
+                   Off. rebound %   off           0.72
+                   Off. rebound %   def           0.72
+                  FTA per 100 FGA   off           0.37
+                  FTA per 100 FGA   def           0.67
+Fouls by the defense per 100 poss   off           0.48
+Fouls by the defense per 100 poss   def           0.66
+             3PA share of shots %   off           0.42
+             3PA share of shots %   def           0.66
+             Rim share of shots %   off           0.57
+             Rim share of shots %   def           0.36
+        Midrange share of shots %   off           0.59
+        Midrange share of shots %   def           0.48
+      Pace (poss/40, close games) tempo           0.58
+
+-> data/team_trends/team_trends_report.html and CSVs in data/team_trends/
+
+--- player ratings for 2026-27 from history
+$ gl players --history --season 2026-27
+Rating 2026-27 players from history...
+  learning from 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26...
+  87 games so far. Projection: next season = +1.11 + 0.83 x last season (offense), +0.49 + 0.95 x (defense); K = 1000 possessions
+
+Top 25 (projection + games so far; points per 100 possessions vs. an average player):
+             player               team      kind class_name  possessions  rapm  rapm_lo90  rapm_hi90  o_rapm  d_rapm  proj  weight_on_projection
+       Chloe Deharo Northwest Nazarene returning         Jr        900.0  10.6        3.3       17.8     9.4     1.2   4.5                   0.5
+Olivia Loomis-Goltl Western Washington  newcomer         Jr        595.0   8.1        0.8       15.5     3.5     4.6   3.3                   0.6
+       Demi Dykstra Western Washington returning         Sr       1126.0   7.8        0.6       14.9     3.8     4.0   4.3                   0.5
+     Cassie Chesnut       MSU Billings returning         So       1186.0   7.4        0.3       14.5     2.2     5.1   5.7                   0.5
+        Libby Stump Western Washington returning         Sr       1023.0   6.9       -0.3       14.1     5.0     1.9   6.7                   0.5
+   Vivienne Berrett Western Washington returning         Jr        496.0   5.7       -1.7       13.2     3.2     2.6   3.2                   0.7
+      Kendall Clark Northwest Nazarene returning         Sr        811.0   5.6       -1.7       12.9     4.6     1.0   2.1                   0.6
+    Rachel Roderick Western Washington  newcomer         Jr        778.0   5.6       -1.7       13.0     3.4     2.2   3.3                   0.6
+    Rakiyah Jackson Western Washington returning         Sr        622.0   5.5       -1.8       12.9     3.6     2.0   2.2                   0.6
+         Capri Sims Central Washington returning         Sr       1119.0   5.3       -1.9       12.4     3.1     2.1   6.0                   0.5
+      Lillee Duffin   Alaska Anchorage returning         Sr       1032.0   5.3       -1.9       12.5     3.5     1.8   2.2                   0.5
+    Bridgette Tello   Alaska Anchorage  newcomer         Sr       1241.0   5.2       -1.8       12.2     4.3     0.8   1.1                   0.4
+     Rylee Leishman Central Washington returning         Sr        318.0   5.2       -2.4       12.9     4.3     0.9   2.6                   0.8
+         Joy Haltom Western Washington returning         Sr        752.0   5.1       -2.2       12.4     2.3     2.8   4.7                   0.6
+     Kayla Thornton Central Washington returning         Sr       1177.0   4.6       -2.6       11.8     2.1     2.5   1.7                   0.5
+   Jayden Smallwood   Alaska Anchorage  newcomer         Gr        767.0   4.5       -2.7       11.6     3.0     1.5   1.1                   0.6
+    Elizabeth Swift Western Washington returning         So        125.0   4.5       -3.4       12.4     3.0     1.5   3.3                   0.9
+      Clare Lathrop Northwest Nazarene  newcomer         Fr        169.0   4.3       -3.5       12.2     3.4     1.0   1.8                   0.9
+     Claire Fischer Northwest Nazarene returning         So        598.0   4.1       -3.2       11.5     0.8     3.3   3.7                   0.6
+     Fiona Snashall Central Washington returning         Sr        851.0   4.0       -3.3       11.2     2.5     1.5   6.6                   0.5
+     Mylee Anderson   Alaska Anchorage returning         So       1411.0   3.4       -3.6       10.4     2.4     1.0   1.2                   0.4
+       Siena Musson     Western Oregon  newcomer         Jr        264.0   3.2       -4.6       10.9     1.7     1.4   0.7                   0.8
+      Tailey Harris       MSU Billings returning         So       1232.0   3.2       -3.8       10.3     3.1     0.2   2.8                   0.4
+      Layla Baumann       MSU Billings returning         Sr       1347.0   3.2       -3.9       10.3     1.5     1.7   2.3                   0.4
+    Sadie Hollander Western Washington  newcomer         Fr        376.0   3.1       -4.4       10.7     3.1     0.0   3.3                   0.7
+
+Team depth (sum of each team's 8 best current ratings; a rough guide, ignores who plays most):
+  Western Washington +49.2, Northwest Nazarene +34.0, Central Washington +29.9, Alaska Anchorage +24.2, MSU Billings +23.6, Saint Martin's +17.3, Western Oregon +14.2, Alaska +5.0, Seattle Pacific +1.6, Simon Fraser -2.0
+
+-> data/2026-27/players_history.csv, data/2026-27/snapshots/players_2026-12-05.csv (one per run: compare snapshots to see who is rising or falling)
+
+--- early-season report for 2026-27
+$ gl early --season 2026-27
+Early-season trends for 2026-27
+  learning from 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26...
+  team prior: projections missed by ~4.6 per 100 per side in past seasons -> worth 335 possessions (about 4.8 games)
+  through 2026-10-25: 1 games
+  through 2026-11-01: 12 games
+  through 2026-11-08: 19 games
+  through 2026-11-15: 41 games
+  through 2026-11-22: 60 games
+  through 2026-11-29: 78 games
+  through 2026-12-06: 87 games
+
+87 games through 2026-12-05. Average non-conference opponent: -3.3 per 100 vs an average GNAC team (±6.2).
+Each team's preseason projection counts as much as about 4.8 games of evidence (past projections missed by ~4.6 per 100 per side).
+
+Team strength (per 100 vs an average GNAC team; adjusted for opponents and home court):
+              team   net  lo90  hi90  proj_net  vs_proj  p_above_proj  raw_net   sos  games
+Western Washington  21.5  14.4  28.7      14.6      6.9          94.5     29.0  -1.3     10
+Central Washington  12.1   5.1  19.1      12.5     -0.4          46.0     12.1   1.2     11
+Northwest Nazarene   9.8   2.4  17.1       5.2      4.5          84.5     18.5  -5.6      9
+      MSU Billings   8.6   1.6  15.6       8.7     -0.2          48.4      7.2   5.6     13
+    Saint Martin's   2.1  -5.3   9.5       9.0     -6.9           6.2     -4.3   3.7     10
+  Alaska Anchorage   0.8  -6.5   8.1       0.3      0.5          54.6      8.3  -6.5     14
+    Western Oregon  -3.2 -11.9   5.4      -2.1     -1.1          41.5     15.0 -16.4      5
+   Seattle Pacific  -8.7 -16.2  -1.2     -12.5      3.8          80.0    -10.5   5.1      8
+      Simon Fraser -17.0 -24.5  -9.5      -4.1    -12.8           0.2    -21.8  -1.5      8
+            Alaska -26.0 -33.6 -18.3     -31.7      5.7          89.3      4.9 -29.4      8
+
+Above projection (100+ possessions):
+             player               team      kind  possessions  rapm  proj  vs_proj  p_above_proj
+       Chloe Deharo Northwest Nazarene returning        900.0  10.2   4.5      5.7          90.4
+    Brandi Stanford             Alaska  newcomer        713.0   0.5  -5.1      5.6          89.7
+       Chloe Parker             Alaska  newcomer        482.0   0.1  -5.1      5.2          87.4
+        Marney Rees             Alaska returning        558.0  -0.6  -5.5      4.9          86.0
+Olivia Loomis-Goltl Western Washington  newcomer        595.0   7.7   3.3      4.4          84.2
+    Bridgette Tello   Alaska Anchorage  newcomer       1241.0   5.2   1.1      4.1          83.6
+      Kendall Clark Northwest Nazarene returning        811.0   6.0   2.1      3.9          81.5
+    Rakiyah Jackson Western Washington returning        622.0   5.9   2.2      3.7          80.0
+   Haylie-Anne Ohta    Seattle Pacific returning        862.0   3.1  -0.4      3.5          78.6
+       Demi Dykstra Western Washington returning       1126.0   7.8   4.3      3.5          79.1
+
+Below projection:
+           player               team      kind  possessions  rapm  proj  vs_proj  p_above_proj
+     Avery Oaster     Saint Martin's returning        920.0  -0.5   5.8     -6.3           7.7
+   Haley de Walle       Simon Fraser returning        631.0  -5.2  -0.4     -4.8          13.6
+       Evan Hamey   Alaska Anchorage  newcomer        314.0  -3.6   1.1     -4.7          15.4
+  Oceanne Paradis       Simon Fraser returning        377.0  -6.5  -1.9     -4.6          15.8
+  Khamryn Hopkins             Alaska  newcomer        509.0  -9.5  -5.1     -4.4          16.2
+      Kiara Stone   Alaska Anchorage  newcomer        934.0  -3.3   1.1     -4.4          15.3
+     Siona Sauvao Northwest Nazarene  newcomer        216.0  -2.4   1.8     -4.2          18.4
+     Mia Beliveau       Simon Fraser  newcomer        218.0  -3.8  -0.0     -3.8          21.1
+Brooklynn Brennan       MSU Billings returning        823.0  -1.8   1.8     -3.6          20.1
+   Desiree Redfox             Alaska returning        439.0  -9.8  -6.5     -3.3          23.2
+
+Biggest role changes (share of team possessions on the floor, last season -> now):
+                  player               team  floor_pct_prev  floor_pct  usage_prev  usage
+           Layla Baumann       MSU Billings             8.6       76.1        34.8   22.5
+          Jaelyn Jackson     Western Oregon             6.3       65.3        21.2   17.7
+            Chloe Deharo Northwest Nazarene            14.9       67.3        27.5   29.1
+            Kyla Momberg   Alaska Anchorage            73.5       22.3        24.7   17.6
+        Karyss Lacanlale     Saint Martin's            46.0       89.8        21.7   22.8
+            Bree Neufeld       Simon Fraser            79.9       50.8        22.7   20.2
+        Annalee Coronado Western Washington            43.9       73.0        26.0   24.8
+Rylie Edlefsen Kessinger Northwest Nazarene            10.0       36.7        28.5   21.8
+           Julia Lavigne    Seattle Pacific            14.4       39.8        21.0   27.1
+            Layne Kearns    Seattle Pacific            50.7       75.6        29.3   38.1
+
+Style changes bigger than early-season noise (largest relative to a normal year-to-year change):
+            team                       label  last_season  current  change  typical_change
+          Alaska Pace (poss/40, close games)         80.1     98.8    18.6             2.7
+          Alaska   Fast-break share of pts %          6.3     19.5    13.1             2.6
+          Alaska              Steals per 100          7.8     19.8    12.0             2.6
+          Alaska             FTA per 100 FGA         13.6     33.3    19.7             5.1
+Alaska Anchorage    Top-5 share of minutes %         77.3     63.2   -14.1             4.7
+          Alaska    Top-5 share of minutes %         66.9     52.8   -14.1             4.7
+Alaska Anchorage    Bench share of minutes %         24.6     40.1    15.5             5.3
+  Western Oregon Pace (poss/40, close games)         70.1     77.4     7.3             2.7
+  Saint Martin's   Fast-break share of pts %          7.3     14.3     7.1             2.6
+          Alaska              Off. rebound %         21.5     31.7    10.3             4.3
+
+-> data/2026-27/early/early_report.html (open in a browser) and CSVs in data/2026-27/early/
+
+--- team trends focused on 2026-27
+$ gl teamtrends --season 2026-27
+Reading team games from every built season...
+  2017-18: reading games...
+  2018-19: reading games...
+  2019-20: reading games...
+  2021-22: reading games...
+  2022-23: reading games...
+  2023-24: reading games...
+  2024-25: reading games...
+  2025-26: reading games...
+  2026-27: reading games...
+  1483 games in 9 seasons; focus season 2026-27
+Fitting opponent-adjusted team models (program level + season deviation, offense and defense):
+  Offensive rating (pts/100): off spread program 9.91 / season 5.70 (75% lasting), def spread program 7.00 / season 4.03 (75% lasting)
+  eFG%: off spread program 3.23 / season 2.02 (72% lasting), def spread program 1.98 / season 1.34 (68% lasting)
+  Turnover %: off spread program 3.25 / season 2.03 (72% lasting), def spread program 2.76 / season 2.30 (59% lasting)
+  Off. rebound %: off spread program 4.45 / season 2.76 (72% lasting), def spread program 3.61 / season 2.26 (72% lasting)
+  FTA per 100 FGA: off spread program 2.14 / season 2.77 (37% lasting), def spread program 3.96 / season 2.80 (67% lasting)
+  Fouls by the defense per 100 poss: off spread program 1.36 / season 1.41 (48% lasting), def spread program 2.34 / season 1.70 (66% lasting)
+  3PA share of shots %: off spread program 3.61 / season 4.25 (42% lasting), def spread program 3.72 / season 2.65 (66% lasting)
+  Rim share of shots %: off spread program 4.39 / season 3.79 (57% lasting), def spread program 2.89 / season 3.86 (36% lasting)
+  Midrange share of shots %: off spread program 3.63 / season 3.00 (59% lasting), def spread program 1.57 / season 1.63 (48% lasting)
+  Pace (poss/40, close games): tempo spread program 2.92 / season 2.50 (58% lasting)
+
+Points per 100 per +1 of each factor (from past games, R^2 0.96): shooting +1.40, turnovers -1.21, rebounding +0.61, fouling +0.18
+
+Defenses in 2026-27: opponents' offensive rating vs their usual (negative = holds them below), and where it comes from (points per 100):
+              team  def_rtg_effect  def_rtg_se  shooting  turnovers  rebounding  fouling  factors_total  games
+Western Washington            -8.7         3.9      -6.0        2.2        -2.8      0.3           -6.2     10
+      MSU Billings            -3.6         3.8      -2.3       -0.2        -0.8     -0.1           -3.4     13
+  Alaska Anchorage            -2.0         3.8       0.4       -0.1        -1.1      0.4           -0.4     14
+Central Washington            -1.8         3.8      -3.3        7.5        -2.3     -0.8            1.1     11
+    Saint Martin's            -0.8         3.9       0.1       -1.8         1.4     -0.0           -0.3     10
+Northwest Nazarene             0.3         3.9       2.3       -2.6         1.1      0.3            1.1      9
+    Western Oregon             1.5         4.2      -0.8        0.2         0.2     -0.2           -0.5      5
+   Seattle Pacific             1.8         4.0      -0.2        1.2         0.0      0.2            1.3      8
+      Simon Fraser             4.9         4.0       2.5        2.2         0.6      0.2            5.5      8
+            Alaska            12.1         4.0       6.3       -3.8         4.5      0.1            7.1      8
+
+Offense / defense / net in 2026-27 (per 100 vs an average GNAC team, opponent-adjusted):
+              team   off  def   net  games
+Western Washington  11.7 -8.7  20.4     10
+Northwest Nazarene   9.9  0.3   9.6      9
+Central Washington   5.5 -1.8   7.3     11
+  Alaska Anchorage   3.3 -2.0   5.3     14
+      MSU Billings   1.0 -3.6   4.6     13
+    Saint Martin's  -5.9 -0.8  -5.1     10
+   Seattle Pacific  -5.6  1.8  -7.5      8
+    Western Oregon  -6.3  1.5  -7.8      5
+      Simon Fraser -10.0  4.9 -15.0      8
+            Alaska  -4.6 12.1 -16.7      8
+
+How lasting is each trait (share of team differences that carry over between seasons):
+                            label  side  lasting_share
+       Offensive rating (pts/100)   off           0.75
+       Offensive rating (pts/100)   def           0.75
+                             eFG%   off           0.72
+                             eFG%   def           0.68
+                       Turnover %   off           0.72
+                       Turnover %   def           0.59
+                   Off. rebound %   off           0.72
+                   Off. rebound %   def           0.72
+                  FTA per 100 FGA   off           0.37
+                  FTA per 100 FGA   def           0.67
+Fouls by the defense per 100 poss   off           0.48
+Fouls by the defense per 100 poss   def           0.66
+             3PA share of shots %   off           0.42
+             3PA share of shots %   def           0.66
+             Rim share of shots %   off           0.57
+             Rim share of shots %   def           0.36
+        Midrange share of shots %   off           0.59
+        Midrange share of shots %   def           0.48
+      Pace (poss/40, close games) tempo           0.58
+
+-> data/team_trends/team_trends_report.html and CSVs in data/team_trends/
+
+==================================================================
+== Done
+== 2026-12-12 18:25:41
+==================================================================
+All steps finished without errors.
+
+Reports:
+  data/team_trends/team_trends_report.html
+  data/2026-27/early/early_report.html
+Full log: logs/rebuild_20261212_160359.log
