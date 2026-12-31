@@ -1,0 +1,532 @@
+player_key,team,minutes,floor_share,rapm
+Alaska Anchorage|mcnair|k,Alaska Anchorage,473.6,0.516703397412119,9.6
+Northwest Nazarene|valles|m,Northwest Nazarene,594.9,0.6214093216621055,7.6
+Northwest Nazarene|logan|e,Northwest Nazarene,592.2,0.6185890070403409,6.9
+Alaska Anchorage|yasin|s,Alaska Anchorage,424.2,0.4628073926989461,6.8
+Concordia (Ore.)|sarman|k,Concordia (Ore.),396.6,0.9028410125660171,6.0
+Northwest Nazarene|parker|c,Northwest Nazarene,433.6,0.4529216370359538,5.9
+Alaska Anchorage|goo|y,Alaska Anchorage,308.7,0.33679547884527267,5.9
+Northwest Nazarene|albrecht|a,Northwest Nazarene,654.6,0.683769611632231,5.7
+Alaska Anchorage|stallworth|s,Alaska Anchorage,554.3,0.6047480852735169,5.4
+Central Washington|pana|a,Central Washington,698.4,0.832935788569793,5.1
+Northwest Nazarene|walker|m,Northwest Nazarene,480.1,0.5014937221885641,5.1
+Lubbock Christian|robertson|o,Lubbock Christian,75.0,0.9422110552763819,4.3
+Lubbock Christian|chitsey|b,Lubbock Christian,57.6,0.7236180904522613,4.2
+Alaska Anchorage|thompson|t,Alaska Anchorage,631.2,0.6886469266185167,4.2
+Dixie State|franks|a,Dixie State,57.4,0.6062526404731727,4.2
+Western Washington|schwecke|a,Western Washington,739.1,0.6867299723115232,4.0
+Rocky Mountain College|thatcher|k,Rocky Mountain College,65.6,0.8460149600206346,3.8
+Alaska Anchorage|langi|s,Alaska Anchorage,497.3,0.5425603875275481,3.8
+Northwest Nazarene|rodgers|m,Northwest Nazarene,323.1,0.3374976497378152,3.6
+Fresno Pacific|cross|a,Fresno Pacific,43.2,0.5425772418990203,3.3
+MSU Billings|shelley|t,MSU Billings,373.2,0.5191842185804513,3.3
+Lubbock Christian|robertson|j,Lubbock Christian,30.1,0.37814070351758794,3.3
+Alaska Anchorage|hajdukovich|j,Alaska Anchorage,269.3,0.2938095965436732,3.1
+Alaska Anchorage|wandersee|h,Alaska Anchorage,655.6,0.715267625302756,3.0
+Colorado Mesa|rigsby|k,Colorado Mesa,21.5,0.537768884442221,3.0
+UC San Diego|williams|m,UC San Diego,68.5,0.8609854198089492,3.0
+Western Oregon|nelke|a,Western Oregon,663.8,0.833145066144539,2.9
+Central Washington|bowman|s,Central Washington,223.0,0.2659574468085107,2.9
+Florida Tech|ebb|k,Florida Tech,55.3,0.6681971967133881,2.8
+Colorado Mesa|brandon|s,Colorado Mesa,31.2,0.7803901950975487,2.8
+Rocky Mountain College|chamberlin|a,Rocky Mountain College,64.4,0.830539076605623,2.8
+Saint Martin's|russ|j,Saint Martin's,336.8,0.3788355979483488,2.7
+Concordia|sarman|k,Concordia,190.2,0.9541486906792416,2.6
+UC San Diego|hatfield|h,UC San Diego,65.8,0.8270487682252388,2.6
+Seattle Pacific|west|c,Seattle Pacific,596.0,0.6231050705697857,2.5
+Northwest Nazarene|wessels|z,Northwest Nazarene,137.9,0.14404495790419286,2.5
+Chaminade|carter|d,Chaminade,25.0,0.624687656171914,2.5
+Stanislaus State|keding|c,Stanislaus State,58.0,0.725181295323831,2.4
+Pacific Lutheran|sturdivan|k,Pacific Lutheran,35.1,0.8770614692653673,2.4
+Simon Fraser|beauchamp|s,Simon Fraser,381.8,0.47553806297329615,2.4
+Concordia|vezaldenos|o,Concordia,167.9,0.8422795224239993,2.3
+Cal State Dominguez Hills|henderson|a,Cal State Dominguez Hills,21.3,0.4748105216228266,2.3
+Simon Fraser|kramer|e,Simon Fraser,101.7,0.1266689916301315,2.2
+UC San Diego|macabuhay|j,UC San Diego,51.8,0.6510809451985923,2.2
+Cal State LA|uzowuru|c,Cal State LA,33.5,0.8379189594797398,2.2
+Stanislaus State|kelly|a,Stanislaus State,41.8,0.5226306576644162,2.2
+Florida Tech|doane|g,Florida Tech,58.1,0.7020299661672306,2.2
+CSU Los Angeles|delapina|c,CSU Los Angeles,38.8,0.97,2.2
+Concordia (Ore.)|lesure|n,Concordia (Ore.),184.5,0.4200054634857039,2.2
+CSU Los Angeles|adams|m,CSU Los Angeles,31.1,0.7775,2.1
+Humboldt State|conde|i,Humboldt State,69.8,0.8727181795448863,2.0
+Alaska Anchorage|fernandez|k,Alaska Anchorage,195.8,0.21362019681860833,2.0
+Alaska Anchorage|fernandez roy|k,Alaska Anchorage,94.6,0.10320975801348492,1.9
+Westminster (UT)|gonzalez|d,Westminster (UT),38.3,0.9575,1.9
+Carroll College|dean|h,Carroll College,28.3,0.7078539269634817,1.9
+Central Washington|malcolm|k,Central Washington,599.8,0.7153420475145502,1.9
+Central Washington|richardson|j,Central Washington,306.3,0.36530388321725027,1.8
+Concordia-Portland|paaluhi caulk|j,Concordia-Portland,11.6,0.145,1.8
+Cal Poly Pomona|dotson|d,Cal Poly Pomona,35.6,0.8891108891108892,1.7
+Northwest Nazarene|jardine|d,Northwest Nazarene,459.8,0.4802891344767794,1.7
+SCSUWBB|doucette|m,SCSUWBB,18.0,0.4504504504504504,1.7
+Cal State East Bay|greene|m,Cal State East Bay,48.2,0.6084322140873516,1.6
+Stanislaus State|baylon|a,Stanislaus State,65.0,0.8127031757939486,1.6
+MSU Billings|stavish|v,MSU Billings,550.5,0.765838457471968,1.6
+SCSUWBB|theis|k,SCSUWBB,25.3,0.6331331331331331,1.5
+Cal State Dominguez Hills|williams|d,Cal State Dominguez Hills,33.1,0.7378510922871155,1.5
+Cal State East Bay|mcgill|s,Cal State East Bay,56.7,0.7157283514264074,1.5
+UMary|schneider|l,UMary,22.2,0.2802322645796516,1.5
+Concordia (Ore.)|paaluhi caulk|j,Concordia (Ore.),131.9,0.3002640684756875,1.5
+Northwest Nazarene|jardine|r,Northwest Nazarene,426.9,0.44592307853009383,1.4
+Northwest Nazarene|jenkins|e,Northwest Nazarene,314.0,0.3279921449014979,1.4
+Colorado Mesa|catlett|t,Colorado Mesa,15.8,0.3951975987993997,1.4
+Saint Martin's|miller|m,Saint Martin's,9.4,0.010573202555565554,1.4
+Western Washington|castaneda|g,Western Washington,557.4,0.5179045955438277,1.4
+Cal State San Marcos|forel|e,Cal State San Marcos,29.2,0.7296351824087957,1.3
+Stanislaus State|livingston|b,Stanislaus State,44.0,0.5501375343835959,1.3
+Alaska Anchorage|voliva|t,Alaska Anchorage,385.4,0.4204761177420411,1.3
+Carroll College|johnson|b,Carroll College,25.9,0.647823911955978,1.3
+SCSUWBB|evans|b,SCSUWBB,21.2,0.5305305305305305,1.3
+Saint Martin's|dingus|c,Saint Martin's,743.9,0.8367452533069378,1.3
+George Fox|hartney|h,George Fox,31.6,0.7919799498746867,1.3
+Holy Names|williams|j,Holy Names,47.0,0.39166666666666666,1.3
+Western Washington|duff|e,Western Washington,702.6,0.6528162339955029,1.2
+Gannon|lacava|n,Gannon,24.4,0.6259620318111853,1.2
+Simon Fraser|swant|s,Simon Fraser,580.9,0.7235203268234356,1.2
+Simon Fraser|sands|k,Simon Fraser,433.2,0.5395575926664009,1.2
+Pacific Lutheran|rademacher|k,Pacific Lutheran,10.4,0.25987006496751625,1.2
+Stanislaus State|davis|k,Stanislaus State,67.8,0.8477119279819956,1.1
+UMary|askvig|c,UMary,57.2,0.7220398889169402,1.1
+Humboldt State|hatch|m,Humboldt State,51.0,0.6376594148537135,1.0
+Central Washington|mensing|s,Central Washington,691.5,0.8247066119645072,1.0
+CSU Dominguez Hills|ledbetter|d,CSU Dominguez Hills,60.9,0.7610597350662334,1.0
+Stanislaus State|toler|l,Stanislaus State,9.6,0.12003000750187548,1.0
+Westminster (UT)|weixler|h,Westminster (UT),5.2,0.13,1.0
+Cal State East Bay|schiller|m,Cal State East Bay,25.9,0.3269376420095935,0.9
+Alaska|murnion|a,Alaska,246.6,0.4148023549201009,0.9
+Seattle Pacific|alter|a,Seattle Pacific,248.0,0.25927861996863566,0.9
+Hawaii Pacific|noblett|a,Hawaii Pacific,61.8,0.7723069232691827,0.9
+Fresno Pacific|bock|c,Fresno Pacific,19.5,0.24491333835719667,0.9
+Fresno Pacific|faber|a,Fresno Pacific,27.8,0.3491585028887214,0.9
+UC San Diego|yang|j,UC San Diego,59.3,0.7453494218200101,0.9
+Concordia (Ore.)|vezaldenos|o,Concordia (Ore.),385.1,0.8766618102349298,0.8
+Rocky Mountain College|big man|a,Rocky Mountain College,32.5,0.41913850915656437,0.8
+SCSUWBB|dammann|m,SCSUWBB,30.5,0.7632632632632632,0.8
+Central Washington|flores|k,Central Washington,573.9,0.684452819387463,0.8
+UMary|jossart|j,UMary,55.6,0.7018429689472355,0.8
+Humboldt State|thrower|a,Humboldt State,71.7,0.8964741185296324,0.8
+Florida Tech|daniels|m,Florida Tech,14.8,0.17883035282745288,0.8
+Florida Tech|morton|n,Florida Tech,25.2,0.3044949250845819,0.8
+Hawaii Pacific|rivera|s,Hawaii Pacific,36.8,0.4598850287428143,0.8
+Seattle Pacific|hoff|n,Seattle Pacific,255.1,0.2667015159435442,0.8
+Cal State San Marcos|forrester|k,Cal State San Marcos,20.9,0.5222388805597201,0.7
+Cal State Dominguez Hills|bell|t,Cal State Dominguez Hills,26.0,0.57958091841284,0.7
+Western Washington|bland|l,Western Washington,745.3,0.6924906621076691,0.7
+Cal State LA|adams|m,Cal State LA,18.9,0.47273636818409204,0.7
+Minnesota Crookston|michaelis|c,Minnesota Crookston,68.3,0.8554609218436874,0.7
+Saint Martin's|nilsson|m,Saint Martin's,490.3,0.5514937460631693,0.7
+Rocky Mountain College|smith|a,Rocky Mountain College,19.6,0.2527727624451896,0.7
+Concordia (Ore.)|etherly|t,Concordia (Ore.),172.8,0.3933709706792934,0.7
+Western Washington|rogers|k,Western Washington,684.0,0.6355341646070651,0.7
+Minnesota Crookston|odor|i,Minnesota Crookston,60.5,0.7577655310621243,0.7
+Gannon|obenrader|t,Gannon,22.6,0.5797845048742944,0.7
+UC San Diego|cangelosi|e,UC San Diego,6.5,0.08169934640522876,0.7
+George Fox|strowbridge|h,George Fox,21.2,0.531328320802005,0.6
+Cal Poly Pomona|shane|j,Cal Poly Pomona,15.0,0.37462537462537465,0.6
+Cal Poly Pomona|andrada|m,Cal Poly Pomona,12.0,0.2997002997002997,0.6
+Monterey Bay|parker|c,Monterey Bay,10.9,0.27236381809095456,0.6
+Colorado Mesa|bartle|n,Colorado Mesa,13.8,0.34517258629314657,0.6
+Western Oregon|denton|o,Western Oregon,436.2,0.5474809850139317,0.6
+Western Washington|iwami|d,Western Washington,219.6,0.2040399160054262,0.6
+UMary|dvorak|t,UMary,45.5,0.5743499116384752,0.6
+Holy Names|martin|g,Holy Names,80.4,0.67,0.5
+Westminster (UT)|toluono|k,Westminster (UT),23.8,0.595,0.5
+Fresno Pacific|locastro|j,Fresno Pacific,53.2,0.6681738256719417,0.5
+Monterey Bay|price|j,Monterey Bay,35.1,0.8770614692653673,0.5
+Cal Poly Pomona|islas|r,Cal Poly Pomona,38.4,0.9590409590409591,0.5
+CSU Dominguez Hills|henry|a,CSU Dominguez Hills,23.3,0.29117720569857536,0.5
+Valley City State|huber|m,Valley City State,23.2,0.5985552115583075,0.5
+Cal State Dominguez Hills|hanchett|p,Cal State Dominguez Hills,23.4,0.521622826571556,0.5
+Dixie State|loftus|m,Dixie State,29.6,0.3126320236586396,0.5
+Cal State San Marcos|hackson|a,Cal State San Marcos,31.9,0.7971014492753623,0.4
+Cal State LA|diregolo|r,Cal State LA,43.4,1.0855427713856929,0.4
+George Fox|posey|c,George Fox,1.9,0.047619047619047616,0.4
+CSU Dominguez Hills|anderson|l,CSU Dominguez Hills,46.8,0.5848537865533616,0.4
+Concordia|paaluhi caulk|j,Concordia,35.6,0.1785893448379653,0.4
+Saint Martin's|kennedy|e,Saint Martin's,106.1,0.11934221182398992,0.4
+George Fox|collman|k,George Fox,12.2,0.3057644110275689,0.3
+Hawaii Pacific|baum|a,Hawaii Pacific,65.4,0.8172956760809797,0.3
+Colorado Mesa|duran|j,Colorado Mesa,36.7,0.9179589794897448,0.3
+Whitworth|aguinaldo|c,Whitworth,25.1,0.6271864067966018,0.3
+Humboldt State|turkvan|t,Humboldt State,12.2,0.1525381345336334,0.3
+Cal State LA|barnes|m,Cal State LA,33.2,0.8304152076038018,0.2
+Simon Fraser|nwabuko|o,Simon Fraser,571.7,0.7120615783180549,0.2
+Saint Martin's|thames|b,Saint Martin's,396.0,0.4454242778727617,0.2
+Rocky Mountain College|james|o,Rocky Mountain College,2.6,0.03353108073252515,0.2
+Florida Tech|sedlakova|t,Florida Tech,47.8,0.5775737071048815,0.2
+Dixie State|blazzard|r,Dixie State,71.9,0.7594000844951415,0.1
+Gannon|tewes|l,Gannon,18.7,0.4797331965110313,0.1
+Point Loma|raley|c,Point Loma,12.7,0.3171828171828172,0.1
+Colorado Mesa|turner|d,Colorado Mesa,8.2,0.2051025512756378,0.1
+George Fox|holder|e,George Fox,1.9,0.047619047619047616,0.1
+Gannon|tewes|h,Gannon,11.9,0.30528476141611083,0.1
+Dixie State|pavlica|l,Dixie State,66.4,0.7013096746937051,0.1
+Valley City State|schlecht|h,Valley City State,28.8,0.7430340557275541,0.1
+Whitworth|winder|m,Whitworth,3.9,0.0974512743628186,0.1
+Western Oregon|jones|k,Western Oregon,578.2,0.7257072570725707,0.1
+Dixie State|vancampen|l,Dixie State,77.3,0.8164343050274608,0.1
+Pacific Lutheran|hurd|a,Pacific Lutheran,26.6,0.6646676661669165,0.1
+Colorado Mesa|mcnicol|s,Colorado Mesa,3.2,0.080040020010005,0.1
+SCSUWBB|peschel|k,SCSUWBB,6.4,0.16016016016016016,0.1
+Notre Dame de Namur|bates|t,Notre Dame de Namur,11.8,0.29485257371314344,0.1
+Western Oregon|green|s,Western Oregon,90.7,0.11383889349097571,0.0
+Alaska|wamsley|m,Alaska,370.0,0.6223717409587889,0.0
+Stanislaus State|thornton|m,Stanislaus State,1.0,0.012503125781445362,-0.0
+UMary|bohl|g,UMary,58.6,0.7397121938904316,-0.0
+Cal State East Bay|sankey|r,Cal State East Bay,4.4,0.055541529916687704,0.0
+Concordia (Ore.)|thompson|t,Concordia (Ore.),8.9,0.020260426151884902,-0.0
+Hawai'i Hilo|navarette|a,Hawai'i Hilo,28.8,0.7280080889787663,0.0
+George Fox|jamieson|m,George Fox,32.0,0.8020050125313283,0.0
+Cal Poly Pomona|malveaux|c,Cal Poly Pomona,23.8,0.5944055944055945,-0.1
+Central Washington|shaw|t,Central Washington,654.0,0.7799828260662152,-0.1
+Hawai'i Hilo|lee|m,Hawai'i Hilo,11.0,0.2780586450960566,-0.1
+George Fox|headings|t,George Fox,19.4,0.48621553884711777,-0.1
+MSU Billings|st john|e,MSU Billings,282.0,0.3923096185414986,-0.1
+Humboldt State|arrington|j,Humboldt State,68.7,0.8589647411852964,-0.1
+Fresno Pacific|malazarte|j,Fresno Pacific,64.3,0.8075860336598844,-0.1
+Minnesota Crookston|post|k,Minnesota Crookston,55.9,0.7001503006012024,-0.1
+Carroll College|salonen|t,Carroll College,27.2,0.6803401700850426,-0.1
+Cal State San Marcos|olsen|b,Cal State San Marcos,25.3,0.632183908045977,-0.1
+Cal State East Bay|brown|c,Cal State East Bay,47.5,0.5995960616006059,-0.1
+Florida Tech|allen|a,Florida Tech,59.3,0.7165297245045916,-0.1
+Fresno Pacific|keomany|b,Fresno Pacific,23.6,0.2964079377040944,-0.2
+Holy Names|feingold|c,Holy Names,3.3,0.0275,-0.2
+Biola|puckett|j,Biola,19.1,0.4775,-0.2
+Concordia (Ore.)|juez|i,Concordia (Ore.),143.4,0.3264432708067747,-0.2
+Holy Names|kintz|v,Holy Names,40.4,0.33666666666666667,-0.2
+Minnesota Crookston|mcwilliams|s,Minnesota Crookston,46.9,0.5874248496993988,-0.2
+Trinity Western|grewal|s,Trinity Western,3.2,0.08,-0.2
+Whitworth|smith|t,Whitworth,5.1,0.12743628185907047,-0.2
+Cal State Dominguez Hills|ledbetter|d,Cal State Dominguez Hills,1.7,0.037895675434685694,-0.2
+Cal State Dominguez Hills|morrow|n,Cal State Dominguez Hills,39.3,0.8760588497547928,-0.2
+Stanislaus State|coleman|j,Stanislaus State,1.8,0.022505626406601652,-0.2
+Valley City State|bartholomay|a,Valley City State,2.5,0.06449948400412796,-0.2
+Lubbock Christian|davis|k,Lubbock Christian,34.6,0.43467336683417085,-0.2
+Chaminade|dean|m,Chaminade,29.6,0.7396301849075463,-0.2
+SCSUWBB|steen|k,SCSUWBB,5.4,0.13513513513513511,-0.2
+CSU Los Angeles|robinson|j,CSU Los Angeles,5.0,0.125,-0.2
+MSU Billings|reny|s,MSU Billings,4.1,0.005703792326312568,-0.2
+Valley City State|martin|g,Valley City State,9.7,0.2502579979360165,-0.3
+George Fox|hull|m,George Fox,14.9,0.37343358395989973,-0.3
+Westminster (UT)|krebs|h,Westminster (UT),31.1,0.7775,-0.3
+Cal State Dominguez Hills|phoolka|j,Cal State Dominguez Hills,26.4,0.5884975479268837,-0.3
+Westminster (UT)|elliss|o,Westminster (UT),26.3,0.6575,-0.3
+Cal State LA|adams|j,Cal State LA,6.8,0.17008504252126064,-0.3
+Whitworth|abbott|m,Whitworth,14.9,0.37231384307846077,-0.3
+Concordia-Portland|etherly|t,Concordia-Portland,33.9,0.42375,-0.3
+Northwest Nazarene|pinson|j,Northwest Nazarene,369.6,0.38606973489042556,-0.3
+Hawaii Pacific|alton|m,Hawaii Pacific,3.8,0.047488127968008,-0.3
+Western Washington|westendorf|b,Western Washington,169.9,0.15786148328470814,-0.3
+Humboldt State|gore|d,Humboldt State,17.7,0.2213053263315829,-0.3
+Rocky Mountain College|jones|b,Rocky Mountain College,10.4,0.1341243229301006,-0.3
+Notre Dame de Namur|roldan|s,Notre Dame de Namur,21.5,0.5372313843078461,-0.3
+Dixie State|olevao|l,Dixie State,0.6,0.0063371356147021544,-0.3
+Dixie State|myers|m,Dixie State,47.9,0.5059146599070553,-0.3
+Trinity Western|fransson|n,Trinity Western,18.8,0.47,-0.4
+Cal State East Bay|bai|r,Cal State East Bay,16.5,0.2082807371875789,-0.4
+Saint Martin's|kaech|m,Saint Martin's,191.3,0.2151759200935841,-0.4
+Central Washington|otteson|q,Central Washington,5.6,0.006678752027478294,-0.4
+Point Loma|liggins|c,Point Loma,34.5,0.8616383616383617,-0.4
+Cal Poly Pomona|smit|k,Cal Poly Pomona,37.7,0.9415584415584416,-0.4
+Northwest Christian|salnes|c,Northwest Christian,6.6,0.0825,-0.4
+Notre Dame de Namur|landis|b,Notre Dame de Namur,7.0,0.17491254372813594,-0.4
+Lubbock Christian|chitsey|m,Lubbock Christian,41.4,0.5201005025125628,-0.4
+Lubbock Christian|stevenson|t,Lubbock Christian,1.6,0.020100502512562814,-0.4
+Fresno Pacific|gutierrez|k,Fresno Pacific,0.7,0.008791760864104495,-0.4
+MSU Billings|gardner|a,MSU Billings,4.7,0.00653849364235831,-0.4
+MSU Billings|collins|h,MSU Billings,582.6,0.8104949778804151,-0.4
+Hawai'i Hilo|vaughn|a,Hawai'i Hilo,18.1,0.4575328614762386,-0.4
+Whitworth|tran|s,Whitworth,9.8,0.2448775612193903,-0.5
+Western Oregon|delonge|n,Western Oregon,581.2,0.7294726008484574,-0.5
+George Fox|hutzler|h,George Fox,26.3,0.6591478696741855,-0.5
+Hawaii Pacific|berry|k,Hawaii Pacific,0.4,0.0049987503124218945,-0.5
+Hawai'i Hilo|taylor|p,Hawai'i Hilo,21.7,0.5485338725985844,-0.5
+George Fox|huegenin|k,George Fox,1.4,0.03508771929824561,-0.5
+Minnesota Crookston|guidinger|a,Minnesota Crookston,46.7,0.5849198396793588,-0.5
+Fresno Pacific|sheret|m,Fresno Pacific,2.6,0.032655111780959555,-0.5
+Gannon|mitchell|s,Gannon,25.1,0.6439199589533093,-0.5
+Florida Tech|gelbaugh|m,Florida Tech,16.8,0.2029966167230546,-0.5
+Cal State San Marcos|castillo|d,Cal State San Marcos,8.4,0.2098950524737631,-0.5
+Dixie State|martin|m,Dixie State,84.7,0.8945923109421208,-0.5
+Monterey Bay|metcalf|j,Monterey Bay,2.6,0.06496751624187906,-0.5
+Chaminade|bailey|j,Chaminade,2.7,0.06746626686656672,-0.5
+Colorado Mesa|anderson|s,Colorado Mesa,13.6,0.3401700850425213,-0.5
+Notre Dame de Namur|landis|c,Notre Dame de Namur,5.0,0.12493753123438281,-0.5
+UC San Diego|claros|b,UC San Diego,60.5,0.7604323780794369,-0.5
+Gannon|pirosko|s,Gannon,3.2,0.08209338122113904,-0.6
+Biola|gantt|h,Biola,3.0,0.075,-0.6
+Concordia-Portland|lesure|n,Concordia-Portland,19.6,0.245,-0.6
+SCSUWBB|persche|t,SCSUWBB,2.3,0.05755755755755755,-0.6
+Cal State East Bay|turner|f,Cal State East Bay,26.0,0.32819994950770004,-0.6
+George Fox|spencer|e,George Fox,31.7,0.7944862155388471,-0.6
+Gannon|rourke|c,Gannon,21.8,0.5592611595690097,-0.6
+MSU Billings|lemelin|j,MSU Billings,537.5,0.7477532622909769,-0.7
+Whitworth|estes|a,Whitworth,12.2,0.30484757621189407,-0.7
+Point Loma|byram|k,Point Loma,2.5,0.06243756243756244,-0.7
+Concordia-Portland|zhang|a,Concordia-Portland,49.7,0.62125,-0.7
+Notre Dame de Namur|rodisha|a,Notre Dame de Namur,31.0,0.7746126936531734,-0.7
+Cal Poly Pomona|todd|m,Cal Poly Pomona,35.4,0.8841158841158842,-0.7
+Simon Fraser|swant|g,Simon Fraser,210.6,0.2623056994818653,-0.7
+CSU Los Angeles|barnes|m,CSU Los Angeles,24.7,0.6175,-0.7
+CSU Los Angeles|griffin|s,CSU Los Angeles,1.3,0.0325,-0.7
+Carroll College|madsen|e,Carroll College,13.1,0.327663831915958,-0.7
+Cal State San Marcos|eackles|c,Cal State San Marcos,8.1,0.20239880059970017,-0.7
+Gannon|mckinney|b,Gannon,12.0,0.3078501795792714,-0.7
+Lubbock Christian|burr|l,Lubbock Christian,14.6,0.18341708542713567,-0.7
+Whitworth|gray|c,Whitworth,9.9,0.24737631184407796,-0.7
+Biola|johnson|a,Biola,3.7,0.0925,-0.7
+Biola|estorga|d,Biola,19.9,0.4975,-0.7
+Biola|macedo|k,Biola,19.0,0.475,-0.7
+Westminster (UT)|rawlings|r,Westminster (UT),14.0,0.35,-0.7
+Whitworth|tinney|l,Whitworth,12.2,0.30484757621189407,-0.7
+Fresno Pacific|bettencourt|h,Fresno Pacific,1.9,0.02386335091685506,-0.8
+UMary|williams|m,UMary,49.8,0.6286291340570562,-0.8
+UMary|gillette|c,UMary,55.8,0.7043675839434486,-0.8
+Holy Names|maramba|j,Holy Names,5.6,0.04666666666666667,-0.8
+Humboldt State|turner|t,Humboldt State,70.0,0.8752188047011753,-0.8
+Notre Dame de Namur|walsh|a,Notre Dame de Namur,23.9,0.5972013993003499,-0.8
+Central Washington|lancaster|m,Central Washington,68.5,0.081695448907547,-0.8
+Trinity Western|cabuco|b,Trinity Western,14.9,0.3725,-0.8
+SCSUWBB|johnson|j,SCSUWBB,17.6,0.4404404404404404,-0.8
+Simon Fraser|jones|j,Simon Fraser,519.4,0.6469210840972499,-0.8
+Monterey Bay|dones|a,Monterey Bay,3.9,0.0974512743628186,-0.8
+Lubbock Christian|turner|m,Lubbock Christian,10.0,0.12562814070351758,-0.8
+Westminster (UT)|anderl|h,Westminster (UT),3.0,0.075,-0.8
+Westminster (UT)|nabity|c,Westminster (UT),1.7,0.0425,-0.8
+Carroll College|wagner|d,Carroll College,21.8,0.545272636318159,-0.8
+Monterey Bay|toney|s,Monterey Bay,13.1,0.32733633183408295,-0.8
+Concordia|higbie|e,Concordia,140.2,0.7033209591652454,-0.8
+Pacific Lutheran|furu|l,Pacific Lutheran,8.2,0.20489755122438782,-0.8
+Point Loma|schroeder|c,Point Loma,14.4,0.3596403596403597,-0.8
+Point Loma|saurette|h,Point Loma,9.0,0.2247752247752248,-0.8
+Rocky Mountain College|juhl|j,Rocky Mountain College,19.7,0.25406241939644053,-0.8
+Valley City State|swenson|a,Valley City State,9.6,0.24767801857585137,-0.8
+Chaminade|blowe|a,Chaminade,11.5,0.28735632183908044,-0.8
+Seattle Pacific|evans|r,Seattle Pacific,625.0,0.6534239414532148,-0.8
+Cal State Dominguez Hills|spencer|j,Cal State Dominguez Hills,3.2,0.07133303611234953,-0.8
+Simon Fraser|hart|c,Simon Fraser,222.4,0.27700278995615785,-0.8
+Hawaii Pacific|hippolite|l,Hawaii Pacific,55.8,0.6973256685828543,-0.9
+Valley City State|halverson|p,Valley City State,4.4,0.11351909184726522,-0.9
+Fresno Pacific|pisik|c,Fresno Pacific,52.4,0.658126098970108,-0.9
+Dixie State|mooney|c,Dixie State,13.9,0.14681030840726658,-0.9
+Northwest Christian|galindo|c,Northwest Christian,6.5,0.08125,-0.9
+CSU Dominguez Hills|henderson|a,CSU Dominguez Hills,14.2,0.17745563609097725,-0.9
+Point Loma|brady|g,Point Loma,21.4,0.5344655344655345,-0.9
+Pacific Lutheran|johnson|k,Pacific Lutheran,16.1,0.40229885057471265,-0.9
+Notre Dame de Namur|bates|l,Notre Dame de Namur,35.3,0.8820589705147427,-0.9
+CSU Los Angeles|uzowuru|c,CSU Los Angeles,30.8,0.77,-0.9
+Saint Martin's|baugh|r,Saint Martin's,488.0,0.5489066858634033,-0.9
+Point Loma|guridi|y,Point Loma,29.7,0.7417582417582418,-0.9
+George Fox|doutt|k,George Fox,5.0,0.12531328320802004,-0.9
+Minnesota Crookston|cornale|p,Minnesota Crookston,32.8,0.41082164328657317,-0.9
+Minnesota Crookston|praska|k,Minnesota Crookston,19.8,0.24799599198396793,-0.9
+Hawai'i Hilo|kawaha|m,Hawai'i Hilo,31.8,0.8038422649140545,-0.9
+Hawai'i Hilo|gabriel|c,Hawai'i Hilo,13.3,0.3361981799797775,-1.0
+Florida Tech|scott|c,Florida Tech,46.6,0.5630739487675205,-1.0
+Hawai'i Hilo|beck|m,Hawai'i Hilo,17.5,0.442366026289181,-1.0
+Cal State East Bay|kelemen|k,Cal State East Bay,44.2,0.5579399141630901,-1.0
+Cal Poly Pomona|vanhook|q,Cal Poly Pomona,2.3,0.05744255744255745,-1.0
+Point Loma|quijano|m,Point Loma,10.5,0.26223776223776224,-1.0
+Concordia|juez|i,Concordia,72.0,0.36119193338015454,-1.0
+Rocky Mountain College|francis|m,Rocky Mountain College,52.9,0.6822285272117616,-1.0
+CSU Dominguez Hills|spencer|j,CSU Dominguez Hills,5.3,0.0662334416395901,-1.0
+CSU Los Angeles|adams|j,CSU Los Angeles,6.4,0.16,-1.0
+Simon Fraser|drynan|t,Simon Fraser,611.0,0.7610103626943004,-1.0
+Point Loma|turk|i,Point Loma,13.7,0.3421578421578422,-1.0
+Valley City State|diegel|d,Valley City State,23.2,0.5985552115583075,-1.0
+Lubbock Christian|schulte|a,Lubbock Christian,56.9,0.714824120603015,-1.0
+Chaminade|zader|j,Chaminade,28.7,0.7171414292853573,-1.0
+Trinity Western|bradshaw|t,Trinity Western,21.2,0.53,-1.0
+Carroll College|swannack|s,Carroll College,17.7,0.4427213606803402,-1.1
+Minnesota Crookston|weakley|p,Minnesota Crookston,33.9,0.4245991983967936,-1.1
+Lubbock Christian|duncan|a,Lubbock Christian,4.5,0.056532663316582916,-1.1
+Holy Names|maglietta|j,Holy Names,2.2,0.018333333333333333,-1.1
+Chaminade|ardona|c,Chaminade,22.7,0.567216391804098,-1.1
+CSU Dominguez Hills|cole|k,CSU Dominguez Hills,50.2,0.6273431642089478,-1.1
+UC San Diego|baxter|m,UC San Diego,0.0,0.0,-1.1
+Whitworth|moffat|m,Whitworth,28.3,0.7071464267866067,-1.1
+UC San Diego|moore|s,UC San Diego,24.8,0.3117144293614882,-1.1
+Westminster (UT)|carlsen|k,Westminster (UT),19.0,0.475,-1.1
+Pacific Lutheran|taylor|k,Pacific Lutheran,4.4,0.10994502748625687,-1.2
+Cal State East Bay|woolridge|e,Cal State East Bay,27.4,0.3458722544811916,-1.2
+Gannon|rivas|a,Gannon,22.2,0.5695228322216521,-1.2
+Cal State Dominguez Hills|anderson|l,Cal State Dominguez Hills,23.4,0.521622826571556,-1.2
+Northwest Christian|baker|d,Northwest Christian,31.5,0.39375,-1.2
+Concordia-Portland|taylor|r,Concordia-Portland,16.9,0.21125,-1.2
+Colorado Mesa|siemons|k,Colorado Mesa,23.8,0.5952976488244122,-1.2
+CSU Los Angeles|diregolo|r,CSU Los Angeles,40.0,1.0,-1.2
+Stanislaus State|pipion|c,Stanislaus State,45.4,0.5676419104776195,-1.2
+Pacific Lutheran|janousek|e,Pacific Lutheran,37.9,0.9470264867566217,-1.2
+Gannon|twumasi|i,Gannon,13.2,0.33863519753719856,-1.2
+Valley City State|breckheimer|z,Valley City State,10.2,0.2631578947368421,-1.2
+Cal State LA|delapina|c,Cal State LA,33.9,0.8479239619809905,-1.2
+Hawaii Pacific|lambrigtsen|s,Hawaii Pacific,75.9,0.9485128717820545,-1.2
+Gannon|ransom|b,Gannon,9.2,0.23601847101077475,-1.2
+Minnesota Crookston|fox|b,Minnesota Crookston,8.8,0.11022044088176353,-1.3
+Cal State Dominguez Hills|henry|a,Cal State Dominguez Hills,8.2,0.1827909050378957,-1.3
+Simon Fraser|chan|j,Simon Fraser,37.3,0.046457752092467115,-1.3
+Rocky Mountain College|corpus|k,Rocky Mountain College,30.0,0.38689708537529016,-1.3
+Whitworth|abbott|s,Whitworth,9.2,0.22988505747126436,-1.3
+Alaska|wallace|k,Alaska,439.2,0.7387720773759462,-1.3
+Biola|greens|m,Biola,27.3,0.6825,-1.3
+Concordia (Ore.)|williams|g,Concordia (Ore.),105.7,0.24062101620834092,-1.3
+SCSUWBB|wortz|t,SCSUWBB,30.4,0.7607607607607607,-1.3
+Saint Martin's|schultz|m,Saint Martin's,704.6,0.7925402681544138,-1.3
+Biola|shill|j,Biola,18.7,0.4675,-1.3
+MSU Billings|williams|j,MSU Billings,200.5,0.2789293564452853,-1.3
+Simon Fraser|lenz|s,Simon Fraser,236.8,0.2949382223993623,-1.4
+Colorado Mesa|brandon|k,Colorado Mesa,32.1,0.8029014507253627,-1.4
+Westminster (UT)|williams|h,Westminster (UT),4.0,0.1,-1.4
+Pacific Lutheran|cooper|m,Pacific Lutheran,26.6,0.6646676661669165,-1.4
+Concordia (Ore.)|higbie|e,Concordia (Ore.),307.4,0.6997814605718448,-1.4
+Lubbock Christian|middleton|e,Lubbock Christian,8.4,0.10552763819095477,-1.4
+Whitworth|brandner|t,Whitworth,20.1,0.5022488755622189,-1.4
+Concordia|maltezo|k,Concordia,24.7,0.12390889936791412,-1.4
+Trinity Western|needham|t,Trinity Western,15.8,0.395,-1.5
+Holy Names|carley hilliard|o,Holy Names,92.5,0.7708333333333334,-1.5
+Holy Names|krouse|t,Holy Names,100.6,0.8383333333333334,-1.5
+Valley City State|fenske|m,Valley City State,6.6,0.17027863777089783,-1.5
+Cal State LA|fisher|a,Cal State LA,30.2,0.7553776888444221,-1.5
+Northwest Christian|salness|c,Northwest Christian,15.2,0.19,-1.5
+Concordia|aplaca|a,Concordia,12.0,0.06019865556335909,-1.5
+Concordia-Portland|sarman|k,Concordia-Portland,68.0,0.85,-1.5
+SCSUWBB|uter|m,SCSUWBB,16.0,0.40040040040040037,-1.5
+Chaminade|yayouss|s,Chaminade,32.1,0.8020989505247377,-1.6
+SCSUWBB|kilboten|n,SCSUWBB,26.7,0.6681681681681682,-1.6
+Point Loma|peace|m,Point Loma,14.8,0.36963036963036966,-1.6
+MSU Billings|hull|b,MSU Billings,299.8,0.41707242425085556,-1.6
+Hawaii Pacific|gambee|m,Hawaii Pacific,22.7,0.2836790802299425,-1.6
+Dixie State|richardson|m,Dixie State,23.7,0.25031685678073506,-1.6
+Western Washington|gimmaka|k,Western Washington,409.6,0.3805771839518332,-1.6
+Concordia-Portland|aplaca|a,Concordia-Portland,14.3,0.17875,-1.6
+Seattle Pacific|skidmore|j,Seattle Pacific,465.2,0.4863565081024569,-1.6
+CSU Dominguez Hills|williams|d,CSU Dominguez Hills,38.7,0.48362909272681825,-1.6
+UMary|bartek|k,UMary,4.6,0.058066144912900776,-1.6
+Rocky Mountain College|wright|a,Rocky Mountain College,33.4,0.4307454217178231,-1.6
+Rocky Mountain College|van atta|m,Rocky Mountain College,56.6,0.7299458344080475,-1.6
+Northwest Christian|greene|p,Northwest Christian,26.5,0.33125,-1.6
+Fresno Pacific|alvarez|b,Fresno Pacific,59.2,0.7435317759356945,-1.6
+Hawai'i Hilo|movchan|a,Hawai'i Hilo,34.2,0.8645096056622851,-1.6
+Western Washington|dykstra|a,Western Washington,639.8,0.5944660212216378,-1.7
+Hawai'i Hilo|shimizu|s,Hawai'i Hilo,21.4,0.5409504550050556,-1.7
+Cal State East Bay|carrington|j,Cal State East Bay,23.1,0.29159303206261045,-1.7
+CSU Los Angeles|fisher|a,CSU Los Angeles,21.9,0.5475,-1.7
+Concordia-Portland|higbie|e,Concordia-Portland,51.1,0.63875,-1.7
+Pacific Lutheran|salisbury|m,Pacific Lutheran,34.8,0.8695652173913043,-1.7
+CSU Dominguez Hills|hanchett|p,CSU Dominguez Hills,25.8,0.32241939515121215,-1.7
+Carroll College|lyman|j,Carroll College,24.9,0.6228114057028514,-1.7
+Concordia|etherly|t,Concordia,86.6,0.4344336309822414,-1.7
+Florida Tech|juliusdottir|g,Florida Tech,48.3,0.583615273078782,-1.7
+UMary|hearn|c,UMary,46.8,0.5907599091138601,-1.8
+Florida Tech|hakanson|f,Florida Tech,23.6,0.28516191396810053,-1.8
+Western Washington|olson|m,Western Washington,438.7,0.4076152602530987,-1.8
+Gannon|torrence|e,Gannon,10.6,0.2719343252950231,-1.8
+Concordia (Ore.)|zhang|a,Concordia (Ore.),191.4,0.4357129848843562,-1.8
+MSU Billings|cunningham|t,MSU Billings,493.0,0.6858462480175844,-1.8
+Holy Names|candelario|a,Holy Names,48.6,0.405,-1.8
+Seattle Pacific|cravens|l,Seattle Pacific,3.1,0.0032409827496079455,-1.8
+Carroll College|denny|c,Carroll College,28.2,0.7053526763381691,-1.8
+Western Oregon|thomas|t,Western Oregon,169.6,0.21286743479679693,-1.8
+Biola|khaw|b,Biola,21.2,0.53,-1.9
+Concordia|taylor|r,Concordia,34.1,0.1710645128925454,-1.9
+Monterey Bay|ealy|y,Monterey Bay,25.1,0.6271864067966018,-1.9
+Alaska Anchorage|langi|v,Alaska Anchorage,21.8,0.02378406685723014,-1.9
+Chaminade|underhill|g,Chaminade,6.4,0.15992003998001,-1.9
+Chaminade|liftee|h,Chaminade,23.5,0.5872063968015993,-1.9
+CSU Dominguez Hills|morrow|n,CSU Dominguez Hills,51.0,0.6373406648337915,-1.9
+Point Loma|peterson|s,Point Loma,37.0,0.9240759240759241,-1.9
+Cal State East Bay|moore|d,Cal State East Bay,29.4,0.3711184044433224,-1.9
+Northwest Christian|ralston|b,Northwest Christian,40.2,0.5025,-1.9
+Seattle Pacific|berg|r,Seattle Pacific,112.9,0.11803450078410872,-1.9
+Stanislaus State|taylor|k,Stanislaus State,33.8,0.4226056514128532,-1.9
+Concordia-Portland|juez|i,Concordia-Portland,40.7,0.50875,-2.0
+Trinity Western|peters|n,Trinity Western,7.4,0.185,-2.0
+Carroll College|olson|m,Carroll College,12.8,0.32016008004002,-2.0
+Holy Names|valenzuela|m,Holy Names,43.2,0.36,-2.0
+Fresno Pacific|mcclard|k,Fresno Pacific,29.6,0.37176588796784726,-2.1
+Humboldt State|carbajal|g,Humboldt State,38.8,0.48512128032008006,-2.1
+Monterey Bay|mckinney|k,Monterey Bay,16.1,0.40229885057471265,-2.1
+Florida Tech|swan|a,Florida Tech,18.0,0.21749637506041566,-2.1
+Fresno Pacific|berry|r,Fresno Pacific,20.1,0.25244913338357194,-2.1
+Northwest Christian|reinecker|s,Northwest Christian,24.0,0.3,-2.1
+Notre Dame de Namur|rodriguez|j,Notre Dame de Namur,36.4,0.9095452273863068,-2.1
+Simon Fraser|klassen|s,Simon Fraser,107.6,0.1340175368672778,-2.1
+Seattle Pacific|hingston|m,Seattle Pacific,477.8,0.49952953476215367,-2.1
+Whitworth|dorney|m,Whitworth,28.6,0.7146426786606697,-2.1
+Monterey Bay|reynoso|a,Monterey Bay,17.4,0.43478260869565216,-2.2
+Trinity Western|buckingham|s,Trinity Western,25.4,0.635,-2.3
+Chaminade|bankofier|e,Chaminade,17.9,0.4472763618190905,-2.3
+Saint Martin's|victor|m,Saint Martin's,63.5,0.07142535768919284,-2.3
+Northwest Christian|mckinney|m,Northwest Christian,51.0,0.6375,-2.3
+Minnesota Crookston|peplinski|j,Minnesota Crookston,12.9,0.16157314629258518,-2.3
+CSU Dominguez Hills|gomez|a,CSU Dominguez Hills,16.4,0.20494876280929766,-2.3
+Concordia (Ore.)|taylor|r,Concordia (Ore.),126.4,0.2877435804042979,-2.4
+Cal State San Marcos|custodio|s,Cal State San Marcos,29.8,0.7446276861569215,-2.4
+Northwest Christian|dotson|s,Northwest Christian,49.8,0.6225,-2.4
+Westminster (UT)|williams|s,Westminster (UT),33.6,0.84,-2.5
+Whitworth|kieckbusch|a,Whitworth,3.8,0.09495252373813094,-2.5
+Monterey Bay|viss|j,Monterey Bay,19.7,0.4922538730634683,-2.5
+Biola|benn|j,Biola,28.8,0.72,-2.5
+Holy Names|hernandez|a,Holy Names,109.2,0.91,-2.5
+Monterey Bay|dews|c,Monterey Bay,36.0,0.8995502248875562,-2.5
+Cal State San Marcos|vermillion|j,Cal State San Marcos,19.6,0.4897551224387806,-2.5
+Seattle Pacific|boston|k,Seattle Pacific,395.3,0.4132775744903293,-2.5
+Western Washington|fierke|m,Western Washington,75.3,0.06996450671770761,-2.6
+Concordia-Portland|vezaldenos|o,Concordia-Portland,46.3,0.57875,-2.6
+Trinity Western|ratzlaff|t,Trinity Western,29.4,0.735,-2.6
+Cal State East Bay|hsiung|k,Cal State East Bay,46.8,0.5907599091138601,-2.6
+CSU Dominguez Hills|bell|t,CSU Dominguez Hills,26.6,0.332416895776056,-2.6
+Whitworth|smith|a,Whitworth,17.0,0.42478760619690153,-2.7
+Seattle Pacific|albert|j,Seattle Pacific,684.5,0.7156299006795609,-2.7
+Northwest Christian|kuskie|a,Northwest Christian,11.7,0.14625,-2.7
+Alaska Anchorage|fernandez|c,Alaska Anchorage,71.1,0.0775709703462873,-2.7
+Lubbock Christian|cunyus|c,Lubbock Christian,63.3,0.7952261306532663,-2.7
+Trinity Western|wiens|k,Trinity Western,23.4,0.585,-2.8
+Biola|brimley|t,Biola,20.9,0.5225,-2.8
+Cal State San Marcos|buckner|d,Cal State San Marcos,26.9,0.6721639180409795,-2.9
+Concordia|lesure|n,Concordia,119.8,0.600983244707535,-2.9
+UC San Diego|sharp|s,UC San Diego,60.6,0.7616892911010558,-2.9
+Trinity Western|brown|j,Trinity Western,24.0,0.6,-2.9
+Valley City State|bentz|a,Valley City State,24.2,0.6243550051599587,-2.9
+Concordia-Portland|maltezo|k,Concordia-Portland,26.8,0.335,-3.0
+Northwest Christian|christenson|j,Northwest Christian,48.2,0.6025,-3.0
+Cal State Dominguez Hills|cole|k,Cal State Dominguez Hills,18.3,0.4079358002674989,-3.0
+CSU Dominguez Hills|phoolka|j,CSU Dominguez Hills,40.9,0.5111222194451387,-3.0
+Minnesota Crookston|freund|a,Minnesota Crookston,12.7,0.1590681362725451,-3.1
+Concordia (Ore.)|maltezo|k,Concordia (Ore.),42.3,0.0962939355308687,-3.1
+Notre Dame de Namur|culhno|d,Notre Dame de Namur,28.2,0.704647676161919,-3.1
+Valley City State|schafer|e,Valley City State,24.6,0.6346749226006192,-3.1
+Monterey Bay|fields|s,Monterey Bay,20.2,0.5047476261869066,-3.2
+Western Oregon|mccarver|t,Western Oregon,395.5,0.49639782112106834,-3.3
+Hawaii Pacific|marcucci|a,Hawaii Pacific,77.5,0.968507873031742,-3.3
+Saint Martin's|kessler|m,Saint Martin's,44.2,0.04971654818680824,-3.3
+Concordia-Portland|williams|g,Concordia-Portland,21.1,0.26375,-3.3
+Western Oregon|harris|r,Western Oregon,412.2,0.5173582348068378,-3.3
+Western Oregon|acock|t,Western Oregon,256.8,0.3223134272159048,-3.4
+Biola|laberge|a,Biola,18.4,0.46,-3.4
+Northwest Christian|borigo|c,Northwest Christian,43.3,0.54125,-3.4
+Trinity Western|marshall|j,Trinity Western,16.5,0.4125,-3.7
+Valley City State|williams|k,Valley City State,26.8,0.6914344685242517,-3.7
+Holy Names|burland|e,Holy Names,27.0,0.225,-3.8
+Seattle Pacific|rataushk|c,Seattle Pacific,468.8,0.49012023000522736,-3.8
+Central Washington|phiakhamngon|b,Central Washington,371.4,0.4429443755366855,-3.8
+Saint Martin's|simpson|s,Saint Martin's,511.8,0.5756771348870692,-3.9
+Concordia|williams|g,Concordia,39.2,0.196648941506973,-4.1
+Alaska|richards|b,Alaska,158.5,0.26661059714045415,-4.1
+Western Oregon|reeser|s,Western Oregon,49.0,0.061500615006150054,-4.2
+Northwest Christian|bush|k,Northwest Christian,45.5,0.56875,-4.4
+Alaska|amaktoolik|j,Alaska,28.0,0.04709840201850295,-4.4
+Seattle Pacific|bennett|h,Seattle Pacific,450.8,0.4713016204913748,-4.4
+Alaska|ungaro|s,Alaska,477.1,0.8025231286795627,-4.4
+Concordia|zhang|a,Concordia,74.4,0.37323166449282635,-4.8
+Stanislaus State|rudd|s,Stanislaus State,31.7,0.396349087271818,-5.2
+Alaska|kelly|k,Alaska,345.2,0.5806560134566863,-5.3
+Saint Martin's|wrede|e,Saint Martin's,44.4,0.04994150994330964,-5.3
+MSU Billings|edwards|t,MSU Billings,266.2,0.37032915055229404,-5.6
+Western Oregon|winkler|a,Western Oregon,81.0,0.10166428194894193,-5.9
+Alaska|evans|e,Alaska,444.2,0.7471825063078217,-6.0
+Alaska|blackburn|a,Alaska,277.7,0.4671152228763667,-6.1
+Western Oregon|rogers|r,Western Oregon,269.5,0.3382533825338253,-6.6
+Saint Martin's|bowen|s,Saint Martin's,314.9,0.35420228561144607,-7.3
+Alaska|saccomen|s,Alaska,186.0,0.3128679562657696,-7.6

@@ -1,0 +1,20 @@
+stat,label,side,program_sd,season_sd,lasting_share
+off_rtg,Offensive rating (pts/100),off,9.909,5.7,0.751
+off_rtg,Offensive rating (pts/100),def,7.005,4.027,0.752
+exec_efg,eFG%,off,3.231,2.016,0.72
+exec_efg,eFG%,def,1.977,1.345,0.684
+exec_tov_pct,Turnover %,off,3.249,2.028,0.72
+exec_tov_pct,Turnover %,def,2.765,2.303,0.59
+oreb_pct,Off. rebound %,off,4.455,2.756,0.723
+oreb_pct,Off. rebound %,def,3.609,2.257,0.719
+ft_rate,FTA per 100 FGA,off,2.144,2.77,0.375
+ft_rate,FTA per 100 FGA,def,3.96,2.803,0.666
+fouls100,Fouls by the defense per 100 poss,off,1.355,1.409,0.481
+fouls100,Fouls by the defense per 100 poss,def,2.338,1.696,0.655
+three_rate_n,3PA share of shots %,off,3.606,4.248,0.419
+three_rate_n,3PA share of shots %,def,3.72,2.649,0.663
+rim_rate_n,Rim share of shots %,off,4.388,3.794,0.572
+rim_rate_n,Rim share of shots %,def,2.886,3.861,0.358
+mid_rate_n,Midrange share of shots %,off,3.627,2.998,0.594
+mid_rate_n,Midrange share of shots %,def,1.574,1.626,0.484
+pace_n,"Pace (poss/40, close games)",tempo,2.922,2.497,0.578

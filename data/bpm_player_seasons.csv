@@ -1,0 +1,1022 @@
+season,player_key,player,team,possessions,floor_share,o_bpm_raw,d_bpm_raw,bpm_raw,team_adj,o_bpm,d_bpm,bpm,o_rapm,d_rapm,rapm
+2017-18,Alaska Anchorage|cloninger|s,Shelby Cloninger,Alaska Anchorage,1716.0,0.47,2.37,1.09,3.46,0.55,2.65,1.37,4.01,4.0,0.7,4.7
+2017-18,Alaska Anchorage|goo|y,Yazmeen Goo,Alaska Anchorage,2135.0,0.59,2.97,2.9,5.87,0.55,3.24,3.18,6.42,3.7,2.2,5.9
+2017-18,Alaska Anchorage|hurley|k,Kaitlyn Hurley,Alaska Anchorage,1657.0,0.46,0.88,0.2,1.08,0.55,1.16,0.47,1.63,2.2,-1.4,0.8
+2017-18,Alaska Anchorage|kuykendall|r,Rainey Kuykendall,Alaska Anchorage,273.0,0.08,-1.93,0.69,-1.24,0.55,-1.65,0.96,-0.69,-0.8,0.6,-0.3
+2017-18,Alaska Anchorage|langi|s,Sala Langi,Alaska Anchorage,1628.0,0.45,-1.29,0.55,-0.74,0.55,-1.01,0.82,-0.19,-0.1,0.5,0.4
+2017-18,Alaska Anchorage|mcnair|k,Kian McNair,Alaska Anchorage,1745.0,0.48,0.8,2.59,3.39,0.55,1.07,2.87,3.94,-0.6,5.7,5.2
+2017-18,Alaska Anchorage|pinckney|n,Nicole Pinckney,Alaska Anchorage,828.0,0.23,-0.15,-0.81,-0.96,0.55,0.13,-0.54,-0.41,-0.2,-0.3,-0.5
+2017-18,Alaska Anchorage|stallworth|s,Sydni Stallworth,Alaska Anchorage,1456.0,0.4,0.96,0.47,1.44,0.55,1.24,0.75,1.99,-0.7,0.2,-0.5
+2017-18,Alaska Anchorage|thompson|t,Tara Thompson,Alaska Anchorage,1966.0,0.54,1.15,-0.57,0.58,0.55,1.43,-0.29,1.14,-0.3,3.7,3.3
+2017-18,Alaska Anchorage|voliva|t,Tennae Voliva,Alaska Anchorage,826.0,0.23,-2.06,0.88,-1.18,0.55,-1.78,1.16,-0.63,0.5,0.3,0.8
+2017-18,Alaska Anchorage|wandersee|h,Hannah Wandersee,Alaska Anchorage,2518.0,0.69,1.47,-0.02,1.45,0.55,1.75,0.25,2.0,3.8,1.4,5.1
+2017-18,Alaska Anchorage|ware|r,Rodericka Ware,Alaska Anchorage,1403.0,0.39,2.21,1.52,3.74,0.55,2.49,1.8,4.29,3.0,-0.3,2.8
+2017-18,Alaska|blackburn|a,Ashlie Blackburn,Alaska,767.0,0.27,-3.57,0.89,-2.68,-1.16,-4.14,0.31,-3.83,-2.8,2.9,0.1
+2017-18,Alaska|carpenter|l,Lexi Carpenter,Alaska,2258.0,0.79,-0.04,-0.72,-0.76,-1.16,-0.62,-1.3,-1.92,-0.4,-2.0,-2.3
+2017-18,Alaska|evans|e,Emily Evans,Alaska,1789.0,0.63,-0.73,-0.74,-1.48,-1.16,-1.31,-1.32,-2.63,-3.7,-0.7,-4.4
+2017-18,Alaska|kelly|k,Kaylyn Kelly,Alaska,902.0,0.32,-4.33,-1.04,-5.37,-1.16,-4.91,-1.62,-6.53,-3.2,-0.9,-4.0
+2017-18,Alaska|miller|m,Markie Miller,Alaska,45.0,0.02,0.49,0.07,0.56,-1.16,-0.09,-0.51,-0.6,0.3,-0.2,0.2
+2017-18,Alaska|murnion|a,Angela Murnion,Alaska,1440.0,0.51,-1.93,-0.65,-2.58,-1.16,-2.51,-1.23,-3.74,-0.9,-1.0,-2.0
+2017-18,Alaska|richards|b,Brittany Richards,Alaska,590.0,0.21,-0.61,-0.04,-0.65,-1.16,-1.18,-0.62,-1.8,1.2,0.9,2.1
+2017-18,Alaska|saccomen|s,Samantha Saccomen,Alaska,134.0,0.05,-3.24,-0.41,-3.65,-1.16,-3.82,-0.98,-4.81,0.5,0.1,0.5
+2017-18,Alaska|salonen|s,Sanni Salonen,Alaska,664.0,0.23,-0.81,0.52,-0.29,-1.16,-1.39,-0.06,-1.45,-1.5,-1.3,-2.8
+2017-18,Alaska|sewell|j,Josie Sewell,Alaska,1745.0,0.61,-3.08,0.27,-2.81,-1.16,-3.66,-0.31,-3.97,-3.0,0.6,-2.4
+2017-18,Alaska|ungaro|s,Sabrina Ungaro,Alaska,1493.0,0.52,-3.04,0.77,-2.26,-1.16,-3.61,0.2,-3.42,-2.5,0.3,-2.2
+2017-18,Alaska|wallace|k,Kylie Wallace,Alaska,1175.0,0.41,-0.45,-0.81,-1.26,-1.16,-1.03,-1.39,-2.42,-1.7,-2.1,-3.8
+2017-18,Alaska|wamsley|m,Marian Wamsley,Alaska,882.0,0.31,-2.87,0.19,-2.68,-1.16,-3.45,-0.39,-3.84,-3.6,1.4,-2.2
+2017-18,Alaska|williams|c,Cassi Williams,Alaska,356.0,0.12,-4.15,-0.91,-5.06,-1.16,-4.73,-1.49,-6.22,-1.8,2.2,0.3
+2017-18,Central Washington|baird|t,Taylor Baird,Central Washington,2197.0,0.61,-1.57,0.58,-0.99,-0.83,-1.99,0.16,-1.83,-0.0,-1.4,-1.4
+2017-18,Central Washington|day|m,McKenzie Day,Central Washington,37.0,0.01,-0.58,0.11,-0.46,-0.83,-0.99,-0.3,-1.3,-0.1,-0.6,-0.7
+2017-18,Central Washington|edwards|j,Jasmin Edwards,Central Washington,3242.0,0.89,1.35,-1.05,0.3,-0.83,0.93,-1.47,-0.54,3.3,0.2,3.4
+2017-18,Central Washington|flores|k,Kaelie Flores,Central Washington,2082.0,0.57,-0.85,0.6,-0.25,-0.83,-1.26,0.18,-1.08,0.7,1.6,2.3
+2017-18,Central Washington|hammon|q,Qua'Shaya Hammon,Central Washington,156.0,0.04,-2.06,-0.87,-2.93,-0.83,-2.47,-1.29,-3.76,-1.2,-1.6,-2.7
+2017-18,Central Washington|lorentson|r,Rachel Lorentson,Central Washington,1321.0,0.36,1.58,0.46,2.04,-0.83,1.16,0.04,1.2,3.1,-1.5,1.7
+2017-18,Central Washington|malcolm|k,Kassidy Malcolm,Central Washington,1256.0,0.35,-3.34,-0.06,-3.4,-0.83,-3.76,-0.47,-4.24,-3.4,-0.8,-4.1
+2017-18,Central Washington|matz|a,Anna Matz,Central Washington,36.0,0.01,-1.03,0.1,-0.93,-0.83,-1.45,-0.32,-1.77,-0.8,0.1,-0.7
+2017-18,Central Washington|mcgee|s,Sarah McGee,Central Washington,199.0,0.05,-1.66,-0.11,-1.76,-0.83,-2.07,-0.52,-2.6,-1.9,-1.4,-3.3
+2017-18,Central Washington|mensing|s,Sadie Mensing,Central Washington,2671.0,0.74,0.57,-0.8,-0.22,-0.83,0.16,-1.21,-1.06,2.3,0.4,2.7
+2017-18,Central Washington|pana|a,Alexis Pana,Central Washington,1993.0,0.55,3.3,0.54,3.85,-0.83,2.89,0.13,3.01,3.5,-3.1,0.4
+2017-18,Central Washington|shaw|t,Taylor Shaw,Central Washington,1026.0,0.28,-1.32,-0.25,-1.57,-0.83,-1.73,-0.67,-2.4,-0.5,-0.5,-1.0
+2017-18,Central Washington|snair|k,Khloe Snair,Central Washington,6.0,0.0,-0.33,-0.1,-0.43,-0.83,-0.74,-0.52,-1.26,0.0,-0.0,0.0
+2017-18,Central Washington|steward|m,Mandy Steward,Central Washington,109.0,0.03,-1.72,-0.54,-2.26,-0.83,-2.13,-0.95,-3.09,-0.2,-0.8,-1.0
+2017-18,Central Washington|verduin|b,Beverly Verduin,Central Washington,1790.0,0.49,-0.17,-0.88,-1.05,-0.83,-0.58,-1.3,-1.88,-2.3,-2.8,-5.1
+2017-18,MSU Billings|breen|a,Alisha Breen,MSU Billings,3613.0,0.91,3.82,0.88,4.7,0.82,4.23,1.29,5.53,3.6,2.1,5.7
+2017-18,MSU Billings|collins|h,Hannah Collins,MSU Billings,1992.0,0.5,-1.59,-0.94,-2.53,0.82,-1.18,-0.52,-1.7,1.1,-0.9,0.2
+2017-18,MSU Billings|cunningham|t,Taylor Cunningham,MSU Billings,2146.0,0.54,-0.45,-1.54,-1.99,0.82,-0.04,-1.12,-1.16,0.8,-1.1,-0.2
+2017-18,MSU Billings|edwards|t,Taylor Edwards,MSU Billings,510.0,0.13,-1.53,-1.0,-2.53,0.82,-1.12,-0.59,-1.71,0.1,-0.3,-0.2
+2017-18,MSU Billings|hull|b,Brina Hull,MSU Billings,601.0,0.15,0.01,-1.16,-1.14,0.82,0.43,-0.75,-0.32,0.2,1.5,1.6
+2017-18,MSU Billings|kane|r,Rylee Kane,MSU Billings,3437.0,0.86,2.04,0.14,2.19,0.82,2.46,0.56,3.01,3.0,1.3,4.3
+2017-18,MSU Billings|koehler|r,Rachel Koehler,MSU Billings,1067.0,0.27,-0.42,0.26,-0.15,0.82,-0.0,0.68,0.67,-0.2,1.7,1.5
+2017-18,MSU Billings|lemelin|j,Jeanann Lemelin,MSU Billings,693.0,0.17,-0.85,-0.34,-1.19,0.82,-0.44,0.07,-0.37,0.9,0.5,1.4
+2017-18,MSU Billings|prevost|l,Lexi Prevost,MSU Billings,2424.0,0.61,-1.91,-0.3,-2.21,0.82,-1.5,0.11,-1.38,1.0,1.7,2.7
+2017-18,MSU Billings|st john|e,Emily St. John,MSU Billings,2.0,0.0,-0.3,0.01,-0.3,0.82,0.11,0.42,0.53,0.1,0.1,0.2
+2017-18,MSU Billings|stavish|v,Vanessa Stavish,MSU Billings,2301.0,0.58,0.83,-0.33,0.5,0.82,1.24,0.08,1.32,-0.7,0.1,-0.6
+2017-18,MSU Billings|weeks|g,Grace Weeks,MSU Billings,1044.0,0.26,0.24,-0.1,0.14,0.82,0.65,0.31,0.96,-1.8,1.1,-0.8
+2017-18,MSU Billings|williams|j,Janessa Williams,MSU Billings,83.0,0.02,1.09,0.01,1.1,0.82,1.5,0.42,1.93,0.7,0.2,0.9
+2017-18,Northwest Nazarene|albrecht|a,Avery Albrecht,Northwest Nazarene,1888.0,0.56,1.09,0.22,1.31,1.5,1.84,0.97,2.81,4.3,3.8,8.1
+2017-18,Northwest Nazarene|gall|c,Colette Gall,Northwest Nazarene,2029.0,0.6,1.03,-0.22,0.81,1.5,1.78,0.53,2.31,-1.5,-1.5,-3.0
+2017-18,Northwest Nazarene|jardine|d,Danielle Jardine,Northwest Nazarene,1616.0,0.48,0.34,0.02,0.36,1.5,1.09,0.77,1.86,1.4,0.6,2.0
+2017-18,Northwest Nazarene|jardine|r,Raquel Jardine,Northwest Nazarene,1358.0,0.4,0.28,0.77,1.05,1.5,1.03,1.52,2.55,2.7,1.7,4.4
+2017-18,Northwest Nazarene|kooiman|e,Elisa Kooiman,Northwest Nazarene,58.0,0.02,-0.78,-0.38,-1.16,1.5,-0.03,0.37,0.34,0.5,-1.3,-0.7
+2017-18,Northwest Nazarene|merritt|k,Kaitlyn Merritt,Northwest Nazarene,2126.0,0.63,-0.33,-0.33,-0.66,1.5,0.42,0.42,0.84,0.1,1.1,1.3
+2017-18,Northwest Nazarene|parker|c,Carly Parker,Northwest Nazarene,1553.0,0.46,-0.98,0.49,-0.49,1.5,-0.23,1.24,1.01,2.3,2.9,5.2
+2017-18,Northwest Nazarene|rodgers|m,Maya Rodgers,Northwest Nazarene,111.0,0.03,-1.09,-0.29,-1.38,1.5,-0.34,0.46,0.13,-0.1,-0.4,-0.5
+2017-18,Northwest Nazarene|snyder|s,Sierra Snyder,Northwest Nazarene,99.0,0.03,0.3,-0.31,-0.01,1.5,1.05,0.44,1.49,-0.1,-0.2,-0.3
+2017-18,Northwest Nazarene|tubbs|l,Lexi Tubbs,Northwest Nazarene,2562.0,0.76,-0.12,-0.21,-0.33,1.5,0.63,0.54,1.17,1.7,0.9,2.6
+2017-18,Northwest Nazarene|valles|m,Marina Valles,Northwest Nazarene,1226.0,0.36,-0.14,1.71,1.58,1.5,0.61,2.46,3.08,4.2,0.4,4.6
+2017-18,Northwest Nazarene|walker|m,McKenna Walker,Northwest Nazarene,1958.0,0.58,0.59,0.39,0.98,1.5,1.34,1.14,2.48,2.5,-0.4,2.1
+2017-18,Northwest Nazarene|wessels|z,Zoe Wessels,Northwest Nazarene,243.0,0.07,-1.76,0.33,-1.42,1.5,-1.01,1.08,0.08,-0.8,1.5,0.7
+2017-18,Saint Martin's|baugh|r,Rebekah Baugh,Saint Martin's,2575.0,0.69,-0.66,-0.33,-0.99,-0.5,-0.91,-0.58,-1.5,2.8,-1.9,0.9
+2017-18,Saint Martin's|bowen|s,Sara Bowen,Saint Martin's,397.0,0.11,0.41,-1.07,-0.66,-0.5,0.16,-1.32,-1.17,0.7,0.1,0.8
+2017-18,Saint Martin's|johansson|e,Elin Johansson,Saint Martin's,1867.0,0.5,0.86,-0.26,0.6,-0.5,0.61,-0.51,0.1,-0.6,3.7,3.0
+2017-18,Saint Martin's|kennedy|e,Emma Kennedy,Saint Martin's,1156.0,0.31,-1.42,-0.57,-1.98,-0.5,-1.67,-0.82,-2.49,-2.8,1.8,-1.0
+2017-18,Saint Martin's|kessler|m,Mallory Kessler,Saint Martin's,210.0,0.06,-1.54,-0.87,-2.41,-0.5,-1.79,-1.12,-2.91,-0.3,0.4,0.1
+2017-18,Saint Martin's|lindley|l,Lauren Lindley,Saint Martin's,747.0,0.2,-1.73,0.15,-1.58,-0.5,-1.99,-0.1,-2.08,-1.3,-2.1,-3.4
+2017-18,Saint Martin's|miller|m,Marissa Miller,Saint Martin's,39.0,0.01,-0.23,0.61,0.38,-0.5,-0.48,0.36,-0.12,0.1,0.7,0.8
+2017-18,Saint Martin's|reynolds|h,Hannah Reynolds,Saint Martin's,1890.0,0.5,-1.52,-0.24,-1.76,-0.5,-1.77,-0.49,-2.26,-0.9,-1.3,-2.3
+2017-18,Saint Martin's|russ|j,Jayla Russ,Saint Martin's,1838.0,0.49,-0.19,-0.02,-0.21,-0.5,-0.44,-0.27,-0.71,2.3,-1.4,0.9
+2017-18,Saint Martin's|schultz|m,Makenna Schultz,Saint Martin's,2916.0,0.78,1.38,-0.97,0.41,-0.5,1.13,-1.23,-0.09,0.1,-0.9,-0.7
+2017-18,Saint Martin's|simpson palu|s,Saniah Simpson-Palu,Saint Martin's,107.0,0.03,0.26,-0.05,0.2,-0.5,0.01,-0.31,-0.3,1.3,-0.5,0.8
+2017-18,Saint Martin's|simpson patu|s,Saniah Simpson-Patu,Saint Martin's,2824.0,0.75,-2.17,0.07,-2.1,-0.5,-2.42,-0.18,-2.6,-0.8,-0.5,-1.3
+2017-18,Saint Martin's|sullivan|s,Shyler Sullivan,Saint Martin's,568.0,0.15,-3.26,-1.17,-4.43,-0.5,-3.51,-1.42,-4.93,-1.3,-0.4,-1.7
+2017-18,Saint Martin's|victor|m,Mercedes Victor,Saint Martin's,1589.0,0.42,-1.14,-0.4,-1.54,-0.5,-1.4,-0.65,-2.04,-2.2,-2.6,-4.8
+2017-18,Seattle Pacific|albert|j,Jaylee Albert,Seattle Pacific,1864.0,0.51,-1.54,-0.76,-2.29,0.98,-1.05,-0.27,-1.31,-1.9,-0.6,-2.5
+2017-18,Seattle Pacific|bennett|h,Hailee Bennett,Seattle Pacific,917.0,0.25,-1.4,-0.99,-2.39,0.98,-0.91,-0.5,-1.41,-0.8,-0.3,-1.0
+2017-18,Seattle Pacific|berg|r,Rachel Berg,Seattle Pacific,6.0,0.0,-0.33,-0.11,-0.44,0.98,0.16,0.38,0.54,-0.3,0.3,0.0
+2017-18,Seattle Pacific|evans|r,Riley Evans,Seattle Pacific,1159.0,0.32,0.42,-0.48,-0.06,0.98,0.91,0.01,0.92,0.7,-1.9,-1.1
+2017-18,Seattle Pacific|grisley|j,Jane Grisley,Seattle Pacific,28.0,0.01,-1.07,-0.12,-1.19,0.98,-0.58,0.37,-0.21,-0.4,0.4,0.1
+2017-18,Seattle Pacific|haining|j,Julia Haining,Seattle Pacific,1955.0,0.54,2.11,2.27,4.38,0.98,2.6,2.76,5.36,1.3,5.4,6.7
+2017-18,Seattle Pacific|hingston|m,Madi Hingston,Seattle Pacific,85.0,0.02,-0.8,0.01,-0.79,0.98,-0.31,0.5,0.19,-0.9,0.0,-0.8
+2017-18,Seattle Pacific|hollander|c,Courtney Hollander,Seattle Pacific,2687.0,0.74,2.07,0.1,2.17,0.98,2.56,0.59,3.15,3.1,1.6,4.7
+2017-18,Seattle Pacific|lee|l,Lindsay Lee,Seattle Pacific,2667.0,0.73,0.43,-0.42,0.01,0.98,0.92,0.07,0.99,3.1,3.2,6.3
+2017-18,Seattle Pacific|mcphee|j,Jordan McPhee,Seattle Pacific,2280.0,0.63,2.15,1.84,3.99,0.98,2.64,2.33,4.97,3.4,4.4,7.8
+2017-18,Seattle Pacific|pagano|e,Erica Pagano,Seattle Pacific,1840.0,0.51,-0.29,-0.48,-0.77,0.98,0.2,0.01,0.21,0.0,-3.9,-3.9
+2017-18,Seattle Pacific|rataushk|c,Carly Rataushk,Seattle Pacific,808.0,0.22,-1.24,0.7,-0.53,0.98,-0.75,1.19,0.45,-0.8,-1.2,-2.0
+2017-18,Seattle Pacific|shim|r,Rachel Shim,Seattle Pacific,1777.0,0.49,3.33,0.11,3.43,0.98,3.82,0.6,4.41,4.2,1.8,6.1
+2017-18,Seattle Pacific|west|c,Cici West,Seattle Pacific,81.0,0.02,-1.32,0.19,-1.14,0.98,-0.83,0.68,-0.16,-0.5,-0.3,-0.8
+2017-18,Simon Fraser|babic|j,Juliana Babic,Simon Fraser,25.0,0.01,-0.66,-0.23,-0.89,-0.46,-0.89,-0.46,-1.35,0.0,0.2,0.2
+2017-18,Simon Fraser|drynan|t,Tayler Drynan,Simon Fraser,2928.0,0.84,0.97,-0.73,0.24,-0.46,0.74,-0.95,-0.22,3.6,-3.2,0.5
+2017-18,Simon Fraser|hart|c,Claudia Hart,Simon Fraser,1500.0,0.43,-1.06,-0.85,-1.91,-0.46,-1.29,-1.08,-2.37,-0.7,-1.0,-1.7
+2017-18,Simon Fraser|jackson|t,Tayla Jackson,Simon Fraser,2352.0,0.67,1.76,-0.48,1.27,-0.46,1.53,-0.71,0.82,0.7,1.0,1.7
+2017-18,Simon Fraser|jones|j,Jessica Jones,Simon Fraser,2182.0,0.62,0.36,-0.15,0.21,-0.46,0.13,-0.38,-0.24,1.7,-2.1,-0.4
+2017-18,Simon Fraser|sands|k,Kendal Sands,Simon Fraser,1806.0,0.52,-1.17,-1.06,-2.24,-0.46,-1.4,-1.29,-2.69,0.4,2.9,3.3
+2017-18,Simon Fraser|swant|s,Sophie Swant,Simon Fraser,2658.0,0.76,-0.19,1.24,1.05,-0.46,-0.42,1.02,0.6,0.1,-1.4,-1.2
+2017-18,Simon Fraser|tsang|t,Tia Tsang,Simon Fraser,2395.0,0.69,1.31,-1.01,0.3,-0.46,1.08,-1.24,-0.15,1.1,1.7,2.8
+2017-18,Simon Fraser|vander helm|n,Nicole Vander Helm,Simon Fraser,1628.0,0.47,-0.64,0.14,-0.5,-0.46,-0.87,-0.09,-0.96,-2.4,0.7,-1.7
+2017-18,Western Oregon|azorr|s,Sydney Azorr,Western Oregon,1729.0,0.63,0.2,-0.29,-0.09,-0.68,-0.14,-0.63,-0.77,0.5,0.7,1.2
+2017-18,Western Oregon|boschma|k,Kaylie Boschma,Western Oregon,1296.0,0.47,-4.55,1.09,-3.45,-0.68,-4.89,0.75,-4.14,-2.6,1.3,-1.3
+2017-18,Western Oregon|corrigan|k,Kennedy Corrigan,Western Oregon,1162.0,0.43,-1.94,-1.38,-3.32,-0.68,-2.28,-1.73,-4.0,-2.0,-0.4,-2.4
+2017-18,Western Oregon|delonge|n,Natalie DeLonge,Western Oregon,761.0,0.28,-1.16,0.78,-0.38,-0.68,-1.5,0.44,-1.06,0.6,-2.4,-1.8
+2017-18,Western Oregon|denton|o,Olivia Denton,Western Oregon,301.0,0.11,-2.79,0.01,-2.79,-0.68,-3.14,-0.33,-3.47,-0.5,-2.7,-3.2
+2017-18,Western Oregon|heugly|s,Savannah Heugly,Western Oregon,1687.0,0.62,-0.94,2.11,1.18,-0.68,-1.28,1.77,0.5,0.6,1.5,2.0
+2017-18,Western Oregon|jones|k,Keyonna Jones,Western Oregon,1396.0,0.51,-0.33,-0.87,-1.2,-0.68,-0.67,-1.21,-1.88,0.5,-0.3,0.1
+2017-18,Western Oregon|miller|j,Jasmine Miller,Western Oregon,1407.0,0.52,-1.76,-0.42,-2.18,-0.68,-2.1,-0.76,-2.86,-0.3,0.0,-0.2
+2017-18,Western Oregon|nelke|a,Ali Nelke,Western Oregon,793.0,0.29,-1.15,-0.87,-2.01,-0.68,-1.49,-1.21,-2.69,-1.1,-0.7,-1.8
+2017-18,Western Oregon|pape|m,Maddy Pape,Western Oregon,131.0,0.05,-1.39,-0.21,-1.6,-0.68,-1.73,-0.55,-2.28,-1.5,-1.2,-2.8
+2017-18,Western Oregon|snook|s,Shelby Snook,Western Oregon,2100.0,0.77,0.57,-0.55,0.01,-0.68,0.22,-0.89,-0.67,0.1,-1.4,-1.4
+2017-18,Western Oregon|thomas|t,Taisha Thomas,Western Oregon,891.0,0.33,-1.81,-0.37,-2.18,-0.68,-2.15,-0.71,-2.86,-4.1,0.6,-3.5
+2017-18,Western Washington|bland|l,Lexie Bland,Western Washington,2501.0,0.65,-1.68,-0.32,-2.0,0.51,-1.42,-0.07,-1.49,0.2,0.8,1.0
+2017-18,Western Washington|castaneda|g,Gracie Castaneda,Western Washington,2741.0,0.71,1.11,-0.92,0.19,0.51,1.37,-0.67,0.7,2.0,-0.1,1.9
+2017-18,Western Washington|corbett|n,Nikki Corbett,Western Washington,386.0,0.1,-0.21,-0.05,-0.25,0.51,0.05,0.21,0.25,-0.2,0.1,-0.2
+2017-18,Western Washington|duff|e,Emma Duff,Western Washington,1819.0,0.47,-0.33,0.38,0.05,0.51,-0.07,0.63,0.56,1.6,0.5,2.0
+2017-18,Western Washington|iwami|d,Dani Iwami,Western Washington,2734.0,0.71,-1.16,-0.72,-1.88,0.51,-0.91,-0.46,-1.37,-0.4,-0.1,-0.4
+2017-18,Western Washington|lance|a,Amanda Lance,Western Washington,1462.0,0.38,-0.55,-1.08,-1.63,0.51,-0.3,-0.82,-1.12,-1.8,1.6,-0.2
+2017-18,Western Washington|morris|d,Drew Morris,Western Washington,153.0,0.04,-0.69,-0.54,-1.24,0.51,-0.44,-0.29,-0.73,-0.1,-1.1,-1.2
+2017-18,Western Washington|rogers|k,Kelsey Rogers,Western Washington,1497.0,0.39,-1.4,0.78,-0.62,0.51,-1.15,1.03,-0.12,-3.2,2.2,-1.0
+2017-18,Western Washington|schwecke|a,Anna Schwecke,Western Washington,2360.0,0.61,-0.36,1.03,0.67,0.51,-0.11,1.28,1.17,1.0,-0.2,0.8
+2017-18,Western Washington|stipanovich|h,Hannah Stipanovich,Western Washington,2663.0,0.69,1.77,1.02,2.79,0.51,2.03,1.27,3.3,3.9,1.2,5.1
+2017-18,Western Washington|westendorf|b,Bobbi Westendorf,Western Washington,871.0,0.23,-0.9,0.21,-0.7,0.51,-0.65,0.46,-0.19,-2.1,-0.8,-2.9
+2018-19,Alaska Anchorage|fernandez roy|k,Kimani Fernandez-Roy,Alaska Anchorage,345.0,0.11,-1.36,0.71,-0.64,2.28,-0.22,1.85,1.64,-0.8,3.0,2.2
+2018-19,Alaska Anchorage|fernandez|c,Cameron Fernandez,Alaska Anchorage,267.0,0.08,-0.77,-0.16,-0.93,2.28,0.37,0.98,1.35,-1.2,0.1,-1.2
+2018-19,Alaska Anchorage|fernandez|k,Kimani Fernandez,Alaska Anchorage,693.0,0.21,-0.86,0.63,-0.23,2.28,0.28,1.77,2.05,2.9,0.7,3.6
+2018-19,Alaska Anchorage|goo|y,Yazmeen Goo,Alaska Anchorage,1114.0,0.34,1.92,2.62,4.54,2.28,3.06,3.77,6.82,-0.7,5.0,4.4
+2018-19,Alaska Anchorage|hajdukovich|j,Jahnna Hajdukovich,Alaska Anchorage,982.0,0.3,0.24,-0.05,0.2,2.28,1.38,1.09,2.48,2.1,4.0,6.2
+2018-19,Alaska Anchorage|langi|s,Sala Langi,Alaska Anchorage,1782.0,0.55,1.14,-0.08,1.06,2.28,2.28,1.06,3.34,-0.3,5.3,5.0
+2018-19,Alaska Anchorage|langi|v,Victoria Langi,Alaska Anchorage,77.0,0.02,-1.63,0.32,-1.31,2.28,-0.48,1.46,0.98,-1.7,-1.4,-3.1
+2018-19,Alaska Anchorage|mcnair|k,Kian McNair,Alaska Anchorage,1735.0,0.53,2.32,3.51,5.83,2.28,3.46,4.65,8.11,3.1,2.8,5.9
+2018-19,Alaska Anchorage|stallworth|s,Sydni Stallworth,Alaska Anchorage,1918.0,0.59,2.62,0.86,3.48,2.28,3.76,2.01,5.77,3.0,-0.7,2.3
+2018-19,Alaska Anchorage|thompson|t,Tara Thompson,Alaska Anchorage,2222.0,0.68,2.22,-0.84,1.38,2.28,3.36,0.3,3.66,3.4,3.8,7.2
+2018-19,Alaska Anchorage|voliva|t,Tennae Voliva,Alaska Anchorage,1340.0,0.41,-1.12,1.06,-0.06,2.28,0.02,2.2,2.22,1.5,2.2,3.7
+2018-19,Alaska Anchorage|wandersee|h,Hannah Wandersee,Alaska Anchorage,2352.0,0.72,1.04,0.38,1.42,2.28,2.19,1.52,3.71,2.2,4.5,6.7
+2018-19,Alaska Anchorage|yasin|s,Safiyyah Yasin,Alaska Anchorage,1503.0,0.46,0.76,1.95,2.72,2.28,1.9,3.09,5.0,1.3,6.0,7.4
+2018-19,Alaska|amaktoolik|j,Julie Amaktoolik,Alaska,96.0,0.04,-2.56,-0.63,-3.19,-1.56,-3.34,-1.4,-4.74,-3.1,-0.3,-3.5
+2018-19,Alaska|blackburn|a,Ashlie Blackburn,Alaska,1000.0,0.47,-4.69,1.42,-3.27,-1.56,-5.47,0.64,-4.83,-7.8,2.3,-5.5
+2018-19,Alaska|evans|e,Emily Evans,Alaska,1598.0,0.75,-1.7,-1.03,-2.73,-1.56,-2.48,-1.81,-4.29,-3.1,-4.7,-7.8
+2018-19,Alaska|kelly|k,Kaylyn Kelly,Alaska,1242.0,0.58,-2.56,-1.19,-3.74,-1.56,-3.33,-1.97,-5.3,-1.7,-3.8,-5.5
+2018-19,Alaska|murnion|a,Angela Murnion,Alaska,912.0,0.43,-0.63,-0.16,-0.79,-1.56,-1.41,-0.94,-2.35,4.8,0.8,5.6
+2018-19,Alaska|richards|b,Brittany Richards,Alaska,560.0,0.26,-1.91,-1.1,-3.01,-1.56,-2.69,-1.88,-4.57,-5.8,1.2,-4.6
+2018-19,Alaska|saccomen|s,Samantha Saccomen,Alaska,667.0,0.31,-4.0,-1.29,-5.28,-1.56,-4.77,-2.07,-6.84,-6.7,-0.4,-7.1
+2018-19,Alaska|ungaro|s,Sabrina Ungaro,Alaska,1730.0,0.81,-3.19,-0.05,-3.23,-1.56,-3.97,-0.82,-4.79,-4.9,2.3,-2.7
+2018-19,Alaska|wallace|k,Kylie Wallace,Alaska,1587.0,0.74,-1.2,0.16,-1.04,-1.56,-1.98,-0.62,-2.6,-0.5,-1.2,-1.7
+2018-19,Alaska|wamsley|m,Marian Wamsley,Alaska,1323.0,0.62,1.02,-0.51,0.51,-1.56,0.24,-1.29,-1.05,1.2,-1.2,0.0
+2018-19,Central Washington|bowman|s,Samantha Bowman,Central Washington,753.0,0.26,2.17,1.28,3.45,-0.69,1.83,0.94,2.76,2.8,-2.9,-0.1
+2018-19,Central Washington|flores|k,Kaelie Flores,Central Washington,2021.0,0.69,0.26,1.06,1.31,-0.69,-0.09,0.71,0.63,2.7,-1.9,0.8
+2018-19,Central Washington|lancaster|m,Mj Lancaster,Central Washington,228.0,0.08,-1.1,0.69,-0.41,-0.69,-1.44,0.35,-1.1,-3.3,-2.6,-5.9
+2018-19,Central Washington|malcolm|k,Kassidy Malcolm,Central Washington,2126.0,0.73,0.98,-0.55,0.43,-0.69,0.64,-0.89,-0.25,3.5,-1.2,2.2
+2018-19,Central Washington|mensing|s,Sadie Mensing,Central Washington,2424.0,0.83,2.13,-0.82,1.3,-0.69,1.78,-1.17,0.62,4.1,-2.4,1.8
+2018-19,Central Washington|otteson|q,Quinn Otteson,Central Washington,18.0,0.01,-0.61,-0.08,-0.68,-0.69,-0.95,-0.42,-1.37,-0.5,-0.5,-1.0
+2018-19,Central Washington|pana|a,Alexis Pana,Central Washington,2448.0,0.84,3.23,0.82,4.06,-0.69,2.89,0.48,3.37,3.7,4.1,7.8
+2018-19,Central Washington|phiakhamngon|b,Brianna Phiakhamngon,Central Washington,1256.0,0.43,-1.12,-0.8,-1.91,-0.69,-1.46,-1.14,-2.6,-3.2,-0.1,-3.3
+2018-19,Central Washington|richardson|j,JonNae Richardson,Central Washington,1052.0,0.36,-0.46,1.71,1.25,-0.69,-0.8,1.37,0.57,-4.0,3.9,-0.1
+2018-19,Central Washington|shaw|t,Taylor Shaw,Central Washington,2301.0,0.79,0.77,-0.45,0.32,-0.69,0.42,-0.79,-0.37,3.1,-2.5,0.6
+2018-19,MSU Billings|collins|h,Hannah Collins,MSU Billings,2025.0,0.81,2.48,-1.15,1.33,-0.5,2.23,-1.4,0.82,2.2,-3.3,-1.1
+2018-19,MSU Billings|cunningham|t,Taylor Cunningham,MSU Billings,1738.0,0.69,1.47,-1.3,0.17,-0.5,1.21,-1.55,-0.34,1.8,-4.0,-2.2
+2018-19,MSU Billings|edwards|t,Taylor Edwards,MSU Billings,933.0,0.37,-1.93,-0.97,-2.9,-0.5,-2.18,-1.22,-3.4,-2.4,-5.8,-8.2
+2018-19,MSU Billings|gardner|a,Addison Gardner,MSU Billings,14.0,0.01,-0.18,-0.18,-0.36,-0.5,-0.43,-0.43,-0.86,-0.1,-0.2,-0.3
+2018-19,MSU Billings|hull|b,Brina Hull,MSU Billings,1044.0,0.42,-1.11,-1.23,-2.33,-0.5,-1.36,-1.48,-2.84,-0.9,1.5,0.6
+2018-19,MSU Billings|lemelin|j,Jeanann Lemelin,MSU Billings,1873.0,0.75,-0.85,0.07,-0.78,-0.5,-1.1,-0.18,-1.29,0.1,0.8,0.9
+2018-19,MSU Billings|reny|s,Shannon Reny,MSU Billings,12.0,0.0,-0.37,-0.09,-0.46,-0.5,-0.62,-0.34,-0.96,-0.3,-0.4,-0.6
+2018-19,MSU Billings|shelley|t,Taryn Shelley,MSU Billings,1304.0,0.52,0.41,2.0,2.42,-0.5,0.16,1.75,1.91,-0.8,0.6,-0.2
+2018-19,MSU Billings|st john|e,Emily St. John,MSU Billings,988.0,0.39,-0.66,-0.92,-1.58,-0.5,-0.91,-1.18,-2.08,1.1,3.7,4.8
+2018-19,MSU Billings|stavish|v,Vanessa Stavish,MSU Billings,1921.0,0.77,0.83,-0.81,0.02,-0.5,0.57,-1.06,-0.49,3.9,-0.1,3.8
+2018-19,MSU Billings|williams|j,Janessa Williams,MSU Billings,679.0,0.27,-2.05,-0.45,-2.5,-0.5,-2.3,-0.7,-3.0,-0.1,2.1,2.0
+2018-19,Northwest Nazarene|albrecht|a,Avery Albrecht,Northwest Nazarene,2389.0,0.67,3.36,-0.13,3.23,2.62,4.67,1.18,5.85,5.5,-0.1,5.4
+2018-19,Northwest Nazarene|jardine|d,Danielle Jardine,Northwest Nazarene,1728.0,0.49,0.24,-0.08,0.16,2.62,1.55,1.23,2.78,-0.8,0.6,-0.2
+2018-19,Northwest Nazarene|jardine|r,Raquel Jardine,Northwest Nazarene,1572.0,0.44,0.38,-0.65,-0.27,2.62,1.69,0.66,2.36,1.2,-1.0,0.1
+2018-19,Northwest Nazarene|jenkins|e,Erin Jenkins,Northwest Nazarene,1221.0,0.34,0.2,-0.5,-0.3,2.62,1.51,0.81,2.32,4.8,-0.5,4.3
+2018-19,Northwest Nazarene|logan|e,Ellie Logan,Northwest Nazarene,2207.0,0.62,2.3,0.95,3.25,2.62,3.61,2.26,5.87,7.9,2.9,10.8
+2018-19,Northwest Nazarene|parker|c,Carly Parker,Northwest Nazarene,1622.0,0.46,1.53,0.58,2.11,2.62,2.84,1.89,4.73,6.7,2.8,9.5
+2018-19,Northwest Nazarene|pinson|j,Jordan Pinson,Northwest Nazarene,1420.0,0.4,0.35,-0.77,-0.43,2.62,1.66,0.54,2.19,1.8,-1.2,0.6
+2018-19,Northwest Nazarene|rodgers|m,Maya Rodgers,Northwest Nazarene,1226.0,0.35,1.15,0.57,1.72,2.62,2.46,1.88,4.34,0.9,1.9,2.8
+2018-19,Northwest Nazarene|valles|m,Marina Valles,Northwest Nazarene,2139.0,0.6,2.02,1.76,3.78,2.62,3.33,3.07,6.4,5.7,3.4,9.2
+2018-19,Northwest Nazarene|walker|m,McKenna Walker,Northwest Nazarene,1751.0,0.49,0.91,0.15,1.06,2.62,2.22,1.46,3.68,2.3,4.1,6.4
+2018-19,Northwest Nazarene|wessels|z,Zoe Wessels,Northwest Nazarene,476.0,0.13,0.61,-0.17,0.44,2.62,1.92,1.14,3.06,4.1,-3.0,1.1
+2018-19,Saint Martin's|baugh|r,Rebekah Baugh,Saint Martin's,1756.0,0.56,-1.06,0.4,-0.66,-0.43,-1.27,0.19,-1.08,-0.7,-0.7,-1.4
+2018-19,Saint Martin's|bowen|s,Sara Bowen,Saint Martin's,1120.0,0.36,-2.51,-1.77,-4.27,-0.43,-2.72,-1.98,-4.7,-3.2,-4.6,-7.8
+2018-19,Saint Martin's|dingus|c,Claire Dingus,Saint Martin's,2594.0,0.83,0.62,-0.09,0.53,-0.43,0.41,-0.31,0.1,1.6,-1.5,0.1
+2018-19,Saint Martin's|kaech|m,Makenzie Kaech,Saint Martin's,705.0,0.22,-1.38,0.1,-1.28,-0.43,-1.59,-0.12,-1.71,1.0,1.2,2.2
+2018-19,Saint Martin's|kennedy|e,Emma Kennedy,Saint Martin's,361.0,0.11,0.42,-0.45,-0.02,-0.43,0.21,-0.66,-0.45,-2.4,0.6,-1.8
+2018-19,Saint Martin's|kessler|m,Mallory Kessler,Saint Martin's,166.0,0.05,-2.43,-0.58,-3.01,-0.43,-2.65,-0.79,-3.44,-3.3,-1.8,-5.1
+2018-19,Saint Martin's|miller|m,Marissa Miller,Saint Martin's,37.0,0.01,0.79,0.01,0.79,-0.43,0.57,-0.21,0.36,0.9,0.6,1.5
+2018-19,Saint Martin's|nilsson|m,Megan Nilsson,Saint Martin's,1714.0,0.55,-1.64,-0.02,-1.67,-0.43,-1.86,-0.24,-2.1,0.2,4.4,4.5
+2018-19,Saint Martin's|russ|j,Jayla Russ,Saint Martin's,1174.0,0.37,-0.38,0.44,0.06,-0.43,-0.6,0.23,-0.37,1.4,3.8,5.2
+2018-19,Saint Martin's|schultz|m,Makenna Schultz,Saint Martin's,2487.0,0.79,1.0,-0.91,0.09,-0.43,0.78,-1.13,-0.34,1.6,-4.8,-3.3
+2018-19,Saint Martin's|simpson|s,Saniah Simpson,Saint Martin's,1799.0,0.57,-2.88,0.18,-2.69,-0.43,-3.09,-0.03,-3.12,0.0,-0.1,-0.0
+2018-19,Saint Martin's|thames|b,Bria Thames,Saint Martin's,1414.0,0.45,-0.38,-0.11,-0.49,-0.43,-0.6,-0.32,-0.92,1.1,0.4,1.5
+2018-19,Saint Martin's|victor|m,Mercedes Victor,Saint Martin's,219.0,0.07,-0.83,-0.64,-1.47,-0.43,-1.04,-0.85,-1.9,-3.5,-0.9,-4.4
+2018-19,Saint Martin's|wrede|e,Emma Wrede,Saint Martin's,174.0,0.06,-2.17,-1.03,-3.2,-0.43,-2.38,-1.24,-3.63,-2.4,-2.8,-5.2
+2018-19,Seattle Pacific|albert|j,Jaylee Albert,Seattle Pacific,2395.0,0.71,-0.45,-1.29,-1.74,-0.47,-0.69,-1.53,-2.21,0.4,-1.3,-0.9
+2018-19,Seattle Pacific|alter|a,Ashley Alter,Seattle Pacific,871.0,0.26,-0.74,0.48,-0.26,-0.47,-0.98,0.24,-0.74,1.1,1.8,2.9
+2018-19,Seattle Pacific|bennett|h,Hailee Bennett,Seattle Pacific,1619.0,0.48,-1.94,-1.35,-3.29,-0.47,-2.17,-1.58,-3.76,-3.4,0.2,-3.3
+2018-19,Seattle Pacific|berg|r,Rachel Berg,Seattle Pacific,385.0,0.11,-0.8,-1.06,-1.87,-0.47,-1.04,-1.3,-2.34,3.1,-1.5,1.6
+2018-19,Seattle Pacific|boston|k,Kaprice Boston,Seattle Pacific,1424.0,0.42,-1.93,-0.04,-1.97,-0.47,-2.16,-0.28,-2.44,-0.9,-1.8,-2.7
+2018-19,Seattle Pacific|cravens|l,Leitasi Cravens,Seattle Pacific,17.0,0.01,-0.98,-0.14,-1.12,-0.47,-1.22,-0.38,-1.6,-0.6,-0.7,-1.4
+2018-19,Seattle Pacific|evans|r,Riley Evans,Seattle Pacific,2204.0,0.65,0.55,-0.68,-0.13,-0.47,0.31,-0.92,-0.6,3.4,-3.0,0.4
+2018-19,Seattle Pacific|hingston|m,Madi Hingston,Seattle Pacific,1695.0,0.5,-1.72,0.44,-1.27,-0.47,-1.95,0.21,-1.75,-4.4,0.6,-3.9
+2018-19,Seattle Pacific|hoff|n,Natalie Hoff,Seattle Pacific,883.0,0.26,-0.26,-0.49,-0.75,-0.47,-0.5,-0.72,-1.22,3.8,-0.1,3.7
+2018-19,Seattle Pacific|rataushk|c,Carly Rataushk,Seattle Pacific,1650.0,0.49,-1.19,-0.08,-1.28,-0.47,-1.43,-0.32,-1.75,-5.0,-1.1,-6.1
+2018-19,Seattle Pacific|skidmore|j,Jade Skidmore,Seattle Pacific,1634.0,0.48,-1.6,-0.59,-2.19,-0.47,-1.83,-0.83,-2.66,3.4,-2.3,1.1
+2018-19,Seattle Pacific|west|c,Cici West,Seattle Pacific,2133.0,0.63,-0.19,0.63,0.44,-0.47,-0.42,0.39,-0.03,-0.5,2.0,1.5
+2018-19,Simon Fraser|beauchamp|s,Samantha Beauchamp,Simon Fraser,1320.0,0.46,-0.22,2.16,1.94,-0.3,-0.37,2.01,1.64,2.7,1.1,3.8
+2018-19,Simon Fraser|chan|j,Justina Chan,Simon Fraser,144.0,0.05,-0.94,0.11,-0.83,-0.3,-1.09,-0.04,-1.13,-3.3,1.5,-1.8
+2018-19,Simon Fraser|drynan|t,Tayler Drynan,Simon Fraser,2169.0,0.75,2.53,-1.18,1.34,-0.3,2.38,-1.33,1.04,1.6,-3.7,-2.1
+2018-19,Simon Fraser|hart|c,Claudia Hart,Simon Fraser,831.0,0.29,-1.13,-0.51,-1.64,-0.3,-1.28,-0.66,-1.94,-0.3,1.5,1.2
+2018-19,Simon Fraser|jones|j,Jessica Jones,Simon Fraser,1858.0,0.65,0.47,-0.67,-0.2,-0.3,0.32,-0.82,-0.49,-1.5,-0.4,-1.9
+2018-19,Simon Fraser|klassen|s,Sophie Klassen,Simon Fraser,389.0,0.14,-2.26,-0.41,-2.67,-0.3,-2.41,-0.56,-2.97,-4.8,3.5,-1.3
+2018-19,Simon Fraser|kramer|e,Emma Kramer,Simon Fraser,358.0,0.12,0.31,0.05,0.35,-0.3,0.16,-0.1,0.05,2.1,2.5,4.7
+2018-19,Simon Fraser|lenz|s,Sienna Lenz,Simon Fraser,878.0,0.31,-1.28,0.03,-1.26,-0.3,-1.43,-0.12,-1.56,-1.2,1.6,0.4
+2018-19,Simon Fraser|nwabuko|o,Ozioma Nwabuko,Simon Fraser,1996.0,0.69,-0.96,0.37,-0.58,-0.3,-1.1,0.22,-0.88,0.9,1.4,2.3
+2018-19,Simon Fraser|sands|k,Kendal Sands,Simon Fraser,1587.0,0.55,0.56,-0.71,-0.14,-0.3,0.42,-0.86,-0.44,-0.8,3.3,2.5
+2018-19,Simon Fraser|swant|g,Georgia Swant,Simon Fraser,786.0,0.27,-1.72,-0.66,-2.38,-0.3,-1.87,-0.81,-2.68,3.3,3.7,7.0
+2018-19,Simon Fraser|swant|s,Sophie Swant,Simon Fraser,2077.0,0.72,-0.04,1.38,1.34,-0.3,-0.19,1.24,1.04,2.3,-3.0,-0.7
+2018-19,Western Oregon|acock|t,Teresa Acock,Western Oregon,898.0,0.33,-0.02,-1.72,-1.73,-1.0,-0.52,-2.22,-2.73,0.3,-4.6,-4.3
+2018-19,Western Oregon|delonge|n,Natalie DeLonge,Western Oregon,1972.0,0.73,0.09,0.69,0.78,-1.0,-0.41,0.19,-0.22,-1.0,-3.1,-4.1
+2018-19,Western Oregon|denton|o,Olivia Denton,Western Oregon,1475.0,0.54,-2.94,0.04,-2.9,-1.0,-3.44,-0.46,-3.9,2.7,7.1,9.9
+2018-19,Western Oregon|green|s,Shariah Green,Western Oregon,309.0,0.11,0.21,-0.87,-0.66,-1.0,-0.29,-1.37,-1.66,-1.6,1.9,0.3
+2018-19,Western Oregon|harris|r,Ronnie Harris,Western Oregon,1414.0,0.52,-1.03,-0.87,-1.9,-1.0,-1.53,-1.37,-2.9,0.1,-2.3,-2.2
+2018-19,Western Oregon|jones|k,Keyonna Jones,Western Oregon,1934.0,0.71,1.46,-0.48,0.98,-1.0,0.96,-0.98,-0.02,-1.4,-1.8,-3.1
+2018-19,Western Oregon|mccarver|t,Tresai McCarver,Western Oregon,1334.0,0.49,-1.11,-0.43,-1.54,-1.0,-1.6,-0.93,-2.54,-0.8,-3.3,-4.1
+2018-19,Western Oregon|nelke|a,Ali Nelke,Western Oregon,2236.0,0.82,1.97,-0.17,1.8,-1.0,1.47,-0.67,0.8,4.4,1.6,6.0
+2018-19,Western Oregon|reeser|s,Sydnee Reeser,Western Oregon,180.0,0.07,-2.55,0.03,-2.52,-1.0,-3.05,-0.47,-3.52,-2.6,-0.9,-3.5
+2018-19,Western Oregon|rogers|r,Rachel Rogers,Western Oregon,940.0,0.35,-2.5,-0.24,-2.74,-1.0,-3.0,-0.74,-3.74,-6.6,-3.4,-10.0
+2018-19,Western Oregon|thomas|t,Taisha Thomas,Western Oregon,568.0,0.21,-2.01,-0.03,-2.05,-1.0,-2.51,-0.53,-3.04,-0.4,0.0,-0.3
+2018-19,Western Oregon|winkler|a,Amber Winkler,Western Oregon,295.0,0.11,-3.97,0.03,-3.94,-1.0,-4.47,-0.47,-4.94,-4.4,-0.9,-5.3
+2018-19,Western Washington|bland|l,Lexie Bland,Western Washington,2721.0,0.7,-0.56,0.23,-0.33,0.93,-0.09,0.69,0.6,-2.7,3.1,0.5
+2018-19,Western Washington|castaneda|g,Gracie Castaneda,Western Washington,1970.0,0.51,-0.12,-0.85,-0.96,0.93,0.35,-0.38,-0.04,3.1,3.0,6.2
+2018-19,Western Washington|duff|e,Emma Duff,Western Washington,2509.0,0.65,-0.4,0.1,-0.3,0.93,0.07,0.56,0.63,1.9,2.0,3.8
+2018-19,Western Washington|dykstra|a,Avery Dykstra,Western Washington,2330.0,0.6,-1.29,-0.6,-1.89,0.93,-0.83,-0.13,-0.97,-0.9,-0.3,-1.2
+2018-19,Western Washington|fierke|m,Monique Fierke,Western Washington,266.0,0.07,-1.76,-0.38,-2.14,0.93,-1.3,0.08,-1.21,-2.0,-2.2,-4.2
+2018-19,Western Washington|gimmaka|k,Katrina Gimmaka,Western Washington,1512.0,0.39,-1.22,-0.08,-1.31,0.93,-0.76,0.38,-0.38,-0.7,-2.5,-3.2
+2018-19,Western Washington|iwami|d,Dani Iwami,Western Washington,840.0,0.22,0.89,-0.38,0.51,0.93,1.35,0.09,1.44,2.7,-0.3,2.4
+2018-19,Western Washington|olson|m,Mollie Olson,Western Washington,1571.0,0.4,-1.41,-0.55,-1.96,0.93,-0.95,-0.08,-1.03,1.3,0.3,1.6
+2018-19,Western Washington|rogers|k,Kelsey Rogers,Western Washington,2454.0,0.63,-0.8,1.07,0.27,0.93,-0.34,1.53,1.19,-2.0,0.8,-1.2
+2018-19,Western Washington|schwecke|a,Anna Schwecke,Western Washington,2648.0,0.68,-0.11,1.48,1.37,0.93,0.35,1.94,2.29,-0.9,6.6,5.7
+2018-19,Western Washington|westendorf|b,Bobbi Westendorf,Western Washington,604.0,0.16,-0.93,-0.03,-0.96,0.93,-0.47,0.43,-0.03,-2.6,0.9,-1.7
+2019-20,Alaska Anchorage|addison|k,Kedranea' Addison,Alaska Anchorage,765.0,0.19,2.1,0.55,2.65,1.99,3.09,1.55,4.64,-0.6,1.4,0.8
+2019-20,Alaska Anchorage|fernandez|k,Kimani Fernandez,Alaska Anchorage,1277.0,0.32,-0.03,-0.2,-0.23,1.99,0.97,0.8,1.77,-0.4,2.4,2.0
+2019-20,Alaska Anchorage|goo|y,Yazmeen Goo,Alaska Anchorage,2251.0,0.56,3.83,1.68,5.51,1.99,4.83,2.68,7.51,4.4,3.4,7.7
+2019-20,Alaska Anchorage|hajdukovich|j,Jahnna Hajdukovich,Alaska Anchorage,1808.0,0.45,1.86,-0.44,1.43,1.99,2.86,0.56,3.42,2.1,1.6,3.7
+2019-20,Alaska Anchorage|ingram|r,Rachel Ingram,Alaska Anchorage,1333.0,0.33,2.63,-1.4,1.23,1.99,3.62,-0.4,3.22,3.9,2.5,6.4
+2019-20,Alaska Anchorage|jackson|s,Stephanie Jackson,Alaska Anchorage,1565.0,0.39,0.63,1.41,2.04,1.99,1.63,2.41,4.04,-0.2,2.1,1.8
+2019-20,Alaska Anchorage|johnson|l,Lauren Johnson,Alaska Anchorage,1825.0,0.45,0.96,-0.59,0.37,1.99,1.96,0.41,2.36,2.9,-0.4,2.5
+2019-20,Alaska Anchorage|langi|s,Sala Langi,Alaska Anchorage,1690.0,0.42,-0.09,0.44,0.35,1.99,0.91,1.43,2.34,3.5,2.3,5.8
+2019-20,Alaska Anchorage|langi|v,Victoria Langi,Alaska Anchorage,65.0,0.02,-0.0,-0.16,-0.16,1.99,0.99,0.84,1.83,-1.0,0.7,-0.2
+2019-20,Alaska Anchorage|motz|a,Amelia Motz,Alaska Anchorage,920.0,0.23,0.11,1.81,1.92,1.99,1.11,2.81,3.92,3.4,0.1,3.4
+2019-20,Alaska Anchorage|pinckney|n,Nicole Pinckney,Alaska Anchorage,1759.0,0.44,-0.22,-0.22,-0.44,1.99,0.77,0.78,1.55,2.2,0.3,2.4
+2019-20,Alaska Anchorage|tate|s,Sierra Tate,Alaska Anchorage,173.0,0.04,-0.79,-0.73,-1.52,1.99,0.21,0.27,0.47,0.8,-1.6,-0.7
+2019-20,Alaska Anchorage|voliva|t,Tennae Voliva,Alaska Anchorage,2376.0,0.59,0.25,3.24,3.49,1.99,1.25,4.24,5.49,3.0,4.8,7.8
+2019-20,Alaska Anchorage|yasin|s,Safiyyah Yasin,Alaska Anchorage,2301.0,0.57,5.2,1.46,6.67,1.99,6.2,2.46,8.66,6.9,4.5,11.5
+2019-20,Alaska|amaktoolik|j,Julie Amaktoolik,Alaska,264.0,0.07,-2.51,-0.33,-2.85,-1.57,-3.3,-1.12,-4.41,-0.9,2.1,1.2
+2019-20,Alaska|conwell|a,Alanna Conwell,Alaska,1176.0,0.3,-3.54,-0.48,-4.02,-1.57,-4.32,-1.26,-5.59,-3.9,-0.3,-4.1
+2019-20,Alaska|gandara|j,Jocelyn Gandara,Alaska,3016.0,0.76,0.66,0.37,1.04,-1.57,-0.12,-0.41,-0.53,3.3,-2.4,0.9
+2019-20,Alaska|kraska|o,Olivia Kraska,Alaska,806.0,0.2,-2.84,-0.39,-3.24,-1.57,-3.63,-1.18,-4.8,-1.5,-3.2,-4.7
+2019-20,Alaska|krupa|z,Zosha Krupa,Alaska,2014.0,0.51,-2.97,-0.22,-3.2,-1.57,-3.76,-1.01,-4.77,-3.9,-0.7,-4.6
+2019-20,Alaska|miller|m,Markie Miller,Alaska,62.0,0.02,-0.29,-0.16,-0.45,-1.57,-1.07,-0.94,-2.02,-0.4,-0.3,-0.6
+2019-20,Alaska|pusich|c,Caitlin Pusich,Alaska,812.0,0.2,-3.08,0.21,-2.87,-1.57,-3.86,-0.58,-4.44,-3.4,-1.1,-4.5
+2019-20,Alaska|richards|b,Brittany Richards,Alaska,2153.0,0.54,-0.71,-1.44,-2.16,-1.57,-1.5,-2.23,-3.73,1.3,0.2,1.5
+2019-20,Alaska|saccomen|s,Samantha Saccomen,Alaska,1132.0,0.29,-3.45,-1.4,-4.85,-1.57,-4.24,-2.18,-6.42,-2.6,1.4,-1.1
+2019-20,Alaska|tolliver|s,Sam Tolliver,Alaska,3309.0,0.84,-2.32,-0.8,-3.13,-1.57,-3.1,-1.59,-4.69,-2.3,-2.8,-5.1
+2019-20,Alaska|ungaro|s,Sabrina Ungaro,Alaska,2824.0,0.71,-1.53,-0.42,-1.95,-1.57,-2.31,-1.21,-3.52,-2.3,-1.3,-3.6
+2019-20,Alaska|wallace|k,Kylie Wallace,Alaska,2242.0,0.57,0.13,0.18,0.3,-1.57,-0.66,-0.61,-1.26,-0.7,-1.4,-2.1
+2019-20,Central Washington|bowman|s,Samantha Bowman,Central Washington,2135.0,0.54,3.96,1.23,5.19,0.58,4.25,1.53,5.77,3.8,-1.4,2.5
+2019-20,Central Washington|brown|s,Symone Brown,Central Washington,629.0,0.16,-1.67,-0.01,-1.67,0.58,-1.37,0.28,-1.09,0.1,-0.5,-0.4
+2019-20,Central Washington|flores|k,Kaelie Flores,Central Washington,2682.0,0.68,1.19,0.88,2.08,0.58,1.48,1.18,2.66,3.1,1.4,4.4
+2019-20,Central Washington|lancaster|m,Mj Lancaster,Central Washington,134.0,0.03,-0.25,0.26,0.0,0.58,0.04,0.55,0.59,0.5,0.7,1.1
+2019-20,Central Washington|maeda|t,Tori Maeda,Central Washington,1978.0,0.5,-1.27,-1.56,-2.83,0.58,-0.98,-1.27,-2.25,0.4,-1.0,-0.6
+2019-20,Central Washington|malcolm|k,Kassidy Malcolm,Central Washington,1774.0,0.45,0.58,-0.25,0.33,0.58,0.87,0.04,0.91,3.4,-0.7,2.7
+2019-20,Central Washington|pana|a,Alexis Pana,Central Washington,2986.0,0.76,3.07,1.32,4.39,0.58,3.36,1.61,4.97,5.8,2.2,8.0
+2019-20,Central Washington|phiakhamngon|b,Brianna Phiakhamngon,Central Washington,2520.0,0.64,-1.69,-1.63,-3.32,0.58,-1.4,-1.34,-2.74,-1.2,-2.2,-3.4
+2019-20,Central Washington|richardson|j,JonNae Richardson,Central Washington,1363.0,0.35,0.2,1.19,1.39,0.58,0.5,1.48,1.97,0.3,1.8,2.1
+2019-20,Central Washington|shaw|t,Taylor Shaw,Central Washington,2825.0,0.72,2.14,-1.18,0.95,0.58,2.43,-0.89,1.54,3.4,1.2,4.7
+2019-20,Central Washington|stephens|t,Taylor Stephens,Central Washington,218.0,0.06,-1.35,-0.4,-1.74,0.58,-1.05,-0.1,-1.16,-0.4,0.6,0.2
+2019-20,Central Washington|troy|j,Jenna Troy,Central Washington,301.0,0.08,-0.54,-0.6,-1.14,0.58,-0.25,-0.31,-0.55,-1.8,-0.5,-2.3
+2019-20,Central Washington|williams|m,Maisy Williams,Central Washington,84.0,0.02,-0.29,0.07,-0.22,0.58,0.0,0.36,0.36,-0.9,-0.7,-1.6
+2019-20,MSU Billings|blakely|e,Emma Blakely,MSU Billings,454.0,0.14,-2.43,-0.94,-3.37,-0.93,-2.9,-1.4,-4.3,-1.3,-0.1,-1.4
+2019-20,MSU Billings|collins|h,Hannah Collins,MSU Billings,1951.0,0.6,1.76,-0.8,0.96,-0.93,1.29,-1.27,0.03,2.2,-1.6,0.6
+2019-20,MSU Billings|cunningham|t,Taylor Cunningham,MSU Billings,2207.0,0.68,0.92,-1.15,-0.23,-0.93,0.46,-1.62,-1.16,-0.2,-2.7,-2.9
+2019-20,MSU Billings|gardner|a,Addison Gardner,MSU Billings,325.0,0.1,1.02,-0.75,0.28,-0.93,0.56,-1.21,-0.65,0.3,-1.2,-0.9
+2019-20,MSU Billings|gulick|k,Kali Gulick,MSU Billings,121.0,0.04,-1.8,-0.33,-2.13,-0.93,-2.27,-0.79,-3.06,-0.5,0.8,0.3
+2019-20,MSU Billings|harvey|j,Jessica Harvey,MSU Billings,183.0,0.06,-0.5,-0.77,-1.26,-0.93,-0.96,-1.23,-2.19,-0.7,-2.3,-3.1
+2019-20,MSU Billings|lemelin|j,Jeanann Lemelin,MSU Billings,2570.0,0.8,1.06,0.02,1.08,-0.93,0.6,-0.45,0.15,0.6,0.3,0.9
+2019-20,MSU Billings|manuel|t,TyLee Manuel,MSU Billings,883.0,0.27,-0.85,0.68,-0.17,-0.93,-1.32,0.22,-1.1,0.1,0.9,1.0
+2019-20,MSU Billings|montague|s,Shayla Montague,MSU Billings,1740.0,0.54,0.45,-0.45,0.0,-0.93,-0.01,-0.91,-0.93,1.6,3.6,5.2
+2019-20,MSU Billings|reny|s,Shannon Reny,MSU Billings,218.0,0.07,-2.38,0.28,-2.11,-0.93,-2.85,-0.19,-3.04,-0.8,0.5,-0.3
+2019-20,MSU Billings|sams|k,Kate Sams,MSU Billings,279.0,0.09,-0.21,-0.78,-0.99,-0.93,-0.67,-1.25,-1.92,0.8,-0.3,0.5
+2019-20,MSU Billings|shelley|t,Taryn Shelley,MSU Billings,1952.0,0.61,0.48,1.74,2.22,-0.93,0.02,1.27,1.29,1.4,-0.7,0.7
+2019-20,MSU Billings|st john|e,Emily St. John,MSU Billings,1711.0,0.53,-1.22,-0.52,-1.74,-0.93,-1.69,-0.98,-2.67,0.5,0.7,1.3
+2019-20,MSU Billings|williams|j,Janessa Williams,MSU Billings,535.0,0.17,-2.35,-0.57,-2.92,-0.93,-2.81,-1.04,-3.85,-1.8,-1.7,-3.5
+2019-20,MSU Billings|zahn|d,Danielle Zahn,MSU Billings,999.0,0.31,-2.12,-0.45,-2.57,-0.93,-2.59,-0.92,-3.5,-0.6,0.6,-0.0
+2019-20,Northwest Nazarene|albrecht|a,Avery Albrecht,Northwest Nazarene,2587.0,0.73,2.96,0.47,3.43,0.9,3.4,0.92,4.33,4.5,2.4,7.0
+2019-20,Northwest Nazarene|castledine|m,McKenna Castledine,Northwest Nazarene,457.0,0.13,-0.71,1.27,0.57,0.9,-0.26,1.72,1.47,-0.9,0.1,-0.8
+2019-20,Northwest Nazarene|clark|e,Emma Clark,Northwest Nazarene,1111.0,0.32,-2.75,-0.2,-2.95,0.9,-2.3,0.25,-2.05,0.5,0.6,1.1
+2019-20,Northwest Nazarene|emerson|m,McKenna Emerson,Northwest Nazarene,1351.0,0.38,-1.2,2.06,0.86,0.9,-0.75,2.5,1.75,-0.4,2.2,1.9
+2019-20,Northwest Nazarene|eubanks|c,Clare Eubanks,Northwest Nazarene,2098.0,0.6,-0.78,0.73,-0.05,0.9,-0.33,1.17,0.85,3.2,2.3,5.5
+2019-20,Northwest Nazarene|gall|n,Nicole Gall,Northwest Nazarene,1624.0,0.46,0.13,-0.1,0.03,0.9,0.58,0.35,0.93,2.5,-0.4,2.1
+2019-20,Northwest Nazarene|hanson|h,Haley Hanson,Northwest Nazarene,1371.0,0.39,-0.45,-0.41,-0.86,0.9,0.0,0.04,0.04,0.1,-1.8,-1.7
+2019-20,Northwest Nazarene|jenkins|e,Erin Jenkins,Northwest Nazarene,1897.0,0.54,0.79,-0.29,0.5,0.9,1.24,0.16,1.39,3.6,2.5,6.1
+2019-20,Northwest Nazarene|knishka|c,Cami Knishka,Northwest Nazarene,291.0,0.08,-3.13,0.15,-2.98,0.9,-2.68,0.6,-2.08,0.5,0.2,0.8
+2019-20,Northwest Nazarene|pinson|j,Jordan Pinson,Northwest Nazarene,1269.0,0.36,-2.1,-1.08,-3.19,0.9,-1.66,-0.63,-2.29,-2.8,-3.3,-6.1
+2019-20,Northwest Nazarene|salisbury|e,Ellie Salisbury,Northwest Nazarene,45.0,0.01,0.2,-0.27,-0.07,0.9,0.65,0.18,0.83,-0.6,0.1,-0.5
+2019-20,Northwest Nazarene|sampson|j,Jamella Sampson,Northwest Nazarene,14.0,0.0,-0.01,-0.18,-0.19,0.9,0.44,0.27,0.71,-0.1,-0.5,-0.5
+2019-20,Northwest Nazarene|simpson|j,Jamella Simpson,Northwest Nazarene,4.0,0.0,-0.56,-0.12,-0.67,0.9,-0.11,0.33,0.22,-0.1,-0.0,-0.1
+2019-20,Northwest Nazarene|vall s|m,Marina Vall?s,Northwest Nazarene,299.0,0.08,0.64,2.27,2.91,0.9,1.09,2.72,3.81,1.5,2.0,3.4
+2019-20,Northwest Nazarene|valles|m,Marina Valles,Northwest Nazarene,2049.0,0.58,2.6,3.49,6.09,0.9,3.04,3.94,6.98,3.7,2.3,6.0
+2019-20,Northwest Nazarene|wessels|z,Zoe Wessels,Northwest Nazarene,1140.0,0.32,-1.7,-0.12,-1.82,0.9,-1.25,0.33,-0.92,-2.0,-1.3,-3.3
+2019-20,Saint Martin's|bowen|s,Sara Bowen,Saint Martin's,401.0,0.11,-2.23,-1.27,-3.5,0.16,-2.15,-1.2,-3.34,-1.1,-0.1,-1.2
+2019-20,Saint Martin's|dedonatis|t,Tierney DeDonatis,Saint Martin's,2344.0,0.65,1.34,-1.4,-0.06,0.16,1.42,-1.32,0.1,2.6,1.0,3.5
+2019-20,Saint Martin's|dingus|c,Claire Dingus,Saint Martin's,3115.0,0.86,0.58,0.17,0.75,0.16,0.66,0.25,0.91,1.2,-1.4,-0.2
+2019-20,Saint Martin's|morris|l,Lauryn Morris,Saint Martin's,329.0,0.09,-0.3,-0.3,-0.6,0.16,-0.22,-0.22,-0.44,0.8,-2.0,-1.2
+2019-20,Saint Martin's|nelson|e,Emily Nelson,Saint Martin's,890.0,0.24,-3.44,-1.49,-4.93,0.16,-3.36,-1.41,-4.77,-2.7,0.1,-2.7
+2019-20,Saint Martin's|nilsson|m,Megan Nilsson,Saint Martin's,951.0,0.26,-2.51,-1.05,-3.56,0.16,-2.43,-0.97,-3.4,-0.5,-0.5,-1.1
+2019-20,Saint Martin's|porter|m,Makenzy Porter,Saint Martin's,39.0,0.01,-1.38,0.06,-1.32,0.16,-1.3,0.14,-1.16,-0.5,0.8,0.3
+2019-20,Saint Martin's|russ|j,Jayla Russ,Saint Martin's,1247.0,0.34,-1.85,0.43,-1.41,0.16,-1.77,0.51,-1.25,-0.2,-1.3,-1.5
+2019-20,Saint Martin's|schultz|m,Makenna Schultz,Saint Martin's,1964.0,0.54,-3.8,-1.13,-4.93,0.16,-3.72,-1.05,-4.77,-0.1,-0.4,-0.5
+2019-20,Saint Martin's|sutterlict|j,Janealle Sutterlict,Saint Martin's,2563.0,0.71,0.72,-1.18,-0.46,0.16,0.8,-1.1,-0.3,0.1,-0.3,-0.2
+2019-20,Saint Martin's|thames|b,Bria Thames,Saint Martin's,2811.0,0.77,0.71,1.16,1.87,0.16,0.79,1.24,2.03,-0.1,2.7,2.6
+2019-20,Saint Martin's|vivola|m,Mallory Vivola,Saint Martin's,1406.0,0.39,-1.06,-1.08,-2.14,0.16,-0.98,-1.01,-1.98,0.9,-2.9,-2.0
+2019-20,Saint Martin's|wrede|e,Emma Wrede,Saint Martin's,105.0,0.03,-1.28,-0.29,-1.57,0.16,-1.2,-0.21,-1.41,-1.2,0.6,-0.6
+2019-20,Seattle Pacific|alter|a,Ashley Alter,Seattle Pacific,1961.0,0.61,-1.43,-0.03,-1.46,-0.54,-1.7,-0.29,-2.0,0.5,1.3,1.8
+2019-20,Seattle Pacific|bennett|h,Hailee Bennett,Seattle Pacific,1927.0,0.6,1.48,-0.72,0.76,-0.54,1.21,-0.99,0.22,2.7,1.4,4.0
+2019-20,Seattle Pacific|berg|r,Rachel Berg,Seattle Pacific,1674.0,0.52,-1.99,-1.38,-3.36,-0.54,-2.26,-1.65,-3.9,-0.9,-4.0,-5.0
+2019-20,Seattle Pacific|boston|k,Kaprice Boston,Seattle Pacific,82.0,0.03,-1.31,0.1,-1.22,-0.54,-1.58,-0.17,-1.76,-0.4,0.1,-0.3
+2019-20,Seattle Pacific|brennan|b,Bayley Brennan,Seattle Pacific,1325.0,0.42,-0.15,-1.39,-1.54,-0.54,-0.42,-1.66,-2.08,-2.6,-1.4,-4.0
+2019-20,Seattle Pacific|brundidge|k,Kayla Brundidge,Seattle Pacific,996.0,0.31,-2.25,1.93,-0.32,-0.54,-2.52,1.66,-0.86,0.5,2.3,2.8
+2019-20,Seattle Pacific|burgess|a,Ashlynn Burgess,Seattle Pacific,1554.0,0.49,1.99,-0.21,1.78,-0.54,1.72,-0.48,1.24,1.0,1.2,2.1
+2019-20,Seattle Pacific|hingston|m,Madi Hingston,Seattle Pacific,2243.0,0.7,0.19,-0.27,-0.08,-0.54,-0.08,-0.54,-0.61,-0.9,0.3,-0.7
+2019-20,Seattle Pacific|hoff|n,Natalie Hoff,Seattle Pacific,1168.0,0.37,-1.04,-0.41,-1.45,-0.54,-1.31,-0.68,-1.99,0.4,-0.1,0.3
+2019-20,Seattle Pacific|rexach roare|a,Abril Rexach Roare,Seattle Pacific,425.0,0.13,-2.38,-0.71,-3.09,-0.54,-2.65,-0.98,-3.63,-0.5,2.5,2.1
+2019-20,Seattle Pacific|rexach roure|a,Abril Rexach Roure,Seattle Pacific,1403.0,0.44,-1.98,-1.15,-3.13,-0.54,-2.25,-1.42,-3.67,-0.9,-3.9,-4.8
+2019-20,Seattle Pacific|sterk|g,Grace Sterk,Seattle Pacific,1200.0,0.38,-0.77,-1.17,-1.94,-0.54,-1.04,-1.44,-2.48,-2.2,-3.2,-5.4
+2019-20,Simon Fraser|carey|m,Majella Carey,Simon Fraser,782.0,0.22,0.06,-0.46,-0.4,-0.38,-0.13,-0.65,-0.78,0.7,-1.5,-0.7
+2019-20,Simon Fraser|chan|j,Justina Chan,Simon Fraser,602.0,0.17,-1.05,0.41,-0.63,-0.38,-1.24,0.22,-1.01,1.2,1.0,2.2
+2019-20,Simon Fraser|drynan|t,Tayler Drynan,Simon Fraser,2432.0,0.67,1.48,-0.28,1.19,-0.38,1.29,-0.47,0.81,-0.9,1.4,0.5
+2019-20,Simon Fraser|hart|c,Claudia Hart,Simon Fraser,2233.0,0.62,1.14,-0.27,0.87,-0.38,0.95,-0.46,0.49,2.3,-0.2,2.1
+2019-20,Simon Fraser|jones|j,Jessica Jones,Simon Fraser,2071.0,0.57,1.66,0.41,2.07,-0.38,1.47,0.22,1.69,1.9,-0.1,1.7
+2019-20,Simon Fraser|killins|g,Grace Killins,Simon Fraser,371.0,0.1,0.67,-0.48,0.18,-0.38,0.48,-0.67,-0.2,1.4,-2.2,-0.8
+2019-20,Simon Fraser|klassen|s,Sophie Klassen,Simon Fraser,1062.0,0.29,-0.11,1.08,0.97,-0.38,-0.3,0.89,0.59,2.9,-1.3,1.7
+2019-20,Simon Fraser|kramer|e,Emma Kramer,Simon Fraser,1019.0,0.28,-0.76,-0.31,-1.07,-0.38,-0.95,-0.5,-1.45,-0.3,-1.1,-1.4
+2019-20,Simon Fraser|nwabuko|o,Ozioma Nwabuko,Simon Fraser,2307.0,0.64,-0.02,-0.06,-0.08,-0.38,-0.21,-0.25,-0.46,-0.0,0.1,0.1
+2019-20,Simon Fraser|sands|k,Kendal Sands,Simon Fraser,2087.0,0.58,1.02,-0.43,0.59,-0.38,0.83,-0.62,0.21,2.3,0.5,2.8
+2019-20,Simon Fraser|swant|g,Georgia Swant,Simon Fraser,1872.0,0.52,-1.72,-0.6,-2.32,-0.38,-1.91,-0.79,-2.7,1.4,-2.5,-1.0
+2019-20,Simon Fraser|wisotzki|j,Jessica Wisotzki,Simon Fraser,1188.0,0.33,0.38,-1.07,-0.7,-0.38,0.19,-1.26,-1.08,2.6,-1.6,1.1
+2019-20,Western Oregon|aragon|m,Meadow Aragon,Western Oregon,1577.0,0.42,-1.32,1.29,-0.03,-0.81,-1.73,0.88,-0.85,0.7,0.6,1.3
+2019-20,Western Oregon|denton|o,Olivia Denton,Western Oregon,1808.0,0.48,-3.72,-0.64,-4.36,-0.81,-4.13,-1.04,-5.17,-3.4,-1.8,-5.2
+2019-20,Western Oregon|green|s,Shariah Green,Western Oregon,2288.0,0.6,-1.59,-0.43,-2.02,-0.81,-1.99,-0.84,-2.83,-2.8,-1.6,-4.4
+2019-20,Western Oregon|jones|k,Keyonna Jones,Western Oregon,2314.0,0.61,0.16,-0.95,-0.79,-0.81,-0.25,-1.35,-1.6,-0.9,0.8,-0.1
+2019-20,Western Oregon|klingler|a,Ahdra Klingler,Western Oregon,212.0,0.06,-0.29,-0.1,-0.39,-0.81,-0.69,-0.51,-1.2,-0.2,-0.1,-0.3
+2019-20,Western Oregon|mccarver|t,Tresai McCarver,Western Oregon,2641.0,0.7,-0.28,-0.44,-0.72,-0.81,-0.69,-0.84,-1.53,-1.2,0.9,-0.3
+2019-20,Western Oregon|mcclave|c,Cali McClave,Western Oregon,2422.0,0.64,-1.69,0.19,-1.5,-0.81,-2.1,-0.21,-2.31,-1.7,0.1,-1.6
+2019-20,Western Oregon|reeser|s,Sydnee Reeser,Western Oregon,290.0,0.08,-1.3,-1.0,-2.31,-0.81,-1.71,-1.41,-3.12,-1.6,0.7,-0.9
+2019-20,Western Oregon|rogers|r,Rachel Rogers,Western Oregon,2185.0,0.58,-2.21,-0.27,-2.48,-0.81,-2.62,-0.68,-3.29,3.1,-0.4,2.7
+2019-20,Western Oregon|winkler|a,Amber Winkler,Western Oregon,2526.0,0.67,-2.95,0.74,-2.21,-0.81,-3.35,0.33,-3.02,-2.9,-0.6,-3.5
+2019-20,Western Oregon|wright|a,Alexis Wright,Western Oregon,698.0,0.18,-0.39,-1.22,-1.61,-0.81,-0.8,-1.62,-2.42,-1.7,0.2,-1.5
+2019-20,Western Washington|bland|l,Lexie Bland,Western Washington,2352.0,0.62,0.73,0.23,0.96,0.83,1.15,0.64,1.79,2.7,1.7,4.4
+2019-20,Western Washington|castaneda|g,Gracie Castaneda,Western Washington,1474.0,0.39,0.61,0.04,0.65,0.83,1.02,0.46,1.48,4.3,1.0,5.4
+2019-20,Western Washington|coleman|m,Maddison Coleman,Western Washington,767.0,0.2,-0.68,0.31,-0.37,0.83,-0.26,0.73,0.47,-2.1,-0.6,-2.7
+2019-20,Western Washington|duff|e,Emma Duff,Western Washington,2512.0,0.66,1.13,1.45,2.58,0.83,1.54,1.87,3.41,3.4,2.9,6.3
+2019-20,Western Washington|dykstra|a,Avery Dykstra,Western Washington,1937.0,0.51,0.48,1.05,1.53,0.83,0.9,1.46,2.36,0.6,2.3,3.0
+2019-20,Western Washington|fierke|m,Monique Fierke,Western Washington,387.0,0.1,-2.0,-0.56,-2.56,0.83,-1.58,-0.14,-1.73,0.5,-0.2,0.3
+2019-20,Western Washington|gimmaka|k,Katrina Gimmaka,Western Washington,1600.0,0.42,-1.15,-0.56,-1.71,0.83,-0.74,-0.14,-0.88,3.5,-1.3,2.2
+2019-20,Western Washington|iwami|d,Dani Iwami,Western Washington,978.0,0.26,1.23,0.01,1.24,0.83,1.65,0.43,2.07,0.9,1.4,2.3
+2019-20,Western Washington|olson|m,Mollie Olson,Western Washington,2143.0,0.56,1.19,1.05,2.24,0.83,1.61,1.46,3.07,1.8,-0.4,1.4
+2019-20,Western Washington|rogers|k,Kelsey Rogers,Western Washington,1819.0,0.48,0.53,0.01,0.54,0.83,0.94,0.43,1.37,1.9,-1.2,0.7
+2019-20,Western Washington|schwecke|a,Anna Schwecke,Western Washington,2426.0,0.64,2.3,0.61,2.91,0.83,2.72,1.03,3.74,2.0,1.9,3.9
+2019-20,Western Washington|zaragoza|c,Carley Zaragoza,Western Washington,571.0,0.15,1.98,0.38,2.36,0.83,2.39,0.8,3.19,0.2,1.0,1.3
+2021-22,Alaska Anchorage|bey|r,Ra'Anaa Bey,Alaska Anchorage,1254.0,0.35,-2.29,-0.04,-2.33,0.23,-2.17,0.07,-2.1,-0.5,0.4,-0.1
+2021-22,Alaska Anchorage|evans|j,Jazzpher Evans,Alaska Anchorage,2032.0,0.57,-1.15,0.82,-0.33,0.23,-1.04,0.94,-0.1,2.5,1.4,3.8
+2021-22,Alaska Anchorage|fernandez|k,Kimani Fernandez,Alaska Anchorage,1342.0,0.38,-0.03,0.82,0.79,0.23,0.08,0.94,1.02,-2.1,0.3,-1.8
+2021-22,Alaska Anchorage|hajdukovich|j,Jahnna Hajdukovich,Alaska Anchorage,1946.0,0.55,2.24,-0.57,1.67,0.23,2.36,-0.45,1.91,1.2,0.4,1.7
+2021-22,Alaska Anchorage|ingram|r,Rachel Ingram,Alaska Anchorage,1207.0,0.34,0.28,-0.28,-0.0,0.23,0.39,-0.16,0.23,-0.5,-0.5,-1.0
+2021-22,Alaska Anchorage|jackson|s,Stephanie Jackson,Alaska Anchorage,1050.0,0.3,-0.76,1.02,0.26,0.23,-0.64,1.13,0.49,0.6,0.9,1.4
+2021-22,Alaska Anchorage|johnson|l,Lauren Johnson,Alaska Anchorage,1895.0,0.53,0.88,-0.37,0.51,0.23,1.0,-0.25,0.75,2.0,-0.6,1.4
+2021-22,Alaska Anchorage|langi|s,Sala Langi,Alaska Anchorage,1614.0,0.46,-1.0,1.0,-0.01,0.23,-0.89,1.11,0.22,0.4,1.5,1.9
+2021-22,Alaska Anchorage|lewis hampton|m,Miyah Lewis-Hampton,Alaska Anchorage,121.0,0.03,-2.06,0.05,-2.01,0.23,-1.95,0.16,-1.78,-0.0,0.1,0.1
+2021-22,Alaska Anchorage|marfil|m,Malie Marfil,Alaska Anchorage,815.0,0.23,0.38,0.74,1.12,0.23,0.5,0.85,1.35,-1.9,-0.0,-1.9
+2021-22,Alaska Anchorage|pinckney|n,Nicole Pinckney,Alaska Anchorage,2186.0,0.62,1.9,-0.47,1.43,0.23,2.01,-0.35,1.66,2.0,0.9,2.9
+2021-22,Alaska Anchorage|tovia|t,Tubby Tovia,Alaska Anchorage,120.0,0.03,-3.04,-0.33,-3.37,0.23,-2.92,-0.22,-3.14,-0.5,0.1,-0.5
+2021-22,Alaska Anchorage|voliva|t,Tennae Voliva,Alaska Anchorage,2133.0,0.6,2.57,2.64,5.2,0.23,2.68,2.75,5.44,2.3,1.0,3.3
+2021-22,Alaska|diez marti|c,Claudia Diez Marti,Alaska,2095.0,0.66,-2.71,-1.05,-3.75,-1.64,-3.53,-1.86,-5.39,-1.9,-1.5,-3.4
+2021-22,Alaska|green|p,Pearle Green,Alaska,2092.0,0.66,0.66,-0.43,0.23,-1.64,-0.16,-1.25,-1.41,-2.0,-0.7,-2.7
+2021-22,Alaska|huerta|s,Savannah Huerta,Alaska,812.0,0.26,0.08,-0.88,-0.8,-1.64,-0.74,-1.7,-2.44,-1.5,-0.9,-2.4
+2021-22,Alaska|kraska|o,Olivia Kraska,Alaska,1342.0,0.42,-1.37,-0.68,-2.05,-1.64,-2.19,-1.5,-3.69,-2.7,-1.0,-3.6
+2021-22,Alaska|krupa|z,Zosha Krupa,Alaska,1248.0,0.39,-2.59,-0.42,-3.01,-1.64,-3.41,-1.24,-4.65,-2.2,-1.2,-3.4
+2021-22,Alaska|marti|c,Claudia Diez Marti,Alaska,48.0,0.02,-1.5,-0.14,-1.64,-1.64,-2.32,-0.96,-3.28,-0.2,-0.4,-0.6
+2021-22,Alaska|perez mendoza|p,Paola Perez-Mendoza,Alaska,2166.0,0.68,-2.77,1.37,-1.4,-1.64,-3.59,0.55,-3.04,-1.2,-0.2,-1.5
+2021-22,Alaska|pusich|c,Caitlin Pusich,Alaska,1434.0,0.45,-0.9,-0.15,-1.06,-1.64,-1.72,-0.97,-2.69,-0.4,-1.5,-1.9
+2021-22,Alaska|reimers|d,Destiny Reimers,Alaska,2176.0,0.69,-2.24,0.65,-1.59,-1.64,-3.06,-0.17,-3.23,-1.1,-0.4,-1.5
+2021-22,Alaska|silva|e,Ellen Silva,Alaska,1549.0,0.49,-1.21,0.19,-1.02,-1.64,-2.03,-0.63,-2.65,-1.9,1.3,-0.5
+2021-22,Alaska|tolliver|s,Sam Tolliver,Alaska,39.0,0.01,-0.49,-0.1,-0.59,-1.64,-1.31,-0.92,-2.22,0.2,-0.1,0.1
+2021-22,Alaska|wass|e,Emma Wass,Alaska,846.0,0.27,0.73,-0.61,0.12,-1.64,-0.08,-1.43,-1.52,0.2,-1.6,-1.4
+2021-22,Central Washington|ajayi|n,Nicole Ajayi,Central Washington,6.0,0.0,-0.27,-0.09,-0.36,0.49,-0.02,0.16,0.13,-0.1,-0.1,-0.2
+2021-22,Central Washington|bowman|s,Samantha Bowman,Central Washington,3422.0,0.77,3.0,3.03,6.03,0.49,3.25,3.27,6.52,2.7,0.8,3.6
+2021-22,Central Washington|bush|k,Kiera Bush,Central Washington,405.0,0.09,-0.97,0.1,-0.87,0.49,-0.73,0.35,-0.38,1.1,0.1,1.2
+2021-22,Central Washington|coulter faamafu|s,Shaylee Coulter-Fa'amafu,Central Washington,163.0,0.04,-0.88,-0.05,-0.94,0.49,-0.64,0.19,-0.45,0.3,-0.8,-0.5
+2021-22,Central Washington|gardner|c,Cassidy Gardner,Central Washington,247.0,0.06,-0.08,-0.02,-0.09,0.49,0.17,0.23,0.4,-0.3,-0.5,-0.8
+2021-22,Central Washington|hagemeier|b,Brinley Hagemeier,Central Washington,507.0,0.11,0.77,-0.14,0.62,0.49,1.01,0.1,1.12,0.6,-0.3,0.3
+2021-22,Central Washington|heitschmidt|c,Claire Heitschmidt,Central Washington,1296.0,0.29,0.45,-0.28,0.18,0.49,0.7,-0.03,0.67,-0.1,-2.3,-2.4
+2021-22,Central Washington|huerta|s,Sunny Huerta,Central Washington,2894.0,0.65,1.06,-1.32,-0.27,0.49,1.3,-1.08,0.23,3.1,-0.4,2.7
+2021-22,Central Washington|huerta|v,Valerie Huerta,Central Washington,601.0,0.14,0.37,-1.01,-0.64,0.49,0.61,-0.76,-0.15,1.0,-0.4,0.6
+2021-22,Central Washington|maeda|t,Tori Maeda,Central Washington,3185.0,0.72,0.06,-1.06,-1.0,0.49,0.31,-0.81,-0.5,0.3,-0.5,-0.2
+2021-22,Central Washington|malcolm|k,Kassidy Malcolm,Central Washington,3676.0,0.83,2.8,-1.25,1.56,0.49,3.05,-1.0,2.05,3.5,0.1,3.6
+2021-22,Central Washington|maltezo|k,Kizzah Maltezo,Central Washington,3639.0,0.82,3.42,-0.69,2.73,0.49,3.67,-0.44,3.22,4.0,0.3,4.3
+2021-22,Central Washington|sisul|a,Amanda Sisul,Central Washington,448.0,0.1,-1.65,-0.8,-2.45,0.49,-1.41,-0.55,-1.96,0.7,-0.4,0.3
+2021-22,Central Washington|troy|j,Jenna Troy,Central Washington,1734.0,0.39,0.23,-1.01,-0.78,0.49,0.47,-0.76,-0.29,1.4,-0.7,0.7
+2021-22,MSU Billings|andreas|n,Natalie Andreas,MSU Billings,468.0,0.14,0.99,-0.2,0.79,0.23,1.1,-0.09,1.02,1.4,0.1,1.5
+2021-22,MSU Billings|boyce|d,Dyauni Boyce,MSU Billings,1377.0,0.41,0.31,-1.1,-0.79,0.23,0.42,-0.99,-0.56,0.1,0.6,0.7
+2021-22,MSU Billings|five|m,Marie Five,MSU Billings,36.0,0.01,-0.66,-0.22,-0.88,0.23,-0.55,-0.1,-0.65,0.0,-0.1,-0.0
+2021-22,MSU Billings|gardner|a,Addison Gardner,MSU Billings,1457.0,0.44,-0.51,-0.86,-1.37,0.23,-0.4,-0.75,-1.15,0.4,-1.3,-0.9
+2021-22,MSU Billings|giese|a,Aspen Giese,MSU Billings,1271.0,0.38,1.95,0.28,2.23,0.23,2.06,0.39,2.45,1.1,-0.6,0.5
+2021-22,MSU Billings|kunkel|c,Cariann Kunkel,MSU Billings,2243.0,0.68,2.09,-0.03,2.06,0.23,2.2,0.08,2.28,1.2,-0.5,0.7
+2021-22,MSU Billings|montague|s,Shayla Montague,MSU Billings,1924.0,0.58,1.84,-0.52,1.33,0.23,1.96,-0.41,1.55,2.5,0.5,3.0
+2021-22,MSU Billings|nelson|k,Kortney Nelson,MSU Billings,2141.0,0.64,1.95,-0.11,1.84,0.23,2.06,0.0,2.06,1.5,0.2,1.7
+2021-22,MSU Billings|patton|s,Skylar Patton,MSU Billings,1109.0,0.33,-2.0,-0.41,-2.41,0.23,-1.89,-0.29,-2.18,0.1,-0.2,-0.1
+2021-22,MSU Billings|reny|s,Shannon Reny,MSU Billings,723.0,0.22,-1.13,0.35,-0.78,0.23,-1.02,0.47,-0.55,0.2,-0.2,-0.0
+2021-22,MSU Billings|shelley|t,Taryn Shelley,MSU Billings,2162.0,0.65,1.47,1.48,2.94,0.23,1.58,1.59,3.17,2.0,0.0,2.0
+2021-22,MSU Billings|williams|c,Chloe Williams,MSU Billings,353.0,0.11,0.33,0.23,0.56,0.23,0.44,0.34,0.78,1.1,-0.3,0.8
+2021-22,MSU Billings|zahn|d,Danielle Zahn,MSU Billings,1344.0,0.4,-1.0,-0.72,-1.71,0.23,-0.88,-0.6,-1.49,0.3,1.2,1.6
+2021-22,Northwest Nazarene|bohner|a,Analynn Bohner,Northwest Nazarene,412.0,0.11,-2.91,-0.74,-3.65,-0.09,-2.96,-0.78,-3.74,-0.9,-0.1,-1.0
+2021-22,Northwest Nazarene|clark|e,Emma Clark,Northwest Nazarene,1722.0,0.47,-1.79,0.58,-1.21,-0.09,-1.84,0.53,-1.31,0.9,-0.6,0.3
+2021-22,Northwest Nazarene|clark|k,Kendall Clark,Northwest Nazarene,1719.0,0.46,-2.29,-1.14,-3.43,-0.09,-2.34,-1.19,-3.53,-0.2,-0.1,-0.3
+2021-22,Northwest Nazarene|emerson|m,McKenna Emerson,Northwest Nazarene,1.0,0.0,-0.25,-0.04,-0.29,-0.09,-0.29,-0.09,-0.38,0.1,0.0,0.1
+2021-22,Northwest Nazarene|eubanks|c,Clare Eubanks,Northwest Nazarene,1293.0,0.35,-0.4,-0.56,-0.96,-0.09,-0.45,-0.61,-1.06,-1.2,-1.4,-2.5
+2021-22,Northwest Nazarene|friend|e,Ellie Friend,Northwest Nazarene,203.0,0.05,-1.11,-0.63,-1.74,-0.09,-1.16,-0.68,-1.84,-0.7,-1.5,-2.2
+2021-22,Northwest Nazarene|gall|n,Nicole Gall,Northwest Nazarene,217.0,0.06,-0.86,-0.32,-1.18,-0.09,-0.91,-0.37,-1.27,-0.8,-0.4,-1.2
+2021-22,Northwest Nazarene|jenkins|e,Erin Jenkins,Northwest Nazarene,1986.0,0.54,0.31,-1.07,-0.76,-0.09,0.26,-1.12,-0.86,0.6,-0.9,-0.3
+2021-22,Northwest Nazarene|knishka|c,Cami Knishka,Northwest Nazarene,2410.0,0.65,-0.76,-0.3,-1.05,-0.09,-0.81,-0.34,-1.15,1.0,-0.7,0.4
+2021-22,Northwest Nazarene|nieto|l,Lydia Nieto,Northwest Nazarene,1750.0,0.47,-0.92,-0.04,-0.96,-0.09,-0.97,-0.08,-1.05,-1.6,0.8,-0.8
+2021-22,Northwest Nazarene|pinson|j,Jordan Pinson,Northwest Nazarene,2158.0,0.58,0.95,0.04,0.99,-0.09,0.91,-0.01,0.89,1.1,-0.5,0.7
+2021-22,Northwest Nazarene|salisbury|e,Ellie Salisbury,Northwest Nazarene,162.0,0.04,-1.2,-0.29,-1.49,-0.09,-1.24,-0.34,-1.58,-0.3,-0.2,-0.5
+2021-22,Northwest Nazarene|sampson|j,Jamella Sampson,Northwest Nazarene,81.0,0.02,-1.48,-0.25,-1.73,-0.09,-1.53,-0.3,-1.82,-0.5,-0.9,-1.4
+2021-22,Northwest Nazarene|sylve|a,Ashlynn Sylve,Northwest Nazarene,1136.0,0.31,-1.41,1.44,0.03,-0.09,-1.45,1.39,-0.06,1.5,1.1,2.6
+2021-22,Northwest Nazarene|thabach|n,Nyalam Thabach,Northwest Nazarene,1728.0,0.47,0.93,1.13,2.06,-0.09,0.88,1.09,1.97,-0.4,1.6,1.1
+2021-22,Northwest Nazarene|thurman|t,Teagan Thurman,Northwest Nazarene,1522.0,0.41,0.43,1.85,2.28,-0.09,0.39,1.8,2.19,0.7,0.2,0.9
+2021-22,Saint Martin's|budiman|m,Maryn Budiman,Saint Martin's,614.0,0.16,-0.49,0.44,-0.05,0.28,-0.35,0.58,0.23,0.5,0.9,1.4
+2021-22,Saint Martin's|clear|r,Rian Clear,Saint Martin's,2798.0,0.75,-0.01,-0.33,-0.33,0.28,0.13,-0.19,-0.06,1.3,-0.2,1.2
+2021-22,Saint Martin's|currius|l,Laia Currius,Saint Martin's,198.0,0.05,-1.83,-0.31,-2.14,0.28,-1.7,-0.17,-1.86,0.2,-0.0,0.2
+2021-22,Saint Martin's|dedonatis|t,Tierney DeDonatis,Saint Martin's,3077.0,0.82,0.87,-0.77,0.1,0.28,1.01,-0.63,0.37,-1.0,0.8,-0.2
+2021-22,Saint Martin's|dingus|c,Claire Dingus,Saint Martin's,3344.0,0.9,1.38,0.78,2.16,0.28,1.52,0.92,2.43,0.1,1.5,1.6
+2021-22,Saint Martin's|louie|c,Chenoa Louie,Saint Martin's,1010.0,0.27,-4.46,-0.08,-4.54,0.28,-4.33,0.06,-4.26,-1.3,-0.7,-2.1
+2021-22,Saint Martin's|matz|j,Josie Matz,Saint Martin's,1357.0,0.36,-1.06,-0.59,-1.65,0.28,-0.93,-0.45,-1.38,-0.1,-0.4,-0.6
+2021-22,Saint Martin's|morris|l,Lauryn Morris,Saint Martin's,1795.0,0.48,-0.64,-0.78,-1.42,0.28,-0.5,-0.65,-1.15,0.2,-0.1,0.0
+2021-22,Saint Martin's|nelson|e,Emily Nelson,Saint Martin's,2069.0,0.55,-2.03,-0.81,-2.84,0.28,-1.89,-0.67,-2.57,-1.1,2.4,1.3
+2021-22,Saint Martin's|reed|i,Iternite Reed,Saint Martin's,1242.0,0.33,-2.54,1.33,-1.21,0.28,-2.4,1.47,-0.93,-1.5,-0.3,-1.8
+2021-22,Saint Martin's|sopak|l,Leah Sopak,Saint Martin's,174.0,0.05,-1.87,-0.92,-2.8,0.28,-1.73,-0.79,-2.52,0.3,-0.2,0.0
+2021-22,Saint Martin's|sutterlict|j,Janealle Sutterlict,Saint Martin's,701.0,0.19,-0.37,-1.42,-1.79,0.28,-0.23,-1.28,-1.51,0.4,0.4,0.7
+2021-22,Saint Martin's|wrede|e,Emma Wrede,Saint Martin's,270.0,0.07,-2.63,-0.99,-3.62,0.28,-2.49,-0.85,-3.35,-1.8,0.2,-1.6
+2021-22,Seattle Pacific|alter|a,Ashley Alter,Seattle Pacific,1854.0,0.44,-0.37,-0.4,-0.76,0.38,-0.18,-0.21,-0.39,-1.1,0.8,-0.2
+2021-22,Seattle Pacific|beirne|h,Hunter Beirne,Seattle Pacific,396.0,0.09,-1.88,-0.49,-2.37,0.38,-1.69,-0.31,-2.0,-0.5,0.1,-0.4
+2021-22,Seattle Pacific|berg|r,Rachel Berg,Seattle Pacific,1026.0,0.25,-0.04,-1.18,-1.22,0.38,0.15,-0.99,-0.85,-0.4,-0.8,-1.2
+2021-22,Seattle Pacific|berry|s,Schuyler Berry,Seattle Pacific,1086.0,0.26,-0.69,0.55,-0.14,0.38,-0.5,0.74,0.24,-0.6,0.9,0.3
+2021-22,Seattle Pacific|boston|k,Kaprice Boston,Seattle Pacific,2560.0,0.61,0.39,-0.14,0.24,0.38,0.58,0.05,0.62,-0.2,0.7,0.4
+2021-22,Seattle Pacific|brennan|b,Bayley Brennan,Seattle Pacific,1187.0,0.28,-1.07,-1.29,-2.36,0.38,-0.88,-1.11,-1.99,0.0,-0.4,-0.4
+2021-22,Seattle Pacific|brundidge|k,Kayla Brundidge,Seattle Pacific,426.0,0.1,-2.63,0.61,-2.01,0.38,-2.44,0.8,-1.63,-0.8,-1.1,-1.9
+2021-22,Seattle Pacific|carlisle|j,Jalena Carlisle,Seattle Pacific,59.0,0.01,-0.85,0.18,-0.67,0.38,-0.66,0.37,-0.3,-0.3,-0.7,-0.9
+2021-22,Seattle Pacific|eddy|a,Anna Eddy,Seattle Pacific,1981.0,0.47,0.17,0.47,0.64,0.38,0.36,0.65,1.01,-0.4,2.3,1.9
+2021-22,Seattle Pacific|hoff|m,Maya Hoff,Seattle Pacific,708.0,0.17,-0.27,-0.34,-0.61,0.38,-0.09,-0.15,-0.23,-1.1,0.2,-0.9
+2021-22,Seattle Pacific|hoff|n,Natalie Hoff,Seattle Pacific,2620.0,0.63,-0.25,0.42,0.18,0.38,-0.06,0.61,0.55,-0.3,1.4,1.1
+2021-22,Seattle Pacific|hudson|k,Kelsey Hudson,Seattle Pacific,3.0,0.0,-0.25,-0.07,-0.32,0.38,-0.06,0.12,0.06,0.1,0.1,0.1
+2021-22,Seattle Pacific|marlow|h,Hailey Marlow,Seattle Pacific,1565.0,0.37,-2.02,-0.79,-2.8,0.38,-1.83,-0.6,-2.43,-0.2,1.0,0.8
+2021-22,Seattle Pacific|mastora|m,Malia Mastora,Seattle Pacific,926.0,0.22,-1.02,0.59,-0.43,0.38,-0.84,0.78,-0.05,-0.7,2.0,1.3
+2021-22,Seattle Pacific|pettingill|b,Beth Pettingill,Seattle Pacific,1783.0,0.43,-0.54,1.44,0.9,0.38,-0.35,1.63,1.28,-1.1,0.1,-0.9
+2021-22,Seattle Pacific|rexach roure|a,Abril Rexach Roure,Seattle Pacific,2656.0,0.63,-1.88,0.19,-1.7,0.38,-1.69,0.37,-1.32,-1.8,1.7,-0.2
+2021-22,Seattle Pacific|weatherspoon|l,Lolo Weatherspoon,Seattle Pacific,87.0,0.02,-1.77,0.75,-1.03,0.38,-1.58,0.93,-0.65,-0.2,-0.6,-0.8
+2021-22,Simon Fraser|cutler|g,Gemma Cutler,Simon Fraser,1782.0,0.53,0.92,0.1,1.02,-0.84,0.5,-0.32,0.18,0.5,-0.5,0.0
+2021-22,Simon Fraser|dulai|a,Arman Dulai,Simon Fraser,341.0,0.1,-2.63,-0.21,-2.84,-0.84,-3.05,-0.63,-3.68,-0.3,1.0,0.7
+2021-22,Simon Fraser|gardner|m,Makenna Gardner,Simon Fraser,753.0,0.22,-2.39,-0.57,-2.96,-0.84,-2.82,-0.99,-3.81,-0.0,-0.1,-0.1
+2021-22,Simon Fraser|hart|c,Claudia Hart,Simon Fraser,1972.0,0.59,-0.07,0.12,0.04,-0.84,-0.5,-0.31,-0.8,-0.9,-0.6,-1.6
+2021-22,Simon Fraser|jones|j,Jessica Jones,Simon Fraser,1810.0,0.54,0.79,0.31,1.1,-0.84,0.37,-0.11,0.26,1.1,-0.6,0.5
+2021-22,Simon Fraser|killins|g,Grace Killins,Simon Fraser,1016.0,0.3,1.31,-0.3,1.01,-0.84,0.89,-0.72,0.17,0.4,-1.0,-0.6
+2021-22,Simon Fraser|klassen|s,Sophie Klassen,Simon Fraser,1525.0,0.45,-0.28,0.73,0.44,-0.84,-0.71,0.3,-0.4,1.1,0.3,1.4
+2021-22,Simon Fraser|kramer|e,Emma Kramer,Simon Fraser,1664.0,0.49,0.24,0.03,0.26,-0.84,-0.18,-0.4,-0.58,1.0,-1.0,-0.1
+2021-22,Simon Fraser|sands|k,Kendal Sands,Simon Fraser,36.0,0.01,-0.23,1.13,0.9,-0.84,-0.66,0.71,0.05,-0.2,0.6,0.4
+2021-22,Simon Fraser|swant|g,Georgia Swant,Simon Fraser,2401.0,0.71,-0.29,-0.42,-0.71,-0.84,-0.71,-0.84,-1.56,0.1,-1.6,-1.5
+2021-22,Simon Fraser|wisotzki|j,Jessica Wisotzki,Simon Fraser,2146.0,0.64,1.77,-1.14,0.64,-0.84,1.35,-1.56,-0.21,1.6,-0.1,1.4
+2021-22,Simon Fraser|wisotzki|s,Sophia Wisotzki,Simon Fraser,1366.0,0.41,-2.38,-0.17,-2.55,-0.84,-2.8,-0.59,-3.39,-1.9,1.2,-0.6
+2021-22,Western Oregon|aragon|m,Meadow Aragon,Western Oregon,1318.0,0.42,-1.52,2.28,0.76,-0.66,-1.84,1.95,0.11,-0.6,1.4,0.8
+2021-22,Western Oregon|arzner|k,Kylee Arzner,Western Oregon,127.0,0.04,0.8,-0.43,0.37,-0.66,0.47,-0.76,-0.29,-0.2,-0.4,-0.6
+2021-22,Western Oregon|clark|m,Madisyn Clark,Western Oregon,1598.0,0.51,-0.44,-1.31,-1.75,-0.66,-0.76,-1.64,-2.41,-0.2,0.1,-0.0
+2021-22,Western Oregon|gambee|m,Makenna Gambee,Western Oregon,1094.0,0.35,-1.29,-1.01,-2.3,-0.66,-1.61,-1.34,-2.96,-0.5,0.3,-0.1
+2021-22,Western Oregon|mccarver|t,Tresai McCarver,Western Oregon,2422.0,0.77,1.25,0.12,1.37,-0.66,0.92,-0.21,0.71,-0.3,0.7,0.4
+2021-22,Western Oregon|mcclave|a,Ana McClave,Western Oregon,1401.0,0.44,-0.93,0.82,-0.11,-0.66,-1.26,0.49,-0.77,-0.3,-1.6,-2.0
+2021-22,Western Oregon|mcclave|c,Cali McClave,Western Oregon,2214.0,0.7,0.17,0.78,0.95,-0.66,-0.16,0.46,0.29,-0.7,1.3,0.5
+2021-22,Western Oregon|paaluhi caulk|p,Princy Paaluhi-Caulk,Western Oregon,1018.0,0.32,-0.26,-0.81,-1.07,-0.66,-0.58,-1.14,-1.73,-0.8,-0.7,-1.6
+2021-22,Western Oregon|wheeler|c,Caitlin Wheeler,Western Oregon,514.0,0.16,-0.99,-0.03,-1.02,-0.66,-1.31,-0.36,-1.68,0.0,0.3,0.3
+2021-22,Western Oregon|white|c,Casandra White,Western Oregon,454.0,0.14,-0.5,-0.74,-1.24,-0.66,-0.83,-1.07,-1.9,0.1,-0.7,-0.6
+2021-22,Western Oregon|williams kennedy|k,Kaelin Williams-Kennedy,Western Oregon,861.0,0.27,-3.31,0.74,-2.58,-0.66,-3.64,0.41,-3.23,0.2,-1.0,-0.8
+2021-22,Western Oregon|williams kenn|k,Kaelin Williams-Kenn,Western Oregon,26.0,0.01,-1.07,0.14,-0.93,-0.66,-1.4,-0.19,-1.59,-0.1,-0.4,-0.5
+2021-22,Western Oregon|winkler|a,Amber Winkler,Western Oregon,1720.0,0.54,-2.5,0.36,-2.14,-0.66,-2.83,0.03,-2.79,-1.5,0.6,-1.0
+2021-22,Western Oregon|wright|a,Alexis Wright,Western Oregon,1014.0,0.32,-1.22,0.41,-0.81,-0.66,-1.55,0.08,-1.47,-1.4,-0.5,-1.9
+2021-22,Western Oregon|young|a,Averi Young,Western Oregon,39.0,0.01,-1.07,-0.32,-1.4,-0.66,-1.4,-0.65,-2.05,-0.0,-0.2,-0.2
+2021-22,Western Washington|castaneda|g,Gracie Castaneda,Western Washington,1713.0,0.41,0.53,-1.14,-0.61,2.06,1.56,-0.11,1.45,0.5,1.5,2.0
+2021-22,Western Washington|duff|e,Emma Duff,Western Washington,2860.0,0.69,2.28,1.19,3.47,2.06,3.31,2.22,5.54,2.7,3.3,6.0
+2021-22,Western Washington|dykstra|a,Avery Dykstra,Western Washington,2768.0,0.67,-0.12,-0.6,-0.72,2.06,0.91,0.43,1.34,-0.4,2.0,1.6
+2021-22,Western Washington|dykstra|r,Riley Dykstra,Western Washington,2181.0,0.53,-0.68,0.0,-0.68,2.06,0.35,1.04,1.38,0.9,1.4,2.4
+2021-22,Western Washington|fierke|m,Monique Fierke,Western Washington,1165.0,0.28,0.11,-1.1,-0.99,2.06,1.14,-0.07,1.07,2.5,-0.2,2.3
+2021-22,Western Washington|gimmaka|k,Katrina Gimmaka,Western Washington,1366.0,0.33,-1.3,0.35,-0.95,2.06,-0.27,1.38,1.11,0.0,2.2,2.3
+2021-22,Western Washington|grandbois|m,Maddy Grandbois,Western Washington,1513.0,0.37,-0.84,-0.22,-1.06,2.06,0.2,0.81,1.01,1.2,1.2,2.4
+2021-22,Western Washington|iwami|d,Dani Iwami,Western Washington,995.0,0.24,-0.17,-0.43,-0.6,2.06,0.86,0.6,1.46,0.6,2.1,2.6
+2021-22,Western Washington|olson|m,Mollie Olson,Western Washington,1694.0,0.41,-0.53,0.11,-0.42,2.06,0.5,1.15,1.65,1.4,0.7,2.1
+2021-22,Western Washington|reilly|t,Truitt Reilly,Western Washington,751.0,0.18,-0.51,2.11,1.6,2.06,0.52,3.14,3.66,0.8,0.2,1.0
+2021-22,Western Washington|walling|b,Brooke Walling,Western Washington,2519.0,0.61,2.29,0.86,3.15,2.06,3.32,1.89,5.21,0.3,0.5,0.8
+2021-22,Western Washington|zaragoza|c,Carley Zaragoza,Western Washington,1142.0,0.28,0.37,0.21,0.58,2.06,1.4,1.24,2.64,1.6,2.7,4.3
+2022-23,Alaska Anchorage|beaumont|n,Natalia Beaumont,Alaska Anchorage,29.0,0.01,-1.46,0.28,-1.18,-0.63,-1.78,-0.04,-1.82,-1.0,-1.0,-2.0
+2022-23,Alaska Anchorage|berfield|h,Hayley Berfield,Alaska Anchorage,1112.0,0.28,-1.28,-0.08,-1.36,-0.63,-1.59,-0.4,-1.99,-2.5,0.9,-1.7
+2022-23,Alaska Anchorage|bey|r,Ra'Anaa Bey,Alaska Anchorage,1579.0,0.4,-1.49,-0.27,-1.76,-0.63,-1.81,-0.58,-2.39,-0.5,3.1,2.6
+2022-23,Alaska Anchorage|evans|j,Jazzpher Evans,Alaska Anchorage,2356.0,0.59,1.21,0.61,1.82,-0.63,0.89,0.3,1.19,2.9,-2.5,0.4
+2022-23,Alaska Anchorage|fernandez|k,Kimani Fernandez,Alaska Anchorage,774.0,0.19,-0.65,0.66,0.01,-0.63,-0.97,0.35,-0.62,1.2,-0.4,0.8
+2022-23,Alaska Anchorage|hajdukovich|j,Jahnna Hajdukovich,Alaska Anchorage,2619.0,0.66,3.22,-0.41,2.8,-0.63,2.9,-0.73,2.17,4.2,2.2,6.4
+2022-23,Alaska Anchorage|ingram|r,Rachel Ingram,Alaska Anchorage,1398.0,0.35,0.84,-1.2,-0.36,-0.63,0.53,-1.52,-0.99,-1.7,-2.1,-3.8
+2022-23,Alaska Anchorage|mack|e,Elaina Mack,Alaska Anchorage,586.0,0.15,2.47,-1.11,1.36,-0.63,2.15,-1.43,0.72,2.5,-3.6,-1.1
+2022-23,Alaska Anchorage|marfil|m,Malie Marfil,Alaska Anchorage,250.0,0.06,-0.64,-0.6,-1.24,-0.63,-0.95,-0.92,-1.87,-1.2,-2.1,-3.3
+2022-23,Alaska Anchorage|moore|a,Anaiah Moore,Alaska Anchorage,1638.0,0.41,-2.23,0.25,-1.98,-0.63,-2.54,-0.07,-2.61,-0.5,-1.4,-1.9
+2022-23,Alaska Anchorage|pinckney|n,Nicole Pinckney,Alaska Anchorage,2311.0,0.58,1.15,-0.88,0.27,-0.63,0.83,-1.19,-0.36,2.5,0.3,2.8
+2022-23,Alaska Anchorage|rabb|v,Vishe' Rabb,Alaska Anchorage,2295.0,0.58,3.02,1.91,4.93,-0.63,2.7,1.59,4.3,3.9,-0.2,3.7
+2022-23,Alaska Anchorage|robertson|k,Kate Robertson,Alaska Anchorage,2191.0,0.55,-0.36,0.4,0.04,-0.63,-0.67,0.08,-0.59,0.4,2.8,3.2
+2022-23,Alaska Anchorage|tovia|t,Tubby Tovia,Alaska Anchorage,814.0,0.2,-0.69,0.32,-0.37,-0.63,-1.0,0.0,-1.0,-1.5,0.2,-1.4
+2022-23,Alaska|johnson|k,Kayla Johnson,Alaska,2662.0,0.69,-1.81,-0.35,-2.16,-1.58,-2.6,-1.14,-3.74,-1.3,-2.2,-3.5
+2022-23,Alaska|kraska|o,Olivia Kraska,Alaska,139.0,0.04,-0.86,-0.45,-1.3,-1.58,-1.65,-1.24,-2.88,-1.0,-2.7,-3.7
+2022-23,Alaska|mckenney|e,Emma McKenney,Alaska,2238.0,0.58,1.03,-1.59,-0.56,-1.58,0.24,-2.38,-2.14,0.6,-2.8,-2.2
+2022-23,Alaska|perez mendoza|p,Paola Perez-Mendoza,Alaska,1992.0,0.52,-2.48,0.78,-1.7,-1.58,-3.27,-0.01,-3.28,-1.2,-1.6,-2.8
+2022-23,Alaska|pusich|c,Caitlin Pusich,Alaska,1432.0,0.37,-3.93,-0.51,-4.44,-1.58,-4.72,-1.3,-6.02,-2.7,-2.4,-5.0
+2022-23,Alaska|reimers|d,Destiny Reimers,Alaska,2400.0,0.62,-1.58,-0.03,-1.61,-1.58,-2.37,-0.81,-3.19,-1.0,-1.8,-2.8
+2022-23,Alaska|silva|e,Ellen Silva,Alaska,2228.0,0.58,0.75,0.87,1.63,-1.58,-0.04,0.09,0.05,-0.2,1.9,1.7
+2022-23,Alaska|tiulana|t,Taylor Tiulana,Alaska,1028.0,0.27,-1.52,-0.53,-2.06,-1.58,-2.31,-1.32,-3.63,0.1,-1.5,-1.4
+2022-23,Alaska|tolliver|s,Sam Tolliver,Alaska,2179.0,0.56,-1.0,-0.29,-1.29,-1.58,-1.79,-1.08,-2.87,-0.1,2.2,2.2
+2022-23,Alaska|van dyke|j,Jayda Van Dyke,Alaska,1682.0,0.44,-2.51,-0.6,-3.11,-1.58,-3.3,-1.38,-4.68,1.1,-2.6,-1.6
+2022-23,Alaska|wass|e,Emma Wass,Alaska,1328.0,0.34,-0.69,-0.01,-0.7,-1.58,-1.48,-0.8,-2.28,-1.8,0.9,-0.9
+2022-23,Central Washington|blodgett|s,Shelby Blodgett,Central Washington,9.0,0.0,-0.37,-0.12,-0.5,0.64,-0.05,0.2,0.14,0.3,-0.1,0.2
+2022-23,Central Washington|bowman|s,Samantha Bowman,Central Washington,3239.0,0.81,5.72,2.62,8.35,0.64,6.04,2.95,8.99,5.7,1.3,7.0
+2022-23,Central Washington|bush|k,Kiera Bush,Central Washington,522.0,0.13,-1.66,0.68,-0.98,0.64,-1.33,1.0,-0.34,0.7,-1.0,-0.3
+2022-23,Central Washington|cai|a,Asher Cai,Central Washington,2990.0,0.75,1.38,-0.24,1.14,0.64,1.7,0.08,1.78,4.2,0.1,4.2
+2022-23,Central Washington|coulter faamafu|s,Shaylee Coulter-Fa'amafu,Central Washington,336.0,0.08,-3.79,-0.81,-4.6,0.64,-3.47,-0.48,-3.96,-2.2,-1.3,-3.4
+2022-23,Central Washington|heitschmidt|c,Claire Heitschmidt,Central Washington,1834.0,0.46,1.32,-0.44,0.88,0.64,1.64,-0.12,1.52,1.0,-3.6,-2.6
+2022-23,Central Washington|huerta|s,Sunny Huerta,Central Washington,2978.0,0.75,1.39,-1.1,0.29,0.64,1.71,-0.78,0.93,3.8,-0.2,3.6
+2022-23,Central Washington|huerta|v,Valerie Huerta,Central Washington,326.0,0.08,4.65,-1.26,3.39,0.64,4.97,-0.94,4.03,1.3,2.2,3.5
+2022-23,Central Washington|johnson|r,Riley Johnson,Central Washington,1530.0,0.38,-1.21,-1.19,-2.41,0.64,-0.89,-0.87,-1.77,-0.2,2.3,2.1
+2022-23,Central Washington|maeda|t,Tori Maeda,Central Washington,3274.0,0.82,1.28,-1.05,0.23,0.64,1.6,-0.73,0.87,2.8,1.6,4.5
+2022-23,Central Washington|schow|a,Ashley Schow,Central Washington,1934.0,0.49,-1.27,-0.4,-1.67,0.64,-0.95,-0.08,-1.03,0.0,3.4,3.4
+2022-23,Central Washington|smith|m,Malia Smith,Central Washington,928.0,0.23,-0.1,-0.67,-0.77,0.64,0.22,-0.35,-0.13,0.3,-2.1,-1.7
+2022-23,Central Washington|troy|j,Jenna Troy,Central Washington,1.0,0.0,-0.31,-0.08,-0.39,0.64,0.01,0.24,0.25,0.0,-0.1,-0.1
+2022-23,MSU Billings|andreas|n,Natalie Andreas,MSU Billings,1400.0,0.3,1.08,-0.4,0.68,0.88,1.52,0.04,1.56,2.4,0.0,2.4
+2022-23,MSU Billings|boyce|d,Dyauni Boyce,MSU Billings,3092.0,0.66,0.77,0.07,0.84,0.88,1.21,0.52,1.72,0.7,2.6,3.3
+2022-23,MSU Billings|giese|a,Aspen Giese,MSU Billings,3435.0,0.73,2.23,-0.18,2.05,0.88,2.67,0.26,2.93,2.2,-0.7,1.5
+2022-23,MSU Billings|grossman|k,Kaitlin Grossman,MSU Billings,374.0,0.08,-0.89,0.34,-0.55,0.88,-0.45,0.78,0.33,1.4,0.5,1.9
+2022-23,MSU Billings|heggem|m,Madeline Heggem,MSU Billings,253.0,0.05,0.4,-0.27,0.13,0.88,0.84,0.17,1.01,-1.1,1.4,0.3
+2022-23,MSU Billings|kunkel|c,Cariann Kunkel,MSU Billings,3100.0,0.66,0.62,-0.55,0.07,0.88,1.06,-0.11,0.95,3.3,0.9,4.2
+2022-23,MSU Billings|montague|s,Shayla Montague,MSU Billings,3197.0,0.68,2.18,-0.95,1.23,0.88,2.62,-0.51,2.11,2.8,1.0,3.8
+2022-23,MSU Billings|nelson|k,Kortney Nelson,MSU Billings,3299.0,0.7,2.12,0.25,2.38,0.88,2.56,0.7,3.26,4.8,2.9,7.7
+2022-23,MSU Billings|patton|s,Skylar Patton,MSU Billings,1171.0,0.25,-1.64,-0.26,-1.9,0.88,-1.19,0.18,-1.01,-2.2,1.4,-0.8
+2022-23,MSU Billings|sayler|b,Bailee Sayler,MSU Billings,312.0,0.07,0.52,0.15,0.67,0.88,0.96,0.59,1.55,0.5,0.9,1.4
+2022-23,MSU Billings|shelley|t,Taryn Shelley,MSU Billings,1201.0,0.26,0.55,0.39,0.95,0.88,1.0,0.84,1.83,0.8,-0.9,-0.1
+2022-23,MSU Billings|williams|c,Chloe Williams,MSU Billings,1859.0,0.4,-0.29,1.14,0.84,0.88,0.15,1.58,1.73,0.3,-0.2,0.1
+2022-23,MSU Billings|zahn|d,Danielle Zahn,MSU Billings,757.0,0.16,0.55,-1.43,-0.88,0.88,0.99,-0.99,0.0,2.5,-1.9,0.6
+2022-23,Northwest Nazarene|bohner|a,Analynn Bohner,Northwest Nazarene,493.0,0.12,-2.71,-0.31,-3.02,-0.34,-2.88,-0.48,-3.36,-0.8,0.7,-0.1
+2022-23,Northwest Nazarene|castledine|m,McKenna Castledine,Northwest Nazarene,2031.0,0.49,-0.57,-0.03,-0.6,-0.34,-0.74,-0.2,-0.94,0.3,-0.9,-0.6
+2022-23,Northwest Nazarene|clark|e,Emma Clark,Northwest Nazarene,2438.0,0.59,-1.37,1.11,-0.26,-0.34,-1.54,0.94,-0.6,0.5,0.8,1.3
+2022-23,Northwest Nazarene|clark|k,Kendall Clark,Northwest Nazarene,2141.0,0.52,-1.69,-0.07,-1.76,-0.34,-1.86,-0.24,-2.1,0.5,1.9,2.5
+2022-23,Northwest Nazarene|davis|s,Shawnacee Davis,Northwest Nazarene,888.0,0.22,-4.17,0.42,-3.75,-0.34,-4.34,0.25,-4.09,-1.2,-1.2,-2.4
+2022-23,Northwest Nazarene|eubanks|c,Clare Eubanks,Northwest Nazarene,2571.0,0.62,1.87,0.14,2.0,-0.34,1.7,-0.03,1.66,3.6,2.1,5.7
+2022-23,Northwest Nazarene|friend|e,Ellie Friend,Northwest Nazarene,519.0,0.13,-1.86,-0.79,-2.65,-0.34,-2.03,-0.96,-2.99,-2.9,-1.3,-4.2
+2022-23,Northwest Nazarene|knishka|c,Cami Knishka,Northwest Nazarene,2444.0,0.59,-1.62,-0.48,-2.1,-0.34,-1.79,-0.65,-2.44,-1.0,0.5,-0.4
+2022-23,Northwest Nazarene|lee|e,Elliett Lee,Northwest Nazarene,77.0,0.02,-1.14,-0.54,-1.68,-0.34,-1.31,-0.71,-2.02,-0.4,-1.1,-1.4
+2022-23,Northwest Nazarene|nieto|l,Lydia Nieto,Northwest Nazarene,1443.0,0.35,-1.98,0.79,-1.18,-0.34,-2.15,0.62,-1.52,-2.2,-0.9,-3.0
+2022-23,Northwest Nazarene|pinson|j,Jordan Pinson,Northwest Nazarene,2916.0,0.71,-1.08,-0.32,-1.4,-0.34,-1.25,-0.49,-1.74,-0.1,-1.9,-2.0
+2022-23,Northwest Nazarene|starr|d,Danika Starr,Northwest Nazarene,1311.0,0.32,-0.19,0.72,0.53,-0.34,-0.36,0.55,0.19,-0.2,2.5,2.3
+2022-23,Northwest Nazarene|waid|l,Loy Waid,Northwest Nazarene,1373.0,0.33,-3.17,-0.37,-3.54,-0.34,-3.34,-0.54,-3.88,-2.4,-2.2,-4.6
+2022-23,Saint Martin's|brown|m,Madelyn Brown,Saint Martin's,904.0,0.24,-2.52,-0.73,-3.25,-0.57,-2.8,-1.02,-3.82,1.8,-0.7,1.1
+2022-23,Saint Martin's|clear|r,Rian Clear,Saint Martin's,1867.0,0.49,0.47,-0.91,-0.43,-0.57,0.19,-1.19,-1.0,1.4,1.2,2.6
+2022-23,Saint Martin's|currius|l,Laia Currius,Saint Martin's,326.0,0.09,-1.27,1.53,0.26,-0.57,-1.56,1.25,-0.31,0.6,2.6,3.2
+2022-23,Saint Martin's|galbraith|a,Anjel Galbraith,Saint Martin's,3582.0,0.94,1.11,0.53,1.64,-0.57,0.82,0.25,1.07,-0.3,1.0,0.7
+2022-23,Saint Martin's|hatchett groce|m,Mya Hatchett-Groce,Saint Martin's,197.0,0.05,-1.85,0.45,-1.39,-0.57,-2.13,0.17,-1.96,-0.8,0.4,-0.4
+2022-23,Saint Martin's|hatchett|m,Mya Hatchett,Saint Martin's,604.0,0.16,-4.04,0.43,-3.61,-0.57,-4.33,0.15,-4.18,-3.9,1.2,-2.7
+2022-23,Saint Martin's|koki|l,Lilly Koki,Saint Martin's,42.0,0.01,0.17,0.04,0.21,-0.57,-0.12,-0.24,-0.36,0.2,-0.2,0.0
+2022-23,Saint Martin's|lamet|s,Sarah Lamet,Saint Martin's,1178.0,0.31,-1.93,0.74,-1.18,-0.57,-2.21,0.46,-1.75,-0.9,-1.5,-2.5
+2022-23,Saint Martin's|louie|c,Chenoa Louie,Saint Martin's,1332.0,0.35,-0.99,0.29,-0.7,-0.57,-1.28,0.01,-1.27,1.8,0.6,2.4
+2022-23,Saint Martin's|morris|l,Lauryn Morris,Saint Martin's,2557.0,0.67,-1.36,-0.56,-1.92,-0.57,-1.64,-0.85,-2.49,-0.9,0.5,-0.4
+2022-23,Saint Martin's|nelson|e,Emily Nelson,Saint Martin's,648.0,0.17,-1.89,0.06,-1.83,-0.57,-2.18,-0.22,-2.4,-3.0,1.4,-1.6
+2022-23,Saint Martin's|oaster|a,Avery Oaster,Saint Martin's,1304.0,0.34,-1.59,-0.14,-1.73,-0.57,-1.87,-0.43,-2.3,0.2,-0.5,-0.3
+2022-23,Saint Martin's|reed|i,Iternite Reed,Saint Martin's,800.0,0.21,-3.08,0.39,-2.69,-0.57,-3.36,0.1,-3.26,-2.8,0.7,-2.1
+2022-23,Saint Martin's|rios|k,Kiana Rios,Saint Martin's,2757.0,0.72,1.53,-0.94,0.59,-0.57,1.25,-1.22,0.02,2.7,-2.7,-0.0
+2022-23,Saint Martin's|smith|k,Keeli Jade Smith,Saint Martin's,880.0,0.23,-2.61,0.35,-2.26,-0.57,-2.89,0.07,-2.82,-1.5,1.5,0.0
+2022-23,Saint Martin's|sopak|l,Leah Sopak,Saint Martin's,143.0,0.04,-1.06,-0.24,-1.29,-0.57,-1.34,-0.52,-1.86,-1.3,-1.0,-2.2
+2022-23,Seattle Pacific|alter|a,Ashley Alter,Seattle Pacific,2681.0,0.77,1.14,0.91,2.05,0.69,1.48,1.25,2.73,1.6,2.1,3.7
+2022-23,Seattle Pacific|beirne|h,Hunter Beirne,Seattle Pacific,2884.0,0.82,-1.67,-0.23,-1.9,0.69,-1.33,0.11,-1.22,-0.3,2.6,2.3
+2022-23,Seattle Pacific|berry|s,Schuyler Berry,Seattle Pacific,1510.0,0.43,-0.44,-0.06,-0.49,0.69,-0.09,0.29,0.19,0.2,-0.6,-0.4
+2022-23,Seattle Pacific|bishop|e,Emilia Bishop,Seattle Pacific,62.0,0.02,-0.17,-0.34,-0.52,0.69,0.17,-0.0,0.17,-0.2,0.4,0.3
+2022-23,Seattle Pacific|carlisle|j,Jalena Carlisle,Seattle Pacific,62.0,0.02,-1.18,0.16,-1.02,0.69,-0.84,0.51,-0.33,0.0,0.4,0.5
+2022-23,Seattle Pacific|de vergilio|c,Chiarra De Vergilio,Seattle Pacific,625.0,0.18,-0.05,0.56,0.52,0.69,0.3,0.91,1.2,-0.5,2.4,1.9
+2022-23,Seattle Pacific|de virgilio|c,Chiara De Virgilio,Seattle Pacific,235.0,0.07,-1.15,-0.7,-1.85,0.69,-0.81,-0.36,-1.17,-0.1,0.7,0.6
+2022-23,Seattle Pacific|eddy|a,Anna Eddy,Seattle Pacific,2628.0,0.75,-0.66,-0.48,-1.14,0.69,-0.32,-0.14,-0.46,-1.0,2.4,1.5
+2022-23,Seattle Pacific|hoff|m,Maya Hoff,Seattle Pacific,1841.0,0.53,-1.3,0.47,-0.83,0.69,-0.95,0.81,-0.14,-1.4,2.5,1.1
+2022-23,Seattle Pacific|hoff|n,Natalie Hoff,Seattle Pacific,2321.0,0.66,-0.17,0.5,0.33,0.69,0.17,0.85,1.02,1.6,2.3,3.9
+2022-23,Seattle Pacific|jacklin|m,Makenna Jacklin,Seattle Pacific,26.0,0.01,-1.55,0.78,-0.77,0.69,-1.2,1.12,-0.08,0.0,0.1,0.1
+2022-23,Seattle Pacific|marlow|h,Hailey Marlow,Seattle Pacific,1343.0,0.38,-1.17,-0.63,-1.79,0.69,-0.82,-0.28,-1.11,1.0,-3.1,-2.1
+2022-23,Seattle Pacific|weatherspoon|l,Lolo Weatherspoon,Seattle Pacific,1291.0,0.37,-3.94,-0.38,-4.32,0.69,-3.6,-0.04,-3.63,-0.6,-1.6,-2.2
+2022-23,Seattle Pacific|yung|k,Kylie Yung,Seattle Pacific,9.0,0.0,-0.37,-0.14,-0.5,0.69,-0.02,0.21,0.18,-0.1,0.0,-0.0
+2022-23,Simon Fraser|cutler|g,Gemma Cutler,Simon Fraser,2614.0,0.77,-0.06,1.49,1.43,-0.41,-0.26,1.29,1.03,2.8,3.1,5.9
+2022-23,Simon Fraser|dulai|a,Arman Dulai,Simon Fraser,634.0,0.19,-0.99,-0.35,-1.34,-0.41,-1.19,-0.56,-1.75,-0.2,-0.8,-1.1
+2022-23,Simon Fraser|gardner|m,Makenna Gardner,Simon Fraser,1643.0,0.49,-0.91,0.63,-0.29,-0.41,-1.12,0.42,-0.69,-2.6,-0.0,-2.6
+2022-23,Simon Fraser|gill|s,Sahnya Gill,Simon Fraser,27.0,0.01,-0.3,0.16,-0.14,-0.41,-0.5,-0.05,-0.55,-0.3,-0.6,-0.8
+2022-23,Simon Fraser|killins|g,Grace Killins,Simon Fraser,1593.0,0.47,0.56,-0.47,0.09,-0.41,0.36,-0.67,-0.32,0.4,-1.0,-0.6
+2022-23,Simon Fraser|klassen|s,Sophie Klassen,Simon Fraser,1402.0,0.41,-0.88,0.79,-0.08,-0.41,-1.08,0.59,-0.49,0.9,-3.2,-2.4
+2022-23,Simon Fraser|kramer|e,Emma Kramer,Simon Fraser,1699.0,0.5,-1.32,-0.04,-1.36,-0.41,-1.52,-0.24,-1.76,-1.4,0.7,-0.7
+2022-23,Simon Fraser|shelvey|m,Myrlaine Shelvey,Simon Fraser,119.0,0.04,-0.23,-0.37,-0.6,-0.41,-0.43,-0.58,-1.01,-1.7,-0.6,-2.3
+2022-23,Simon Fraser|stewart|k,Kyra Stewart,Simon Fraser,242.0,0.07,-2.59,-0.24,-2.83,-0.41,-2.8,-0.44,-3.24,-0.9,-0.1,-0.9
+2022-23,Simon Fraser|swant|g,Georgia Swant,Simon Fraser,1889.0,0.56,-1.47,-0.01,-1.47,-0.41,-1.67,-0.21,-1.88,-1.4,1.4,0.1
+2022-23,Simon Fraser|wisotzki|j,Jessica Wisotzki,Simon Fraser,2846.0,0.84,2.17,-0.96,1.21,-0.41,1.97,-1.17,0.8,2.5,-0.6,1.9
+2022-23,Simon Fraser|wisotzki|s,Sophia Wisotzki,Simon Fraser,2225.0,0.66,-0.55,-0.49,-1.03,-0.41,-0.75,-0.69,-1.44,3.1,-0.3,2.8
+2022-23,Western Oregon|arnold|g,Gracie Arnold,Western Oregon,644.0,0.17,-1.68,-0.45,-2.13,-0.09,-1.73,-0.5,-2.22,-0.3,-1.5,-1.8
+2022-23,Western Oregon|arzner|k,Kylee Arzner,Western Oregon,1507.0,0.41,-0.94,-0.79,-1.73,-0.09,-0.99,-0.84,-1.83,-0.5,0.5,-0.0
+2022-23,Western Oregon|dawkins|k,Kiylynn Dawkins,Western Oregon,1939.0,0.52,-0.04,-0.03,-0.07,-0.09,-0.08,-0.08,-0.16,-2.5,0.1,-2.3
+2022-23,Western Oregon|glenn|e,Erika Glenn,Western Oregon,2411.0,0.65,-1.59,-0.05,-1.64,-0.09,-1.64,-0.1,-1.73,0.7,3.8,4.5
+2022-23,Western Oregon|harman|a,Ally Harman,Western Oregon,1432.0,0.39,-1.06,-0.81,-1.86,-0.09,-1.11,-0.85,-1.96,-2.0,0.5,-1.6
+2022-23,Western Oregon|mcclave|a,Ana McClave,Western Oregon,2581.0,0.7,-1.2,1.05,-0.15,-0.09,-1.25,1.01,-0.24,1.2,3.6,4.8
+2022-23,Western Oregon|mcclave|c,Cali McClave,Western Oregon,3200.0,0.86,0.23,0.64,0.87,-0.09,0.18,0.59,0.78,-0.2,-0.3,-0.5
+2022-23,Western Oregon|paaluhi caulk|p,Princy Paaluhi-Caulk,Western Oregon,2947.0,0.8,0.11,-0.2,-0.09,-0.09,0.06,-0.24,-0.18,2.1,0.8,2.9
+2022-23,Western Oregon|tuivai|p,Pi'ohia Tuivai,Western Oregon,546.0,0.15,-2.49,-0.47,-2.96,-0.09,-2.54,-0.52,-3.06,-1.9,0.2,-1.6
+2022-23,Western Oregon|winkler|a,Amber Winkler,Western Oregon,1327.0,0.36,-1.43,-0.19,-1.61,-0.09,-1.47,-0.23,-1.71,-1.3,-3.6,-4.9
+2022-23,Western Washington|dykstra|a,Avery Dykstra,Western Washington,2754.0,0.7,0.14,-0.64,-0.5,1.72,1.0,0.22,1.22,1.9,3.0,4.9
+2022-23,Western Washington|dykstra|r,Riley Dykstra,Western Washington,2444.0,0.62,0.74,-1.09,-0.35,1.72,1.6,-0.23,1.37,3.8,3.3,7.1
+2022-23,Western Washington|fierke|m,Monique Fierke,Western Washington,760.0,0.19,0.8,-1.5,-0.7,1.72,1.67,-0.64,1.03,1.4,-2.4,-1.0
+2022-23,Western Washington|gimmaka|k,Katrina Gimmaka,Western Washington,1778.0,0.45,1.06,0.58,1.64,1.72,1.92,1.44,3.36,3.9,2.8,6.8
+2022-23,Western Washington|grandbois|m,Maddy Grandbois,Western Washington,1834.0,0.47,0.95,-0.99,-0.04,1.72,1.81,-0.13,1.68,2.7,-0.1,2.6
+2022-23,Western Washington|oberg|m,Mason Oberg,Western Washington,1384.0,0.35,0.07,-0.67,-0.61,1.72,0.93,0.19,1.11,0.5,-2.2,-1.7
+2022-23,Western Washington|olson|m,Mollie Olson,Western Washington,1553.0,0.4,0.6,-0.03,0.57,1.72,1.46,0.84,2.29,1.3,2.0,3.3
+2022-23,Western Washington|peterson|s,Stephanie Peterson,Western Washington,1215.0,0.31,-0.24,1.05,0.81,1.72,0.62,1.91,2.53,1.1,2.1,3.3
+2022-23,Western Washington|reilly|t,Truitt Reilly,Western Washington,1787.0,0.46,0.94,1.9,2.84,1.72,1.81,2.76,4.57,0.6,-0.3,0.4
+2022-23,Western Washington|walling|b,Brooke Walling,Western Washington,2812.0,0.72,3.78,2.68,6.46,1.72,4.64,3.54,8.18,4.4,4.2,8.5
+2022-23,Western Washington|zaragoza|c,Carley Zaragoza,Western Washington,1239.0,0.32,2.07,0.68,2.75,1.72,2.93,1.54,4.47,1.0,-1.0,0.1
+2023-24,Alaska Anchorage|alexander|j,Ja'Niah Alexander,Alaska Anchorage,1651.0,0.42,-0.74,0.07,-0.67,0.94,-0.27,0.54,0.27,0.8,1.7,2.4
+2023-24,Alaska Anchorage|evans|j,Jazzpher Evans,Alaska Anchorage,2427.0,0.62,-0.48,-0.06,-0.54,0.94,-0.01,0.41,0.4,1.7,-0.9,0.8
+2023-24,Alaska Anchorage|gamble|j,Jaisa Gamble,Alaska Anchorage,2008.0,0.51,-2.34,0.99,-1.35,0.94,-1.87,1.46,-0.41,-0.6,0.7,0.0
+2023-24,Alaska Anchorage|hollingshead|t,Tori Hollingshead,Alaska Anchorage,2195.0,0.56,2.79,2.73,5.52,0.94,3.27,3.2,6.46,4.2,1.5,5.7
+2023-24,Alaska Anchorage|mack|e,Elaina Mack,Alaska Anchorage,2162.0,0.55,1.37,-1.33,0.04,0.94,1.85,-0.86,0.98,3.3,1.0,4.2
+2023-24,Alaska Anchorage|pearson|k,Kya Pearson,Alaska Anchorage,1964.0,0.5,-0.97,1.11,0.13,0.94,-0.5,1.58,1.08,0.2,2.3,2.4
+2023-24,Alaska Anchorage|rabb|v,Vishe' Rabb,Alaska Anchorage,955.0,0.24,-1.34,1.85,0.52,0.94,-0.86,2.32,1.46,3.1,4.0,7.1
+2023-24,Alaska Anchorage|rabouin|s,Senya Rabouin,Alaska Anchorage,2378.0,0.6,5.15,1.09,6.24,0.94,5.62,1.56,7.18,6.2,0.9,7.1
+2023-24,Alaska Anchorage|robertson|k,Kate Robertson,Alaska Anchorage,1580.0,0.4,-1.91,0.38,-1.53,0.94,-1.44,0.85,-0.59,-4.8,2.2,-2.6
+2023-24,Alaska Anchorage|ross|m,Mia Ross,Alaska Anchorage,1566.0,0.4,-1.64,-0.66,-2.3,0.94,-1.17,-0.18,-1.35,-4.9,0.8,-4.0
+2023-24,Alaska Anchorage|walsh|n,Nessa Walsh,Alaska Anchorage,812.0,0.21,-1.28,1.56,0.28,0.94,-0.81,2.03,1.23,4.9,-1.5,3.4
+2023-24,Alaska|hopkins|e,Ekko Hopkins,Alaska,753.0,0.2,-2.89,-0.94,-3.82,-1.08,-3.43,-1.47,-4.9,-1.3,-1.7,-3.0
+2023-24,Alaska|johnson|k,Kayla Johnson,Alaska,2812.0,0.73,-0.19,-0.43,-0.62,-1.08,-0.73,-0.97,-1.7,0.0,-2.8,-2.8
+2023-24,Alaska|lindsey|t,Taryn Lindsey,Alaska,670.0,0.17,-3.6,-1.06,-4.66,-1.08,-4.14,-1.6,-5.74,-3.5,-3.7,-7.2
+2023-24,Alaska|martin|t,Tristian Martin,Alaska,676.0,0.18,-3.08,-0.25,-3.33,-1.08,-3.62,-0.79,-4.4,-4.5,-1.1,-5.6
+2023-24,Alaska|mckenney|e,Emma McKenney,Alaska,2910.0,0.75,-0.64,-1.58,-2.22,-1.08,-1.18,-2.12,-3.3,1.1,1.1,2.3
+2023-24,Alaska|nevison|a,Anna Nevison,Alaska,1155.0,0.3,-1.81,-1.59,-3.4,-1.08,-2.35,-2.13,-4.48,-1.4,-1.2,-2.6
+2023-24,Alaska|reimers|d,Destiny Reimers,Alaska,1910.0,0.49,-2.26,-0.22,-2.48,-1.08,-2.8,-0.76,-3.56,0.5,-0.6,-0.1
+2023-24,Alaska|silva|e,Ellen Silva,Alaska,2964.0,0.77,-1.19,-0.15,-1.34,-1.08,-1.73,-0.69,-2.42,-2.4,-0.8,-3.3
+2023-24,Alaska|stewart|l,Lily Stewart,Alaska,290.0,0.08,1.24,-0.48,0.76,-1.08,0.7,-1.01,-0.32,-0.1,0.1,-0.1
+2023-24,Alaska|tiulana|t,Taylor Tiulana,Alaska,694.0,0.18,-3.63,-0.67,-4.3,-1.08,-4.17,-1.21,-5.38,-7.1,3.9,-3.2
+2023-24,Alaska|van dyke|j,Jayda Van Dyke,Alaska,1497.0,0.39,-3.33,-0.35,-3.68,-1.08,-3.87,-0.89,-4.76,-3.5,-3.2,-6.7
+2023-24,Alaska|waram|h,Halle Waram,Alaska,405.0,0.1,-1.26,-0.2,-1.46,-1.08,-1.8,-0.74,-2.54,0.2,1.2,1.3
+2023-24,Alaska|wass|e,Emma Wass,Alaska,2570.0,0.67,-2.63,0.27,-2.36,-1.08,-3.17,-0.27,-3.44,-3.3,-3.6,-7.0
+2023-24,Central Washington|blodgett|s,Shelby Blodgett,Central Washington,1616.0,0.38,0.3,-0.3,-0.0,1.02,0.81,0.21,1.02,-2.4,0.6,-1.8
+2023-24,Central Washington|cai|a,Asher Cai,Central Washington,3793.0,0.9,2.42,0.6,3.02,1.02,2.93,1.11,4.04,7.7,1.9,9.6
+2023-24,Central Washington|coronado|a,Annalee Coronado,Central Washington,2701.0,0.64,0.17,-0.81,-0.63,1.02,0.69,-0.29,0.39,2.1,3.7,5.8
+2023-24,Central Washington|finch|a,Aliyah Finch,Central Washington,434.0,0.1,-0.41,1.18,0.77,1.02,0.1,1.69,1.8,1.0,-1.7,-0.7
+2023-24,Central Washington|hagemeier|b,Brinley Hagemeier,Central Washington,39.0,0.01,-0.61,-0.05,-0.66,1.02,-0.1,0.46,0.36,-0.6,-0.4,-1.1
+2023-24,Central Washington|huerta|s,Sunny Huerta,Central Washington,3331.0,0.79,0.63,-0.5,0.13,1.02,1.15,0.01,1.15,4.2,-1.0,3.2
+2023-24,Central Washington|huerta|v,Valerie Huerta,Central Washington,482.0,0.11,2.21,-1.04,1.17,1.02,2.72,-0.53,2.19,2.2,3.0,5.2
+2023-24,Central Washington|huntsinger|o,Olivia Huntsinger,Central Washington,464.0,0.11,-0.95,-0.57,-1.52,1.02,-0.44,-0.06,-0.5,-4.0,-0.4,-4.4
+2023-24,Central Washington|johnson|r,Riley Johnson,Central Washington,975.0,0.23,-1.82,-0.93,-2.75,1.02,-1.31,-0.42,-1.73,-5.2,-3.9,-9.0
+2023-24,Central Washington|leishman|r,Rylee Leishman,Central Washington,220.0,0.05,-1.5,-0.26,-1.76,1.02,-0.99,0.25,-0.73,-1.2,-1.2,-2.5
+2023-24,Central Washington|maeda|t,Tori Maeda,Central Washington,1515.0,0.36,1.13,-1.46,-0.33,1.02,1.64,-0.95,0.69,2.7,-1.0,1.7
+2023-24,Central Washington|marsh|k,Keira Marsh,Central Washington,1361.0,0.32,-0.29,-0.37,-0.67,1.02,0.22,0.14,0.36,5.1,-2.9,2.2
+2023-24,Central Washington|sims|c,Capri Sims,Central Washington,2723.0,0.64,1.66,0.3,1.96,1.02,2.17,0.81,2.98,-2.6,1.9,-0.7
+2023-24,Central Washington|smith|m,Malia Smith,Central Washington,1489.0,0.35,0.29,-1.88,-1.59,1.02,0.8,-1.37,-0.57,1.2,-3.3,-2.1
+2023-24,MSU Billings|andreas|n,Natalie Andreas,MSU Billings,949.0,0.19,-0.98,-0.66,-1.64,1.28,-0.34,-0.02,-0.36,1.0,1.3,2.2
+2023-24,MSU Billings|bad bear|k,Kola Bad Bear,MSU Billings,3305.0,0.67,4.48,1.09,5.57,1.28,5.12,1.73,6.85,6.8,6.6,13.4
+2023-24,MSU Billings|baumann|l,Layla Baumann,MSU Billings,292.0,0.06,-0.51,-0.49,-1.0,1.28,0.13,0.15,0.28,1.7,-5.4,-3.7
+2023-24,MSU Billings|boyce|d,Dyauni Boyce,MSU Billings,3642.0,0.74,2.41,-0.11,2.3,1.28,3.05,0.53,3.59,-0.1,-2.4,-2.4
+2023-24,MSU Billings|burkhart|a,Avery Burkhart,MSU Billings,157.0,0.03,-1.36,0.52,-0.84,1.28,-0.72,1.16,0.44,0.8,-0.7,0.1
+2023-24,MSU Billings|giese|a,Aspen Giese,MSU Billings,3475.0,0.71,2.11,-0.02,2.1,1.28,2.75,0.62,3.38,4.2,1.3,5.5
+2023-24,MSU Billings|grossman|k,Kaitlin Grossman,MSU Billings,971.0,0.2,-2.33,1.26,-1.07,1.28,-1.69,1.9,0.21,0.2,-0.3,-0.0
+2023-24,MSU Billings|montague|s,Shayla Montague,MSU Billings,3309.0,0.68,2.46,-1.18,1.28,1.28,3.1,-0.54,2.56,2.9,-0.9,2.0
+2023-24,MSU Billings|nelson|k,Kortney Nelson,MSU Billings,3738.0,0.76,2.83,-0.03,2.8,1.28,3.47,0.61,4.08,6.1,1.0,7.1
+2023-24,MSU Billings|williams|c,Chloe Williams,MSU Billings,2735.0,0.56,-0.64,0.88,0.24,1.28,0.0,1.52,1.52,0.8,4.9,5.7
+2023-24,MSU Billings|zahn|d,Danielle Zahn,MSU Billings,1929.0,0.39,-0.5,-0.98,-1.48,1.28,0.14,-0.34,-0.19,-4.6,-0.3,-4.8
+2023-24,Northwest Nazarene|bruegman|b,Beaux Bruegman,Northwest Nazarene,1934.0,0.54,-1.71,-1.03,-2.74,-1.15,-2.29,-1.61,-3.9,-1.3,-1.0,-2.3
+2023-24,Northwest Nazarene|clark|e,Emma Clark,Northwest Nazarene,2476.0,0.69,0.27,0.08,0.36,-1.15,-0.3,-0.49,-0.8,0.7,-0.1,0.7
+2023-24,Northwest Nazarene|clark|k,Kendall Clark,Northwest Nazarene,4632.0,1.29,-0.32,-0.61,-0.93,-1.15,-0.89,-1.19,-2.08,-5.1,-0.8,-5.9
+2023-24,Northwest Nazarene|davis|s,Shawnacee Davis,Northwest Nazarene,1585.0,0.44,-1.95,0.03,-1.92,-1.15,-2.52,-0.55,-3.07,3.6,2.7,6.3
+2023-24,Northwest Nazarene|gebers|m,Madeline Gebers,Northwest Nazarene,2401.0,0.67,3.01,0.61,3.62,-1.15,2.43,0.04,2.47,6.1,-4.0,2.1
+2023-24,Northwest Nazarene|james|h,Hilary James,Northwest Nazarene,2009.0,0.56,-1.7,-0.19,-1.89,-1.15,-2.27,-0.77,-3.04,-1.6,-2.3,-3.9
+2023-24,Northwest Nazarene|knishka|c,Cami Knishka,Northwest Nazarene,1283.0,0.36,-1.84,0.81,-1.03,-1.15,-2.41,0.23,-2.18,-2.7,0.4,-2.4
+2023-24,Northwest Nazarene|lee|e,Elliett Lee,Northwest Nazarene,147.0,0.04,0.08,-0.71,-0.63,-1.15,-0.5,-1.28,-1.78,2.0,-1.3,0.7
+2023-24,Northwest Nazarene|sauvao|s,Siona Sauvao,Northwest Nazarene,125.0,0.03,-0.56,-0.07,-0.63,-1.15,-1.13,-0.65,-1.78,0.2,-5.3,-5.1
+2023-24,Northwest Nazarene|schelhaas|h,Hallee Schelhaas,Northwest Nazarene,18.0,0.0,0.4,-0.1,0.29,-1.15,-0.18,-0.68,-0.86,0.4,0.0,0.5
+2023-24,Northwest Nazarene|waid|l,Loy Waid,Northwest Nazarene,1402.0,0.39,-1.43,0.36,-1.07,-1.15,-2.01,-0.22,-2.22,-0.6,0.1,-0.5
+2023-24,Saint Martin's|brown|m,Madelyn Brown,Saint Martin's,2098.0,0.64,-2.24,-1.19,-3.44,-1.02,-2.75,-1.7,-4.46,0.8,-0.7,0.1
+2023-24,Saint Martin's|clear|r,Rian Clear,Saint Martin's,386.0,0.12,-0.85,-0.43,-1.28,-1.02,-1.36,-0.94,-2.3,-2.1,-4.0,-6.0
+2023-24,Saint Martin's|currius|l,Laia Currius,Saint Martin's,716.0,0.22,-0.83,0.78,-0.05,-1.02,-1.34,0.27,-1.07,0.0,-0.2,-0.1
+2023-24,Saint Martin's|galbraith|a,Anjel Galbraith,Saint Martin's,3002.0,0.91,0.07,0.15,0.21,-1.02,-0.44,-0.37,-0.81,-1.6,-2.6,-4.2
+2023-24,Saint Martin's|koki|l,Lilly Koki,Saint Martin's,460.0,0.14,-2.13,-0.26,-2.38,-1.02,-2.64,-0.77,-3.41,-1.7,0.9,-0.8
+2023-24,Saint Martin's|lamet|s,Sarah Lamet,Saint Martin's,1828.0,0.56,-2.32,-0.19,-2.51,-1.02,-2.83,-0.7,-3.53,-4.8,1.7,-3.1
+2023-24,Saint Martin's|morris|l,Lauryn Morris,Saint Martin's,1991.0,0.61,-0.26,0.06,-0.2,-1.02,-0.77,-0.45,-1.22,-0.6,-2.3,-2.9
+2023-24,Saint Martin's|reed|i,Iternite Reed,Saint Martin's,335.0,0.1,-1.23,-0.4,-1.63,-1.02,-1.74,-0.91,-2.65,-1.4,-0.5,-1.8
+2023-24,Saint Martin's|rios|j,Jlynn Rios,Saint Martin's,332.0,0.1,-0.98,0.28,-0.71,-1.02,-1.49,-0.24,-1.73,-0.2,0.9,0.7
+2023-24,Saint Martin's|rios|k,Kiana Rios,Saint Martin's,2029.0,0.62,-0.25,-0.24,-0.49,-1.02,-0.76,-0.75,-1.51,1.0,1.9,2.9
+2023-24,Saint Martin's|smith|k,Keeli Jade Smith,Saint Martin's,1851.0,0.56,-2.29,0.54,-1.75,-1.02,-2.8,0.03,-2.77,-3.1,1.9,-1.3
+2023-24,Saint Martin's|smith|s,Shalyse Smith,Saint Martin's,1119.0,0.34,-1.2,1.78,0.58,-1.02,-1.71,1.27,-0.44,-2.2,2.8,0.7
+2023-24,Saint Martin's|sopak|l,Leah Sopak,Saint Martin's,301.0,0.09,-2.15,-0.72,-2.87,-1.02,-2.66,-1.23,-3.89,-2.3,0.8,-1.5
+2023-24,Seattle Pacific|beirne|h,Hunter Beirne,Seattle Pacific,2898.0,0.72,-1.18,-0.64,-1.82,0.11,-1.12,-0.58,-1.71,-3.1,-0.3,-3.4
+2023-24,Seattle Pacific|berry|s,Schuyler Berry,Seattle Pacific,2864.0,0.71,0.1,0.31,0.41,0.11,0.16,0.37,0.52,-1.0,-0.3,-1.3
+2023-24,Seattle Pacific|bishop|e,Emilia Bishop,Seattle Pacific,773.0,0.19,-1.0,0.43,-0.58,0.11,-0.95,0.48,-0.46,1.0,0.6,1.6
+2023-24,Seattle Pacific|carlisle|j,Jalena Carlisle,Seattle Pacific,545.0,0.14,-5.5,0.2,-5.3,0.11,-5.45,0.25,-5.19,-5.1,0.0,-5.1
+2023-24,Seattle Pacific|kearns|l,Layne Kearns,Seattle Pacific,1961.0,0.49,-2.53,0.44,-2.09,0.11,-2.47,0.5,-1.98,-1.3,2.3,1.0
+2023-24,Seattle Pacific|lavigne|j,Julia Lavigne,Seattle Pacific,6.0,0.0,-0.28,-0.09,-0.37,0.11,-0.22,-0.04,-0.26,-0.5,-0.7,-1.2
+2023-24,Seattle Pacific|leasure|g,Grace Leasure,Seattle Pacific,1075.0,0.27,-1.32,0.07,-1.25,0.11,-1.26,0.12,-1.14,0.4,1.3,1.7
+2023-24,Seattle Pacific|marlow|h,Hailey Marlow,Seattle Pacific,2359.0,0.59,-2.22,-0.53,-2.75,0.11,-2.17,-0.47,-2.64,-1.7,-0.7,-2.4
+2023-24,Seattle Pacific|mayer|o,Olivia Mayer,Seattle Pacific,3113.0,0.78,1.53,1.28,2.82,0.11,1.59,1.34,2.93,2.1,1.2,3.3
+2023-24,Seattle Pacific|ohta|h,Haylie-Anne Ohta,Seattle Pacific,2147.0,0.54,-1.61,-0.91,-2.52,0.11,-1.55,-0.85,-2.4,3.6,2.1,5.7
+2023-24,Seattle Pacific|weatherspoon|l,Lolo Weatherspoon,Seattle Pacific,2296.0,0.57,-2.51,-0.41,-2.92,0.11,-2.45,-0.35,-2.81,-2.6,-0.9,-3.5
+2023-24,Simon Fraser|charity|n,Natalie Charity,Simon Fraser,820.0,0.17,-4.48,-0.73,-5.21,0.45,-4.26,-0.51,-4.77,-5.7,-1.0,-6.7
+2023-24,Simon Fraser|curley|n,Natalie Curley,Simon Fraser,56.0,0.01,-0.24,1.09,0.86,0.45,-0.01,1.32,1.3,1.0,0.2,1.2
+2023-24,Simon Fraser|cutler|g,Gemma Cutler,Simon Fraser,3114.0,0.66,0.09,1.77,1.86,0.45,0.31,1.99,2.31,2.2,5.1,7.3
+2023-24,Simon Fraser|dulai|a,Arman Dulai,Simon Fraser,1869.0,0.4,-1.36,0.28,-1.09,0.45,-1.14,0.5,-0.64,3.2,-0.4,2.8
+2023-24,Simon Fraser|gardner|m,Makenna Gardner,Simon Fraser,3000.0,0.64,-0.82,-0.01,-0.83,0.45,-0.6,0.22,-0.38,-2.2,1.1,-1.1
+2023-24,Simon Fraser|gill|s,Sahnya Gill,Simon Fraser,262.0,0.06,-1.08,0.23,-0.85,0.45,-0.86,0.46,-0.4,-2.4,-1.4,-3.8
+2023-24,Simon Fraser|killins|g,Grace Killins,Simon Fraser,2713.0,0.58,0.07,-0.87,-0.79,0.45,0.3,-0.64,-0.34,-0.9,-3.7,-4.6
+2023-24,Simon Fraser|loukes|r,Rachel Loukes,Simon Fraser,2427.0,0.51,-1.16,1.01,-0.14,0.45,-0.93,1.24,0.31,3.3,0.4,3.7
+2023-24,Simon Fraser|quirke|r,Rilyn Quirke,Simon Fraser,705.0,0.15,-2.35,-0.91,-3.26,0.45,-2.12,-0.68,-2.81,-5.6,-0.3,-5.8
+2023-24,Simon Fraser|shelvey|m,Myrlaine Shelvey,Simon Fraser,1649.0,0.35,1.43,0.39,1.83,0.45,1.66,0.62,2.28,4.3,1.1,5.5
+2023-24,Simon Fraser|stewart|k,Kyra Stewart,Simon Fraser,323.0,0.07,-2.5,-0.44,-2.94,0.45,-2.28,-0.22,-2.5,-3.0,0.7,-2.3
+2023-24,Simon Fraser|tetteh wayoe|k,Kaitlin Tetteh-Wayoe,Simon Fraser,295.0,0.06,0.01,-0.35,-0.34,0.45,0.23,-0.13,0.1,2.2,3.3,5.5
+2023-24,Simon Fraser|wisotzki|j,Jessica Wisotzki,Simon Fraser,2917.0,0.62,2.18,-0.93,1.25,0.45,2.41,-0.71,1.7,3.3,3.3,6.6
+2023-24,Simon Fraser|wisotzki|s,Sophia Wisotzki,Simon Fraser,3434.0,0.73,-0.24,0.04,-0.2,0.45,-0.02,0.27,0.25,0.4,-3.9,-3.5
+2023-24,Western Oregon|arnold|g,Gracie Arnold,Western Oregon,173.0,0.06,-0.6,0.41,-0.19,-1.05,-1.12,-0.11,-1.24,-0.9,-0.6,-1.5
+2023-24,Western Oregon|baker|g,Gretta Baker,Western Oregon,620.0,0.2,-1.04,-0.83,-1.87,-1.05,-1.56,-1.36,-2.92,0.7,1.9,2.7
+2023-24,Western Oregon|dawkins|k,Kiylynn Dawkins,Western Oregon,1641.0,0.53,1.79,0.51,2.3,-1.05,1.27,-0.02,1.25,3.2,2.6,5.9
+2023-24,Western Oregon|harman|a,Ally Harman,Western Oregon,1638.0,0.52,0.05,-1.37,-1.33,-1.05,-0.48,-1.9,-2.38,-3.0,-0.6,-3.6
+2023-24,Western Oregon|harris|m,Michaela Harris,Western Oregon,37.0,0.01,-1.03,-0.2,-1.23,-1.05,-1.56,-0.72,-2.28,0.4,-1.1,-0.7
+2023-24,Western Oregon|hopkins|h,Hanne Hopkins,Western Oregon,1581.0,0.51,-0.34,-0.44,-0.78,-1.05,-0.87,-0.96,-1.83,1.6,-3.4,-1.8
+2023-24,Western Oregon|kanoho|k,Kya Kanoho,Western Oregon,371.0,0.12,-0.72,-0.95,-1.67,-1.05,-1.24,-1.48,-2.72,-1.5,-1.4,-2.9
+2023-24,Western Oregon|mcclave|a,Ana McClave,Western Oregon,1016.0,0.33,2.47,1.26,3.74,-1.05,1.95,0.74,2.69,2.3,2.0,4.3
+2023-24,Western Oregon|mcclave|c,Cali McClave,Western Oregon,2520.0,0.81,-0.17,1.2,1.03,-1.05,-0.7,0.68,-0.02,-0.0,-1.5,-1.6
+2023-24,Western Oregon|noyes|j,Jodi Noyes,Western Oregon,1007.0,0.32,0.01,-0.13,-0.13,-1.05,-0.52,-0.66,-1.17,-1.3,-2.1,-3.4
+2023-24,Western Oregon|pedrojetti|b,Bella Pedrojetti,Western Oregon,2409.0,0.77,-0.85,-1.79,-2.65,-1.05,-1.38,-2.32,-3.7,0.5,-1.9,-1.4
+2023-24,Western Oregon|ramos|k,Kailiana Ramos,Western Oregon,292.0,0.09,-1.25,-0.31,-1.57,-1.05,-1.78,-0.84,-2.62,-2.9,-0.8,-3.8
+2023-24,Western Oregon|youngblood|t,Triniti Youngblood,Western Oregon,2308.0,0.74,-0.78,0.24,-0.54,-1.05,-1.3,-0.29,-1.59,-2.9,1.5,-1.4
+2023-24,Western Washington|bass|k,Kk Bass,Western Washington,371.0,0.1,0.03,-0.84,-0.81,1.18,0.62,-0.25,0.37,0.1,-3.0,-2.9
+2023-24,Western Washington|brockman|e,Ellee Brockman,Western Washington,148.0,0.04,-0.73,0.5,-0.23,1.18,-0.14,1.09,0.94,0.0,-1.3,-1.3
+2023-24,Western Washington|dykstra|d,Demi Dykstra,Western Washington,1053.0,0.27,-1.72,-0.57,-2.3,1.18,-1.14,0.01,-1.12,0.4,-1.8,-1.4
+2023-24,Western Washington|dykstra|r,Riley Dykstra,Western Washington,2920.0,0.76,1.69,-0.71,0.98,1.18,2.28,-0.12,2.15,4.5,0.7,5.2
+2023-24,Western Washington|garrison|a,Aspen Garrison,Western Washington,1895.0,0.49,-1.81,1.04,-0.78,1.18,-1.23,1.62,0.4,-0.2,6.5,6.3
+2023-24,Western Washington|grandbois|m,Maddy Grandbois,Western Washington,1953.0,0.51,0.45,-0.42,0.03,1.18,1.04,0.17,1.21,-4.0,-2.1,-6.1
+2023-24,Western Washington|oberg|m,Mason Oberg,Western Washington,2547.0,0.66,2.31,-1.02,1.29,1.18,2.9,-0.43,2.46,-0.9,2.2,1.3
+2023-24,Western Washington|peterson|s,Stephanie Peterson,Western Washington,2864.0,0.74,1.74,2.32,4.06,1.18,2.32,2.91,5.24,4.4,1.9,6.3
+2023-24,Western Washington|walling|b,Brooke Walling,Western Washington,3237.0,0.84,4.34,1.68,6.02,1.18,4.93,2.27,7.2,6.1,3.4,9.5
+2023-24,Western Washington|watts|j,Jadyn Watts,Western Washington,595.0,0.15,-2.77,-0.72,-3.49,1.18,-2.18,-0.13,-2.32,-5.8,-1.3,-7.1
+2023-24,Western Washington|wikstrom|o,Olivia Wikstrom,Western Washington,1685.0,0.44,0.62,0.0,0.62,1.18,1.2,0.59,1.8,6.3,1.4,7.7
+2024-25,Alaska Anchorage|alexander|j,Ja'Niah Alexander,Alaska Anchorage,2176.0,0.47,0.23,0.7,0.94,2.32,1.39,1.86,3.26,-0.0,2.2,2.1
+2024-25,Alaska Anchorage|evans|j,Jazzpher Evans,Alaska Anchorage,2684.0,0.58,2.68,0.11,2.8,2.32,3.84,1.27,5.12,2.5,-1.2,1.3
+2024-25,Alaska Anchorage|gamble|j,Jaisa Gamble,Alaska Anchorage,2805.0,0.6,0.41,1.36,1.77,2.32,1.57,2.52,4.09,3.0,3.8,6.8
+2024-25,Alaska Anchorage|graham|t,Telia Graham,Alaska Anchorage,140.0,0.03,-0.62,0.6,-0.02,2.32,0.54,1.76,2.3,0.5,1.0,1.5
+2024-25,Alaska Anchorage|hollingshead|t,Tori Hollingshead,Alaska Anchorage,2799.0,0.6,2.58,2.57,5.15,2.32,3.74,3.73,7.47,5.2,3.8,9.0
+2024-25,Alaska Anchorage|koehne|h,Hedda Koehne,Alaska Anchorage,1869.0,0.4,-1.21,0.73,-0.48,2.32,-0.05,1.89,1.84,0.7,-0.9,-0.2
+2024-25,Alaska Anchorage|long|e,Emilia Long,Alaska Anchorage,2871.0,0.62,3.97,3.9,7.87,2.32,5.13,5.06,10.19,3.8,7.0,10.8
+2024-25,Alaska Anchorage|mack|e,Elaina Mack,Alaska Anchorage,3036.0,0.65,1.58,-1.03,0.55,2.32,2.74,0.13,2.87,4.1,2.1,6.2
+2024-25,Alaska Anchorage|muranaka|n,Noa Muranaka,Alaska Anchorage,342.0,0.07,-0.7,0.27,-0.43,2.32,0.46,1.43,1.89,2.5,1.3,3.8
+2024-25,Alaska Anchorage|rean|a,Ashlyn Rean,Alaska Anchorage,3236.0,0.69,0.58,2.14,2.72,2.32,1.74,3.3,5.04,2.8,5.6,8.4
+2024-25,Alaska Anchorage|sirowich|k,Kenzie Sirowich,Alaska Anchorage,1346.0,0.29,0.69,0.8,1.49,2.32,1.85,1.96,3.81,1.6,3.4,5.0
+2024-25,Alaska|brady|a,Amelia Brady,Alaska,1179.0,0.33,-1.64,-0.3,-1.95,-2.5,-2.89,-1.55,-4.45,-2.4,-2.5,-4.9
+2024-25,Alaska|clark|b,Bobbi Clark,Alaska,1070.0,0.3,-2.82,-0.26,-3.08,-2.5,-4.07,-1.51,-5.58,-3.1,-0.9,-4.1
+2024-25,Alaska|freeman|e,Emily Freeman,Alaska,2535.0,0.71,-0.86,-1.93,-2.78,-2.5,-2.11,-3.18,-5.28,2.3,-2.3,-0.1
+2024-25,Alaska|gillespie|g,Grace Gillespie,Alaska,82.0,0.02,-0.44,-0.46,-0.9,-2.5,-1.69,-1.71,-3.4,-0.8,-0.0,-0.8
+2024-25,Alaska|hart|m,McKayla Hart,Alaska,192.0,0.05,-0.53,0.13,-0.4,-2.5,-1.78,-1.12,-2.9,0.6,-0.2,0.4
+2024-25,Alaska|johnson|k,Kayla Johnson,Alaska,838.0,0.23,-0.05,0.59,0.53,-2.5,-1.3,-0.66,-1.96,-0.2,-1.3,-1.5
+2024-25,Alaska|lomax|m,Miranda Lomax,Alaska,2321.0,0.65,0.79,-1.35,-0.56,-2.5,-0.46,-2.6,-3.06,-2.1,-3.2,-5.3
+2024-25,Alaska|martin|t,Tristian Martin,Alaska,1126.0,0.31,-1.46,-0.23,-1.68,-2.5,-2.71,-1.48,-4.18,2.1,0.3,2.3
+2024-25,Alaska|nevison|a,Anna Nevison,Alaska,692.0,0.19,-1.93,-1.47,-3.4,-2.5,-3.18,-2.72,-5.9,-2.3,-2.4,-4.7
+2024-25,Alaska|pilot|t,Taylor Pilot,Alaska,2029.0,0.57,-1.26,0.78,-0.48,-2.5,-2.51,-0.47,-2.98,-1.9,-0.2,-2.2
+2024-25,Alaska|reimers|d,Destiny Reimers,Alaska,2385.0,0.67,-0.84,1.54,0.7,-2.5,-2.09,0.29,-1.8,1.4,-0.9,0.5
+2024-25,Alaska|tiulana|t,Taylor Tiulana,Alaska,1083.0,0.3,-2.55,-0.94,-3.49,-2.5,-3.8,-2.19,-5.99,-1.5,-1.1,-2.7
+2024-25,Alaska|van dyke|j,Jayda Van Dyke,Alaska,2039.0,0.57,-0.94,-0.43,-1.36,-2.5,-2.19,-1.68,-3.86,-2.8,-1.8,-4.6
+2024-25,Alaska|waram|h,Halle Waram,Alaska,312.0,0.09,-2.46,-0.45,-2.91,-2.5,-3.71,-1.7,-5.41,-0.9,-0.0,-1.0
+2024-25,Central Washington|blodgett|s,Shelby Blodgett,Central Washington,1607.0,0.4,-0.2,0.58,0.38,1.28,0.44,1.22,1.66,-0.1,1.5,1.4
+2024-25,Central Washington|cai|a,Asher Cai,Central Washington,3279.0,0.82,2.08,0.6,2.67,1.28,2.71,1.24,3.95,4.5,2.6,7.1
+2024-25,Central Washington|coronado|a,Annalee Coronado,Central Washington,2431.0,0.61,0.33,-0.76,-0.44,1.28,0.97,-0.12,0.84,2.1,0.1,2.2
+2024-25,Central Washington|demott|j,Jordy DeMott,Central Washington,473.0,0.12,-1.78,-0.22,-2.0,1.28,-1.14,0.42,-0.72,-2.6,0.8,-1.8
+2024-25,Central Washington|finch|a,Aliyah Finch,Central Washington,897.0,0.22,-0.45,0.25,-0.2,1.28,0.19,0.89,1.08,-0.1,2.5,2.4
+2024-25,Central Washington|huerta|s,Sunny Huerta,Central Washington,3662.0,0.92,2.81,-0.93,1.87,1.28,3.45,-0.29,3.15,2.8,1.0,3.8
+2024-25,Central Washington|johnson|r,Riley Johnson,Central Washington,321.0,0.08,0.98,-0.36,0.61,1.28,1.62,0.27,1.89,0.5,-0.3,0.2
+2024-25,Central Washington|leishman|r,Rylee Leishman,Central Washington,191.0,0.05,-1.46,-0.74,-2.19,1.28,-0.82,-0.1,-0.92,-0.8,-1.6,-2.4
+2024-25,Central Washington|marsh|k,Keira Marsh,Central Washington,1292.0,0.32,-1.98,-1.12,-3.1,1.28,-1.34,-0.48,-1.82,2.9,-1.7,1.2
+2024-25,Central Washington|shaw|e,Emily Shaw,Central Washington,451.0,0.11,0.84,-1.14,-0.29,1.28,1.48,-0.5,0.98,2.1,-0.3,1.8
+2024-25,Central Washington|sims|c,Capri Sims,Central Washington,2696.0,0.68,0.7,0.78,1.47,1.28,1.34,1.42,2.75,2.6,1.0,3.6
+2024-25,Central Washington|smith|m,Malia Smith,Central Washington,2636.0,0.66,0.27,-2.12,-1.85,1.28,0.91,-1.48,-0.57,-0.5,-0.3,-0.8
+2024-25,MSU Billings|baumann|l,Layla Baumann,MSU Billings,2037.0,0.49,-0.22,-1.71,-1.93,1.11,0.34,-1.15,-0.81,2.2,2.1,4.2
+2024-25,MSU Billings|boyce|d,Dyauni Boyce,MSU Billings,3434.0,0.83,1.67,0.47,2.13,1.11,2.22,1.02,3.25,0.6,3.2,3.8
+2024-25,MSU Billings|browning|i,Indie Browning,MSU Billings,528.0,0.13,-0.29,-1.32,-1.61,1.11,0.27,-0.77,-0.5,1.7,-2.7,-1.0
+2024-25,MSU Billings|burkhart|a,Avery Burkhart,MSU Billings,117.0,0.03,-1.38,0.37,-1.01,1.11,-0.82,0.93,0.1,-0.8,-1.3,-2.0
+2024-25,MSU Billings|finn|b,Bailey Finn,MSU Billings,188.0,0.05,-0.53,-0.59,-1.12,1.11,0.02,-0.03,-0.0,-0.3,-1.7,-2.0
+2024-25,MSU Billings|giese|a,Aspen Giese,MSU Billings,3516.0,0.85,3.19,0.28,3.47,1.11,3.75,0.83,4.58,3.1,3.4,6.5
+2024-25,MSU Billings|grossman|k,Kaitlin Grossman,MSU Billings,2429.0,0.59,-1.51,0.72,-0.79,1.11,-0.96,1.28,0.32,-0.2,-0.5,-0.8
+2024-25,MSU Billings|hamilton|k,Katelyn Hamilton,MSU Billings,82.0,0.02,-0.96,-0.46,-1.42,1.11,-0.4,0.09,-0.31,-0.8,-0.2,-1.0
+2024-25,MSU Billings|koester|c,Camryn Koester,MSU Billings,61.0,0.01,-1.04,0.2,-0.83,1.11,-0.48,0.76,0.28,-0.8,-0.2,-0.9
+2024-25,MSU Billings|ligocki|a,Alli Ligocki,MSU Billings,164.0,0.04,-0.72,-0.08,-0.79,1.11,-0.16,0.48,0.32,-0.6,-0.5,-1.1
+2024-25,MSU Billings|louie|c,Chenoa Louie,MSU Billings,1296.0,0.31,-0.41,0.31,-0.1,1.11,0.15,0.87,1.01,-0.0,1.2,1.2
+2024-25,MSU Billings|nelson|k,Kortney Nelson,MSU Billings,3492.0,0.85,1.91,0.16,2.07,1.11,2.46,0.72,3.18,1.7,3.6,5.3
+2024-25,MSU Billings|williams|c,Chloe Williams,MSU Billings,3235.0,0.79,0.58,0.37,0.95,1.11,1.14,0.93,2.06,3.1,-0.3,2.7
+2024-25,Northwest Nazarene|bruegman|b,Beaux Bruegman,Northwest Nazarene,1589.0,0.36,-0.74,-0.73,-1.47,-0.25,-0.87,-0.85,-1.72,2.2,-3.3,-1.1
+2024-25,Northwest Nazarene|clark|k,Kendall Clark,Northwest Nazarene,5839.0,1.33,0.72,-0.26,0.46,-0.25,0.59,-0.38,0.21,1.3,-0.0,1.2
+2024-25,Northwest Nazarene|clemons|s,Sadi Clemons,Northwest Nazarene,933.0,0.21,-0.6,0.42,-0.19,-0.25,-0.73,0.29,-0.44,0.3,2.1,2.3
+2024-25,Northwest Nazarene|davis|s,Shawnacee Davis,Northwest Nazarene,1899.0,0.43,-3.45,-0.96,-4.41,-0.25,-3.58,-1.08,-4.66,-2.7,-0.9,-3.6
+2024-25,Northwest Nazarene|deharo|c,Chloe Deharo,Northwest Nazarene,2618.0,0.6,-0.38,0.87,0.49,-0.25,-0.51,0.75,0.24,2.8,1.8,4.6
+2024-25,Northwest Nazarene|edlefsen kessinger|r,Rylie Edlefsen Kessinger,Northwest Nazarene,439.0,0.1,0.27,-0.43,-0.15,-0.25,0.15,-0.55,-0.4,1.0,-0.3,0.7
+2024-25,Northwest Nazarene|edlefsen|r,Rylie Edlefsen,Northwest Nazarene,600.0,0.14,-0.43,-0.36,-0.79,-0.25,-0.55,-0.49,-1.04,1.2,-0.7,0.4
+2024-25,Northwest Nazarene|gebers|m,Madeline Gebers,Northwest Nazarene,2810.0,0.64,1.45,0.18,1.63,-0.25,1.32,0.05,1.38,1.0,-1.4,-0.4
+2024-25,Northwest Nazarene|lee|e,Elliett Lee,Northwest Nazarene,261.0,0.06,-0.72,-0.21,-0.92,-0.25,-0.84,-0.33,-1.17,1.8,-0.2,1.5
+2024-25,Northwest Nazarene|schelhaas|h,Hallee Schelhaas,Northwest Nazarene,42.0,0.01,-0.19,-0.35,-0.53,-0.25,-0.31,-0.47,-0.78,-0.5,0.2,-0.3
+2024-25,Northwest Nazarene|starr|d,Danika Starr,Northwest Nazarene,1305.0,0.3,-0.4,0.46,0.06,-0.25,-0.53,0.34,-0.19,0.4,1.4,1.7
+2024-25,Northwest Nazarene|waid|l,Loy Waid,Northwest Nazarene,1927.0,0.44,-0.64,0.5,-0.14,-0.25,-0.76,0.37,-0.39,-1.1,0.8,-0.4
+2024-25,Northwest Nazarene|wells|j,Jené Wells,Northwest Nazarene,1633.0,0.37,-2.94,-0.24,-3.18,-0.25,-3.06,-0.37,-3.43,0.8,-0.0,0.8
+2024-25,Saint Martin's|booster|k,Kasey Booster,Saint Martin's,1132.0,0.29,0.35,-1.01,-0.66,0.52,0.61,-0.74,-0.14,1.3,-0.5,0.8
+2024-25,Saint Martin's|brown|m,Madelyn Brown,Saint Martin's,2499.0,0.64,0.07,-0.77,-0.7,0.52,0.33,-0.5,-0.18,0.1,1.8,1.9
+2024-25,Saint Martin's|hatchett|m,Mya Hatchett,Saint Martin's,803.0,0.2,-0.43,-0.25,-0.68,0.52,-0.17,0.01,-0.16,0.9,0.4,1.4
+2024-25,Saint Martin's|hill|l,Laiken Hill,Saint Martin's,1104.0,0.28,-1.82,-1.03,-2.85,0.52,-1.56,-0.77,-2.33,1.0,3.0,4.0
+2024-25,Saint Martin's|koki|l,Lilly Koki,Saint Martin's,73.0,0.02,-1.56,-0.3,-1.86,0.52,-1.3,-0.04,-1.34,-0.7,-0.9,-1.6
+2024-25,Saint Martin's|lamet|s,Sarah Lamet,Saint Martin's,1810.0,0.46,-1.64,0.74,-0.9,0.52,-1.38,1.0,-0.37,-1.2,1.6,0.4
+2024-25,Saint Martin's|lopez|s,Sabrina Lopez,Saint Martin's,626.0,0.16,-2.42,0.08,-2.34,0.52,-2.16,0.34,-1.82,-0.7,-0.7,-1.4
+2024-25,Saint Martin's|oaster|a,Avery Oaster,Saint Martin's,1947.0,0.5,0.22,0.55,0.77,0.52,0.48,0.81,1.3,-0.4,2.3,1.9
+2024-25,Saint Martin's|reed|i,Iternite Reed,Saint Martin's,1419.0,0.36,-1.12,0.78,-0.34,0.52,-0.86,1.04,0.18,-2.2,0.3,-1.9
+2024-25,Saint Martin's|rios|j,Jlynn Rios,Saint Martin's,174.0,0.04,-0.14,-0.64,-0.78,0.52,0.12,-0.38,-0.26,1.4,-1.4,0.0
+2024-25,Saint Martin's|rios|k,Kiana Rios,Saint Martin's,2761.0,0.7,0.66,0.37,1.03,0.52,0.92,0.63,1.55,0.4,2.3,2.6
+2024-25,Saint Martin's|smith|k,Keeli Jade Smith,Saint Martin's,1811.0,0.46,-2.07,0.55,-1.52,0.52,-1.81,0.81,-1.0,-1.5,-0.1,-1.6
+2024-25,Saint Martin's|travis|j,Jada Travis,Saint Martin's,3477.0,0.89,1.81,0.38,2.19,0.52,2.07,0.64,2.71,3.4,0.9,4.3
+2024-25,Seattle Pacific|beirne|h,Hunter Beirne,Seattle Pacific,3747.0,0.83,0.78,-1.03,-0.25,-1.28,0.14,-1.67,-1.53,0.8,0.1,1.0
+2024-25,Seattle Pacific|bergevin|p,Peyton Bergevin,Seattle Pacific,257.0,0.06,-2.39,-0.78,-3.17,-1.28,-3.03,-1.42,-4.45,-0.0,-0.2,-0.3
+2024-25,Seattle Pacific|berry|s,Schuyler Berry,Seattle Pacific,1132.0,0.25,-0.56,0.01,-0.55,-1.28,-1.2,-0.63,-1.83,-1.4,-0.5,-1.9
+2024-25,Seattle Pacific|bishop|e,Emilia Bishop,Seattle Pacific,1581.0,0.35,-0.24,-0.16,-0.4,-1.28,-0.87,-0.8,-1.67,-2.5,-1.6,-4.1
+2024-25,Seattle Pacific|kearns|l,Layne Kearns,Seattle Pacific,3146.0,0.7,-0.25,0.1,-0.16,-1.28,-0.89,-0.54,-1.44,2.6,-2.8,-0.2
+2024-25,Seattle Pacific|lavigne|j,Julia Lavigne,Seattle Pacific,678.0,0.15,-2.82,0.57,-2.25,-1.28,-3.46,-0.07,-3.53,-0.5,-0.1,-0.6
+2024-25,Seattle Pacific|leasure|g,Grace Leasure,Seattle Pacific,1807.0,0.4,-2.65,0.6,-2.05,-1.28,-3.29,-0.03,-3.32,-2.3,-1.7,-3.9
+2024-25,Seattle Pacific|mertes|g,Grace Mertes,Seattle Pacific,763.0,0.17,-1.4,-1.23,-2.63,-1.28,-2.04,-1.87,-3.91,-0.1,0.3,0.3
+2024-25,Seattle Pacific|ohta|h,Haylie-Anne Ohta,Seattle Pacific,2273.0,0.5,-0.44,-1.48,-1.92,-1.28,-1.08,-2.12,-3.2,-1.6,-2.2,-3.8
+2024-25,Seattle Pacific|rubino|m,Madison Rubino,Seattle Pacific,1932.0,0.43,-2.39,1.48,-0.91,-1.28,-3.03,0.84,-2.19,0.4,-1.9,-1.4
+2024-25,Seattle Pacific|sharp|p,Phoenix Sharp,Seattle Pacific,74.0,0.02,-0.87,-0.26,-1.12,-1.28,-1.51,-0.9,-2.4,0.1,0.4,0.5
+2024-25,Seattle Pacific|turley|g,Grace Turley,Seattle Pacific,2038.0,0.45,-1.29,-0.16,-1.44,-1.28,-1.93,-0.79,-2.72,-1.7,1.8,0.1
+2024-25,Seattle Pacific|weatherspoon|l,Lolo Weatherspoon,Seattle Pacific,3176.0,0.7,-2.35,-0.66,-3.01,-1.28,-2.99,-1.3,-4.29,0.1,-1.9,-1.8
+2024-25,Simon Fraser|bergeron|s,Sophie Bergeron,Simon Fraser,1508.0,0.39,-1.77,2.11,0.34,-0.6,-2.07,1.81,-0.27,1.7,-0.1,1.7
+2024-25,Simon Fraser|de walle|h,Haley de Walle,Simon Fraser,232.0,0.06,-0.83,-0.89,-1.72,-0.6,-1.13,-1.19,-2.32,0.6,1.7,2.3
+2024-25,Simon Fraser|dulai|a,Arman Dulai,Simon Fraser,2876.0,0.75,-0.27,1.27,0.99,-0.6,-0.58,0.96,0.39,0.7,-1.9,-1.2
+2024-25,Simon Fraser|gardner|m,Makenna Gardner,Simon Fraser,3242.0,0.85,1.25,-0.75,0.49,-0.6,0.94,-1.05,-0.11,0.0,1.8,1.8
+2024-25,Simon Fraser|gill|s,Sahnya Gill,Simon Fraser,657.0,0.17,-0.38,1.21,0.83,-0.6,-0.68,0.91,0.22,-3.5,-1.2,-4.7
+2024-25,Simon Fraser|loukes|r,Rachel Loukes,Simon Fraser,2219.0,0.58,0.82,-0.03,0.79,-0.6,0.52,-0.33,0.19,3.4,-3.0,0.3
+2024-25,Simon Fraser|morton|s,Sophia Morton,Simon Fraser,206.0,0.05,-2.55,-0.51,-3.06,-0.6,-2.85,-0.81,-3.66,-0.1,1.7,1.7
+2024-25,Simon Fraser|neufeld|b,Bree Neufeld,Simon Fraser,347.0,0.09,0.39,-0.41,-0.02,-0.6,0.09,-0.71,-0.62,1.1,0.4,1.5
+2024-25,Simon Fraser|quirke|r,Rilyn Quirke,Simon Fraser,1538.0,0.4,-2.0,0.83,-1.17,-0.6,-2.3,0.52,-1.78,-1.1,-0.3,-1.4
+2024-25,Simon Fraser|shelvey|m,Myrlaine Shelvey,Simon Fraser,2731.0,0.72,0.9,-0.56,0.35,-0.6,0.6,-0.86,-0.26,1.0,-1.3,-0.4
+2024-25,Simon Fraser|tetteh wayoe|k,Kaitlin Tetteh-Wayoe,Simon Fraser,257.0,0.07,0.7,-0.06,0.64,-0.6,0.39,-0.36,0.04,-0.4,0.5,0.1
+2024-25,Simon Fraser|tjernagel|a,Anja Tjernagel,Simon Fraser,52.0,0.01,-1.21,-0.19,-1.4,-0.6,-1.51,-0.49,-2.0,-0.3,0.9,0.6
+2024-25,Simon Fraser|wisotzki|s,Sophia Wisotzki,Simon Fraser,3227.0,0.85,0.87,-0.88,-0.01,-0.6,0.57,-1.18,-0.61,3.7,0.3,4.0
+2024-25,Western Oregon|allen|k,Kortlin Allen,Western Oregon,51.0,0.01,-0.6,-0.4,-1.0,-1.07,-1.14,-0.94,-2.08,-1.3,1.0,-0.3
+2024-25,Western Oregon|badonie|b,Brianna Badonie,Western Oregon,282.0,0.08,-2.01,-1.06,-3.07,-1.07,-2.54,-1.6,-4.14,-1.6,-0.6,-2.2
+2024-25,Western Oregon|brown|n,Natalie Brown,Western Oregon,2484.0,0.68,-2.53,0.39,-2.14,-1.07,-3.07,-0.15,-3.22,1.2,2.4,3.6
+2024-25,Western Oregon|gluvic|v,Violeta Gluvic,Western Oregon,94.0,0.03,0.34,-0.1,0.24,-1.07,-0.19,-0.64,-0.83,1.0,-0.7,0.2
+2024-25,Western Oregon|niu|s,Selai Niu,Western Oregon,1195.0,0.33,-1.04,-0.57,-1.61,-1.07,-1.58,-1.1,-2.68,-3.8,1.8,-2.0
+2024-25,Western Oregon|pedrojetti|b,Bella Pedrojetti,Western Oregon,3105.0,0.85,-0.47,-1.55,-2.02,-1.07,-1.01,-2.08,-3.09,-1.8,-3.5,-5.3
+2024-25,Western Oregon|tau|m,MilaSarai Tau,Western Oregon,995.0,0.27,-2.5,-0.12,-2.63,-1.07,-3.04,-0.66,-3.7,-3.6,-0.9,-4.5
+2024-25,Western Oregon|thomas|m,Mya India Thomas,Western Oregon,1411.0,0.38,0.07,-0.56,-0.49,-1.07,-0.47,-1.1,-1.57,-0.5,0.7,0.3
+2024-25,Western Oregon|vaifanua|e,Enid Vaifanua,Western Oregon,3151.0,0.86,-2.13,-0.62,-2.75,-1.07,-2.67,-1.15,-3.82,-0.2,-2.7,-2.9
+2024-25,Western Oregon|wells|c,Ciona Wells,Western Oregon,3125.0,0.85,-0.0,-1.29,-1.29,-1.07,-0.54,-1.82,-2.36,0.5,-2.1,-1.6
+2024-25,Western Oregon|woods singleton|d,De'Andrea Woods-Singleton,Western Oregon,365.0,0.1,-1.67,-0.14,-1.81,-1.07,-2.21,-0.68,-2.88,-2.2,1.5,-0.7
+2024-25,Western Oregon|youngblood|s,Salma Youngblood,Western Oregon,2091.0,0.57,-1.78,-0.63,-2.41,-1.07,-2.31,-1.17,-3.48,-1.0,-1.5,-2.5
+2024-25,Western Washington|arosemena|j,Jaylyn Arosemena,Western Washington,175.0,0.04,-0.21,-0.49,-0.71,1.02,0.3,0.02,0.31,-0.1,-0.5,-0.6
+2024-25,Western Washington|brockman|e,Ellee Brockman,Western Washington,543.0,0.14,-1.53,-0.38,-1.92,1.02,-1.02,0.13,-0.9,-1.7,-0.9,-2.6
+2024-25,Western Washington|croco|e,Ellie Croco,Western Washington,97.0,0.02,-2.02,0.07,-1.95,1.02,-1.51,0.58,-0.93,-1.2,0.9,-0.4
+2024-25,Western Washington|deaver|a,Alyson Deaver,Western Washington,2966.0,0.74,1.02,0.74,1.76,1.02,1.53,1.24,2.77,1.4,1.8,3.2
+2024-25,Western Washington|dykstra|d,Demi Dykstra,Western Washington,3035.0,0.76,-0.76,-0.18,-0.95,1.02,-0.25,0.32,0.07,-0.2,-0.8,-0.9
+2024-25,Western Washington|grandbois|m,Maddy Grandbois,Western Washington,3228.0,0.8,0.97,-0.16,0.81,1.02,1.48,0.35,1.82,3.2,3.7,6.8
+2024-25,Western Washington|oberg|m,Mason Oberg,Western Washington,3199.0,0.8,0.28,-0.83,-0.55,1.02,0.79,-0.32,0.47,0.4,-1.2,-0.8
+2024-25,Western Washington|size|c,Cc Size,Western Washington,215.0,0.05,-0.27,-0.49,-0.76,1.02,0.24,0.02,0.26,1.1,-0.2,0.9
+2024-25,Western Washington|stump|l,Libby Stump,Western Washington,907.0,0.23,-0.55,-1.04,-1.59,1.02,-0.04,-0.53,-0.57,0.6,0.5,1.1
+2024-25,Western Washington|vanderyacht|a,Anna VanderYacht,Western Washington,669.0,0.17,-1.97,-0.83,-2.8,1.02,-1.46,-0.32,-1.79,0.4,1.7,2.1
+2024-25,Western Washington|watts|j,Jadyn Watts,Western Washington,1902.0,0.47,-1.1,-0.43,-1.53,1.02,-0.59,0.08,-0.51,2.2,-1.4,0.9
+2024-25,Western Washington|wikstrom|o,Olivia Wikstrom,Western Washington,3114.0,0.78,0.83,0.65,1.48,1.02,1.34,1.15,2.5,2.0,2.3,4.3
+2025-26,Alaska Anchorage|allen|t,Tia Allen,Alaska Anchorage,88.0,0.02,0.84,0.16,1.0,0.08,0.88,0.2,1.07,1.1,-2.4,-1.4
+2025-26,Alaska Anchorage|anderson|m,Mylee Anderson,Alaska Anchorage,3058.0,0.71,0.19,-0.66,-0.46,0.08,0.23,-0.62,-0.39,-0.3,4.6,4.3
+2025-26,Alaska Anchorage|carrada sanchez|k,Kimberly Carrada Sanchez,Alaska Anchorage,1144.0,0.27,0.86,0.83,1.7,0.08,0.9,0.87,1.77,-0.1,0.3,0.2
+2025-26,Alaska Anchorage|carrada|k,Kimberly Carrada,Alaska Anchorage,1578.0,0.37,0.3,0.49,0.79,0.08,0.33,0.53,0.86,-2.8,-2.6,-5.4
+2025-26,Alaska Anchorage|duffin|l,Lillee Duffin,Alaska Anchorage,2811.0,0.65,0.74,-0.03,0.71,0.08,0.78,0.01,0.78,-1.5,2.0,0.5
+2025-26,Alaska Anchorage|harrison|m,Mahaila Harrison,Alaska Anchorage,3362.0,0.78,0.54,0.49,1.02,0.08,0.57,0.53,1.1,-0.2,2.5,2.3
+2025-26,Alaska Anchorage|leo|b,Brooke Leo,Alaska Anchorage,247.0,0.06,-1.44,-0.47,-1.91,0.08,-1.4,-0.43,-1.84,-1.4,-0.8,-2.1
+2025-26,Alaska Anchorage|mack|e,Elaina Mack,Alaska Anchorage,3766.0,0.87,1.65,-0.75,0.89,0.08,1.69,-0.72,0.97,6.4,-1.3,5.1
+2025-26,Alaska Anchorage|mersburgh|f,Faith Mersburgh,Alaska Anchorage,1766.0,0.41,-1.39,0.08,-1.31,0.08,-1.36,0.12,-1.24,0.7,0.8,1.4
+2025-26,Alaska Anchorage|nash|j,Jennifer Nash,Alaska Anchorage,551.0,0.13,-0.58,-0.79,-1.36,0.08,-0.54,-0.75,-1.29,1.6,-2.3,-0.6
+2025-26,Alaska Anchorage|reid|j,Jaela Reid,Alaska Anchorage,450.0,0.1,-2.12,-0.54,-2.66,0.08,-2.09,-0.5,-2.59,-1.5,0.9,-0.6
+2025-26,Alaska Anchorage|sanz|a,Alba Sanz,Alaska Anchorage,1058.0,0.25,-0.69,-0.09,-0.78,0.08,-0.65,-0.05,-0.71,2.3,-1.7,0.5
+2025-26,Alaska Anchorage|searcey|t,Taylor Searcey,Alaska Anchorage,1644.0,0.38,3.59,1.49,5.07,0.08,3.62,1.52,5.15,2.8,-0.6,2.3
+2025-26,Alaska|brady|a,Amelia Brady,Alaska,1696.0,0.41,-3.2,0.06,-3.14,-4.86,-5.63,-2.37,-8.0,-7.2,-5.0,-12.2
+2025-26,Alaska|freeman|e,Emily Freeman,Alaska,3070.0,0.75,-0.34,-1.44,-1.78,-4.86,-2.77,-3.87,-6.64,-7.0,-9.2,-16.2
+2025-26,Alaska|gillespie|g,Grace Gillespie,Alaska,616.0,0.15,-2.53,-0.71,-3.24,-4.86,-4.96,-3.14,-8.1,-3.9,-0.3,-4.2
+2025-26,Alaska|green|p,Pearle Green,Alaska,1914.0,0.46,-2.37,0.15,-2.22,-4.86,-4.8,-2.28,-7.08,-0.8,1.0,0.2
+2025-26,Alaska|horn young|c,Chozen Horn-Young,Alaska,1557.0,0.38,-7.01,-0.78,-7.78,-4.86,-9.44,-3.21,-12.64,-5.8,-3.4,-9.3
+2025-26,Alaska|lachenmayer|s,Sophia Lachenmayer,Alaska,162.0,0.04,-0.9,-0.22,-1.12,-4.86,-3.33,-2.65,-5.98,-0.6,1.4,0.7
+2025-26,Alaska|mancuso|t,Tamai Mancuso,Alaska,2560.0,0.62,-0.38,-1.25,-1.63,-4.86,-2.81,-3.68,-6.49,-0.3,-6.8,-7.1
+2025-26,Alaska|nevison|a,Anna Nevison,Alaska,133.0,0.03,-2.33,-0.52,-2.85,-4.86,-4.76,-2.95,-7.71,0.1,-1.9,-1.8
+2025-26,Alaska|novelli|j,Jazlynn Novelli,Alaska,1282.0,0.31,-5.11,0.48,-4.62,-4.86,-7.54,-1.95,-9.48,-1.3,2.5,1.2
+2025-26,Alaska|redfox|d,Desiree Redfox,Alaska,1779.0,0.43,-2.21,-2.06,-4.26,-4.86,-4.64,-4.49,-9.12,-3.4,-2.0,-5.4
+2025-26,Alaska|rees|m,Marney Rees,Alaska,1736.0,0.42,-2.61,-0.61,-3.22,-4.86,-5.04,-3.04,-8.07,-0.8,-7.6,-8.4
+2025-26,Alaska|rogers|a,Alannis Rogers,Alaska,100.0,0.02,-1.36,-0.16,-1.52,-4.86,-3.79,-2.59,-6.38,0.5,-1.2,-0.7
+2025-26,Alaska|shelley|a,Alycia Shelley,Alaska,1120.0,0.27,-1.9,-0.5,-2.4,-4.86,-4.33,-2.93,-7.26,-3.6,-4.1,-7.6
+2025-26,Alaska|velasquez|g,Genevieve Velasquez,Alaska,2160.0,0.52,-2.45,0.88,-1.57,-4.86,-4.88,-1.55,-6.43,-4.2,0.7,-3.5
+2025-26,Alaska|waggoner|a,Ashlyn Waggoner,Alaska,716.0,0.17,-3.5,0.45,-3.05,-4.86,-5.93,-1.98,-7.91,-2.0,-2.9,-4.9
+2025-26,Central Washington|cai|a,Asher Cai,Central Washington,3775.0,0.87,5.84,-0.05,5.79,1.52,6.6,0.71,7.31,8.7,1.9,10.6
+2025-26,Central Washington|coronado|a,Annalee Coronado,Central Washington,1893.0,0.44,0.69,-1.28,-0.59,1.52,1.45,-0.52,0.93,-2.2,-0.2,-2.3
+2025-26,Central Washington|demott|j,Jordy DeMott,Central Washington,534.0,0.12,-0.2,0.84,0.64,1.52,0.56,1.6,2.16,-0.2,1.5,1.3
+2025-26,Central Washington|eddie|s,Sierra Eddie,Central Washington,1673.0,0.38,0.45,-1.27,-0.82,1.52,1.21,-0.51,0.7,3.7,2.8,6.5
+2025-26,Central Washington|finch|a,Aliyah Finch,Central Washington,674.0,0.15,-0.83,0.51,-0.32,1.52,-0.07,1.27,1.2,-0.9,-4.8,-5.6
+2025-26,Central Washington|leishman|r,Rylee Leishman,Central Washington,1833.0,0.42,0.46,-0.8,-0.34,1.52,1.22,-0.04,1.18,-3.0,-3.4,-6.4
+2025-26,Central Washington|schulz|m,Mackenzie Schulz,Central Washington,117.0,0.03,-1.36,0.99,-0.37,1.52,-0.6,1.75,1.15,0.3,1.6,1.9
+2025-26,Central Washington|shaw|e,Emily Shaw,Central Washington,1021.0,0.23,0.12,-1.76,-1.64,1.52,0.88,-1.0,-0.12,1.0,2.0,3.0
+2025-26,Central Washington|sims|c,Capri Sims,Central Washington,3279.0,0.75,3.3,0.3,3.6,1.52,4.06,1.06,5.12,5.2,4.4,9.6
+2025-26,Central Washington|snashall|f,Fiona Snashall,Central Washington,3291.0,0.76,2.84,1.41,4.25,1.52,3.6,2.17,5.77,7.1,3.4,10.5
+2025-26,Central Washington|spring|l,Lylah Spring,Central Washington,213.0,0.05,-0.8,0.61,-0.19,1.52,-0.04,1.37,1.33,-0.1,0.2,0.1
+2025-26,Central Washington|thornton|k,Kayla Thornton,Central Washington,3082.0,0.71,-0.75,-0.66,-1.41,1.52,0.01,0.1,0.11,-3.0,1.9,-1.1
+2025-26,Central Washington|wertenberger|n,Nicole Wertenberger,Central Washington,358.0,0.08,0.62,-0.21,0.41,1.52,1.38,0.55,1.93,0.9,-5.2,-4.2
+2025-26,MSU Billings|baumann|l,Layla Baumann,MSU Billings,381.0,0.08,1.01,-1.02,-0.02,0.95,1.48,-0.55,0.94,-0.2,-0.1,-0.3
+2025-26,MSU Billings|brennan|b,Brooklynn Brennan,MSU Billings,2462.0,0.55,-0.37,-0.36,-0.73,0.95,0.11,0.12,0.23,0.6,-1.1,-0.6
+2025-26,MSU Billings|browning|i,Indie Browning,MSU Billings,183.0,0.04,-1.69,-0.73,-2.43,0.95,-1.22,-0.25,-1.47,-1.6,0.8,-0.8
+2025-26,MSU Billings|burkhart|a,Avery Burkhart,MSU Billings,151.0,0.03,0.42,0.16,0.58,0.95,0.9,0.64,1.54,-1.4,-0.7,-2.1
+2025-26,MSU Billings|chesnut|c,Cassie Chesnut,MSU Billings,3033.0,0.67,0.7,2.81,3.52,0.95,1.18,3.29,4.47,1.3,1.8,3.2
+2025-26,MSU Billings|grossman|k,Kaitlin Grossman,MSU Billings,3206.0,0.71,-1.99,0.82,-1.18,0.95,-1.52,1.29,-0.22,-3.8,5.1,1.3
+2025-26,MSU Billings|hamilton|k,Katelyn Hamilton,MSU Billings,459.0,0.1,1.89,-1.13,0.76,0.95,2.37,-0.66,1.71,-0.2,-2.2,-2.4
+2025-26,MSU Billings|harris|t,Tailey Harris,MSU Billings,2974.0,0.66,1.02,-0.51,0.51,0.95,1.5,-0.04,1.46,5.4,2.7,8.1
+2025-26,MSU Billings|koester|c,Camryn Koester,MSU Billings,81.0,0.02,0.02,-0.14,-0.12,0.95,0.5,0.34,0.84,-2.1,-1.5,-3.6
+2025-26,MSU Billings|kuhbacher|l,Lauren Kuhbacher,MSU Billings,470.0,0.1,-0.3,-1.04,-1.34,0.95,0.17,-0.56,-0.39,0.9,2.8,3.8
+2025-26,MSU Billings|kunze|a,Allison Kunze,MSU Billings,1444.0,0.32,1.23,-0.46,0.77,0.95,1.71,0.02,1.73,1.8,-1.3,0.5
+2025-26,MSU Billings|labrie|s,Shelbi LaBrie,MSU Billings,29.0,0.01,0.86,-0.28,0.58,0.95,1.34,0.2,1.53,-0.2,0.1,-0.0
+2025-26,MSU Billings|ligocki|a,Alli Ligocki,MSU Billings,1183.0,0.26,-0.56,-0.43,-0.98,0.95,-0.08,0.05,-0.03,4.1,-3.7,0.5
+2025-26,MSU Billings|momberg|k,Kyla Momberg,MSU Billings,3296.0,0.73,-1.09,-0.15,-1.24,0.95,-0.61,0.33,-0.28,0.5,-1.7,-1.1
+2025-26,MSU Billings|neary|k,Kaylie Neary,MSU Billings,97.0,0.02,-0.72,-0.72,-1.44,0.95,-0.24,-0.24,-0.48,-1.2,0.4,-0.8
+2025-26,MSU Billings|smart|r,Rae Smart,MSU Billings,3023.0,0.67,0.56,-0.49,0.07,0.95,1.03,-0.01,1.02,2.4,2.6,4.9
+2025-26,Northwest Nazarene|bruegman|b,Beaux Bruegman,Northwest Nazarene,1874.0,0.47,-0.24,-0.39,-0.63,0.58,0.05,-0.1,-0.05,2.8,-4.7,-1.8
+2025-26,Northwest Nazarene|clark|k,Kendall Clark,Northwest Nazarene,1831.0,0.46,0.13,-0.17,-0.04,0.58,0.42,0.12,0.54,1.4,3.0,4.4
+2025-26,Northwest Nazarene|clemons|s,Sadi Clemons,Northwest Nazarene,2177.0,0.55,1.09,2.09,3.18,0.58,1.37,2.38,3.76,5.2,6.2,11.4
+2025-26,Northwest Nazarene|craig|h,Hadley Craig,Northwest Nazarene,1047.0,0.26,-1.28,0.57,-0.7,0.58,-0.99,0.86,-0.13,-4.8,1.2,-3.6
+2025-26,Northwest Nazarene|deharo|c,Chloe Deharo,Northwest Nazarene,588.0,0.15,2.17,0.6,2.76,0.58,2.45,0.89,3.34,-0.4,0.0,-0.4
+2025-26,Northwest Nazarene|edlefsen kessinger|r,Rylie Edlefsen Kessinger,Northwest Nazarene,388.0,0.1,-0.55,-1.37,-1.92,0.58,-0.26,-1.08,-1.34,-1.4,-0.8,-2.2
+2025-26,Northwest Nazarene|edlefsen|r,Rylie Edlefsen,Northwest Nazarene,821.0,0.21,1.07,-1.19,-0.12,0.58,1.36,-0.9,0.46,-0.7,-1.9,-2.6
+2025-26,Northwest Nazarene|fischer|c,Claire Fischer,Northwest Nazarene,1764.0,0.44,-0.45,2.02,1.57,0.58,-0.16,2.31,2.15,1.8,2.1,3.9
+2025-26,Northwest Nazarene|garrity|k,Kelly Garrity,Northwest Nazarene,2794.0,0.7,0.81,0.7,1.51,0.58,1.1,0.99,2.09,1.8,-0.7,1.1
+2025-26,Northwest Nazarene|herber|a,Aly Herber,Northwest Nazarene,64.0,0.02,-0.62,-0.18,-0.8,0.58,-0.33,0.11,-0.22,-1.1,1.5,0.4
+2025-26,Northwest Nazarene|hueckman|a,Allie Hueckman,Northwest Nazarene,2043.0,0.51,2.03,-0.74,1.3,0.58,2.32,-0.45,1.88,-0.1,-0.7,-0.8
+2025-26,Northwest Nazarene|nichols|t,Trinidie Nichols,Northwest Nazarene,2925.0,0.73,0.55,1.43,1.97,0.58,0.83,1.72,2.55,4.1,1.9,6.0
+2025-26,Northwest Nazarene|wells|j,Jené Wells,Northwest Nazarene,1654.0,0.41,-1.95,-0.87,-2.82,0.58,-1.66,-0.58,-2.24,-2.2,1.4,-0.9
+2025-26,Saint Martin's|booster|k,Kasey Booster,Saint Martin's,539.0,0.14,1.2,-1.11,0.09,1.13,1.77,-0.54,1.22,1.6,-2.3,-0.7
+2025-26,Saint Martin's|brown|j,Jaylah Brown,Saint Martin's,876.0,0.23,-0.76,-0.82,-1.58,1.13,-0.19,-0.25,-0.45,-5.2,-4.0,-9.2
+2025-26,Saint Martin's|brown|m,Madelyn Brown,Saint Martin's,2036.0,0.52,-0.65,-0.24,-0.9,1.13,-0.09,0.32,0.24,-1.1,2.6,1.5
+2025-26,Saint Martin's|hill|l,Laiken Hill,Saint Martin's,2876.0,0.74,1.65,-1.44,0.21,1.13,2.22,-0.88,1.34,4.5,-0.4,4.1
+2025-26,Saint Martin's|koki|l,Lilly Koki,Saint Martin's,103.0,0.03,-1.53,0.06,-1.47,1.13,-0.96,0.62,-0.34,-0.4,0.7,0.3
+2025-26,Saint Martin's|lacanlale|k,Karyss Lacanlale,Saint Martin's,1777.0,0.46,-0.13,-0.26,-0.39,1.13,0.44,0.31,0.75,2.0,-1.2,0.8
+2025-26,Saint Martin's|lopez|s,Sabrina Lopez,Saint Martin's,197.0,0.05,-2.25,0.74,-1.51,1.13,-1.68,1.3,-0.38,-3.2,0.1,-3.1
+2025-26,Saint Martin's|oaster|a,Avery Oaster,Saint Martin's,2823.0,0.73,1.4,2.1,3.5,1.13,1.97,2.67,4.64,-2.0,4.9,2.9
+2025-26,Saint Martin's|patzer|m,Mallory Patzer,Saint Martin's,42.0,0.01,-0.41,-0.3,-0.71,1.13,0.16,0.27,0.43,0.0,-1.4,-1.4
+2025-26,Saint Martin's|rios|j,Jlynn Rios,Saint Martin's,130.0,0.03,0.92,-0.33,0.59,1.13,1.49,0.23,1.72,-0.5,-1.8,-2.3
+2025-26,Saint Martin's|rios|k,Kiana Rios,Saint Martin's,2560.0,0.66,2.4,0.23,2.63,1.13,2.97,0.79,3.76,6.4,3.9,10.4
+2025-26,Saint Martin's|travis|j,Jada Travis,Saint Martin's,3124.0,0.81,1.56,1.2,2.76,1.13,2.12,1.77,3.89,1.0,3.7,4.6
+2025-26,Saint Martin's|wagner|h,Harper Wagner,Saint Martin's,2313.0,0.6,-1.21,-0.69,-1.9,1.13,-0.64,-0.13,-0.77,0.1,1.3,1.4
+2025-26,Seattle Pacific|durbin|n,Natalie Durbin,Seattle Pacific,15.0,0.0,-0.28,-0.15,-0.43,-1.67,-1.12,-0.98,-2.1,-0.8,0.2,-0.5
+2025-26,Seattle Pacific|hotchkiss|n,Naomi Hotchkiss,Seattle Pacific,1074.0,0.27,-3.44,-0.12,-3.56,-1.67,-4.28,-0.95,-5.23,-6.4,-4.2,-10.6
+2025-26,Seattle Pacific|kearns|l,Layne Kearns,Seattle Pacific,2033.0,0.51,-0.86,-0.16,-1.02,-1.67,-1.7,-0.99,-2.69,0.6,1.4,2.0
+2025-26,Seattle Pacific|krieger|p,Pippa Krieger,Seattle Pacific,11.0,0.0,-0.53,-0.13,-0.66,-1.67,-1.36,-0.97,-2.33,-0.3,-0.3,-0.6
+2025-26,Seattle Pacific|lavigne|j,Julia Lavigne,Seattle Pacific,580.0,0.14,-0.17,0.77,0.6,-1.67,-1.0,-0.07,-1.07,-2.2,-0.2,-2.5
+2025-26,Seattle Pacific|leasure|g,Grace Leasure,Seattle Pacific,2476.0,0.62,-1.77,1.98,0.21,-1.67,-2.61,1.15,-1.46,0.4,7.9,8.2
+2025-26,Seattle Pacific|mai|a,Ava Mai,Seattle Pacific,102.0,0.03,-0.64,-0.14,-0.78,-1.67,-1.48,-0.97,-2.45,0.9,0.5,1.4
+2025-26,Seattle Pacific|mertes|g,Grace Mertes,Seattle Pacific,2280.0,0.57,-0.68,-1.22,-1.89,-1.67,-1.51,-2.05,-3.56,-1.3,-3.7,-5.0
+2025-26,Seattle Pacific|ohta|h,Haylie-Anne Ohta,Seattle Pacific,3351.0,0.83,-0.89,0.24,-0.65,-1.67,-1.73,-0.59,-2.32,-3.5,-3.5,-7.0
+2025-26,Seattle Pacific|pho|j,Jasmine Pho,Seattle Pacific,114.0,0.03,-0.81,-0.41,-1.22,-1.67,-1.65,-1.24,-2.89,1.5,-0.1,1.4
+2025-26,Seattle Pacific|rubino|m,Madison Rubino,Seattle Pacific,853.0,0.21,-2.19,2.27,0.08,-1.67,-3.03,1.44,-1.59,-3.0,3.4,0.4
+2025-26,Seattle Pacific|senderson|j,Jadlyn Senderson,Seattle Pacific,889.0,0.22,-2.48,-1.17,-3.65,-1.67,-3.31,-2.01,-5.32,-2.9,-2.6,-5.5
+2025-26,Seattle Pacific|senderson|l,Layla Senderson,Seattle Pacific,944.0,0.24,-1.69,-0.79,-2.49,-1.67,-2.53,-1.63,-4.15,-1.8,-3.5,-5.4
+2025-26,Seattle Pacific|turley|g,Grace Turley,Seattle Pacific,3128.0,0.78,-1.67,-0.03,-1.7,-1.67,-2.5,-0.87,-3.37,-1.1,1.2,0.1
+2025-26,Seattle Pacific|voellger|e,Emma Voellger,Seattle Pacific,25.0,0.01,-0.56,-0.23,-0.79,-1.67,-1.39,-1.07,-2.46,0.4,0.2,0.6
+2025-26,Seattle Pacific|wilson|k,Kara Wilson,Seattle Pacific,1147.0,0.29,-3.31,-0.4,-3.71,-1.67,-4.14,-1.24,-5.38,3.3,-4.5,-1.2
+2025-26,Seattle Pacific|yates|c,Cascadia Yates,Seattle Pacific,1054.0,0.26,-1.25,-0.87,-2.12,-1.67,-2.08,-1.71,-3.79,-3.6,-4.3,-7.9
+2025-26,Simon Fraser|aasland|g,Gwen Aasland,Simon Fraser,112.0,0.03,-1.89,0.18,-1.71,-0.32,-2.04,0.02,-2.02,-2.0,2.3,0.3
+2025-26,Simon Fraser|bergeron|s,Sophie Bergeron,Simon Fraser,2705.0,0.69,-0.7,1.31,0.61,-0.32,-0.85,1.15,0.29,-1.5,0.4,-1.0
+2025-26,Simon Fraser|buwalda|a,Alyssa Buwalda,Simon Fraser,853.0,0.22,-1.79,-0.81,-2.6,-0.32,-1.95,-0.96,-2.91,0.7,-2.0,-1.3
+2025-26,Simon Fraser|de walle|h,Haley de Walle,Simon Fraser,2558.0,0.65,-0.95,-0.94,-1.89,-0.32,-1.1,-1.1,-2.2,1.1,1.2,2.2
+2025-26,Simon Fraser|gill|s,Sahnya Gill,Simon Fraser,370.0,0.09,-1.29,-0.17,-1.46,-0.32,-1.45,-0.32,-1.77,-0.9,-0.4,-1.3
+2025-26,Simon Fraser|karpow|t,Tonya Karpow,Simon Fraser,714.0,0.18,-1.7,-0.53,-2.24,-0.32,-1.86,-0.69,-2.55,3.2,-1.3,1.8
+2025-26,Simon Fraser|loukes|r,Rachel Loukes,Simon Fraser,3190.0,0.82,0.99,0.65,1.64,-0.32,0.83,0.49,1.32,-0.4,-3.8,-4.3
+2025-26,Simon Fraser|mckay|l,Lyla McKay,Simon Fraser,92.0,0.02,-0.63,1.26,0.62,-0.32,-0.79,1.1,0.31,3.0,0.7,3.7
+2025-26,Simon Fraser|neufeld|b,Bree Neufeld,Simon Fraser,3119.0,0.8,0.6,0.35,0.95,-0.32,0.44,0.2,0.64,2.0,2.2,4.3
+2025-26,Simon Fraser|paradis|o,Oceanne Paradis,Simon Fraser,1453.0,0.37,-2.09,-1.55,-3.64,-0.32,-2.25,-1.7,-3.95,-3.8,-2.3,-6.1
+2025-26,Simon Fraser|quirke|r,Rilyn Quirke,Simon Fraser,1995.0,0.51,-2.56,0.79,-1.77,-0.32,-2.72,0.63,-2.08,-4.3,3.1,-1.2
+2025-26,Simon Fraser|sharpe|z,Zoe Sharpe,Simon Fraser,2312.0,0.59,-2.38,-1.16,-3.54,-0.32,-2.53,-1.32,-3.85,-0.4,1.0,0.6
+2025-26,Simon Fraser|tjernagel|a,Anja Tjernagel,Simon Fraser,76.0,0.02,-0.68,0.15,-0.53,-0.32,-0.84,-0.0,-0.84,-1.8,0.3,-1.4
+2025-26,Western Oregon|booker|d,Danyell Booker,Western Oregon,1246.0,0.34,0.39,-0.48,-0.09,0.23,0.5,-0.36,0.14,5.6,-3.4,2.2
+2025-26,Western Oregon|brown|n,Natalie Brown,Western Oregon,2028.0,0.56,-0.85,-0.12,-0.96,0.23,-0.73,-0.0,-0.73,-0.9,7.0,6.1
+2025-26,Western Oregon|jackson|j,Jaelyn Jackson,Western Oregon,238.0,0.07,-0.51,-0.41,-0.92,0.23,-0.4,-0.3,-0.69,-2.6,-2.6,-5.2
+2025-26,Western Oregon|mora lopez|d,Destiny Mora Lopez,Western Oregon,552.0,0.15,-1.54,-0.7,-2.23,0.23,-1.42,-0.58,-2.0,-0.8,-1.1,-1.9
+2025-26,Western Oregon|niu|s,Selai Niu,Western Oregon,223.0,0.06,-0.58,-0.44,-1.02,0.23,-0.47,-0.33,-0.79,-1.9,-5.7,-7.6
+2025-26,Western Oregon|robertson|k,Kylie Robertson,Western Oregon,260.0,0.07,-1.39,-0.15,-1.54,0.23,-1.28,-0.04,-1.31,-0.4,-2.4,-2.7
+2025-26,Western Oregon|rookstool|k,Kylani Rookstool,Western Oregon,3019.0,0.83,2.82,-0.57,2.25,0.23,2.93,-0.45,2.48,1.1,-3.7,-2.6
+2025-26,Western Oregon|thomas|m,Mya India Thomas,Western Oregon,1329.0,0.37,-1.08,-0.23,-1.31,0.23,-0.97,-0.12,-1.08,-4.7,-0.9,-5.6
+2025-26,Western Oregon|vaifanua|e,Enid Vaifanua,Western Oregon,2087.0,0.58,0.16,-0.36,-0.2,0.23,0.27,-0.24,0.03,1.4,-0.0,1.3
+2025-26,Western Oregon|wells|c,Ciona Wells,Western Oregon,2712.0,0.75,2.26,-0.5,1.76,0.23,2.37,-0.38,1.99,4.7,6.4,11.1
+2025-26,Western Oregon|youngblood|s,Salma Youngblood,Western Oregon,2146.0,0.59,-0.95,-0.9,-1.85,0.23,-0.83,-0.78,-1.62,1.7,0.3,2.0
+2025-26,Western Oregon|youngblood|t,Triniti Youngblood,Western Oregon,2297.0,0.63,-0.89,0.25,-0.64,0.23,-0.77,0.36,-0.41,-1.6,-1.2,-2.8
+2025-26,Western Washington|berrett|v,Vivienne Berrett,Western Washington,1116.0,0.26,0.03,-0.69,-0.66,2.55,1.3,0.59,1.89,-0.6,-2.1,-2.7
+2025-26,Western Washington|dykstra|d,Demi Dykstra,Western Washington,3730.0,0.87,0.59,-0.04,0.55,2.55,1.86,1.24,3.1,0.8,1.5,2.4
+2025-26,Western Washington|garrison|a,Aspen Garrison,Western Washington,2465.0,0.57,-1.7,1.47,-0.23,2.55,-0.42,2.74,2.32,-1.1,5.4,4.4
+2025-26,Western Washington|haltom|j,Joy Haltom,Western Washington,2446.0,0.57,0.32,0.6,0.92,2.55,1.6,1.87,3.47,4.4,1.5,5.8
+2025-26,Western Washington|hodges|o,Olivia Hodges,Western Washington,3466.0,0.81,2.87,0.79,3.66,2.55,4.15,2.07,6.21,4.8,-0.3,4.5
+2025-26,Western Washington|jackson|r,Rakiyah Jackson,Western Washington,1547.0,0.36,-1.87,-0.13,-2.0,2.55,-0.59,1.14,0.55,-2.2,2.6,0.4
+2025-26,Western Washington|nguyen|v,Victoria Nguyen,Western Washington,400.0,0.09,-2.94,-0.86,-3.8,2.55,-1.67,0.42,-1.25,-3.6,-3.4,-7.0
+2025-26,Western Washington|sander|e,Eden Sander,Western Washington,1860.0,0.43,0.06,-1.21,-1.15,2.55,1.33,0.07,1.4,2.8,1.4,4.2
+2025-26,Western Washington|stump|l,Libby Stump,Western Washington,3547.0,0.83,3.37,0.02,3.38,2.55,4.64,1.29,5.93,6.5,5.9,12.4
+2025-26,Western Washington|swift|e,Elizabeth Swift,Western Washington,223.0,0.05,-0.07,-0.55,-0.61,2.55,1.21,0.73,1.94,-1.8,1.8,-0.1
+2025-26,Western Washington|vanderyacht|a,Anna VanderYacht,Western Washington,695.0,0.16,-1.89,0.09,-1.8,2.55,-0.62,1.37,0.75,0.3,-1.6,-1.3

@@ -1,0 +1,139 @@
+player,team,kind,class_name,possessions,rapm,rapm_lo90,rapm_hi90,o_rapm,d_rapm,proj,weight_on_projection,player_key,proj_o,proj_d,o_cur,d_cur,poss_cur,position,previous_school,gnac
+Libby Stump,Western Washington,returning,Sr,0.0,4.85,1.17,8.52,3.56,1.28,4.85,1.0,Western Washington|stump|l,3.56,1.28,,,0.0,G,"Ferndale, WA / Lynden Christian",True
+Avery Oaster,Saint Martin's,returning,Gr,0.0,4.78,1.11,8.45,2.56,2.22,4.78,1.0,Saint Martin's|oaster|a,2.56,2.22,,,0.0,Forward,"Golden, CO / Green Mountain",True
+Fiona Snashall,Central Washington,returning,Sr,0.0,4.36,0.69,8.04,2.56,1.8,4.36,1.0,Central Washington|snashall|f,2.56,1.8,,,0.0,F,"La Cañada, Calif.",True
+Jada Travis,Saint Martin's,returning,Jr,0.0,3.67,-0.0,7.34,2.07,1.6,3.67,1.0,Saint Martin's|travis|j,2.07,1.6,,,0.0,Guard,"Tacoma, WA / Bellarmine Prep",True
+Capri Sims,Central Washington,returning,Sr,0.0,3.56,-0.11,7.24,2.35,1.21,3.56,1.0,Central Washington|sims|c,2.35,1.21,,,0.0,F,"Post Falls, Idaho",True
+Cassie Chesnut,MSU Billings,returning,So,0.0,3.54,-0.13,7.22,1.27,2.27,3.54,1.0,MSU Billings|chesnut|c,1.27,2.27,,,0.0,F,"Lake Forest Park, Washington",True
+Vivienne Berrett,Western Washington,returning,Jr,0.0,3.29,-0.38,6.97,2.09,1.2,3.29,1.0,Western Washington|berrett|v,2.09,1.2,,,0.0,C,"Stanwood, WA / Stanwood",True
+Demi Dykstra,Western Washington,returning,Sr,0.0,3.17,-0.51,6.84,2.0,1.17,3.17,1.0,Western Washington|dykstra|d,2.0,1.17,,,0.0,G,"Lynden, WA / Lynden Christian",True
+Joy Haltom,Western Washington,returning,Sr,0.0,3.08,-0.6,6.75,1.4,1.67,3.08,1.0,Western Washington|haltom|j,1.4,1.67,,,0.0,G,"Kirkland, WA / Juanita",True
+Kelly Garrity,Northwest Nazarene,returning,So,0.0,2.93,-0.75,6.6,1.87,1.06,2.93,1.0,Northwest Nazarene|garrity|k,1.87,1.06,,,0.0,PG,"Yorba Linda, Calif. / Orange Lutheran HS",True
+Jlynn Rios,Saint Martin's,returning,Sr,0.0,2.92,-0.76,6.59,2.0,0.92,2.92,1.0,Saint Martin's|rios|j,2.0,0.92,,,0.0,Guard,"Warden, WA / Warden",True
+Elizabeth Swift,Western Washington,returning,So,0.0,2.82,-0.85,6.5,1.66,1.17,2.82,1.0,Western Washington|swift|e,1.66,1.17,,,0.0,G,"Ridgefield, WA / Ridgefield",True
+Tailey Harris,MSU Billings,returning,So,0.0,2.56,-1.11,6.24,2.1,0.46,2.56,1.0,MSU Billings|harris|t,2.1,0.46,,,0.0,G,"Billings, Montana",True
+Laiken Hill,Saint Martin's,returning,Jr,0.0,2.47,-1.21,6.14,2.04,0.42,2.47,1.0,Saint Martin's|hill|l,2.04,0.42,,,0.0,Guard,"Yakima, WA / West Valley",True
+Claire Fischer,Northwest Nazarene,returning,So,0.0,2.35,-1.32,6.02,0.64,1.71,2.35,1.0,Northwest Nazarene|fischer|c,0.64,1.71,,,0.0,F,"Richmond, Utah / Sky View HS",True
+Sierra Eddie,Central Washington,returning,Sr,0.0,2.32,-1.35,6.0,2.04,0.28,2.32,1.0,Central Washington|eddie|s,2.04,0.28,,,0.0,G,"West Haven, Utah",True
+Karyss Lacanlale,Saint Martin's,returning,So,0.0,2.26,-1.41,5.93,1.45,0.81,2.26,1.0,Saint Martin's|lacanlale|k,1.45,0.81,,,0.0,Guard,"Lafayette, CA / Acalanes",True
+Chloe Deharo,Northwest Nazarene,returning,Jr,0.0,2.04,-1.63,5.71,1.06,0.98,2.04,1.0,Northwest Nazarene|deharo|c,1.06,0.98,,,0.0,PG,"Spokane, Wash. / West Valley HS",True
+Kasey Booster,Saint Martin's,returning,Jr,0.0,1.99,-1.68,5.67,1.48,0.51,1.99,1.0,Saint Martin's|booster|k,1.48,0.51,,,0.0,Guard,"Bend, OR / Mountain View",True
+Nicole Wertenberger,Central Washington,returning,Jr,0.0,1.98,-1.7,5.65,1.13,0.85,1.98,1.0,Central Washington|wertenberger|n,1.13,0.85,,,0.0,G,"West Richland, Wash.",True
+Avery Burkhart,MSU Billings,returning,Sr,0.0,1.95,-1.72,5.63,1.03,0.92,1.95,1.0,MSU Billings|burkhart|a,1.03,0.92,,,0.0,F,"Bozeman, Montana",True
+Rakiyah Jackson,Western Washington,returning,Sr,0.0,1.92,-1.75,5.59,0.64,1.28,1.92,1.0,Western Washington|jackson|r,0.64,1.28,,,0.0,G,"Seattle, WA / Garfield",True
+Mackenzie Schulz,Central Washington,returning,So,0.0,1.9,-1.78,5.57,0.56,1.34,1.9,1.0,Central Washington|schulz|m,0.56,1.34,,,0.0,F,"Richland, Wash.",True
+Kendall Clark,Northwest Nazarene,returning,Sr,0.0,1.88,-1.79,5.56,1.15,0.74,1.88,1.0,Northwest Nazarene|clark|k,1.15,0.74,,,0.0,F,"Melba, Idaho / Melba HS",True
+Rae Smart,MSU Billings,returning,So,0.0,1.76,-1.91,5.43,1.28,0.48,1.76,1.0,MSU Billings|smart|r,1.28,0.48,,,0.0,F,"Billings, Montana",True
+Rylee Leishman,Central Washington,returning,Sr,0.0,1.74,-1.93,5.41,1.17,0.58,1.74,1.0,Central Washington|leishman|r,1.17,0.58,,,0.0,G,"Ellensburg, Wash.",True
+Rachel Loukes,Simon Fraser,returning,Sr,0.0,1.71,-1.96,5.39,1.16,0.56,1.71,1.0,Simon Fraser|loukes|r,1.16,0.56,,,0.0,Guard,"Prince George, B.C.",True
+Jaylah Brown,Saint Martin's,returning,Jr,0.0,1.64,-2.04,5.31,0.56,1.07,1.64,1.0,Saint Martin's|brown|j,0.56,1.07,,,0.0,Guard,"Auburn, WA / Auburn",True
+Beaux Bruegman,Northwest Nazarene,returning,Sr,0.0,1.61,-2.07,5.28,0.93,0.67,1.61,1.0,Northwest Nazarene|bruegman|b,0.93,0.67,,,0.0,G/F,"Eugene, Ore. / Sheldon HS",True
+Shelbi LaBrie,MSU Billings,returning,So,0.0,1.47,-2.21,5.14,0.72,0.75,1.47,1.0,MSU Billings|labrie|s,0.72,0.75,,,0.0,G,"Whitewater, Montana",True
+Harper Wagner,Saint Martin's,returning,So,0.0,1.45,-2.22,5.13,0.78,0.67,1.45,1.0,Saint Martin's|wagner|h,0.78,0.67,,,0.0,Forward,"Eugene, OR / Willamette",True
+Kayla Thornton,Central Washington,returning,Sr,0.0,1.3,-2.37,4.97,0.84,0.45,1.3,1.0,Central Washington|thornton|k,0.84,0.45,,,0.0,G,"Kahului, Hawaii",True
+Brooklynn Brennan,MSU Billings,returning,Jr,0.0,1.21,-2.46,4.88,0.77,0.44,1.21,1.0,MSU Billings|brennan|b,0.77,0.44,,,0.0,G,"Post Falls, Idaho",True
+Alli Ligocki,MSU Billings,returning,Jr,0.0,1.14,-2.54,4.81,0.52,0.62,1.14,1.0,MSU Billings|ligocki|a,0.52,0.62,,,0.0,F,"Sheridan, Wyoming",True
+Kaylie Neary,MSU Billings,returning,So,0.0,1.13,-2.54,4.81,0.48,0.65,1.13,1.0,MSU Billings|neary|k,0.48,0.65,,,0.0,G,"Gillette, Wyoming",True
+Lillee Duffin,Alaska Anchorage,returning,Sr,0.0,0.97,-2.7,4.65,0.68,0.29,0.97,1.0,Alaska Anchorage|duffin|l,0.68,0.29,,,0.0,F,"Idaho Falls, Idaho",True
+Lauren Kuhbacher,MSU Billings,returning,So,0.0,0.73,-2.95,4.4,0.49,0.23,0.73,1.0,MSU Billings|kuhbacher|l,0.49,0.23,,,0.0,G/F,"Gillette, Wyoming",True
+Mylee Anderson,Alaska Anchorage,returning,So,0.0,0.63,-3.05,4.3,0.67,-0.04,0.63,1.0,Alaska Anchorage|anderson|m,0.67,-0.04,,,0.0,G,"Wasilla, Alaska",True
+Annalee Coronado,Western Washington,transfer,Sr,0.0,0.47,-3.2,4.14,0.71,-0.25,0.47,1.0,Western Washington|coronado|a,0.71,-0.25,,,0.0,G,"Othello, WA / Othello",True
+Kylie Robertson,Western Oregon,returning,So,0.0,0.4,-3.27,4.07,-0.25,0.65,0.4,1.0,Western Oregon|robertson|k,-0.25,0.65,,,0.0,G/F,"Maple Valley, WA",True
+Bree Neufeld,Simon Fraser,returning,Jr,0.0,0.32,-3.35,4.0,0.15,0.18,0.32,1.0,Simon Fraser|neufeld|b,0.15,0.18,,,0.0,Guard,"Abbotsford, B.C.",True
+Eden Sander,Northwest Nazarene,transfer,So,0.0,0.29,-3.38,3.97,0.34,-0.05,0.29,1.0,Northwest Nazarene|sander|e,0.34,-0.05,,,0.0,G,"Spokane, Wash. / Central Valley HS",True
+Jennifer Nash,Alaska Anchorage,returning,So,0.0,0.27,-3.4,3.95,0.18,0.09,0.27,1.0,Alaska Anchorage|nash|j,0.18,0.09,,,0.0,G,"Point Hope, Alaska",True
+Sheridan Liggett,Alaska Anchorage,newcomer,Gr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|liggett|s,0.1,0.04,,,0.0,G,"Mapleton, Utah",True
+Kinzley Larsen,Alaska Anchorage,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|larsen|k,0.1,0.04,,,0.0,G,"Rigby, Idaho",True
+Savannah Kroon,Alaska Anchorage,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|kroon|s,0.1,0.04,,,0.0,G,"Wasilla, Alaska",True
+Amber Kartchner,Alaska Anchorage,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|kartchner|a,0.1,0.04,,,0.0,G,"Logan, Utah",True
+Bella Hays,Alaska Anchorage,newcomer,Gr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|hays|b,0.1,0.04,,,0.0,C,"Wasilla, Alaska",True
+Evan Hamey,Alaska Anchorage,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|hamey|e,0.1,0.04,,,0.0,F,"Anchorage, Alaska",True
+Cheyann Ashworth,Alaska Anchorage,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|ashworth|c,0.1,0.04,,,0.0,F,"Adelaide, Australia",True
+Miquedah Taliman,Western Oregon,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|taliman|m,0.1,0.04,,,0.0,G,"Page, Ariz.",True
+Brandi Stanford,Alaska,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|stanford|b,0.1,0.04,,,0.0,G,"Lacey, Wash. / River Ridge High School",True
+Denae Skelton,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|skelton|d,0.1,0.04,,,0.0,G,"West Kelowna, B.C. / Champlain College Saint-Lambert",True
+Ava Wiley,Alaska,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|wiley|a,0.1,0.04,,,0.0,G,"Anaheim, Calif. / Buena Park High School",True
+Addie Prisciandaro,Alaska,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|prisciandaro|a,0.1,0.04,,,0.0,G,"Prescott, Ariz. / Prescott High School",True
+Lauren Burnside,Central Washington,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|burnside|l,0.1,0.04,,,0.0,F,"Rigby, Idaho",True
+Zalissa Finley,Central Washington,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|finley|z,0.1,0.04,,,0.0,F,"Inchelium, Wash.",True
+Aysha Peter,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|peter|a,0.1,0.04,,,0.0,G,"Fairbanks, Alaska / West Valley High School",True
+Shannel Kovalsky,Alaska,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|kovalsky|s,0.1,0.04,,,0.0,F,"Fairbanks, Alaska / Monroe Catholic High School",True
+Khamryn Hopkins,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|hopkins|k,0.1,0.04,,,0.0,G,"Plano, Texas / Plano West Senior High School",True
+Layla Baumann,MSU Billings,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,MSU Billings|baumann|l,0.1,0.04,,,0.0,G,"Billings, Montana",True
+Indie Browning,MSU Billings,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,MSU Billings|browning|i,0.1,0.04,,,0.0,G,"Portland, Oregon",True
+Kaiya Dotter,Central Washington,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|dotter|k,0.1,0.04,,,0.0,G,"Lynnwood, Wash.",True
+Kimberly Carrada Sanchez,Central Washington,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|sanchez|k,0.1,0.04,,,0.0,G,"Kirkland, Wash.",True
+Amaya Jarvis,Central Washington,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|jarvis|a,0.1,0.04,,,0.0,G,"Havre, Mont.",True
+Rylee Jacox,Central Washington,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|jacox|r,0.1,0.04,,,0.0,G,"Maple Valley, Wash.",True
+Mandi Pham,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|pham|m,0.1,0.04,,,0.0,G,"Seattle, Wash. / Decatur High School",True
+Siri Lindsey,Alaska,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|lindsey|s,0.1,0.04,,,0.0,G,"Portland, Ore. / Lincoln High School",True
+Chloe Parker,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|parker|c,0.1,0.04,,,0.0,G,"Riverton, Kan. / Riverton High School",True
+Bridgette Tello,Alaska Anchorage,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|tello|b,0.1,0.04,,,0.0,G,"Laredo, Texas",True
+MaKayla Figuereo,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|figuereo|m,0.1,0.04,,,0.0,G,"Lompoc, Calif. / Lompoc High School",True
+Oakley Homer,Alaska,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska|homer|o,0.1,0.04,,,0.0,G,"Pocatello, Idaho / Layton High School",True
+Kiara Stone,Alaska Anchorage,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|stone|k,0.1,0.04,,,0.0,G,"Tacoma, Wash.",True
+Jayden Smallwood,Alaska Anchorage,newcomer,Gr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Alaska Anchorage|smallwood|j,0.1,0.04,,,0.0,G,"Tulsa, Okla.",True
+Rachel Roderick,Western Washington,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Washington|roderick|r,0.1,0.04,,,0.0,F,"Sedona, AZ / Red Rock",True
+Zada White,Western Oregon,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|white|z,0.1,0.04,,,0.0,G,"Snoqualmie, Wash.",True
+Siena Musson,Western Oregon,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|musson|s,0.1,0.04,,,0.0,F,"Patterson, Calif.",True
+Kimora Ross,Western Oregon,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|ross|k,0.1,0.04,,,0.0,G,"Vancouver, Wash.",True
+Rhylee Beebe,Saint Martin's,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|beebe|r,0.1,0.04,,,0.0,Guard,"Tumwater, WA / Adna",True
+Jaylyn Arosemena,Saint Martin's,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|arosemena|j,0.1,0.04,,,0.0,Forward,"Tualatin, OR / Tualatin",True
+Brooklynn Summers,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|summers|b,0.1,0.04,,,0.0,F/C,"McMinnville, Ore. / McMinnville HS",True
+Jasmine Schaeffer,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|schaeffer|j,0.1,0.04,,,0.0,G/F,"Noatak, Alaska / Mountain City Christian Academy",True
+Clare Lathrop,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|lathrop|c,0.1,0.04,,,0.0,C,"Davenport, Wash. / Davenport HS",True
+Rylie Edlefsen Kessinger,Northwest Nazarene,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|kessinger|r,0.1,0.04,,,0.0,G,"Blackfoot, Idaho / Snake River HS",True
+Molly Hays,MSU Billings,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,MSU Billings|hays|m,0.1,0.04,,,0.0,G,"Cody, Wyoming",True
+Camryn Koester,MSU Billings,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,MSU Billings|koester|c,0.1,0.04,,,0.0,G/F,"Cave Creek, Arizona",True
+Taylee Phelps,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|phelps|t,0.1,0.04,,,0.0,PG/G,"Spokane, Wash. / Freeman HS",True
+Siona Sauvao,Northwest Nazarene,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|sauvao|s,0.1,0.04,,,0.0,PG,"Saratoga Springs, Utah / Westlake HS",True
+Mya Mercille,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|mercille|m,0.1,0.04,,,0.0,G/F,"Monroe, Wash. / Monroe HS",True
+Talyssa Nelson,Northwest Nazarene,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Northwest Nazarene|nelson|t,0.1,0.04,,,0.0,G,"Hyde Park, Utah / Green Canyon HS",True
+Baylee Maldonado,Central Washington,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Central Washington|maldonado|b,0.1,0.04,,,0.0,G,"Pasco, Wash.",True
+Finley Wichers,Seattle Pacific,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Seattle Pacific|wichers|f,0.1,0.04,,,0.0,G,"Edmonds, WA / Edmonds-Woodway High School",True
+Addison Beck,Simon Fraser,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|beck|a,0.1,0.04,,,0.0,Guard,"Denver, Colo.",True
+Jaylo Bello,Western Oregon,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|bello|j,0.1,0.04,,,0.0,G,"Tonasket, Wash.",True
+Anushka Kanagasabay,Simon Fraser,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|kanagasabay|a,0.1,0.04,,,0.0,Guard,"Surrey, B.C.",True
+Arndis Matthiasdottir,Simon Fraser,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|matthiasdottir|a,0.1,0.04,,,0.0,Forward / guard,"Reykjavík, Iceland",True
+Danae Asiata,Western Oregon,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|asiata|d,0.1,0.04,,,0.0,G,"West Valley City, Utah",True
+Daeja Hollands,Saint Martin's,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|hollands|d,0.1,0.04,,,0.0,Guard,"Salinas, CA / North Salinas",True
+Libby Nelson,Saint Martin's,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|nelson|l,0.1,0.04,,,0.0,Guard,"Boise, ID / Boise",True
+Jordyn Moss,Saint Martin's,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|moss|j,0.1,0.04,,,0.0,Guard,"Menlo Park, CA / Woodside Priory",True
+Saige Miller,Saint Martin's,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|miller|s,0.1,0.04,,,0.0,Forward,"Mesa, AZ / Desert Ridge",True
+Tezjahnai Lyons,Saint Martin's,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|lyons|t,0.1,0.04,,,0.0,Center,"Bellevue, WA / Sammamish",True
+Samara Oliver,Saint Martin's,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Saint Martin's|oliver|s,0.1,0.04,,,0.0,Forward,"Olympia, WA / Lakes",True
+Natalie Durbin,Seattle Pacific,newcomer,So,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Seattle Pacific|durbin|n,0.1,0.04,,,0.0,G,"Edmonds, WA / Edmonds-Woodway High School",True
+Mia Beliveau,Simon Fraser,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|beliveau|m,0.1,0.04,,,0.0,Guard,"White Rock, B.C.",True
+Tessa Orcutt,Seattle Pacific,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Seattle Pacific|orcutt|t,0.1,0.04,,,0.0,G,"Boise, ID / Borah High School",True
+Malaya LeSueur,Western Oregon,newcomer,Sr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|lesueur|m,0.1,0.04,,,0.0,G,"Portland, Ore.",True
+Olivia Loomis-Goltl,Western Washington,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Washington|loomis goltl|o,0.1,0.04,,,0.0,G,"Bridgeport, NE / Bridgeport",True
+Haley de Walle,Simon Fraser,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|walle|h,0.1,0.04,,,0.0,Guard,"Calgary, Alta.",True
+Syra Toor,Simon Fraser,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Simon Fraser|toor|s,0.1,0.04,,,0.0,Guard,"Delta, B.C.",True
+London Bologoff,Western Oregon,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|bologoff|l,0.1,0.04,,,0.0,F,"Beaverton, Ore.",True
+Sadie Hollander,Western Washington,newcomer,Fr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Washington|hollander|s,0.1,0.04,,,0.0,W,"Renton, WA / Hazen & Liberty",True
+Zoey Davis,Western Oregon,newcomer,Jr,0.0,0.14,-3.53,3.81,0.1,0.04,0.14,1.0,Western Oregon|davis|z,0.1,0.04,,,0.0,F,"Portland, Ore.",True
+Sahnya Gill,Simon Fraser,returning,Sr,0.0,0.11,-3.56,3.79,-0.15,0.27,0.11,1.0,Simon Fraser|gill|s,-0.15,0.27,,,0.0,Forward,"Surrey, B.C.",True
+Jaelyn Jackson,Western Oregon,returning,So,0.0,0.08,-3.6,3.75,-0.07,0.15,0.08,1.0,Western Oregon|jackson|j,-0.07,0.15,,,0.0,G,"Houston, TX",True
+Kyla Momberg,Alaska Anchorage,transfer,Gr,0.0,-0.5,-4.18,3.17,-0.77,0.27,-0.5,1.0,Alaska Anchorage|momberg|k,-0.77,0.27,,,0.0,G,"Box Elder, Mont.",True
+Alyssa Buwalda,Simon Fraser,returning,So,0.0,-0.61,-4.28,3.06,-0.35,-0.26,-0.61,1.0,Simon Fraser|buwalda|a,-0.35,-0.26,,,0.0,Forward,"Calgary, Alta.",True
+Rilyn Quirke,Simon Fraser,returning,Sr,0.0,-0.72,-4.39,2.95,-1.26,0.54,-0.72,1.0,Simon Fraser|quirke|r,-1.26,0.54,,,0.0,Forward,"Gresham, Ore.",True
+Julia Lavigne,Seattle Pacific,returning,Jr,0.0,-0.91,-4.58,2.76,-0.8,-0.11,-0.91,1.0,Seattle Pacific|lavigne|j,-0.8,-0.11,,,0.0,F/G,"Yorba Linda, CA / Ontario Christian",True
+Tonya Karpow,Simon Fraser,returning,So,0.0,-1.03,-4.7,2.64,-0.85,-0.18,-1.03,1.0,Simon Fraser|karpow|t,-0.85,-0.18,,,0.0,Forward / guard,"Anchorage, Alaska",True
+Haylie-Anne Ohta,Seattle Pacific,returning,Sr,0.0,-1.28,-4.95,2.39,-0.63,-0.65,-1.28,1.0,Seattle Pacific|ohta|h,-0.63,-0.65,,,0.0,G,"Kaneohe, HI / Iolani School",True
+Pippa Krieger,Seattle Pacific,returning,So,0.0,-1.32,-5.0,2.35,-0.75,-0.57,-1.32,1.0,Seattle Pacific|krieger|p,-0.75,-0.57,,,0.0,W,"Chandler, AZ / Mesquite High School",True
+Layne Kearns,Seattle Pacific,returning,Sr,0.0,-1.39,-5.06,2.28,-0.75,-0.64,-1.39,1.0,Seattle Pacific|kearns|l,-0.75,-0.64,,,0.0,G,"Hamilton, MT / Hamilton",True
+Zoe Sharpe,Simon Fraser,returning,Jr,0.0,-1.41,-5.08,2.26,-0.83,-0.58,-1.41,1.0,Simon Fraser|sharpe|z,-0.83,-0.58,,,0.0,Guard,"Glasgow, Scotland",True
+Emma Voellger,Seattle Pacific,returning,So,0.0,-1.43,-5.11,2.24,-0.79,-0.64,-1.43,1.0,Seattle Pacific|voellger|e,-0.79,-0.64,,,0.0,C,"Buckley, WA / White River High School",True
+Oceanne Paradis,Simon Fraser,returning,So,0.0,-1.64,-5.31,2.04,-1.08,-0.55,-1.64,1.0,Simon Fraser|paradis|o,-1.08,-0.55,,,0.0,Forward,"Quebec City, Que.",True
+Jasmine Pho,Seattle Pacific,returning,So,0.0,-1.71,-5.39,1.96,-0.98,-0.73,-1.71,1.0,Seattle Pacific|pho|j,-0.98,-0.73,,,0.0,G,"Aiea, HI / Rancho Christian High School",True
+Grace Mertes,Seattle Pacific,returning,Jr,0.0,-1.83,-5.51,1.84,-0.7,-1.13,-1.83,1.0,Seattle Pacific|mertes|g,-0.7,-1.13,,,0.0,W,"Boise, ID / Timberline",True
+Cascadia Yates,Seattle Pacific,returning,So,0.0,-2.25,-5.92,1.42,-1.28,-0.97,-2.25,1.0,Seattle Pacific|yates|c,-1.28,-0.97,,,0.0,F/C,"Monroe, WA / Monroe High School",True
+Grace Turley,Seattle Pacific,returning,Jr,0.0,-2.55,-6.22,1.12,-1.9,-0.65,-2.55,1.0,Seattle Pacific|turley|g,-1.9,-0.65,,,0.0,G,"Sammamish, WA / Mount Si",True
+Layla Senderson,Seattle Pacific,returning,So,0.0,-2.6,-6.28,1.07,-1.63,-0.97,-2.6,1.0,Seattle Pacific|senderson|l,-1.63,-0.97,,,0.0,G,"Vancouver, WA / Mountainview High School",True
+Jadlyn Senderson,Seattle Pacific,returning,So,0.0,-2.64,-6.31,1.03,-1.45,-1.19,-2.64,1.0,Seattle Pacific|senderson|j,-1.45,-1.19,,,0.0,G,"Vancouver, WA / Mountainview High School",True
+Naomi Hotchkiss,Seattle Pacific,returning,Sr,0.0,-2.96,-6.63,0.72,-2.49,-0.47,-2.96,1.0,Seattle Pacific|hotchkiss|n,-2.49,-0.47,,,0.0,C,"Puyallup, WA / Puyallup High School",True
+Kara Wilson,Seattle Pacific,returning,So,0.0,-3.26,-6.93,0.41,-2.45,-0.81,-3.26,1.0,Seattle Pacific|wilson|k,-2.45,-0.81,,,0.0,G,"Spokane, WA / Gonzaga Prep High School",True
+Grace Gillespie,Alaska,returning,Jr,0.0,-4.9,-8.58,-1.23,-3.15,-1.75,-4.9,1.0,Alaska|gillespie|g,-3.15,-1.75,,,0.0,G,"Houston, Alaska / Houston High School",True
+Alycia Shelley,Alaska,returning,So,0.0,-5.03,-8.7,-1.35,-3.3,-1.73,-5.03,1.0,Alaska|shelley|a,-3.3,-1.73,,,0.0,G,"Wasilla, Alaska / Colony High School",True
+Marney Rees,Alaska,returning,Sr,0.0,-5.05,-8.72,-1.37,-3.11,-1.94,-5.05,1.0,Alaska|rees|m,-3.11,-1.94,,,0.0,F,"Glenelg North, Australia / Adelaide HS",True
+Desiree Redfox,Alaska,returning,So,0.0,-5.85,-9.52,-2.17,-3.13,-2.71,-5.85,1.0,Alaska|redfox|d,-3.13,-2.71,,,0.0,G,"Nenana, Alaska / Monroe Catholic High School",True

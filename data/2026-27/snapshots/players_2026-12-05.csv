@@ -1,0 +1,670 @@
+player,team,kind,class_name,possessions,rapm,rapm_lo90,rapm_hi90,o_rapm,d_rapm,proj,weight_on_projection,player_key,rapm_se,proj_o,proj_d,o_cur,d_cur,poss_cur,prior_o,prior_d,position,previous_school,gnac
+Zamareya Jones,Louisville,non-GNAC,,89.0,16.6,8.7,24.5,11.2,5.4,14.09,1.0,Louisville|jones|z,4.8,9.13,4.96,4.99,3.15,88.56,9.13,4.96,,,False
+Tajianna Roberts,Louisville,non-GNAC,,57.0,16.0,8.0,24.0,10.9,5.2,14.09,1.0,Louisville|roberts|t,4.8,9.13,4.96,4.04,3.14,56.84,9.13,4.96,,,False
+Elif Istanbulluoglu,Louisville,non-GNAC,,56.0,16.0,8.0,23.9,10.6,5.3,14.09,1.0,Louisville|istanbulluoglu|e,4.9,9.13,4.96,4.61,1.95,56.04,9.13,4.96,,,False
+Imari Berry,Louisville,non-GNAC,,56.0,15.9,7.9,23.8,10.4,5.5,14.09,1.0,Louisville|berry|i,4.9,9.13,4.96,4.73,2.42,55.72,9.13,4.96,,,False
+Mackenly Randolph,Louisville,non-GNAC,,57.0,15.8,7.9,23.8,10.8,5.0,14.09,1.0,Louisville|randolph|m,4.8,9.13,4.96,3.67,2.73,57.04,9.13,4.96,,,False
+Carys Baker,Louisville,non-GNAC,,59.0,14.7,6.8,22.7,9.2,5.5,14.09,1.0,Louisville|baker|c,4.8,9.13,4.96,2.94,2.39,59.16,9.13,4.96,,,False
+Ayse Melek Demirer,Louisville,non-GNAC,,46.0,14.6,6.6,22.6,9.2,5.5,14.09,1.0,Louisville|demirer|a,4.9,9.13,4.96,2.25,2.35,45.72,9.13,4.96,,,False
+Deniya Prawl,Louisville,non-GNAC,,39.0,14.5,6.5,22.5,9.2,5.3,14.09,1.0,Louisville|prawl|d,4.9,9.13,4.96,1.8,2.86,38.72,9.13,4.96,,,False
+Reagan Bender,Louisville,non-GNAC,,49.0,14.5,6.5,22.5,9.2,5.3,14.09,1.0,Louisville|bender|r,4.9,9.13,4.96,0.67,2.39,49.4,9.13,4.96,,,False
+Amiya Joyner,Louisville,non-GNAC,,53.0,14.4,6.4,22.4,9.2,5.2,14.09,1.0,Louisville|joyner|a,4.9,9.13,4.96,1.63,2.39,53.28,9.13,4.96,,,False
+Ariyana Cradle,Louisville,non-GNAC,,66.0,14.4,6.5,22.4,8.8,5.6,14.09,1.0,Louisville|cradle|a,4.8,9.13,4.96,3.75,2.85,66.16,9.13,4.96,,,False
+Grace Mbugua,Louisville,non-GNAC,,37.0,14.3,6.3,22.3,9.2,5.1,14.09,1.0,Louisville|mbugua|g,4.9,9.13,4.96,2.75,2.28,36.64,9.13,4.96,,,False
+Rebekah Graves,Louisville,non-GNAC,,47.0,14.2,6.3,22.2,9.1,5.2,14.09,1.0,Louisville|graves|r,4.9,9.13,4.96,3.27,2.08,46.52,9.13,4.96,,,False
+Chloe Deharo,Northwest Nazarene,returning,Jr,900.0,10.6,3.4,17.7,9.7,0.9,4.18,0.36,Northwest Nazarene|deharo|c,4.4,2.84,1.33,7.18,0.99,900.12,5.63,1.11,PG,"Spokane, Wash. / West Valley HS",True
+Cassie Chesnut,MSU Billings,returning,So,1186.0,8.6,1.6,15.6,2.5,6.1,5.61,0.3,MSU Billings|chesnut|c,4.3,1.98,3.63,1.05,4.14,1186.16,1.33,3.98,F,"Lake Forest Park, Washington",True
+Kennedie Shuler,Oregon St.,non-GNAC,,116.0,7.9,0.0,15.8,3.4,4.5,6.14,1.0,Oregon St.|shuler|k,4.8,2.56,3.58,2.3,2.26,115.88,2.56,3.58,,,False
+Evelini Smith,Oregon St.,non-GNAC,,87.0,7.8,-0.1,15.7,3.5,4.3,6.14,1.0,Oregon St.|smith|e,4.8,2.56,3.58,2.23,1.07,86.8,2.56,3.58,,,False
+Demi Dykstra,Western Washington,returning,Sr,1126.0,7.8,0.7,15.0,3.6,4.2,4.05,0.31,Western Washington|dykstra|d,4.3,2.38,1.67,2.96,2.33,1125.6,2.78,2.13,G,"Lynden, WA / Lynden Christian",True
+Olivia Loomis-Goltl,Western Washington,newcomer,Jr,595.0,7.5,0.2,14.8,3.2,4.3,3.29,0.46,Western Washington|loomis goltl|o,4.4,1.66,1.64,1.17,0.8,594.96,1.39,1.18,G,"Bridgeport, NE / Bridgeport",True
+Tamryn Blom,Colorado Mesa,non-GNAC,,101.0,7.4,-0.6,15.3,3.6,3.8,5.54,1.0,Colorado Mesa|blom|t,4.8,2.57,2.97,0.92,1.78,101.2,2.57,2.97,,,False
+Libby Stump,Western Washington,returning,Sr,1023.0,7.1,-0.1,14.2,4.9,2.1,6.78,0.33,Western Washington|stump|l,4.4,5.06,1.72,4.27,0.86,1022.8,4.53,1.14,G,"Ferndale, WA / Lynden Christian",True
+Taylor Young,Oregon St.,non-GNAC,,82.0,7.0,-0.9,15.0,2.6,4.5,6.14,1.0,Oregon St.|young|t,4.8,2.56,3.58,-0.86,0.72,81.68,2.56,3.58,,,False
+Kenleigh Graham,Black Hills St.,non-GNAC,,112.0,7.0,-0.9,14.9,4.1,3.0,5.6,1.0,Black Hills St.|graham|k,4.8,3.83,1.77,0.64,0.72,112.12,3.83,1.77,,,False
+Olivia Kieffer,Black Hills St.,non-GNAC,,148.0,6.9,-0.9,14.7,4.3,2.6,5.6,1.0,Black Hills St.|kieffer|o,4.8,3.83,1.77,2.37,1.63,147.84,3.83,1.77,,,False
+Keira Lindemans,Oregon St.,non-GNAC,,30.0,6.9,-1.1,14.9,3.0,3.9,6.14,1.0,Oregon St.|lindemans|k,4.9,2.56,3.58,0.67,1.22,30.08,2.56,3.58,,,False
+Jenna Krise,Colorado Mesa,non-GNAC,,93.0,6.8,-1.1,14.8,2.9,3.9,5.54,1.0,Colorado Mesa|krise|j,4.8,2.57,2.97,1.16,0.65,92.64,2.57,2.97,,,False
+Bradie Schlabs,Black Hills St.,non-GNAC,,185.0,6.8,-1.0,14.6,4.4,2.4,5.6,1.0,Black Hills St.|schlabs|b,4.7,3.83,1.77,2.36,0.93,184.92,3.83,1.77,,,False
+Jaisie Janssen,Black Hills St.,non-GNAC,,107.0,6.8,-1.1,14.7,4.4,2.4,5.6,1.0,Black Hills St.|janssen|j,4.8,3.83,1.77,0.3,1.57,107.12,3.83,1.77,,,False
+Hallie Clark,Colorado Mesa,non-GNAC,,54.0,6.8,-1.2,14.8,3.3,3.5,5.54,1.0,Colorado Mesa|clark|h,4.9,2.57,2.97,0.54,0.83,54.36,2.57,2.97,,,False
+Tess Rule,Black Hills St.,non-GNAC,,73.0,6.7,-1.2,14.7,4.1,2.6,5.6,1.0,Black Hills St.|rule|t,4.8,3.83,1.77,0.7,1.34,72.84,3.83,1.77,,,False
+Ryan Franklin,Tampa,non-GNAC,,172.0,6.6,-1.2,14.4,2.8,3.9,5.4,1.0,Tampa|franklin|r,4.8,3.04,2.36,1.32,0.51,172.12,3.04,2.36,,,False
+Addison Branscum,Black Hills St.,non-GNAC,,116.0,6.6,-1.3,14.5,4.3,2.3,5.6,1.0,Black Hills St.|branscum|a,4.8,3.83,1.77,2.17,0.67,116.12,3.83,1.77,,,False
+Brooklynn Butler,Tampa,non-GNAC,,153.0,6.6,-1.2,14.5,4.3,2.3,5.4,1.0,Tampa|butler|b,4.8,3.04,2.36,1.86,0.44,152.88,3.04,2.36,,,False
+Lara Alonso,Oregon St.,non-GNAC,,76.0,6.5,-1.4,14.4,2.5,4.0,6.14,1.0,Oregon St.|alonso|l,4.8,2.56,3.58,1.02,1.2,75.8,2.56,3.58,,,False
+Maddie O'Berski,Tampa,non-GNAC,,191.0,6.5,-1.3,14.3,3.0,3.5,5.4,1.0,Tampa|oberski|m,4.7,3.04,2.36,1.96,0.93,191.44,3.04,2.36,,,False
+Katelyn Field,Oregon St.,non-GNAC,,63.0,6.4,-1.5,14.4,2.5,3.9,6.14,1.0,Oregon St.|field|k,4.8,2.56,3.58,0.95,0.55,63.4,2.56,3.58,,,False
+Jacey Boesel,Idaho,non-GNAC,,50.0,6.4,-1.6,14.3,3.5,2.8,4.77,1.0,Idaho|boesel|j,4.9,2.48,2.29,0.76,1.39,50.28,2.48,2.29,,,False
+Jenna Villa,Oregon St.,non-GNAC,,93.0,6.4,-1.6,14.3,2.7,3.6,6.14,1.0,Oregon St.|villa|j,4.8,2.56,3.58,0.93,1.26,92.8,2.56,3.58,,,False
+Rachel Roderick,Western Washington,newcomer,Jr,778.0,6.4,-0.9,13.6,3.5,2.8,3.29,0.39,Western Washington|roderick|r,4.4,1.66,1.64,2.81,3.2,778.08,2.36,2.59,F,"Sedona, AZ / Red Rock",True
+Ashley Uusitalo,Oregon St.,non-GNAC,,35.0,6.4,-1.6,14.4,2.5,3.9,6.14,1.0,Oregon St.|uusitalo|a,4.9,2.56,3.58,-0.19,1.45,34.6,2.56,3.58,,,False
+Sedonia Isenbart,Colorado Mesa,non-GNAC,,97.0,6.4,-1.5,14.3,2.7,3.6,5.54,1.0,Colorado Mesa|isenbart|s,4.8,2.57,2.97,1.32,1.13,96.52,2.57,2.97,,,False
+Caylin Kelly,MSU Moorhead,non-GNAC,,276.0,6.3,-1.3,14.0,2.3,4.0,3.74,1.0,MSU Moorhead|kelly|c,4.7,1.23,2.51,0.59,1.11,276.04,1.23,2.51,,,False
+Brooke Eyre,Colorado Mesa,non-GNAC,,112.0,6.3,-1.6,14.2,2.8,3.6,5.54,1.0,Colorado Mesa|eyre|b,4.8,2.57,2.97,-0.44,0.56,111.96,2.57,2.97,,,False
+Giorgia Palmieri,Tampa,non-GNAC,,178.0,6.2,-1.7,14.0,3.5,2.7,5.4,1.0,Tampa|palmieri|g,4.7,3.04,2.36,0.87,1.98,178.08,3.04,2.36,,,False
+Jackie Polk,Cal State LA,non-GNAC,,224.0,6.2,-1.5,14.0,6.0,0.2,3.92,1.0,Cal State LA|polk|j,4.7,4.64,-0.72,3.96,0.55,223.68,4.64,-0.72,,,False
+Mason Rowland,Colorado Mesa,non-GNAC,,115.0,6.2,-1.7,14.1,2.9,3.3,5.54,1.0,Colorado Mesa|rowland|m,4.8,2.57,2.97,3.11,2.41,115.32,2.57,2.97,,,False
+Jade Thompson,Tampa,non-GNAC,,99.0,6.2,-1.7,14.1,4.0,2.2,5.4,1.0,Tampa|thompson|j,4.8,3.04,2.36,-0.25,0.42,99.12,3.04,2.36,,,False
+Maggie Warpus,Oregon St.,non-GNAC,,53.0,6.2,-1.7,14.2,2.7,3.5,6.14,1.0,Oregon St.|warpus|m,4.9,2.56,3.58,1.06,1.79,53.28,2.56,3.58,,,False
+Ella Uriarte,Idaho,non-GNAC,,103.0,6.1,-1.8,14.0,3.0,3.1,4.77,1.0,Idaho|uriarte|e,4.8,2.48,2.29,0.52,1.68,103.36,2.48,2.29,,,False
+Mackenzie Shivers,Oregon St.,non-GNAC,,46.0,6.1,-1.9,14.1,2.5,3.6,6.14,1.0,Oregon St.|shivers|m,4.9,2.56,3.58,-0.25,0.74,45.72,2.56,3.58,,,False
+Kendall Clark,Northwest Nazarene,returning,Sr,811.0,6.1,-1.1,13.4,4.9,1.2,2.19,0.38,Northwest Nazarene|clark|k,4.4,1.59,0.6,1.96,1.01,810.52,1.82,0.85,F,"Melba, Idaho / Melba HS",True
+Kailey Page,Colorado Mesa,non-GNAC,,18.0,5.9,-2.1,14.0,2.9,3.0,5.54,1.0,Colorado Mesa|page|k,4.9,2.57,2.97,0.88,1.06,17.64,2.57,2.97,,,False
+Rakiyah Jackson,Western Washington,returning,Sr,622.0,5.8,-1.5,13.0,3.4,2.4,1.86,0.45,Western Washington|jackson|r,4.4,0.28,1.58,1.17,1.33,621.56,0.77,1.44,G,"Seattle, WA / Garfield",True
+Vivienne Berrett,Western Washington,returning,Jr,496.0,5.8,-1.6,13.2,3.3,2.5,2.88,0.5,Western Washington|berrett|v,4.5,1.82,1.05,4.25,2.08,496.32,3.03,1.57,C,"Stanwood, WA / Stanwood",True
+Jillian Kanduch,Carroll (MT),non-GNAC,,108.0,5.8,-2.1,13.7,5.6,0.1,4.46,1.0,Carroll (MT)|kanduch|j,4.8,4.32,0.14,1.15,-0.03,107.76,4.32,0.14,,,False
+Mariia Ignatchenko,Oregon St.,non-GNAC,,32.0,5.8,-2.2,13.9,2.3,3.6,6.14,1.0,Oregon St.|ignatchenko|m,4.9,2.56,3.58,1.3,1.14,31.96,2.56,3.58,,,False
+Alli Glasscock,Black Hills St.,non-GNAC,,69.0,5.8,-2.1,13.8,4.3,1.5,5.6,1.0,Black Hills St.|glasscock|a,4.8,3.83,1.77,1.61,0.46,69.4,3.83,1.77,,,False
+Kennedi Niemann,Carroll (MT),non-GNAC,,80.0,5.8,-2.2,13.7,5.0,0.8,4.46,1.0,Carroll (MT)|niemann|k,4.8,4.32,0.14,-0.02,0.19,80.0,4.32,0.14,,,False
+Audrey Norville,Black Hills St.,non-GNAC,,101.0,5.7,-2.2,13.6,3.7,2.0,5.6,1.0,Black Hills St.|norville|a,4.8,3.83,1.77,0.54,0.96,100.92,3.83,1.77,,,False
+Aniyah Riddell,Idaho,non-GNAC,,46.0,5.7,-2.3,13.7,3.6,2.1,4.77,1.0,Idaho|riddell|a,4.9,2.48,2.29,1.57,1.19,45.52,2.48,2.29,,,False
+Maddy Moy,Carroll (MT),non-GNAC,,107.0,5.7,-2.2,13.6,4.9,0.9,4.46,1.0,Carroll (MT)|moy|m,4.8,4.32,0.14,1.37,1.97,106.52,4.32,0.14,,,False
+Trinity Schlueter,Colorado Mesa,non-GNAC,,7.0,5.6,-2.5,13.6,2.5,3.1,5.54,1.0,Colorado Mesa|schlueter|t,4.9,2.57,2.97,0.98,1.15,7.0,2.57,2.97,,,False
+Sydney Nelson,Cal Poly Pomona,non-GNAC,,96.0,5.6,-2.4,13.5,2.7,2.8,3.86,1.0,Cal Poly Pomona|nelson|s,4.8,1.88,1.98,0.21,0.48,95.64,1.88,1.98,,,False
+Bridgette Tello,Alaska Anchorage,newcomer,Sr,1241.0,5.6,-1.4,12.5,4.2,1.4,1.1,0.29,Alaska Anchorage|tello|b,4.2,0.91,0.19,2.97,0.89,1241.12,2.38,0.69,G,"Laredo, Texas",True
+Noelle Mengel,Tampa,non-GNAC,,14.0,5.6,-2.4,13.7,3.2,2.5,5.4,1.0,Tampa|mengel|n,4.9,3.04,2.36,0.25,0.78,14.2,3.04,2.36,,,False
+Avery Kraft,Carroll (MT),non-GNAC,,32.0,5.5,-2.6,13.5,4.7,0.7,4.46,1.0,Carroll (MT)|kraft|a,4.9,4.32,0.14,0.74,0.49,31.52,4.32,0.14,,,False
+Devon Yarde,Tampa,non-GNAC,,7.0,5.4,-2.7,13.4,2.9,2.4,5.4,1.0,Tampa|yarde|d,4.9,3.04,2.36,0.44,0.82,7.0,3.04,2.36,,,False
+Aubrey Morrison,MSU Moorhead,non-GNAC,,269.0,5.3,-2.4,12.9,1.8,3.5,3.74,1.0,MSU Moorhead|morrison|a,4.7,1.23,2.51,0.07,0.57,269.48,1.23,2.51,,,False
+Capri Sims,Central Washington,returning,Sr,1119.0,5.3,-1.8,12.4,3.1,2.2,5.66,0.31,Central Washington|sims|c,4.3,4.17,1.5,1.69,0.42,1119.4,2.46,0.75,F,"Post Falls, Idaho",True
+Maureen Ulrich,Black Hills St.,non-GNAC,,156.0,5.3,-2.5,13.2,4.1,1.2,5.6,1.0,Black Hills St.|ulrich|m,4.8,3.83,1.77,1.84,0.62,156.4,3.83,1.77,,,False
+Kenzie Galliart,Tampa,non-GNAC,,11.0,5.3,-2.8,13.4,2.9,2.4,5.4,1.0,Tampa|galliart|k,4.9,3.04,2.36,0.62,0.95,10.88,3.04,2.36,,,False
+Baily Walden,Tampa,non-GNAC,,9.0,5.3,-2.7,13.4,2.8,2.5,5.4,1.0,Tampa|walden|b,4.9,3.04,2.36,0.43,0.81,9.0,3.04,2.36,,,False
+Brielle Minor,Cal Poly Pomona,non-GNAC,,100.0,5.3,-2.6,13.2,2.3,3.0,3.86,1.0,Cal Poly Pomona|minor|b,4.8,1.88,1.98,1.21,0.26,100.2,1.88,1.98,,,False
+Immaculate Adongpiny,Westmont,non-GNAC,,555.0,5.2,-2.2,12.6,0.6,4.6,1.86,1.0,Westmont|adongpiny|i,4.5,-0.08,1.94,-2.3,2.17,555.32,-0.08,1.94,,,False
+Joy Haltom,Western Washington,returning,Sr,752.0,5.2,-2.1,12.4,2.3,2.8,5.0,0.4,Western Washington|haltom|j,4.4,2.72,2.28,2.17,2.15,752.44,2.39,2.2,G,"Kirkland, WA / Juanita",True
+Lilly Meulemans,Black Hills St.,non-GNAC,,23.0,5.2,-2.9,13.2,3.7,1.5,5.6,1.0,Black Hills St.|meulemans|l,4.9,3.83,1.77,1.8,0.63,22.52,3.83,1.77,,,False
+Devin Miller,Colorado Mesa,non-GNAC,,5.0,5.2,-2.9,13.2,2.6,2.6,5.54,1.0,Colorado Mesa|miller|d,4.9,2.57,2.97,0.49,1.09,4.88,2.57,2.97,,,False
+Allysan Tse,Cal Poly Pomona,non-GNAC,,72.0,5.2,-2.8,13.1,2.6,2.5,3.86,1.0,Cal Poly Pomona|tse|a,4.8,1.88,1.98,0.37,0.49,72.12,1.88,1.98,,,False
+Brooke Harding,Colorado Mesa,non-GNAC,,5.0,5.2,-2.9,13.2,2.6,2.6,5.54,1.0,Colorado Mesa|harding|b,4.9,2.57,2.97,0.7,1.1,4.88,2.57,2.97,,,False
+Madison Smith,Colorado Mesa,non-GNAC,,5.0,5.2,-2.9,13.2,2.6,2.6,5.54,1.0,Colorado Mesa|smith|m,4.9,2.57,2.97,0.7,1.1,4.88,2.57,2.97,,,False
+Olivia Davis,Tampa,non-GNAC,,197.0,5.2,-2.5,13.0,2.8,2.4,5.4,1.0,Tampa|davis|o,4.7,3.04,2.36,3.51,0.43,197.2,3.04,2.36,,,False
+Makayla Coleman,Carroll (MT),non-GNAC,,59.0,5.1,-2.9,13.0,5.2,-0.2,4.46,1.0,Carroll (MT)|coleman|m,4.8,4.32,0.14,0.64,0.16,58.68,4.32,0.14,,,False
+Ana Pinheiro,Idaho,non-GNAC,,94.0,5.1,-2.8,13.0,2.2,3.0,4.77,1.0,Idaho|pinheiro|a,4.8,2.48,2.29,-0.42,1.47,94.48,2.48,2.29,,,False
+Makayla Vation,Eastern N.M.,non-GNAC,,110.0,5.1,-2.8,13.0,3.3,1.8,3.8,1.0,Eastern N.M.|vation|m,4.8,2.26,1.54,0.27,0.59,109.84,2.26,1.54,,,False
+Rylee Leishman,Central Washington,returning,Sr,318.0,5.1,-2.5,12.6,4.2,0.9,1.88,0.61,Central Washington|leishman|r,4.6,1.42,0.46,1.85,0.04,318.04,1.59,0.3,G,"Ellensburg, Wash.",True
+Emma Schaaf,Vanguard,non-GNAC,,485.0,5.1,-2.4,12.7,3.1,2.1,1.88,1.0,Vanguard|schaaf|e,4.6,1.17,0.72,-0.17,0.93,484.88,1.17,0.72,,,False
+Jozie Dana,Black Hills St.,non-GNAC,,97.0,5.1,-2.8,13.0,4.3,0.8,5.6,1.0,Black Hills St.|dana|j,4.8,3.83,1.77,0.02,1.05,96.72,3.83,1.77,,,False
+Lillee Duffin,Alaska Anchorage,returning,Sr,1032.0,5.0,-2.1,12.1,2.8,2.1,1.78,0.33,Alaska Anchorage|duffin|l,4.3,1.28,0.5,1.56,0.03,1031.92,1.47,0.18,F,"Idaho Falls, Idaho",True
+Kayla Thornton,Central Washington,returning,Sr,1177.0,5.0,-2.1,12.1,2.3,2.7,1.18,0.3,Central Washington|thornton|k,4.3,0.59,0.59,0.5,0.9,1177.16,0.53,0.81,G,"Kahului, Hawaii",True
+Faith Pickens,Tampa,non-GNAC,,71.0,5.0,-3.0,12.9,3.8,1.1,5.4,1.0,Tampa|pickens|f,4.8,3.04,2.36,0.42,1.37,71.24,3.04,2.36,,,False
+Marlee Pieper,Colorado Mesa,non-GNAC,,27.0,5.0,-3.0,13.1,2.3,2.7,5.54,1.0,Colorado Mesa|pieper|m,4.9,2.57,2.97,0.58,0.91,27.4,2.57,2.97,,,False
+Julia MacAdams,MSU Moorhead,non-GNAC,,128.0,5.0,-2.9,12.8,1.8,3.2,3.74,1.0,MSU Moorhead|macadams|j,4.8,1.23,2.51,-0.63,2.46,127.8,1.23,2.51,,,False
+Hope Hassmann,Idaho,non-GNAC,,99.0,5.0,-2.9,13.0,2.8,2.3,4.77,1.0,Idaho|hassmann|h,4.8,2.48,2.29,-0.08,0.47,98.92,2.48,2.29,,,False
+Blake Thompson,Black Hills St.,non-GNAC,,14.0,4.9,-3.2,12.9,3.7,1.2,5.6,1.0,Black Hills St.|thompson|b,4.9,3.83,1.77,0.51,0.69,13.76,3.83,1.77,,,False
+Angelina Deleon,Tampa,non-GNAC,,67.0,4.9,-3.0,12.9,3.3,1.6,5.4,1.0,Tampa|deleon|a,4.8,3.04,2.36,0.66,0.67,66.68,3.04,2.36,,,False
+Sophi Pinello,Black Hills St.,non-GNAC,,9.0,4.9,-3.2,13.0,3.7,1.2,5.6,1.0,Black Hills St.|pinello|s,4.9,3.83,1.77,0.36,0.74,8.88,3.83,1.77,,,False
+Seyyane Matthew,Tampa,non-GNAC,,101.0,4.9,-3.0,12.8,2.2,2.7,5.4,1.0,Tampa|matthew|s,4.8,3.04,2.36,0.78,0.78,101.36,3.04,2.36,,,False
+Ashton Safranski,MSU Moorhead,non-GNAC,,322.0,4.9,-2.8,12.5,1.5,3.3,3.74,1.0,MSU Moorhead|safranski|a,4.6,1.23,2.51,2.98,1.72,322.12,1.23,2.51,,,False
+Greta Dillinger,Black Hills St.,non-GNAC,,15.0,4.9,-3.2,12.9,3.7,1.2,5.6,1.0,Black Hills St.|dillinger|g,4.9,3.83,1.77,0.32,0.85,14.64,3.83,1.77,,,False
+Ronyae Jackson,Cal State LA,non-GNAC,,203.0,4.8,-3.0,12.6,5.7,-0.9,3.92,1.0,Cal State LA|jackson|r,4.7,4.64,-0.72,1.03,1.89,203.12,4.64,-0.72,,,False
+Brynna Pukis,Idaho,non-GNAC,,81.0,4.8,-3.2,12.7,2.4,2.3,4.77,1.0,Idaho|pukis|b,4.8,2.48,2.29,1.22,0.33,81.4,2.48,2.29,,,False
+Ariyah Smith,Cal State LA,non-GNAC,,271.0,4.8,-3.0,12.5,5.2,-0.5,3.92,1.0,Cal State LA|smith|a,4.7,4.64,-0.72,1.53,-0.11,271.08,4.64,-0.72,,,False
+Bailey Nettleton,Idaho,non-GNAC,,2.0,4.8,-3.3,12.8,2.4,2.4,4.77,1.0,Idaho|nettleton|b,4.9,2.48,2.29,-0.0,0.83,2.0,2.48,2.29,,,False
+Khamiyah Anderson,Cal Poly Pomona,non-GNAC,,36.0,4.8,-3.2,12.8,1.9,2.9,3.86,1.0,Cal Poly Pomona|anderson|k,4.9,1.88,1.98,-0.44,0.52,35.72,1.88,1.98,,,False
+Keanna Salave'a,Idaho,non-GNAC,,75.0,4.8,-3.2,12.7,2.1,2.7,4.77,1.0,Idaho|salavea|k,4.8,2.48,2.29,0.46,0.78,74.72,2.48,2.29,,,False
+Jaila Childress,Eastern N.M.,non-GNAC,,173.0,4.8,-3.0,12.6,3.0,1.8,3.8,1.0,Eastern N.M.|childress|j,4.7,2.26,1.54,1.31,0.86,173.32,2.26,1.54,,,False
+Hayley Cumming,UT Tyler,non-GNAC,,327.0,4.7,-2.9,12.4,3.2,1.6,3.13,1.0,UT Tyler|cumming|h,4.7,1.99,1.14,0.8,0.8,327.2,1.99,1.14,,,False
+Mekhila Brown,Eastern N.M.,non-GNAC,,212.0,4.7,-3.1,12.5,2.7,2.0,3.8,1.0,Eastern N.M.|brown|m,4.7,2.26,1.54,0.54,0.59,212.2,2.26,1.54,,,False
+Mallory Tommerup,Carroll (MT),non-GNAC,,1.0,4.6,-3.5,12.6,4.3,0.2,4.46,1.0,Carroll (MT)|tommerup|m,4.9,4.32,0.14,-0.05,0.35,1.0,4.32,0.14,,,False
+Georgia Tomkins,UT Tyler,non-GNAC,,219.0,4.6,-3.1,12.4,2.6,2.0,3.13,1.0,UT Tyler|tomkins|g,4.7,1.99,1.14,0.92,1.16,218.84,1.99,1.14,,,False
+Annika Stergar,Carroll (MT),non-GNAC,,1.0,4.6,-3.5,12.6,4.3,0.2,4.46,1.0,Carroll (MT)|stergar|a,4.9,4.32,0.14,-0.05,0.35,1.0,4.32,0.14,,,False
+Denvyr Tuss,Carroll (MT),non-GNAC,,1.0,4.6,-3.5,12.6,4.3,0.2,4.46,1.0,Carroll (MT)|tuss|d,4.9,4.32,0.14,-0.05,0.42,1.0,4.32,0.14,,,False
+Reese De Groot,Idaho,non-GNAC,,9.0,4.5,-3.6,12.5,2.2,2.3,4.77,1.0,Idaho|de groot|r,4.9,2.48,2.29,-0.19,0.68,8.88,2.48,2.29,,,False
+Mariah Blake,Cal State LA,non-GNAC,,262.0,4.5,-3.2,12.2,5.4,-0.9,3.92,1.0,Cal State LA|blake|m,4.7,4.64,-0.72,-0.07,0.63,261.72,4.64,-0.72,,,False
+Alexia Araujo-Dagba,Idaho,non-GNAC,,29.0,4.5,-3.5,12.6,2.5,2.0,4.77,1.0,Idaho|araujo dagba|a,4.9,2.48,2.29,0.3,0.59,29.08,2.48,2.29,,,False
+Maddie Geiver,Black Hills St.,non-GNAC,,60.0,4.5,-3.5,12.4,3.3,1.1,5.6,1.0,Black Hills St.|geiver|m,4.8,3.83,1.77,0.7,0.85,59.6,3.83,1.77,,,False
+Eleionna Brown,Eastern N.M.,non-GNAC,,41.0,4.4,-3.6,12.4,2.5,1.8,3.8,1.0,Eastern N.M.|brown|e,4.9,2.26,1.54,-0.29,0.63,41.16,2.26,1.54,,,False
+Gracie Millimen,Carroll (MT),non-GNAC,,52.0,4.4,-3.5,12.4,4.4,0.0,4.46,1.0,Carroll (MT)|millimen|g,4.9,4.32,0.14,0.3,0.36,52.08,4.32,0.14,,,False
+Katlin Kangur,Idaho,non-GNAC,,62.0,4.4,-3.5,12.4,2.6,1.8,4.77,1.0,Idaho|kangur|k,4.8,2.48,2.29,-0.0,0.36,61.96,2.48,2.29,,,False
+Kenzie Allen,Carroll (MT),non-GNAC,,92.0,4.3,-3.6,12.3,4.8,-0.4,4.46,1.0,Carroll (MT)|allen|k,4.8,4.32,0.14,0.44,0.74,92.0,4.32,0.14,,,False
+Cacia Antonio,Eastern N.M.,non-GNAC,,204.0,4.3,-3.5,12.0,2.0,2.2,3.8,1.0,Eastern N.M.|antonio|c,4.7,2.26,1.54,2.21,0.65,203.88,2.26,1.54,,,False
+Kyara Walter,Cal State LA,non-GNAC,,141.0,4.3,-3.6,12.1,5.1,-0.8,3.92,1.0,Cal State LA|walter|k,4.8,4.64,-0.72,-0.08,0.42,141.12,4.64,-0.72,,,False
+Andrea Stajic,Cal Poly Pomona,non-GNAC,,142.0,4.3,-3.6,12.2,2.1,2.2,3.86,1.0,Cal Poly Pomona|stajic|a,4.8,1.88,1.98,2.07,1.14,142.44,1.88,1.98,,,False
+Jaden Newman,Cal State LA,non-GNAC,,2.0,4.2,-3.9,12.3,4.7,-0.6,3.92,1.0,Cal State LA|newman|j,4.9,4.64,-0.72,-0.18,0.22,2.32,4.64,-0.72,,,False
+Cayden King,Colorado Mesa,non-GNAC,,69.0,4.2,-3.8,12.2,1.9,2.3,5.54,1.0,Colorado Mesa|king|c,4.8,2.57,2.97,0.34,1.04,68.72,2.57,2.97,,,False
+Elisa Ortega,Cal State LA,non-GNAC,,2.0,4.2,-3.9,12.3,4.7,-0.6,3.92,1.0,Cal State LA|ortega|e,4.9,4.64,-0.72,-0.18,0.22,2.32,4.64,-0.72,,,False
+Jocelynn Townsend,Cal State LA,non-GNAC,,14.0,4.1,-3.9,12.2,4.8,-0.7,3.92,1.0,Cal State LA|townsend|j,4.9,4.64,-0.72,-0.12,0.14,13.96,4.64,-0.72,,,False
+Delfina Cergneux,Eastern N.M.,non-GNAC,,70.0,4.1,-3.9,12.0,2.6,1.4,3.8,1.0,Eastern N.M.|cergneux|d,4.8,2.26,1.54,1.77,1.72,70.4,2.26,1.54,,,False
+Paeten Gunlock,Carroll (MT),non-GNAC,,47.0,4.1,-3.9,12.1,4.0,0.1,4.46,1.0,Carroll (MT)|gunlock|p,4.9,4.32,0.14,0.21,0.45,46.52,4.32,0.14,,,False
+Grace Massaquoi,MSU Moorhead,non-GNAC,,135.0,4.0,-3.8,11.9,1.0,3.0,3.74,1.0,MSU Moorhead|massaquoi|g,4.8,1.23,2.51,0.88,1.02,135.32,1.23,2.51,,,False
+Karlee Fisher,MSU Moorhead,non-GNAC,,270.0,4.0,-3.7,11.7,1.7,2.2,3.74,1.0,MSU Moorhead|fisher|k,4.7,1.23,2.51,-0.76,0.75,269.56,1.23,2.51,,,False
+Molly Hays,MSU Billings,newcomer,So,1321.0,4.0,-3.0,11.0,2.6,1.4,1.57,0.27,MSU Billings|hays|m,4.3,0.76,0.81,2.11,0.7,1320.96,1.74,0.73,G,"Cody, Wyoming",True
+Daci Smith,Eastern N.M.,non-GNAC,,66.0,3.9,-4.0,11.9,2.5,1.5,3.8,1.0,Eastern N.M.|smith|d,4.8,2.26,1.54,-0.69,0.8,65.76,2.26,1.54,,,False
+Sadie Smith,Carroll (MT),non-GNAC,,21.0,3.9,-4.1,11.9,4.0,-0.1,4.46,1.0,Carroll (MT)|smith|s,4.9,4.32,0.14,-0.31,0.43,20.76,4.32,0.14,,,False
+Tailey Harris,MSU Billings,returning,So,1232.0,3.9,-3.1,10.9,3.5,0.4,3.18,0.29,MSU Billings|harris|t,4.3,2.72,0.46,1.32,-0.35,1232.4,1.72,-0.12,G,"Billings, Montana",True
+Elizabeth Swift,Western Washington,returning,So,125.0,3.8,-4.0,11.7,2.5,1.4,2.8,0.8,Western Washington|swift|e,4.8,1.61,1.19,1.51,1.75,125.16,1.59,1.3,G,"Ridgefield, WA / Ridgefield",True
+Kyndle Cunningham,Lubbock Christian,non-GNAC,,57.0,3.8,-4.2,11.8,1.4,2.4,2.69,1.0,Lubbock Christian|cunningham|k,4.8,0.88,1.81,-0.43,0.84,56.8,0.88,1.81,,,False
+Nikolina Vukcevic,UT Tyler,non-GNAC,,129.0,3.7,-4.2,11.6,1.9,1.8,3.13,1.0,UT Tyler|vukcevic|n,4.8,1.99,1.14,-0.49,0.54,128.76,1.99,1.14,,,False
+Polina Latysheva,UT Tyler,non-GNAC,,336.0,3.7,-4.0,11.3,2.5,1.2,3.13,1.0,UT Tyler|latysheva|p,4.6,1.99,1.14,0.85,0.95,336.2,1.99,1.14,,,False
+Halle Fitzgerald,Carroll (MT),non-GNAC,,14.0,3.7,-4.4,11.7,4.4,-0.7,4.46,1.0,Carroll (MT)|fitzgerald|h,4.9,4.32,0.14,0.2,0.24,13.76,4.32,0.14,,,False
+Niya Price,Cal State LA,non-GNAC,,168.0,3.7,-4.1,11.5,4.3,-0.6,3.92,1.0,Cal State LA|price|n,4.8,4.64,-0.72,0.44,0.3,168.08,4.64,-0.72,,,False
+Sofia Baldessari,Colo. Sch. of Mines,non-GNAC,,249.0,3.7,-4.1,11.4,1.5,2.2,2.3,1.0,Colo. Sch. of Mines|baldessari|s,4.7,1.07,1.24,0.3,0.17,248.6,1.07,1.24,,,False
+Claire Fischer,Northwest Nazarene,returning,So,598.0,3.6,-3.7,10.9,0.7,2.9,3.79,0.46,Northwest Nazarene|fischer|c,4.4,1.1,2.69,0.57,2.23,597.96,0.81,2.44,F,"Richmond, Utah / Sky View HS",True
+Kambrie Graser,Lubbock Christian,non-GNAC,,51.0,3.5,-4.4,11.5,1.5,2.0,2.69,1.0,Lubbock Christian|graser|k,4.9,0.88,1.81,-0.37,0.71,51.16,0.88,1.81,,,False
+Aria Garrett,MSU Moorhead,non-GNAC,,43.0,3.5,-4.5,11.5,1.0,2.5,3.74,1.0,MSU Moorhead|garrett|a,4.9,1.23,2.51,0.43,1.1,43.28,1.23,2.51,,,False
+Jolleen Olia,Cal Poly Pomona,non-GNAC,,10.0,3.5,-4.6,11.5,1.7,1.7,3.86,1.0,Cal Poly Pomona|olia|j,4.9,1.88,1.98,-0.33,0.42,10.4,1.88,1.98,,,False
+Desta Rose,Eastern N.M.,non-GNAC,,6.0,3.5,-4.5,11.6,2.2,1.4,3.8,1.0,Eastern N.M.|rose|d,4.9,2.26,1.54,0.48,0.88,5.76,2.26,1.54,,,False
+Raegan Lee,Lubbock Christian,non-GNAC,,79.0,3.5,-4.4,11.5,1.1,2.4,2.69,1.0,Lubbock Christian|lee|r,4.8,0.88,1.81,0.13,1.04,78.76,0.88,1.81,,,False
+Madison Gage,Colo. Sch. of Mines,non-GNAC,,200.0,3.4,-4.4,11.2,1.7,1.7,2.3,1.0,Colo. Sch. of Mines|gage|m,4.7,1.07,1.24,0.97,0.17,199.68,1.07,1.24,,,False
+Shanilah Ewing,Cal St. Dom. Hills,non-GNAC,,159.0,3.4,-4.4,11.2,0.6,2.8,0.74,1.0,Cal St. Dom. Hills|ewing|s,4.8,-0.37,1.11,1.71,1.02,158.52,-0.37,1.11,,,False
+Kennedy Chappell,Lubbock Christian,non-GNAC,,131.0,3.4,-4.5,11.3,1.1,2.3,2.69,1.0,Lubbock Christian|chappell|k,4.8,0.88,1.81,2.66,0.78,130.96,0.88,1.81,,,False
+Jayden Smallwood,Alaska Anchorage,newcomer,Gr,767.0,3.4,-3.7,10.5,2.1,1.3,1.1,0.39,Alaska Anchorage|smallwood|j,4.3,0.91,0.19,0.57,0.9,767.04,0.7,0.62,G,"Tulsa, Okla.",True
+Anayla Anderson,Cal Poly Pomona,non-GNAC,,114.0,3.4,-4.5,11.3,1.8,1.6,3.86,1.0,Cal Poly Pomona|anderson|a,4.8,1.88,1.98,-1.12,0.21,113.72,1.88,1.98,,,False
+Katelyn Maciej,MSU Moorhead,non-GNAC,,52.0,3.3,-4.7,11.3,0.6,2.7,3.74,1.0,MSU Moorhead|maciej|k,4.9,1.23,2.51,0.54,1.53,51.84,1.23,2.51,,,False
+Sydney Dahl,MSU Moorhead,non-GNAC,,83.0,3.3,-4.6,11.2,0.8,2.5,3.74,1.0,MSU Moorhead|dahl|s,4.8,1.23,2.51,0.01,0.86,83.08,1.23,2.51,,,False
+Eden Sander,Northwest Nazarene,transfer,So,795.0,3.3,-4.0,10.5,4.1,-0.8,0.48,0.39,Northwest Nazarene|sander|e,4.4,1.14,-0.66,1.42,1.3,794.84,1.31,0.54,G,"Spokane, Wash. / Central Valley HS",True
+Fiona Snashall,Central Washington,returning,Sr,851.0,3.3,-3.9,10.5,2.3,1.1,6.89,0.37,Central Washington|snashall|f,4.4,4.34,2.56,1.74,0.83,850.96,2.7,1.47,F,"La Cañada, Calif.",True
+Haylie-Anne Ohta,Seattle Pacific,returning,Sr,862.0,3.3,-3.9,10.6,2.1,1.3,-0.55,0.37,Seattle Pacific|ohta|h,4.4,-0.48,-0.07,1.69,0.03,861.88,0.89,-0.01,G,"Kaneohe, HI / Iolani School",True
+Tylah Hooper,UT Tyler,non-GNAC,,304.0,3.3,-4.4,10.9,2.2,1.0,3.13,1.0,UT Tyler|hooper|t,4.7,1.99,1.14,1.96,-0.49,303.92,1.99,1.14,,,False
+Layla Baumann,MSU Billings,returning,Sr,1347.0,3.3,-3.7,10.4,1.5,1.9,2.15,0.27,MSU Billings|baumann|l,4.3,2.18,-0.03,-1.0,-1.18,1347.28,-0.14,-0.87,G,"Billings, Montana",True
+Kadence Lloyd,Cal Poly Pomona,non-GNAC,,64.0,3.2,-4.7,11.2,1.4,1.8,3.86,1.0,Cal Poly Pomona|lloyd|k,4.8,1.88,1.98,0.62,0.21,64.44,1.88,1.98,,,False
+Toyah Montgomery,Eastern N.M.,non-GNAC,,202.0,3.2,-4.6,11.0,2.2,1.0,3.8,1.0,Eastern N.M.|montgomery|t,4.7,2.26,1.54,0.03,0.85,202.44,2.26,1.54,,,False
+Kaitlyn Edmondson,Eastern N.M.,non-GNAC,,99.0,3.2,-4.7,11.1,1.5,1.7,3.8,1.0,Eastern N.M.|edmondson|k,4.8,2.26,1.54,0.32,0.72,98.92,2.26,1.54,,,False
+Mattie Dollar,Lubbock Christian,non-GNAC,,108.0,3.2,-4.7,11.1,1.1,2.1,2.69,1.0,Lubbock Christian|dollar|m,4.8,0.88,1.81,0.59,0.39,108.32,0.88,1.81,,,False
+Ayelishka Teko-Folly,MSU Moorhead,non-GNAC,,184.0,3.2,-4.6,10.9,1.4,1.7,3.74,1.0,MSU Moorhead|teko folly|a,4.7,1.23,2.51,-0.89,1.58,183.64,1.23,2.51,,,False
+Clare Lathrop,Northwest Nazarene,newcomer,Fr,169.0,3.1,-4.6,10.9,2.8,0.3,1.83,0.75,Northwest Nazarene|lathrop|c,4.7,0.89,0.93,-0.15,0.39,168.52,0.63,0.8,C,"Davenport, Wash. / Davenport HS",True
+Jada Barnes,Cal State LA,non-GNAC,,174.0,3.1,-4.7,10.9,4.1,-1.0,3.92,1.0,Cal State LA|barnes|j,4.7,4.64,-0.72,-0.32,1.92,174.2,4.64,-0.72,,,False
+Edit Merivirta,UT Tyler,non-GNAC,,201.0,3.1,-4.6,10.9,2.2,0.9,3.13,1.0,UT Tyler|merivirta|e,4.7,1.99,1.14,-0.74,0.09,201.0,1.99,1.14,,,False
+Mylee Anderson,Alaska Anchorage,returning,So,1411.0,3.0,-3.9,9.9,1.6,1.4,0.95,0.26,Alaska Anchorage|anderson|m,4.2,1.05,-0.1,1.38,0.77,1410.92,1.29,0.54,G,"Wasilla, Alaska",True
+Cara McKell,Westmont,non-GNAC,,567.0,3.0,-4.4,10.4,0.9,2.1,1.86,1.0,Westmont|mckell|c,4.5,-0.08,1.94,0.19,1.09,566.64,-0.08,1.94,,,False
+Sadie Hollander,Western Washington,newcomer,Fr,376.0,3.0,-4.5,10.5,2.9,0.1,3.29,0.57,Western Washington|hollander|s,4.6,1.66,1.64,1.27,1.61,376.32,1.49,1.63,W,"Renton, WA / Hazen & Liberty",True
+Jeanette Fine,Eastern N.M.,non-GNAC,,113.0,3.0,-4.8,10.9,1.6,1.4,3.8,1.0,Eastern N.M.|fine|j,4.8,2.26,1.54,0.65,0.91,113.12,2.26,1.54,,,False
+Jordyn Ybarra,Fresno Pacific,non-GNAC,,63.0,3.0,-5.0,10.9,1.6,1.4,2.17,1.0,Fresno Pacific|ybarra|j,4.8,1.3,0.87,-0.37,0.44,63.48,1.3,0.87,,,False
+Jade Leon,Colo. Sch. of Mines,non-GNAC,,225.0,3.0,-4.8,10.8,0.9,2.1,2.3,1.0,Colo. Sch. of Mines|leon|j,4.7,1.07,1.24,1.66,0.92,225.32,1.07,1.24,,,False
+Aryanna Hudson,Vanguard,non-GNAC,,342.0,2.9,-4.7,10.5,0.5,2.5,1.88,1.0,Vanguard|hudson|a,4.6,1.17,0.72,-0.06,0.0,342.2,1.17,0.72,,,False
+Madison Eade,Cal Poly Pomona,non-GNAC,,54.0,2.9,-5.1,10.9,1.6,1.3,3.86,1.0,Cal Poly Pomona|eade|m,4.9,1.88,1.98,-1.01,1.18,54.24,1.88,1.98,,,False
+Jada Travis,Saint Martin's,returning,Jr,128.0,2.9,-5.0,10.7,1.5,1.3,4.98,0.8,Saint Martin's|travis|j,4.8,2.8,2.18,0.05,0.31,128.0,2.24,1.8,Guard,"Tacoma, WA / Bellarmine Prep",True
+Jorja Hart,UT Tyler,non-GNAC,,68.0,2.9,-5.1,10.8,1.6,1.3,3.13,1.0,UT Tyler|hart|j,4.8,1.99,1.14,0.25,0.42,68.0,1.99,1.14,,,False
+Kaity Haan,Cal St. San Marcos,non-GNAC,,301.0,2.9,-4.8,10.5,2.1,0.8,1.04,1.0,Cal St. San Marcos|haan|k,4.7,0.46,0.59,1.2,2.38,300.52,0.46,0.59,,,False
+Baylee Maldonado,Central Washington,newcomer,Fr,1102.0,2.9,-4.2,10.0,1.3,1.6,2.8,0.31,Central Washington|maldonado|b,4.3,2.05,0.75,1.36,-0.73,1102.16,1.57,-0.26,G,"Pasco, Wash.",True
+Sammy Darnell,Colo. Sch. of Mines,non-GNAC,,249.0,2.9,-4.9,10.6,1.5,1.3,2.3,1.0,Colo. Sch. of Mines|darnell|s,4.7,1.07,1.24,1.17,0.87,249.48,1.07,1.24,,,False
+Rylee Jacox,Central Washington,newcomer,Fr,0.0,2.8,,,2.05,0.75,2.8,1.0,Central Washington|jacox|r,,2.05,0.75,,,0.0,2.05,0.75,G,"Maple Valley, Wash.",True
+Kimberly Carrada Sanchez,Central Washington,newcomer,Jr,0.0,2.8,,,2.05,0.75,2.8,1.0,Central Washington|sanchez|k,,2.05,0.75,,,0.0,2.05,0.75,G,"Kirkland, Wash.",True
+Ashlin Crabtree,Vanguard,non-GNAC,,340.0,2.7,-4.9,10.3,2.4,0.3,1.88,1.0,Vanguard|crabtree|a,4.6,1.17,0.72,0.89,-0.19,339.84,1.17,0.72,,,False
+Jadyn Middleton,UT Tyler,non-GNAC,,236.0,2.7,-5.1,10.4,2.1,0.6,3.13,1.0,UT Tyler|middleton|j,4.7,1.99,1.14,0.21,0.85,236.04,1.99,1.14,,,False
+Julia Lavigne,Seattle Pacific,returning,Jr,460.0,2.7,-4.7,10.2,0.4,2.4,0.46,0.52,Seattle Pacific|lavigne|j,4.5,0.03,0.43,-0.5,1.64,460.32,-0.22,1.01,F/G,"Yorba Linda, CA / Ontario Christian",True
+Calyssa Sevier,Midwestern State,non-GNAC,,31.0,2.7,-5.4,10.7,1.6,1.1,1.65,1.0,Midwestern State|sevier|c,4.9,0.94,0.71,0.26,1.29,30.6,0.94,0.71,,,False
+Caelyn Williams,Midwestern State,non-GNAC,,96.0,2.7,-5.2,10.6,0.9,1.8,1.65,1.0,Midwestern State|williams|c,4.8,0.94,0.71,0.88,0.76,95.64,0.94,0.71,,,False
+Ava Brandenburg,MSU Moorhead,non-GNAC,,68.0,2.7,-5.3,10.6,0.8,1.9,3.74,1.0,MSU Moorhead|brandenburg|a,4.8,1.23,2.51,-0.13,1.51,67.72,1.23,2.51,,,False
+Meg Meekins,Lubbock Christian,non-GNAC,,118.0,2.7,-5.2,10.6,0.6,2.1,2.69,1.0,Lubbock Christian|meekins|m,4.8,0.88,1.81,0.7,0.38,118.2,0.88,1.81,,,False
+Nicole Wertenberger,Central Washington,returning,Jr,433.0,2.7,-4.7,10.2,3.2,-0.5,3.12,0.54,Central Washington|wertenberger|n,4.5,2.1,1.02,1.39,-0.53,433.24,1.77,0.3,G,"West Richland, Wash.",True
+Amaya Jarvis,Central Washington,newcomer,Fr,1202.0,2.7,-4.4,9.8,3.9,-1.2,2.8,0.29,Central Washington|jarvis|a,4.3,2.05,0.75,2.94,0.93,1201.68,2.68,0.88,G,"Havre, Mont.",True
+Trinity Chears,Adams St.,non-GNAC,,234.0,2.7,-5.1,10.4,3.5,-0.9,2.13,1.0,Adams St.|chears|t,4.7,2.95,-0.82,0.99,-0.23,234.16,2.95,-0.82,,,False
+Marley Pickett,Adams St.,non-GNAC,,84.0,2.6,-5.3,10.5,3.7,-1.1,2.13,1.0,Adams St.|pickett|m,4.8,2.95,-0.82,1.63,0.99,83.68,2.95,-0.82,,,False
+Seini Tuipulotu,Adams St.,non-GNAC,,237.0,2.6,-5.1,10.4,3.6,-1.0,2.13,1.0,Adams St.|tuipulotu|s,4.7,2.95,-0.82,0.75,1.01,237.16,2.95,-0.82,,,False
+Nyla Cabine,Vanguard,non-GNAC,,116.0,2.6,-5.3,10.4,0.8,1.8,1.88,1.0,Vanguard|cabine|n,4.8,1.17,0.72,-1.74,-0.64,115.64,1.17,0.72,,,False
+Keke Scott,Cal Poly Pomona,non-GNAC,,23.0,2.6,-5.4,10.6,1.5,1.1,3.86,1.0,Cal Poly Pomona|scott|k,4.9,1.88,1.98,-0.31,0.43,23.28,1.88,1.98,,,False
+Luv'lee Sadler,Cal St. Dom. Hills,non-GNAC,,144.0,2.6,-5.2,10.4,0.9,1.7,0.74,1.0,Cal St. Dom. Hills|sadler|l,4.8,-0.37,1.11,2.21,1.05,143.64,-0.37,1.11,,,False
+Birdie McDonald,Fresno Pacific,non-GNAC,,21.0,2.5,-5.5,10.6,1.4,1.1,2.17,1.0,Fresno Pacific|mcdonald|b,4.9,1.3,0.87,-0.03,0.41,20.64,1.3,0.87,,,False
+Jlynn Rios,Saint Martin's,returning,Sr,50.0,2.5,-5.5,10.5,1.7,0.8,2.94,0.91,Saint Martin's|rios|j,4.9,2.23,0.71,-0.82,0.53,50.2,1.95,0.69,Guard,"Warden, WA / Warden",True
+Emmi Almeida,Fresno Pacific,non-GNAC,,124.0,2.5,-5.4,10.3,1.6,0.9,2.17,1.0,Fresno Pacific|almeida|e,4.8,1.3,0.87,2.14,0.33,123.52,1.3,0.87,,,False
+Sienna Evans,Fresno Pacific,non-GNAC,,82.0,2.5,-5.4,10.5,1.5,1.0,2.17,1.0,Fresno Pacific|evans|s,4.8,1.3,0.87,-0.34,0.92,82.12,1.3,0.87,,,False
+Maiya Wesley,Midwestern State,non-GNAC,,85.0,2.5,-5.4,10.4,1.8,0.7,1.65,1.0,Midwestern State|wesley|m,4.8,0.94,0.71,-0.06,-0.13,85.44,0.94,0.71,,,False
+Nivea Campbell,Adams St.,non-GNAC,,91.0,2.4,-5.5,10.3,3.2,-0.8,2.13,1.0,Adams St.|campbell|n,4.8,2.95,-0.82,-1.07,0.03,90.72,2.95,-0.82,,,False
+Kaelie Massenburg,Lubbock Christian,non-GNAC,,98.0,2.4,-5.5,10.3,0.9,1.5,2.69,1.0,Lubbock Christian|massenburg|k,4.8,0.88,1.81,-1.71,0.42,98.36,0.88,1.81,,,False
+Daisy Boling-Schmidt,Willamette,non-GNAC,,90.0,2.4,-5.6,10.3,1.0,1.4,0.8,1.0,Willamette|boling schmidt|d,4.8,-0.27,1.08,0.52,0.42,89.92,-0.27,1.08,,,False
+Sophia Baal,Colo. Sch. of Mines,non-GNAC,,169.0,2.4,-5.4,10.2,1.8,0.6,2.3,1.0,Colo. Sch. of Mines|baal|s,4.8,1.07,1.24,-2.14,0.03,169.08,1.07,1.24,,,False
+Sierra Eddie,Central Washington,returning,Sr,0.0,2.36,,,2.35,0.0,2.36,1.0,Central Washington|eddie|s,,2.35,0.0,,,0.0,2.35,0.0,G,"West Haven, Utah",True
+Kyah Bartlett,Fresno Pacific,non-GNAC,,7.0,2.3,-5.7,10.4,1.3,1.0,2.17,1.0,Fresno Pacific|bartlett|k,4.9,1.3,0.87,0.17,0.45,6.76,1.3,0.87,,,False
+Dalana Jakovljevic,Adams St.,non-GNAC,,57.0,2.3,-5.7,10.2,2.6,-0.3,2.13,1.0,Adams St.|jakovljevic|d,4.8,2.95,-0.82,-0.83,-0.08,57.08,2.95,-0.82,,,False
+Kira Wilmurt,Fresno Pacific,non-GNAC,,101.0,2.3,-5.6,10.2,1.1,1.2,2.17,1.0,Fresno Pacific|wilmurt|k,4.8,1.3,0.87,0.19,-0.09,100.64,1.3,0.87,,,False
+Ava Gomez,Vanguard,non-GNAC,,45.0,2.3,-5.6,10.3,0.8,1.5,1.88,1.0,Vanguard|gomez|a,4.9,1.17,0.72,-1.39,-0.21,44.84,1.17,0.72,,,False
+Bella Medina,Vanguard,non-GNAC,,85.0,2.3,-5.6,10.2,1.5,0.8,1.88,1.0,Vanguard|medina|b,4.8,1.17,0.72,-0.15,-0.23,84.92,1.17,0.72,,,False
+Mason Long,Fresno Pacific,non-GNAC,,59.0,2.3,-5.7,10.3,1.3,1.0,2.17,1.0,Fresno Pacific|long|m,4.8,1.3,0.87,0.65,0.66,59.16,1.3,0.87,,,False
+Janay Kravig,Colo. Sch. of Mines,non-GNAC,,2.0,2.3,-5.8,10.4,1.0,1.3,2.3,1.0,Colo. Sch. of Mines|kravig|j,4.9,1.07,1.24,-0.26,0.15,2.0,1.07,1.24,,,False
+Lindsey Jones,Colo. Sch. of Mines,non-GNAC,,4.0,2.3,-5.8,10.3,1.1,1.2,2.3,1.0,Colo. Sch. of Mines|jones|l,4.9,1.07,1.24,-0.27,0.13,3.88,1.07,1.24,,,False
+Tenley Bozeman,Colo. Sch. of Mines,non-GNAC,,4.0,2.3,-5.8,10.3,1.1,1.2,2.3,1.0,Colo. Sch. of Mines|bozeman|t,4.9,1.07,1.24,-0.61,0.51,3.88,1.07,1.24,,,False
+Jaylah Brown,Saint Martin's,returning,Jr,274.0,2.3,-5.4,9.9,1.6,0.6,0.4,0.65,Saint Martin's|brown|j,4.6,0.15,0.25,2.03,-0.81,274.32,0.82,-0.13,Guard,"Auburn, WA / Auburn",True
+Ally Ihler,Lubbock Christian,non-GNAC,,6.0,2.3,-5.8,10.3,0.6,1.6,2.69,1.0,Lubbock Christian|ihler|a,4.9,0.88,1.81,0.3,0.84,5.88,0.88,1.81,,,False
+Jaela Marie Pedro,Adams St.,non-GNAC,,60.0,2.3,-5.7,10.3,3.0,-0.7,2.13,1.0,Adams St.|pedro|j,4.8,2.95,-0.82,-0.97,0.15,60.08,2.95,-0.82,,,False
+Lilli Hakkarainen,UT Tyler,non-GNAC,,41.0,2.2,-5.8,10.2,1.5,0.6,3.13,1.0,UT Tyler|hakkarainen|l,4.9,1.99,1.14,0.2,0.74,40.72,1.99,1.14,,,False
+Kylee West,Adams St.,non-GNAC,,7.0,2.2,-5.9,10.2,3.0,-0.8,2.13,1.0,Adams St.|west|k,4.9,2.95,-0.82,-0.27,0.38,7.44,2.95,-0.82,,,False
+Kaiya Dotter,Central Washington,newcomer,So,26.0,2.2,-5.9,10.2,1.7,0.5,2.8,0.95,Central Washington|dotter|k,4.9,2.05,0.75,0.26,0.71,25.52,1.96,0.75,G,"Lynnwood, Wash.",True
+Peyton Stellato,Midwestern State,non-GNAC,,37.0,2.2,-5.8,10.2,0.8,1.3,1.65,1.0,Midwestern State|stellato|p,4.9,0.94,0.71,-0.46,0.17,36.84,0.94,0.71,,,False
+Adie Wagner,MSU Moorhead,non-GNAC,,31.0,2.2,-5.8,10.2,0.7,1.5,3.74,1.0,MSU Moorhead|wagner|a,4.9,1.23,2.51,-0.07,0.74,30.96,1.23,2.51,,,False
+LaNiah Hicks,Adams St.,non-GNAC,,204.0,2.2,-5.5,10.0,3.3,-1.1,2.13,1.0,Adams St.|hicks|l,4.7,2.95,-0.82,0.06,0.24,203.72,2.95,-0.82,,,False
+Joy Omishakin,Cal St. San Marcos,non-GNAC,,140.0,2.1,-5.8,9.9,1.4,0.7,1.04,1.0,Cal St. San Marcos|omishakin|j,4.8,0.46,0.59,0.61,0.36,139.72,0.46,0.59,,,False
+Kasey Booster,Saint Martin's,returning,Jr,201.0,2.1,-5.7,9.8,1.9,0.2,2.51,0.71,Saint Martin's|booster|k,4.7,2.54,-0.03,0.08,0.03,200.6,1.83,-0.01,Guard,"Bend, OR / Mountain View",True
+Zalissa Finley,Central Washington,newcomer,Sr,42.0,2.1,-5.9,10.1,1.6,0.5,2.8,0.92,Central Washington|finley|z,4.9,2.05,0.75,0.69,1.85,42.4,1.94,0.84,F,"Inchelium, Wash.",True
+Daeja Hollands,Saint Martin's,newcomer,Jr,427.0,2.1,-5.4,9.5,0.5,1.6,2.13,0.54,Saint Martin's|hollands|d,4.5,1.29,0.84,-1.23,-0.2,426.68,0.13,0.36,Guard,"Salinas, CA / North Salinas",True
+Siena Musson,Western Oregon,newcomer,Jr,264.0,2.1,-5.6,9.8,1.3,0.8,0.68,0.65,Western Oregon|musson|s,4.7,0.82,-0.13,0.93,0.37,263.96,0.86,0.04,F,"Patterson, Calif.",True
+Remni White,Fresno Pacific,non-GNAC,,35.0,2.1,-5.9,10.2,1.3,0.8,2.17,1.0,Fresno Pacific|white|r,4.9,1.3,0.87,-0.03,0.32,35.16,1.3,0.87,,,False
+Hailey Durland,Colo. Sch. of Mines,non-GNAC,,3.0,2.1,-6.0,10.1,1.0,1.1,2.3,1.0,Colo. Sch. of Mines|durland|h,4.9,1.07,1.24,-0.26,0.13,2.88,1.07,1.24,,,False
+Bralyn Peck,Midwestern State,non-GNAC,,95.0,2.1,-5.8,10.0,0.8,1.3,1.65,1.0,Midwestern State|peck|b,4.8,0.94,0.71,-1.42,0.13,94.76,0.94,0.71,,,False
+Mariah Brown,Westmont,non-GNAC,,796.0,2.0,-5.4,9.3,0.8,1.2,1.86,1.0,Westmont|brown|m,4.5,-0.08,1.94,0.16,0.28,796.0,-0.08,1.94,,,False
+Kacie Slover,Cal St. San Marcos,non-GNAC,,99.0,2.0,-5.9,9.9,0.7,1.3,1.04,1.0,Cal St. San Marcos|slover|k,4.8,0.46,0.59,-0.19,0.37,99.2,0.46,0.59,,,False
+Myah Abeyta,Adams St.,non-GNAC,,205.0,2.0,-5.8,9.8,3.0,-1.0,2.13,1.0,Adams St.|abeyta|m,4.7,2.95,-0.82,0.42,-0.24,204.72,2.95,-0.82,,,False
+Kelly Garrity,Northwest Nazarene,returning,So,1013.0,2.0,-5.1,9.2,2.1,-0.1,3.44,0.33,Northwest Nazarene|garrity|k,4.3,2.01,1.44,0.02,-0.12,1012.92,0.68,0.4,PG,"Yorba Linda, Calif. / Orange Lutheran HS",True
+Jaylyn Arosemena,Saint Martin's,newcomer,So,1.0,2.0,-6.0,10.1,1.2,0.8,2.13,1.0,Saint Martin's|arosemena|j,4.9,1.29,0.84,-0.28,0.14,1.0,1.29,0.84,Forward,"Tualatin, OR / Tualatin",True
+Trinity Tolbert,Fresno Pacific,non-GNAC,,95.0,2.0,-5.9,10.0,1.2,0.8,2.17,1.0,Fresno Pacific|tolbert|t,4.8,1.3,0.87,0.78,0.53,95.2,1.3,0.87,,,False
+Maeve Connell,Fresno Pacific,non-GNAC,,24.0,1.9,-6.1,10.0,1.6,0.3,2.17,1.0,Fresno Pacific|connell|m,4.9,1.3,0.87,-0.78,0.9,24.16,1.3,0.87,,,False
+Sydney Martin,Chico St.,non-GNAC,,28.0,1.9,-6.1,9.9,1.6,0.3,0.86,1.0,Chico St.|martin|s,4.9,0.65,0.21,0.04,0.29,27.52,0.65,0.21,,,False
+Nashelle Ponds,Adams St.,non-GNAC,,23.0,1.9,-6.2,9.9,2.8,-0.9,2.13,1.0,Adams St.|ponds|n,4.9,2.95,-0.82,-0.2,0.53,23.2,2.95,-0.82,,,False
+Navine Mallon,Westmont,non-GNAC,,506.0,1.9,-5.5,9.3,0.3,1.6,1.86,1.0,Westmont|mallon|n,4.5,-0.08,1.94,0.25,0.83,505.84,-0.08,1.94,,,False
+Aleyah Harmon,Cal State LA,non-GNAC,,69.0,1.9,-6.1,9.8,3.9,-2.0,3.92,1.0,Cal State LA|harmon|a,4.8,4.64,-0.72,-0.06,-0.11,69.4,4.64,-0.72,,,False
+Erinn Gardere,UT Tyler,non-GNAC,,119.0,1.9,-6.0,9.7,0.5,1.4,3.13,1.0,UT Tyler|gardere|e,4.8,1.99,1.14,0.3,0.83,118.72,1.99,1.14,,,False
+Taylee Phelps,Northwest Nazarene,newcomer,Fr,0.0,1.83,,,0.89,0.93,1.83,1.0,Northwest Nazarene|phelps|t,,0.89,0.93,,,0.0,0.89,0.93,PG/G,"Spokane, Wash. / Freeman HS",True
+Rylie Edlefsen Kessinger,Northwest Nazarene,newcomer,Jr,0.0,1.83,,,0.89,0.93,1.83,1.0,Northwest Nazarene|kessinger|r,,0.89,0.93,,,0.0,0.89,0.93,G,"Blackfoot, Idaho / Snake River HS",True
+Mya Mercille,Northwest Nazarene,newcomer,Fr,0.0,1.83,,,0.89,0.93,1.83,1.0,Northwest Nazarene|mercille|m,,0.89,0.93,,,0.0,0.89,0.93,G/F,"Monroe, Wash. / Monroe HS",True
+Talyssa Nelson,Northwest Nazarene,newcomer,Fr,0.0,1.83,,,0.89,0.93,1.83,1.0,Northwest Nazarene|nelson|t,,0.89,0.93,,,0.0,0.89,0.93,G,"Hyde Park, Utah / Green Canyon HS",True
+Kalea Bacho,Cal St. San Marcos,non-GNAC,,9.0,1.8,-6.3,9.8,1.1,0.6,1.04,1.0,Cal St. San Marcos|bacho|k,4.9,0.46,0.59,-0.21,0.2,8.88,0.46,0.59,,,False
+Alexa Perryman,Fresno Pacific,non-GNAC,,51.0,1.8,-6.2,9.8,1.3,0.5,2.17,1.0,Fresno Pacific|perryman|a,4.9,1.3,0.87,0.02,0.45,50.6,1.3,0.87,,,False
+Hasina Williams,Westmont,non-GNAC,,348.0,1.8,-5.7,9.4,0.1,1.7,1.86,1.0,Westmont|williams|h,4.6,-0.08,1.94,-1.21,1.49,347.52,-0.08,1.94,,,False
+Kimber Mathews,Lubbock Christian,non-GNAC,,36.0,1.8,-6.2,9.9,0.4,1.5,2.69,1.0,Lubbock Christian|mathews|k,4.9,0.88,1.81,0.21,0.6,35.76,0.88,1.81,,,False
+Paige McEgan,Fresno Pacific,non-GNAC,,39.0,1.8,-6.2,9.8,1.0,0.7,2.17,1.0,Fresno Pacific|mcegan|p,4.9,1.3,0.87,0.16,0.51,38.76,1.3,0.87,,,False
+Rhylee Beebe,Saint Martin's,newcomer,Fr,6.0,1.7,-6.4,9.8,0.9,0.8,2.13,0.99,Saint Martin's|beebe|r,4.9,1.29,0.84,-0.65,0.1,6.2,1.26,0.83,Guard,"Tumwater, WA / Adna",True
+Samara Oliver,Saint Martin's,newcomer,So,6.0,1.7,-6.4,9.8,0.9,0.8,2.13,0.99,Saint Martin's|oliver|s,4.9,1.29,0.84,-0.31,0.1,6.2,1.27,0.83,Forward,"Olympia, WA / Lakes",True
+Janelle Peña,Chico St.,non-GNAC,,33.0,1.7,-6.4,9.7,1.2,0.4,0.86,1.0,Chico St.|pe a|j,4.9,0.65,0.21,-0.4,0.16,33.16,0.65,0.21,,,False
+Laila Florvilus,Chico St.,non-GNAC,,15.0,1.7,-6.3,9.8,1.2,0.5,0.86,1.0,Chico St.|florvilus|l,4.9,0.65,0.21,0.11,0.23,14.52,0.65,0.21,,,False
+Gloria Barrera,Vanguard,non-GNAC,,49.0,1.7,-6.3,9.7,0.9,0.8,1.88,1.0,Vanguard|barrera|g,4.9,1.17,0.72,0.01,0.0,49.44,1.17,0.72,,,False
+Avery Burkhart,MSU Billings,returning,Sr,90.0,1.7,-6.2,9.6,0.2,1.5,2.58,0.85,MSU Billings|burkhart|a,4.8,1.48,1.1,-1.39,0.76,89.72,1.04,1.05,F,"Bozeman, Montana",True
+Payten Conde,Midwestern State,non-GNAC,,132.0,1.7,-6.2,9.5,0.9,0.8,1.65,1.0,Midwestern State|conde|p,4.8,0.94,0.71,0.08,0.56,132.16,0.94,0.71,,,False
+Lauren Burnside,Central Washington,newcomer,Fr,696.0,1.6,-5.6,8.8,-1.6,3.2,2.8,0.42,Central Washington|burnside|l,4.4,2.05,0.75,-1.19,2.67,696.2,0.16,1.87,F,"Rigby, Idaho",True
+Micaela Hanning,Vanguard,non-GNAC,,524.0,1.5,-6.0,9.0,1.4,0.1,1.88,1.0,Vanguard|hanning|m,4.6,1.17,0.72,3.58,0.01,523.8,1.17,0.72,,,False
+Jaylo Bello,Western Oregon,newcomer,Jr,615.0,1.5,-5.9,9.0,1.6,-0.1,0.68,0.45,Western Oregon|bello|j,4.5,0.82,-0.13,1.38,0.72,614.76,1.13,0.34,G,"Tonasket, Wash.",True
+Brooklyn Kaiser,Adams St.,non-GNAC,,33.0,1.5,-6.5,9.5,2.4,-0.9,2.13,1.0,Adams St.|kaiser|b,4.9,2.95,-0.82,0.15,0.02,32.76,2.95,-0.82,,,False
+Sydney Runsewe,MSU Moorhead,non-GNAC,,167.0,1.5,-6.3,9.3,-0.1,1.6,3.74,1.0,MSU Moorhead|runsewe|s,4.7,1.23,2.51,0.11,0.33,166.96,1.23,2.51,,,False
+Miquedah Taliman,Western Oregon,newcomer,Sr,572.0,1.5,-6.0,8.9,-0.5,2.0,0.68,0.47,Western Oregon|taliman|m,4.5,0.82,-0.13,-0.27,0.61,571.88,0.24,0.27,G,"Page, Ariz.",True
+Saige Miller,Saint Martin's,newcomer,Jr,26.0,1.5,-6.5,9.6,0.8,0.7,2.13,0.95,Saint Martin's|miller|s,4.9,1.29,0.84,-1.48,0.03,26.24,1.15,0.8,Forward,"Mesa, AZ / Desert Ridge",True
+Jordyn Moss,Saint Martin's,newcomer,Fr,404.0,1.5,-6.0,9.0,0.4,1.1,2.13,0.55,Saint Martin's|moss|j,4.6,1.29,0.84,-1.75,-0.67,403.96,-0.07,0.17,Guard,"Menlo Park, CA / Woodside Priory",True
+Camryn Washington,Cal St. Dom. Hills,non-GNAC,,67.0,1.4,-6.5,9.4,-0.5,1.9,0.74,1.0,Cal St. Dom. Hills|washington|c,4.8,-0.37,1.11,-0.63,0.65,67.16,-0.37,1.11,,,False
+Rae Smart,MSU Billings,returning,So,1264.0,1.4,-5.7,8.4,0.1,1.3,2.48,0.28,MSU Billings|smart|r,4.3,2.0,0.48,0.33,0.52,1264.44,0.8,0.51,F,"Billings, Montana",True
+Malaya LeSueur,Western Oregon,newcomer,Sr,227.0,1.4,-6.3,9.1,1.4,0.1,0.68,0.69,Western Oregon|lesueur|m,4.7,0.82,-0.13,1.68,-0.06,226.88,1.09,-0.11,G,"Portland, Ore.",True
+Skyler Knight,Westmont,non-GNAC,,145.0,1.4,-6.4,9.2,-0.1,1.6,1.86,1.0,Westmont|knight|s,4.8,-0.08,1.94,0.22,0.99,145.0,-0.08,1.94,,,False
+Deziah Dupree,Adams St.,non-GNAC,,136.0,1.4,-6.4,9.3,2.7,-1.3,2.13,1.0,Adams St.|dupree|d,4.8,2.95,-0.82,-0.02,1.49,136.48,2.95,-0.82,,,False
+Annie Gibbons,Westmont,non-GNAC,,225.0,1.4,-6.4,9.1,-1.3,2.6,1.86,1.0,Westmont|gibbons|a,4.7,-0.08,1.94,-1.85,0.49,225.0,-0.08,1.94,,,False
+Kayla Boozer,Vanguard,non-GNAC,,59.0,1.4,-6.5,9.4,0.9,0.6,1.88,1.0,Vanguard|boozer|k,4.8,1.17,0.72,-1.2,-0.12,59.32,1.17,0.72,,,False
+Emily Thomas,Colo. Sch. of Mines,non-GNAC,,167.0,1.4,-6.4,9.2,0.6,0.9,2.3,1.0,Colo. Sch. of Mines|thomas|e,4.8,1.07,1.24,-0.54,-0.49,167.2,1.07,1.24,,,False
+Norret Lewis,Cal St. Dom. Hills,non-GNAC,,39.0,1.3,-6.7,9.4,-0.2,1.5,0.74,1.0,Cal St. Dom. Hills|lewis|n,4.9,-0.37,1.11,0.02,0.08,39.32,-0.37,1.11,,,False
+Kat Noa,Cal St. San Marcos,non-GNAC,,233.0,1.3,-6.5,9.0,0.9,0.4,1.04,1.0,Cal St. San Marcos|noa|k,4.7,0.46,0.59,-0.55,-0.33,233.08,0.46,0.59,,,False
+Bella Hays,Alaska Anchorage,newcomer,Gr,731.0,1.3,-5.9,8.5,0.4,0.9,1.1,0.41,Alaska Anchorage|hays|b,4.4,0.91,0.19,-0.12,0.04,731.16,0.3,0.1,C,"Wasilla, Alaska",True
+Selena Espinoza,Willamette,non-GNAC,,98.0,1.3,-6.6,9.2,-0.3,1.6,0.8,1.0,Willamette|espinoza|s,4.8,-0.27,1.08,0.06,0.12,97.56,-0.27,1.08,,,False
+Ivy Gonzalez,Chico St.,non-GNAC,,71.0,1.3,-6.7,9.2,0.6,0.6,0.86,1.0,Chico St.|gonzalez|i,4.8,0.65,0.21,-0.75,0.34,71.48,0.65,0.21,,,False
+Laken Coffman,Midwestern State,non-GNAC,,58.0,1.2,-6.8,9.1,1.6,-0.4,1.65,1.0,Midwestern State|coffman|l,4.8,0.94,0.71,-0.78,0.09,57.68,0.94,0.71,,,False
+Shelbi LaBrie,MSU Billings,returning,So,92.0,1.2,-6.7,9.1,0.8,0.4,2.58,0.84,MSU Billings|labrie|s,4.8,1.91,0.68,-1.37,0.23,91.84,1.4,0.61,G,"Whitewater, Montana",True
+Jaila Flowers,Cal St. Dom. Hills,non-GNAC,,171.0,1.2,-6.6,9.0,-0.3,1.4,0.74,1.0,Cal St. Dom. Hills|flowers|j,4.7,-0.37,1.11,-1.28,0.19,170.6,-0.37,1.11,,,False
+Emily Shaw,Vanguard,non-GNAC,,213.0,1.2,-6.5,8.9,1.1,0.1,1.88,1.0,Vanguard|shaw|e,4.7,1.17,0.72,-0.17,-0.88,213.4,1.17,0.72,,,False
+Brandi Stanford,Alaska,newcomer,Fr,713.0,1.2,-6.1,8.4,2.8,-1.6,-5.06,0.41,Alaska|stanford|b,4.4,-2.15,-2.91,1.7,0.87,712.64,0.11,-0.69,G,"Lacey, Wash. / River Ridge High School",True
+Izzy Johnston,Colo. Sch. of Mines,non-GNAC,,52.0,1.2,-6.7,9.2,0.8,0.5,2.3,1.0,Colo. Sch. of Mines|johnston|i,4.9,1.07,1.24,-1.29,-0.19,52.16,1.07,1.24,,,False
+Lauren Thompson,Colo. Sch. of Mines,non-GNAC,,72.0,1.2,-6.8,9.1,0.2,1.0,2.3,1.0,Colo. Sch. of Mines|thompson|l,4.8,1.07,1.24,-0.71,0.5,72.04,1.07,1.24,,,False
+Akilah Kubi,Vanguard,non-GNAC,,356.0,1.1,-6.5,8.7,0.7,0.4,1.88,1.0,Vanguard|kubi|a,4.6,1.17,0.72,-1.62,0.98,356.08,1.17,0.72,,,False
+Laiken Hill,Saint Martin's,returning,Jr,1217.0,1.1,-6.1,8.3,1.0,0.1,2.67,0.29,Saint Martin's|hill|l,4.4,3.01,-0.34,0.54,-0.6,1216.88,1.26,-0.53,Guard,"Yakima, WA / West Valley",True
+Elina Syniakova,Midwestern St.,non-GNAC,,47.0,1.1,-6.9,9.1,-0.2,1.3,-0.07,1.0,Midwestern St.|syniakova|e,4.9,-0.64,0.58,0.15,0.07,46.8,-0.64,0.58,,,False
+Natalie Semprimoznik,Westmont,non-GNAC,,255.0,1.1,-6.5,8.8,-2.0,3.1,1.86,1.0,Westmont|semprimoznik|n,4.7,-0.08,1.94,-0.68,-0.29,254.92,-0.08,1.94,,,False
+Karyss Lacanlale,Saint Martin's,returning,So,1178.0,1.1,-6.1,8.3,0.4,0.6,2.32,0.3,Saint Martin's|lacanlale|k,4.4,1.53,0.78,-0.02,-0.41,1177.52,0.44,-0.05,Guard,"Lafayette, CA / Acalanes",True
+Savannah Kroon,Alaska Anchorage,newcomer,Fr,0.0,1.1,,,0.91,0.19,1.1,1.0,Alaska Anchorage|kroon|s,,0.91,0.19,,,0.0,0.91,0.19,G,"Wasilla, Alaska",True
+Rylie Edlefsen Kessinger,Northwest Nazarene,returning,,491.0,1.0,-6.3,8.4,0.8,0.3,0.21,0.5,Northwest Nazarene|edlefsen kessinger|r,4.5,0.75,-0.54,1.05,0.01,491.08,0.9,-0.27,,,True
+Libby Nelson,Saint Martin's,newcomer,Fr,798.0,1.0,-6.3,8.2,0.5,0.5,2.13,0.39,Saint Martin's|nelson|l,4.4,1.29,0.84,-0.16,1.23,797.76,0.4,1.08,Guard,"Boise, ID / Boise",True
+Mackenzie Schulz,Central Washington,returning,So,391.0,1.0,-6.5,8.5,1.0,0.1,2.77,0.56,Central Washington|schulz|m,4.6,0.61,2.16,-0.17,1.03,391.32,0.27,1.66,F,"Richland, Wash.",True
+Camryn Koester,MSU Billings,returning,Jr,159.0,1.0,-6.8,8.8,0.3,0.7,1.81,0.76,MSU Billings|koester|c,4.7,1.0,0.81,-0.31,0.8,158.72,0.68,0.81,G/F,"Cave Creek, Arizona",True
+Kaylie Neary,MSU Billings,returning,So,0.0,0.95,,,0.69,0.26,0.95,1.0,MSU Billings|neary|k,,0.69,0.26,,,0.0,0.69,0.26,G,"Gillette, Wyoming",True
+Kamil Reid,Chico St.,non-GNAC,,93.0,0.9,-7.0,8.9,0.4,0.5,0.86,1.0,Chico St.|reid|k,4.8,0.65,0.21,0.84,-0.1,92.92,0.65,0.21,,,False
+Kait Carns,Willamette,non-GNAC,,140.0,0.9,-6.9,8.8,-0.3,1.3,0.8,1.0,Willamette|carns|k,4.8,-0.27,1.08,0.22,0.23,139.52,-0.27,1.08,,,False
+Mylah Lewis,Cal St. San Marcos,non-GNAC,,293.0,0.9,-6.8,8.5,0.8,0.0,1.04,1.0,Cal St. San Marcos|lewis|m,4.7,0.46,0.59,1.1,-0.86,292.72,0.46,0.59,,,False
+Chloe Parker,Alaska,newcomer,Jr,482.0,0.9,-6.6,8.4,0.9,-0.0,-5.06,0.51,Alaska|parker|c,4.5,-2.15,-2.91,0.9,1.44,482.24,-0.65,-0.77,G,"Riverton, Kan. / Riverton High School",True
+Victoria Barrera,Midwestern State,non-GNAC,,85.0,0.9,-7.0,8.8,-0.0,0.9,1.65,1.0,Midwestern State|barrera|v,4.8,0.94,0.71,-0.35,0.05,85.48,0.94,0.71,,,False
+Aspen Vanderveen,Willamette,non-GNAC,,69.0,0.9,-7.1,8.8,-0.2,1.1,0.8,1.0,Willamette|vanderveen|a,4.8,-0.27,1.08,-0.0,0.48,69.04,-0.27,1.08,,,False
+Mallory Jackson,Midwestern State,non-GNAC,,23.0,0.8,-7.2,8.8,0.6,0.2,1.65,1.0,Midwestern State|jackson|m,4.9,0.94,0.71,0.15,0.27,22.88,0.94,0.71,,,False
+Campbell Vieg,Chico St.,non-GNAC,,97.0,0.8,-7.2,8.7,0.3,0.4,0.86,1.0,Chico St.|vieg|c,4.8,0.65,0.21,-0.25,0.31,96.92,0.65,0.21,,,False
+Kaila Woo,Chico St.,non-GNAC,,51.0,0.8,-7.2,8.7,0.9,-0.1,0.86,1.0,Chico St.|woo|k,4.9,0.65,0.21,-0.48,0.06,51.36,0.65,0.21,,,False
+Kaylee Lawson,Cal Poly Humboldt,non-GNAC,,154.0,0.8,-7.0,8.6,-0.7,1.4,0.13,1.0,Cal Poly Humboldt|lawson|k,4.8,0.19,-0.07,-0.64,-0.16,153.96,0.19,-0.07,,,False
+Jazmyn Shipp,Westmont,non-GNAC,,582.0,0.8,-6.7,8.2,-0.6,1.4,1.86,1.0,Westmont|shipp|j,4.5,-0.08,1.94,2.11,1.52,582.0,-0.08,1.94,,,False
+Allie Carns,Willamette,non-GNAC,,116.0,0.8,-7.0,8.7,-0.3,1.2,0.8,1.0,Willamette|carns|a,4.8,-0.27,1.08,-0.48,0.95,115.68,-0.27,1.08,,,False
+Paula Zumstein,Cal St. San Marcos,non-GNAC,,12.0,0.8,-7.3,8.8,0.4,0.4,1.04,1.0,Cal St. San Marcos|zumstein|p,4.9,0.46,0.59,0.09,0.17,11.88,0.46,0.59,,,False
+Sydney Peterson,Chico St.,non-GNAC,,70.0,0.8,-7.1,8.8,1.0,-0.2,0.86,1.0,Chico St.|peterson|s,4.8,0.65,0.21,0.84,1.31,70.24,0.65,0.21,,,False
+Kaylie Edge,Chico St.,non-GNAC,,92.0,0.7,-7.3,8.6,0.5,0.2,0.86,1.0,Chico St.|edge|k,4.8,0.65,0.21,0.44,-0.27,91.72,0.65,0.21,,,False
+Jolie Johnson,Cal St. San Marcos,non-GNAC,,6.0,0.7,-7.4,8.7,0.2,0.4,1.04,1.0,Cal St. San Marcos|johnson|j,4.9,0.46,0.59,-0.18,0.21,6.44,0.46,0.59,,,False
+Bryanne Lopez-Wood,Cal St. Dom. Hills,non-GNAC,,172.0,0.7,-7.1,8.6,0.1,0.7,0.74,1.0,Cal St. Dom. Hills|lopez wood|b,4.7,-0.37,1.11,-1.18,-0.12,172.4,-0.37,1.11,,,False
+Madison Parry,Chico St.,non-GNAC,,95.0,0.7,-7.2,8.6,0.4,0.3,0.86,1.0,Chico St.|parry|m,4.8,0.65,0.21,-0.43,-0.11,94.6,0.65,0.21,,,False
+London Bologoff,Western Oregon,newcomer,Fr,0.0,0.68,,,0.82,-0.13,0.68,1.0,Western Oregon|bologoff|l,,0.82,-0.13,,,0.0,0.82,-0.13,F,"Beaverton, Ore.",True
+Kimora Ross,Western Oregon,newcomer,Fr,0.0,0.68,,,0.82,-0.13,0.68,1.0,Western Oregon|ross|k,,0.82,-0.13,,,0.0,0.82,-0.13,G,"Vancouver, Wash.",True
+Maiya Wesley,Midwestern St.,non-GNAC,,48.0,0.6,-7.3,8.6,-0.6,1.2,-0.07,1.0,Midwestern St.|wesley|m,4.9,-0.64,0.58,-0.92,0.09,47.6,-0.64,0.58,,,False
+Sydney Chesnut,Willamette,non-GNAC,,97.0,0.6,-7.3,8.5,0.1,0.5,0.8,1.0,Willamette|chesnut|s,4.8,-0.27,1.08,-0.15,0.12,97.44,-0.27,1.08,,,False
+Martina Griffin,Cal St. San Marcos,non-GNAC,,50.0,0.6,-7.4,8.6,0.2,0.4,1.04,1.0,Cal St. San Marcos|griffin|m,4.9,0.46,0.59,-0.87,-0.03,49.96,0.46,0.59,,,False
+Anna Marsh,Westmont,non-GNAC,,203.0,0.6,-7.2,8.3,-1.5,2.1,1.86,1.0,Westmont|marsh|a,4.7,-0.08,1.94,-0.94,-0.05,202.96,-0.08,1.94,,,False
+Mallory Jackson,Midwestern St.,non-GNAC,,86.0,0.6,-7.3,8.5,-0.6,1.2,-0.07,1.0,Midwestern St.|jackson|m,4.8,-0.64,0.58,-1.07,0.41,86.12,-0.64,0.58,,,False
+Annalee Coronado,Western Washington,transfer,Sr,1012.0,0.6,-6.6,7.7,0.8,-0.2,0.85,0.33,Western Washington|coronado|a,4.4,1.57,-0.73,1.8,0.68,1012.36,1.72,0.21,G,"Othello, WA / Othello",True
+Indie Browning,MSU Billings,returning,Jr,0.0,0.52,,,0.27,0.25,0.52,1.0,MSU Billings|browning|i,,0.27,0.25,,,0.0,0.27,0.25,G,"Portland, Oregon",True
+Shade Satica,Cal Poly Humboldt,non-GNAC,,395.0,0.5,-7.1,8.1,0.0,0.5,0.13,1.0,Cal Poly Humboldt|satica|s,4.6,0.19,-0.07,-0.88,1.29,394.76,0.19,-0.07,,,False
+Calyssa Sevier,Midwestern St.,non-GNAC,,71.0,0.5,-7.4,8.5,-0.9,1.4,-0.07,1.0,Midwestern St.|sevier|c,4.8,-0.64,0.58,-0.01,0.98,70.56,-0.64,0.58,,,False
+Tatum Tamashiro,Cal St. San Marcos,non-GNAC,,224.0,0.5,-7.2,8.2,0.0,0.5,1.04,1.0,Cal St. San Marcos|tamashiro|t,4.7,0.46,0.59,-0.27,-0.34,223.76,0.46,0.59,,,False
+Victoria Barrera,Midwestern St.,non-GNAC,,72.0,0.5,-7.5,8.4,-0.3,0.8,-0.07,1.0,Midwestern St.|barrera|v,4.8,-0.64,0.58,-0.43,-0.34,71.8,-0.64,0.58,,,False
+Dahlia Blake,Cal St. San Marcos,non-GNAC,,13.0,0.5,-7.5,8.6,0.1,0.4,1.04,1.0,Cal St. San Marcos|blake|d,4.9,0.46,0.59,-0.47,0.17,12.76,0.46,0.59,,,False
+Elina Syniakova,Midwestern State,non-GNAC,,54.0,0.5,-7.5,8.5,1.0,-0.5,1.65,1.0,Midwestern State|syniakova|e,4.9,0.94,0.71,0.55,0.47,53.72,0.94,0.71,,,False
+Ella Whitaker,Northwest (WA),non-GNAC,,157.0,0.5,-7.3,8.4,-0.2,0.7,-0.57,1.0,Northwest (WA)|whitaker|e,4.8,-0.34,-0.23,2.16,0.25,157.44,-0.34,-0.23,,,False
+Jordyn Reed,Willamette,non-GNAC,,94.0,0.5,-7.4,8.4,-0.8,1.3,0.8,1.0,Willamette|reed|j,4.8,-0.27,1.08,0.4,0.45,94.36,-0.27,1.08,,,False
+Kenya Craven,Cal St. Dom. Hills,non-GNAC,,4.0,0.5,-7.5,8.6,-0.5,1.1,0.74,1.0,Cal St. Dom. Hills|craven|k,4.9,-0.37,1.11,-0.11,0.3,3.88,-0.37,1.11,,,False
+Syd Shoemaker,Willamette,non-GNAC,,19.0,0.4,-7.6,8.4,-0.6,1.0,0.8,1.0,Willamette|shoemaker|s,4.9,-0.27,1.08,-0.21,0.48,18.64,-0.27,1.08,,,False
+Kylie Robertson,Western Oregon,returning,So,48.0,0.4,-7.6,8.4,0.2,0.2,0.7,0.91,Western Oregon|robertson|k,4.9,0.24,0.45,-0.94,0.03,48.28,0.14,0.42,G/F,"Maple Valley, WA",True
+Kinzley Larsen,Alaska Anchorage,newcomer,Fr,972.0,0.4,-6.6,7.4,2.8,-2.4,1.1,0.34,Alaska Anchorage|larsen|k,4.2,0.91,0.19,2.21,-0.66,971.68,1.77,-0.37,G,"Rigby, Idaho",True
+Molly Garnand,Westmont,non-GNAC,,546.0,0.4,-7.0,7.9,-0.1,0.5,1.86,1.0,Westmont|garnand|m,4.5,-0.08,1.94,-0.86,0.26,545.68,-0.08,1.94,,,False
+Savana Chase,Cal State East Bay,non-GNAC,,82.0,0.4,-7.6,8.3,1.6,-1.3,-0.28,1.0,Cal State East Bay|chase|s,4.8,1.18,-1.46,-0.26,0.28,81.64,1.18,-1.46,,,False
+River Sykes,Northwest (WA),non-GNAC,,57.0,0.4,-7.6,8.4,0.4,0.0,-0.57,1.0,Northwest (WA)|sykes|r,4.8,-0.34,-0.23,0.87,0.35,57.48,-0.34,-0.23,,,False
+Jasmine Schaeffer,Northwest Nazarene,newcomer,Fr,701.0,0.4,-6.9,7.6,0.7,-0.3,1.83,0.42,Northwest Nazarene|schaeffer|j,4.4,0.89,0.93,-0.58,0.05,701.32,0.03,0.42,G/F,"Noatak, Alaska / Mountain City Christian Academy",True
+Tiara Jones,Cal St. Dom. Hills,non-GNAC,,43.0,0.4,-7.6,8.4,-0.6,1.0,0.74,1.0,Cal St. Dom. Hills|jones|t,4.9,-0.37,1.11,-1.32,0.67,42.56,-0.37,1.11,,,False
+Arianna Aguilar,Westmont,non-GNAC,,78.0,0.4,-7.6,8.3,-1.0,1.4,1.86,1.0,Westmont|aguilar|a,4.8,-0.08,1.94,-1.18,0.32,77.52,-0.08,1.94,,,False
+Micah Wicks,Cal Poly Humboldt,non-GNAC,,122.0,0.4,-7.5,8.2,0.3,0.1,0.13,1.0,Cal Poly Humboldt|wicks|m,4.8,0.19,-0.07,0.29,0.05,121.6,0.19,-0.07,,,False
+Mia DiPuccio,Cal Poly Humboldt,non-GNAC,,28.0,0.4,-7.6,8.4,-0.3,0.7,0.13,1.0,Cal Poly Humboldt|dipuccio|m,4.9,0.19,-0.07,-1.7,0.0,27.76,0.19,-0.07,,,False
+Adrienne Puletasi,Cal St. Dom. Hills,non-GNAC,,40.0,0.3,-7.7,8.3,-0.6,0.9,0.74,1.0,Cal St. Dom. Hills|puletasi|a,4.9,-0.37,1.11,0.08,0.67,39.52,-0.37,1.11,,,False
+Fernanda Alexandre,Cal State East Bay,non-GNAC,,29.0,0.3,-7.8,8.3,1.4,-1.1,-0.28,1.0,Cal State East Bay|alexandre|f,4.9,1.18,-1.46,-0.29,-0.11,29.04,1.18,-1.46,,,False
+Kassidy Beach,Cal St. Dom. Hills,non-GNAC,,36.0,0.3,-7.7,8.3,-0.8,1.1,0.74,1.0,Cal St. Dom. Hills|beach|k,4.9,-0.37,1.11,-0.87,0.12,36.4,-0.37,1.11,,,False
+Portia Polo,Cal St. San Marcos,non-GNAC,,264.0,0.3,-7.4,8.0,-1.0,1.3,1.04,1.0,Cal St. San Marcos|polo|p,4.7,0.46,0.59,-1.64,-0.49,264.04,0.46,0.59,,,False
+Fajr Cuthbertson,Cal State East Bay,non-GNAC,,26.0,0.3,-7.7,8.3,1.0,-0.7,-0.28,1.0,Cal State East Bay|cuthbertson|f,4.9,1.18,-1.46,-0.71,-0.09,25.64,1.18,-1.46,,,False
+Tezjahnai Lyons,Saint Martin's,newcomer,Fr,245.0,0.3,-7.4,7.9,-0.5,0.7,2.13,0.67,Saint Martin's|lyons|t,4.7,1.29,0.84,-2.66,-0.18,244.84,-0.01,0.51,Center,"Bellevue, WA / Sammamish",True
+Griffyn Eyman,Northwest (WA),non-GNAC,,58.0,0.3,-7.7,8.3,-0.1,0.4,-0.57,1.0,Northwest (WA)|eyman|g,4.8,-0.34,-0.23,-0.95,0.79,58.48,-0.34,-0.23,,,False
+Amaya Washington,Cal St. Dom. Hills,non-GNAC,,213.0,0.2,-7.6,8.0,-0.2,0.4,0.74,1.0,Cal St. Dom. Hills|washington|a,4.7,-0.37,1.11,-0.42,0.16,212.88,-0.37,1.11,,,False
+Danae Asiata,Western Oregon,newcomer,Jr,478.0,0.2,-7.3,7.7,-0.2,0.4,0.68,0.51,Western Oregon|asiata|d,4.6,0.82,-0.13,-0.0,0.65,477.92,0.42,0.25,G,"West Valley City, Utah",True
+Rachel Loukes,Simon Fraser,returning,Sr,846.0,0.2,-7.1,7.4,0.5,-0.3,2.81,0.37,Simon Fraser|loukes|r,4.4,1.86,0.96,-0.76,-0.34,845.96,0.21,0.14,Guard,"Prince George, B.C.",True
+Shayla Kantarevic,Cal Poly Humboldt,non-GNAC,,20.0,0.2,-7.8,8.3,0.2,0.0,0.13,1.0,Cal Poly Humboldt|kantarevic|s,4.9,0.19,-0.07,-0.85,-0.01,19.88,0.19,-0.07,,,False
+Sienna Cherwinski,Cal Poly Humboldt,non-GNAC,,324.0,0.2,-7.4,7.9,-0.0,0.2,0.13,1.0,Cal Poly Humboldt|cherwinski|s,4.7,0.19,-0.07,-1.07,-1.14,323.72,0.19,-0.07,,,False
+Harper Wagner,Saint Martin's,returning,So,667.0,0.2,-7.1,7.5,-1.3,1.5,0.89,0.43,Saint Martin's|wagner|h,4.4,0.52,0.37,-2.34,0.15,666.72,-1.11,0.24,Forward,"Eugene, OR / Willamette",True
+Hailey Monte,Northwest (WA),non-GNAC,,70.0,0.2,-7.8,8.1,0.2,-0.1,-0.57,1.0,Northwest (WA)|monte|h,4.8,-0.34,-0.23,1.48,0.03,70.0,-0.34,-0.23,,,False
+Bree Neufeld,Simon Fraser,returning,Jr,572.0,0.2,-7.2,7.6,-0.1,0.3,2.24,0.47,Simon Fraser|neufeld|b,4.5,1.57,0.68,-1.02,-0.7,571.6,0.19,-0.06,Guard,"Abbotsford, B.C.",True
+Jessa Thurman,Vanguard,non-GNAC,,141.0,0.1,-7.8,7.9,0.3,-0.3,1.88,1.0,Vanguard|thurman|j,4.8,1.17,0.72,-0.7,0.59,141.48,1.17,0.72,,,False
+Lailah Carey,Cal State East Bay,non-GNAC,,85.0,0.1,-7.8,8.0,1.5,-1.4,-0.28,1.0,Cal State East Bay|carey|l,4.8,1.18,-1.46,-1.3,-0.14,84.64,1.18,-1.46,,,False
+Abi James,Cal St. San Marcos,non-GNAC,,198.0,-0.0,-7.8,7.7,-0.2,0.2,1.04,1.0,Cal St. San Marcos|james|a,4.7,0.46,0.59,-0.93,0.23,197.72,0.46,0.59,,,False
+Amber Kartchner,Alaska Anchorage,newcomer,Jr,1306.0,-0.0,-7.0,6.9,-0.2,0.2,1.1,0.28,Alaska Anchorage|kartchner|a,4.2,0.91,0.19,1.1,0.51,1306.24,1.05,0.42,G,"Logan, Utah",True
+Riley Sanz,Cal Poly Humboldt,non-GNAC,,328.0,-0.0,-7.7,7.6,0.3,-0.3,0.13,1.0,Cal Poly Humboldt|sanz|r,4.6,0.19,-0.07,-0.63,1.23,327.92,0.19,-0.07,,,False
+Giselle Rodriguez,Chico St.,non-GNAC,,50.0,-0.0,-8.0,8.0,0.2,-0.2,0.86,1.0,Chico St.|rodriguez|g,4.9,0.65,0.21,-0.66,0.13,49.84,0.65,0.21,,,False
+Cheyann Ashworth,Alaska Anchorage,newcomer,Sr,86.0,-0.0,-7.9,7.9,-0.1,0.1,1.1,0.85,Alaska Anchorage|ashworth|c,4.8,0.91,0.19,-1.42,-0.32,85.8,0.57,0.11,F,"Adelaide, Australia",True
+Alli Ligocki,MSU Billings,returning,Jr,799.0,-0.0,-7.1,7.1,0.8,-0.8,2.02,0.38,MSU Billings|ligocki|a,4.3,1.48,0.54,0.05,0.16,799.12,0.6,0.3,F,"Sheridan, Wyoming",True
+Brooklynn Summers,Northwest Nazarene,newcomer,Fr,315.0,0.0,-7.5,7.6,0.5,-0.5,1.83,0.61,Northwest Nazarene|summers|b,4.6,0.89,0.93,2.2,0.34,315.08,1.4,0.7,F/C,"McMinnville, Ore. / McMinnville HS",True
+Emmi Swillie,Cal St. San Marcos,non-GNAC,,183.0,-0.0,-7.8,7.8,-0.4,0.4,1.04,1.0,Cal St. San Marcos|swillie|e,4.7,0.46,0.59,-3.08,0.17,182.92,0.46,0.59,,,False
+Haley de Walle,Simon Fraser,newcomer,Jr,0.0,-0.03,,,-0.01,-0.02,-0.03,1.0,Simon Fraser|walle|h,,-0.01,-0.02,,,0.0,-0.01,-0.02,Guard,"Calgary, Alta.",True
+Anushka Kanagasabay,Simon Fraser,newcomer,Fr,0.0,-0.03,,,-0.01,-0.02,-0.03,1.0,Simon Fraser|kanagasabay|a,,-0.01,-0.02,,,0.0,-0.01,-0.02,Guard,"Surrey, B.C.",True
+Tonya Karpow,Simon Fraser,returning,So,0.0,-0.06,,,0.1,-0.17,-0.06,1.0,Simon Fraser|karpow|t,,0.1,-0.17,,,0.0,0.1,-0.17,Forward / guard,"Anchorage, Alaska",True
+Sheridan Liggett,Alaska Anchorage,newcomer,Gr,938.0,-0.1,-7.1,7.0,-1.5,1.5,1.1,0.35,Alaska Anchorage|liggett|s,4.3,0.91,0.19,-1.62,-0.27,937.52,-0.74,-0.11,G,"Mapleton, Utah",True
+Riley Beck,Col. of Idaho,non-GNAC,,199.0,-0.1,-7.9,7.7,2.8,-2.9,-0.76,1.0,Col. of Idaho|beck|r,4.7,1.9,-2.66,0.16,-0.73,199.36,1.9,-2.66,,,False
+Gabby Wright,Cal State East Bay,non-GNAC,,87.0,-0.1,-8.0,7.8,1.1,-1.2,-0.28,1.0,Cal State East Bay|wright|g,4.8,1.18,-1.46,0.28,1.17,86.52,1.18,-1.46,,,False
+Destiny Nichols,Cal St. Dom. Hills,non-GNAC,,79.0,-0.1,-8.0,7.9,-0.9,0.8,0.74,1.0,Cal St. Dom. Hills|nichols|d,4.8,-0.37,1.11,-1.0,0.7,79.36,-0.37,1.11,,,False
+Hailey Estrada,Cal State East Bay,non-GNAC,,95.0,-0.1,-8.0,7.8,1.3,-1.4,-0.28,1.0,Cal State East Bay|estrada|h,4.8,1.18,-1.46,-0.75,0.06,94.64,1.18,-1.46,,,False
+Tatum Carter,San Fran. St.,non-GNAC,,50.0,-0.1,-8.1,7.9,-0.8,0.7,-0.69,1.0,San Fran. St.|carter|t,4.9,-1.12,0.43,-1.03,0.01,50.28,-1.12,0.43,,,False
+Synise Byrd,Cal State East Bay,non-GNAC,,18.0,-0.1,-8.1,8.0,1.6,-1.6,-0.28,1.0,Cal State East Bay|byrd|s,4.9,1.18,-1.46,-0.35,-0.09,17.88,1.18,-1.46,,,False
+Paris Kaea,San Fran. St.,non-GNAC,,108.0,-0.1,-8.0,7.8,-0.6,0.5,-0.69,1.0,San Fran. St.|kaea|p,4.8,-1.12,0.43,-0.23,0.18,107.76,-1.12,0.43,,,False
+Monroe Mastro,Northwest (WA),non-GNAC,,64.0,-0.2,-8.2,7.7,0.4,-0.7,-0.57,1.0,Northwest (WA)|mastro|m,4.8,-0.34,-0.23,-0.45,-0.12,63.56,-0.34,-0.23,,,False
+Kimberly Carrada Sanchez,Central Washington,transfer,,337.0,-0.2,-7.7,7.4,-1.1,0.9,2.98,0.6,Central Washington|carrada sanchez|k,4.6,1.69,1.28,-1.37,0.85,336.72,0.46,1.11,,,True
+Sadie Slaughter,Chico St.,non-GNAC,,31.0,-0.2,-8.2,7.8,-0.1,-0.0,0.86,1.0,Chico St.|slaughter|s,4.9,0.65,0.21,-0.19,0.11,30.52,0.65,0.21,,,False
+Anna Mooney,Col. of Idaho,non-GNAC,,210.0,-0.2,-8.0,7.6,2.0,-2.2,-0.76,1.0,Col. of Idaho|mooney|a,4.7,1.9,-2.66,1.13,-1.21,209.96,1.9,-2.66,,,False
+Sahnya Gill,Simon Fraser,returning,Sr,52.0,-0.2,-8.2,7.8,-0.2,-0.0,-0.28,0.91,Simon Fraser|gill|s,4.9,-0.47,0.18,-0.47,-0.15,51.72,-0.47,0.15,Forward,"Surrey, B.C.",True
+Marney Rees,Alaska,returning,Sr,558.0,-0.2,-7.6,7.2,2.1,-2.4,-5.04,0.47,Alaska|rees|m,4.5,-2.63,-2.4,-0.21,-1.27,557.76,-1.36,-1.81,F,"Glenelg North, Australia / Adelaide HS",True
+Kylie Waltermeyer,Col. of Idaho,non-GNAC,,254.0,-0.2,-8.0,7.5,2.9,-3.1,-0.76,1.0,Col. of Idaho|waltermeyer|k,4.7,1.9,-2.66,1.32,-0.58,254.08,1.9,-2.66,,,False
+Caelyn Williams,Midwestern St.,non-GNAC,,49.0,-0.2,-8.2,7.8,-0.3,0.1,-0.07,1.0,Midwestern St.|williams|c,4.9,-0.64,0.58,-0.76,0.05,48.84,-0.64,0.58,,,False
+Lucia Ricci,Hawaii Pacific,non-GNAC,,202.0,-0.2,-8.0,7.6,2.0,-2.1,-1.35,1.0,Hawaii Pacific|ricci|l,4.7,0.83,-2.18,2.65,-0.13,202.12,0.83,-2.18,,,False
+Grace Turley,Seattle Pacific,returning,Jr,891.0,-0.3,-7.6,6.9,-0.3,-0.1,-1.38,0.36,Seattle Pacific|turley|g,4.4,-1.05,-0.34,-1.21,-0.44,890.72,-1.15,-0.4,G,"Sammamish, WA / Mount Si",True
+Panagiota Kalogirou,Midwestern St.,non-GNAC,,32.0,-0.3,-8.4,7.7,-1.0,0.7,-0.07,1.0,Midwestern St.|kalogirou|p,4.9,-0.64,0.58,-0.39,-0.07,32.4,-0.64,0.58,,,False
+Kylin Shipman,Cal State East Bay,non-GNAC,,31.0,-0.3,-8.3,7.7,1.3,-1.6,-0.28,1.0,Cal State East Bay|shipman|k,4.9,1.18,-1.46,-1.19,-0.13,30.8,1.18,-1.46,,,False
+Rachel Jones,Col. of Idaho,non-GNAC,,177.0,-0.3,-8.2,7.5,1.3,-1.7,-0.76,1.0,Col. of Idaho|jones|r,4.7,1.9,-2.66,-0.17,-1.0,177.36,1.9,-2.66,,,False
+Aloha Akaka,Cal State East Bay,non-GNAC,,104.0,-0.4,-8.3,7.5,1.1,-1.5,-0.28,1.0,Cal State East Bay|akaka|a,4.8,1.18,-1.46,-1.47,0.58,104.08,1.18,-1.46,,,False
+Alyssa Kem,Cal Poly Humboldt,non-GNAC,,214.0,-0.4,-8.2,7.3,-0.4,-0.1,0.13,1.0,Cal Poly Humboldt|kem|a,4.7,0.19,-0.07,-0.24,-0.79,213.68,0.19,-0.07,,,False
+Pippa Krieger,Seattle Pacific,returning,So,2.0,-0.4,-8.4,7.7,-0.0,-0.3,-0.39,1.0,Seattle Pacific|krieger|p,4.9,0.04,-0.43,-0.45,-0.04,2.0,0.04,-0.43,W,"Chandler, AZ / Mesquite High School",True
+Mya Hatchett,Hawaii Pacific,non-GNAC,,168.0,-0.4,-8.2,7.4,1.6,-2.0,-1.35,1.0,Hawaii Pacific|hatchett|m,4.7,0.83,-2.18,0.14,-0.05,168.28,0.83,-2.18,,,False
+Jasmine Pho,Seattle Pacific,returning,So,11.0,-0.4,-8.5,7.7,0.1,-0.5,-0.62,0.98,Seattle Pacific|pho|j,4.9,0.07,-0.69,-0.2,-0.11,10.88,0.06,-0.68,G,"Aiea, HI / Rancho Christian High School",True
+Jalen Samuel,Hawaii Pacific,non-GNAC,,181.0,-0.4,-8.2,7.4,1.3,-1.8,-1.35,1.0,Hawaii Pacific|samuel|j,4.7,0.83,-2.18,-1.15,-0.59,180.88,0.83,-2.18,,,False
+Emma Voellger,Seattle Pacific,returning,So,0.0,-0.42,,,0.11,-0.53,-0.42,1.0,Seattle Pacific|voellger|e,,0.11,-0.53,,,0.0,0.11,-0.53,C,"Buckley, WA / White River High School",True
+Hailey Lakey,Cal Poly Humboldt,non-GNAC,,168.0,-0.5,-8.3,7.3,-0.5,-0.0,0.13,1.0,Cal Poly Humboldt|lakey|h,4.7,0.19,-0.07,-1.03,0.39,167.64,0.19,-0.07,,,False
+Natalie Durbin,Seattle Pacific,returning,So,28.0,-0.5,-8.5,7.6,-0.0,-0.4,-0.29,0.95,Seattle Pacific|durbin|n,4.9,0.16,-0.45,-0.49,-0.17,28.04,0.13,-0.43,G,"Edmonds, WA / Edmonds-Woodway High School",True
+Ellie Bost,Northwest (WA),non-GNAC,,141.0,-0.5,-8.3,7.4,-0.2,-0.3,-0.57,1.0,Northwest (WA)|bost|e,4.8,-0.34,-0.23,0.49,1.44,141.48,-0.34,-0.23,,,False
+Zanna Hurst,Cal St. Dom. Hills,non-GNAC,,192.0,-0.5,-8.3,7.3,-1.0,0.5,0.74,1.0,Cal St. Dom. Hills|hurst|z,4.7,-0.37,1.11,-0.65,-0.64,192.44,-0.37,1.11,,,False
+Lauren Kuhbacher,MSU Billings,returning,So,595.0,-0.5,-7.8,6.8,-0.2,-0.3,1.25,0.46,MSU Billings|kuhbacher|l,4.4,1.29,-0.05,-0.41,-0.17,594.96,0.37,-0.11,G/F,"Gillette, Wyoming",True
+Josline Martinez,Cal State East Bay,non-GNAC,,17.0,-0.5,-8.5,7.6,1.4,-1.9,-0.28,1.0,Cal State East Bay|martinez|j,4.9,1.18,-1.46,0.24,-0.11,16.72,1.18,-1.46,,,False
+Adriana Milanez,Northwest (WA),non-GNAC,,142.0,-0.6,-8.4,7.3,-0.8,0.2,-0.57,1.0,Northwest (WA)|milanez|a,4.8,-0.34,-0.23,-0.13,1.11,142.4,-0.34,-0.23,,,False
+Laken Coffman,Midwestern St.,non-GNAC,,29.0,-0.6,-8.6,7.4,-0.8,0.3,-0.07,1.0,Midwestern St.|coffman|l,4.9,-0.64,0.58,-0.48,0.24,29.48,-0.64,0.58,,,False
+Kaitlyn Beall,Cal Poly Humboldt,non-GNAC,,263.0,-0.6,-8.4,7.1,1.5,-2.1,0.13,1.0,Cal Poly Humboldt|beall|k,4.7,0.19,-0.07,-1.01,-0.41,263.44,0.19,-0.07,,,False
+Otter Agnew,Col. of Idaho,non-GNAC,,117.0,-0.6,-8.4,7.3,2.1,-2.6,-0.76,1.0,Col. of Idaho|agnew|o,4.8,1.9,-2.66,0.19,-0.91,116.88,1.9,-2.66,,,False
+Jennifer Nash,Alaska Anchorage,returning,So,78.0,-0.6,-8.6,7.3,0.1,-0.8,0.7,0.86,Alaska Anchorage|nash|j,4.8,0.92,-0.22,-1.56,-0.36,78.04,0.59,-0.24,G,"Point Hope, Alaska",True
+Grace Mertes,Seattle Pacific,returning,Jr,666.0,-0.6,-7.9,6.7,-0.6,0.1,-1.68,0.43,Seattle Pacific|mertes|g,4.4,-0.21,-1.47,-2.93,-0.6,666.4,-1.77,-0.97,W,"Boise, ID / Timberline",True
+Genesis Hopkins,Concordia Irvine,non-GNAC,,98.0,-0.6,-8.5,7.3,-1.4,0.8,-1.95,1.0,Concordia Irvine|hopkins|g,4.8,-1.75,-0.2,-0.64,0.17,98.2,-1.75,-0.2,,,False
+Layne Kearns,Seattle Pacific,returning,Sr,867.0,-0.6,-7.8,6.6,-0.2,-0.3,-0.45,0.37,Seattle Pacific|kearns|l,4.4,0.0,-0.46,-0.37,0.11,866.56,-0.23,-0.1,G,"Hamilton, MT / Hamilton",True
+Deonna Mayfield,San Fran. St.,non-GNAC,,118.0,-0.7,-8.5,7.2,-1.0,0.3,-0.69,1.0,San Fran. St.|mayfield|d,4.8,-1.12,0.43,0.08,0.7,117.52,-1.12,0.43,,,False
+Tessa Orcutt,Seattle Pacific,newcomer,Fr,211.0,-0.7,-8.4,7.0,0.4,-1.1,-1.4,0.7,Seattle Pacific|orcutt|t,4.7,-0.77,-0.63,-0.85,-0.66,211.2,-0.79,-0.64,G,"Boise, ID / Borah High School",True
+Oaklie Jackman,Montana Tech,non-GNAC,,71.0,-0.7,-8.7,7.2,-1.6,0.9,-1.44,1.0,Montana Tech|jackman|o,4.8,-1.74,0.3,0.05,0.13,71.36,-1.74,0.3,,,False
+Beaux Bruegman,Northwest Nazarene,returning,Sr,652.0,-0.7,-8.0,6.5,0.3,-1.0,1.81,0.43,Northwest Nazarene|bruegman|b,4.4,1.41,0.39,0.95,1.09,652.08,1.15,0.79,G/F,"Eugene, Ore. / Sheldon HS",True
+Leilani Abraham,Cal St. Dom. Hills,non-GNAC,,142.0,-0.7,-8.6,7.1,-1.8,1.1,0.74,1.0,Cal St. Dom. Hills|abraham|l,4.8,-0.37,1.11,-0.54,-0.26,141.92,-0.37,1.11,,,False
+Brooke Zimmermann,Col. of Idaho,non-GNAC,,37.0,-0.8,-8.8,7.2,1.4,-2.3,-0.76,1.0,Col. of Idaho|zimmermann|b,4.9,1.9,-2.66,-0.53,-0.77,36.76,1.9,-2.66,,,False
+Mazzy O'Brien,Chicago St.,non-GNAC,,106.0,-0.8,-8.7,7.1,-0.4,-0.5,-1.31,1.0,Chicago St.|obrien|m,4.8,-0.65,-0.66,0.48,-0.55,105.68,-0.65,-0.66,,,False
+Zada White,Western Oregon,newcomer,Fr,615.0,-0.8,-8.3,6.7,-0.5,-0.3,0.68,0.45,Western Oregon|white|z,4.5,0.82,-0.13,0.29,-0.83,615.24,0.53,-0.52,G,"Snoqualmie, Wash.",True
+Athena Brombacher,San Fran. St.,non-GNAC,,83.0,-0.8,-8.7,7.2,-1.4,0.6,-0.69,1.0,San Fran. St.|brombacher|a,4.8,-1.12,0.43,-0.07,0.04,82.6,-1.12,0.43,,,False
+Abbey Hadsell,Hawaii Pacific,non-GNAC,,130.0,-0.8,-8.7,7.1,0.5,-1.3,-1.35,1.0,Hawaii Pacific|hadsell|a,4.8,0.83,-2.18,-0.16,0.36,130.32,0.83,-2.18,,,False
+Gabrielle Brooks,Cal Poly Humboldt,non-GNAC,,128.0,-0.8,-8.7,7.0,0.6,-1.4,0.13,1.0,Cal Poly Humboldt|brooks|g,4.8,0.19,-0.07,0.03,-0.32,128.24,0.19,-0.07,,,False
+Kyla Hopton,Hawaii Pacific,non-GNAC,,152.0,-0.8,-8.6,7.0,0.2,-1.0,-1.35,1.0,Hawaii Pacific|hopton|k,4.8,0.83,-2.18,0.92,-0.07,151.72,0.83,-2.18,,,False
+Syra Toor,Simon Fraser,newcomer,Fr,156.0,-0.8,-8.6,7.0,0.3,-1.1,-0.03,0.76,Simon Fraser|toor|s,4.7,-0.01,-0.02,-1.98,-0.95,156.12,-0.48,-0.25,Guard,"Delta, B.C.",True
+Payten Conde,Midwestern St.,non-GNAC,,108.0,-0.8,-8.7,7.1,-1.0,0.2,-0.07,1.0,Midwestern St.|conde|p,4.8,-0.64,0.58,-0.49,-0.11,108.12,-0.64,0.58,,,False
+Selene Morrell,Montana Tech,non-GNAC,,11.0,-0.8,-8.9,7.2,-1.5,0.7,-1.44,1.0,Montana Tech|morrell|s,4.9,-1.74,0.3,-0.21,-0.11,10.52,-1.74,0.3,,,False
+Mikah Hammerquist,Northwest (WA),non-GNAC,,123.0,-0.8,-8.7,7.1,-0.3,-0.5,-0.57,1.0,Northwest (WA)|hammerquist|m,4.8,-0.34,-0.23,-0.93,-0.19,122.72,-0.34,-0.23,,,False
+Mattie Thompson,Willamette,non-GNAC,,55.0,-0.9,-8.9,7.1,-1.7,0.8,0.8,1.0,Willamette|thompson|m,4.9,-0.27,1.08,-1.09,0.36,54.84,-0.27,1.08,,,False
+Kylin Shipman,Cal St. East Bay,non-GNAC,,46.0,-0.9,-8.9,7.1,-1.5,0.6,-1.44,1.0,Cal St. East Bay|shipman|k,4.9,-1.78,0.34,-0.84,-0.3,46.16,-1.78,0.34,,,False
+Fajr Cuthbertson,Cal St. East Bay,non-GNAC,,32.0,-0.9,-8.9,7.1,-1.1,0.2,-1.44,1.0,Cal St. East Bay|cuthbertson|f,4.9,-1.78,0.34,-0.17,-0.21,32.24,-1.78,0.34,,,False
+Lainee Houillon,Col. of Idaho,non-GNAC,,225.0,-0.9,-8.7,6.9,2.0,-2.9,-0.76,1.0,Col. of Idaho|houillon|l,4.7,1.9,-2.66,0.21,1.01,225.2,1.9,-2.66,,,False
+Natalie Scherzer,Vanguard,non-GNAC,,157.0,-0.9,-8.7,6.9,0.1,-1.1,1.88,1.0,Vanguard|scherzer|n,4.7,1.17,0.72,-0.56,0.03,156.76,1.17,0.72,,,False
+Brooke Hutchinson,Col. of Idaho,non-GNAC,,10.0,-0.9,-9.0,7.1,1.8,-2.7,-0.76,1.0,Col. of Idaho|hutchinson|b,4.9,1.9,-2.66,-1.02,-0.57,9.88,1.9,-2.66,,,False
+Jaelyn Jackson,Western Oregon,returning,So,475.0,-0.9,-8.4,6.6,0.1,-1.0,0.73,0.51,Western Oregon|jackson|j,4.6,0.52,0.21,-0.5,0.87,474.84,0.02,0.53,G,"Houston, TX",True
+Anisa Torres,Hawaii Pacific,non-GNAC,,26.0,-0.9,-8.9,7.1,1.3,-2.2,-1.35,1.0,Hawaii Pacific|torres|a,4.9,0.83,-2.18,0.11,-0.38,25.96,0.83,-2.18,,,False
+Kylie Fisher,Col. of Idaho,non-GNAC,,10.0,-0.9,-9.0,7.1,1.8,-2.7,-0.76,1.0,Col. of Idaho|fisher|k,4.9,1.9,-2.66,-1.17,-0.42,9.88,1.9,-2.66,,,False
+Natalia Sanchez,San Fran. St.,non-GNAC,,17.0,-0.9,-9.0,7.1,-1.4,0.5,-0.69,1.0,San Fran. St.|sanchez|n,4.9,-1.12,0.43,-0.8,-0.23,16.76,-1.12,0.43,,,False
+Dalis Blackshire,San Fran. St.,non-GNAC,,6.0,-1.0,-9.1,7.0,-1.4,0.4,-0.69,1.0,San Fran. St.|blackshire|d,4.9,-1.12,0.43,-1.09,-0.21,5.88,-1.12,0.43,,,False
+Terryn Chirrick,Montana Tech,non-GNAC,,7.0,-1.1,-9.2,7.0,-1.7,0.6,-1.44,1.0,Montana Tech|chirrick|t,4.9,-1.74,0.3,-0.62,-0.09,6.88,-1.74,0.3,,,False
+Quincy Kegel,Montana Tech,non-GNAC,,11.0,-1.1,-9.1,7.0,-1.7,0.6,-1.44,1.0,Montana Tech|kegel|q,4.9,-1.74,0.3,-0.54,-0.03,10.76,-1.74,0.3,,,False
+Aloha Akaka,Cal St. East Bay,non-GNAC,,117.0,-1.1,-9.0,6.8,-1.8,0.7,-1.44,1.0,Cal St. East Bay|akaka|a,4.8,-1.78,0.34,-0.79,0.15,116.96,-1.78,0.34,,,False
+Malea Scobie,San Fran. St.,non-GNAC,,111.0,-1.1,-9.0,6.8,-1.5,0.3,-0.69,1.0,San Fran. St.|scobie|m,4.8,-1.12,0.43,-0.84,-0.51,110.88,-1.12,0.43,,,False
+Monroe Anderson,Cal State East Bay,non-GNAC,,52.0,-1.1,-9.1,6.8,0.9,-2.1,-0.28,1.0,Cal State East Bay|anderson|m,4.9,1.18,-1.46,-0.33,-0.05,52.24,1.18,-1.46,,,False
+Madison Hutchinson,Col. of Idaho,non-GNAC,,24.0,-1.1,-9.1,6.9,2.2,-3.3,-0.76,1.0,Col. of Idaho|hutchinson|m,4.9,1.9,-2.66,-1.05,-0.67,23.64,1.9,-2.66,,,False
+Emmanuelle Kaldjob,Chicago St.,non-GNAC,,58.0,-1.1,-9.0,6.9,-1.0,-0.1,-1.31,1.0,Chicago St.|kaldjob|e,4.8,-0.65,-0.66,-0.57,0.33,58.28,-0.65,-0.66,,,False
+Gianna Darte,San Fran. St.,non-GNAC,,24.0,-1.1,-9.1,7.0,-1.2,0.1,-0.69,1.0,San Fran. St.|darte|g,4.9,-1.12,0.43,-0.85,-0.36,24.4,-1.12,0.43,,,False
+Kamiyah Hurd,Point Loma,non-GNAC,,77.0,-1.1,-9.1,6.8,-1.5,0.4,-2.02,1.0,Point Loma|hurd|k,4.8,-1.75,-0.27,0.18,-0.11,76.52,-1.75,-0.27,,,False
+Ashley Wacha,Minot St.,non-GNAC,,12.0,-1.1,-9.2,7.0,-1.6,0.5,-1.68,1.0,Minot St.|wacha|a,4.9,-2.0,0.31,-0.35,-0.13,11.96,-2.0,0.31,,,False
+Nyah Vermeulen,Minot St.,non-GNAC,,12.0,-1.1,-9.2,7.0,-1.6,0.5,-1.68,1.0,Minot St.|vermeulen|n,4.9,-2.0,0.31,-0.46,-0.13,11.96,-2.0,0.31,,,False
+Monroe Anderson,Cal St. East Bay,non-GNAC,,80.0,-1.1,-9.0,6.9,-1.5,0.4,-1.44,1.0,Cal St. East Bay|anderson|m,4.8,-1.78,0.34,-0.37,-0.45,79.76,-1.78,0.34,,,False
+Emma Jones,Minot St.,non-GNAC,,12.0,-1.1,-9.2,7.0,-1.6,0.5,-1.68,1.0,Minot St.|jones|e,4.9,-2.0,0.31,0.0,-0.13,11.96,-2.0,0.31,,,False
+Kameryn Ketcham,Montana Tech,non-GNAC,,30.0,-1.2,-9.2,6.9,-1.6,0.4,-1.44,1.0,Montana Tech|ketcham|k,4.9,-1.74,0.3,-0.37,-0.18,29.64,-1.74,0.3,,,False
+Mia Carter,Chicago St.,non-GNAC,,58.0,-1.2,-9.2,6.8,-0.3,-0.9,-1.31,1.0,Chicago St.|carter|m,4.8,-0.65,-0.66,-0.34,0.32,58.04,-0.65,-0.66,,,False
+Laney Ketcham,Montana Tech,non-GNAC,,15.0,-1.2,-9.2,6.9,-1.6,0.4,-1.44,1.0,Montana Tech|ketcham|l,4.9,-1.74,0.3,-1.07,-0.14,14.52,-1.74,0.3,,,False
+Geriah Bradley,San Fran. St.,non-GNAC,,116.0,-1.2,-9.1,6.7,-1.5,0.3,-0.69,1.0,San Fran. St.|bradley|g,4.8,-1.12,0.43,-2.15,-0.14,115.88,-1.12,0.43,,,False
+Sydnie Lendsey,Cal State East Bay,non-GNAC,,45.0,-1.2,-9.2,6.8,0.7,-1.9,-0.28,1.0,Cal State East Bay|lendsey|s,4.9,1.18,-1.46,-0.59,-0.29,44.96,1.18,-1.46,,,False
+Addie Prisciandaro,Alaska,newcomer,Fr,396.0,-1.2,-8.8,6.3,0.5,-1.8,-5.06,0.56,Alaska|prisciandaro|a,4.6,-2.15,-2.91,0.64,-0.69,395.88,-0.92,-1.93,G,"Prescott, Ariz. / Prescott High School",True
+Kitali Youmans,Chicago St.,non-GNAC,,82.0,-1.2,-9.1,6.7,-0.3,-0.9,-1.31,1.0,Chicago St.|youmans|k,4.8,-0.65,-0.66,-0.86,0.03,81.8,-0.65,-0.66,,,False
+Izzy Medina,Col. of Idaho,non-GNAC,,23.0,-1.2,-9.2,6.9,1.5,-2.7,-0.76,1.0,Col. of Idaho|medina|i,4.9,1.9,-2.66,-1.23,-0.67,22.88,1.9,-2.66,,,False
+Mia Frye,Hawaii Pacific,non-GNAC,,245.0,-1.2,-8.9,6.5,1.2,-2.3,-1.35,1.0,Hawaii Pacific|frye|m,4.7,0.83,-2.18,0.1,0.07,245.24,0.83,-2.18,,,False
+Jade Hamilton-Gill,Chicago St.,non-GNAC,,29.0,-1.2,-9.3,6.8,-0.8,-0.5,-1.31,1.0,Chicago St.|hamilton gill|j,4.9,-0.65,-0.66,-0.3,0.17,29.0,-0.65,-0.66,,,False
+Peyton Stellato,Midwestern St.,non-GNAC,,77.0,-1.3,-9.3,6.6,-0.9,-0.4,-0.07,1.0,Midwestern St.|stellato|p,4.8,-0.64,0.58,-0.7,0.01,77.24,-0.64,0.58,,,False
+Tavina Harris,Hawaii Hilo,non-GNAC,,248.0,-1.3,-9.1,6.4,-0.4,-0.9,-2.3,1.0,Hawaii Hilo|harris|t,4.7,-0.21,-2.08,1.71,-0.79,247.52,-0.21,-2.08,,,False
+Kaile Cruz,Hawaii Pacific,non-GNAC,,171.0,-1.3,-9.1,6.5,0.9,-2.2,-1.35,1.0,Hawaii Pacific|cruz|k,4.7,0.83,-2.18,-1.15,-0.14,170.84,0.83,-2.18,,,False
+Avery Oaster,Saint Martin's,returning,Gr,920.0,-1.3,-8.6,5.9,-3.7,2.4,5.05,0.35,Saint Martin's|oaster|a,4.4,2.01,3.03,-2.27,1.83,919.88,-0.76,2.25,Forward,"Golden, CO / Green Mountain",True
+Alex Baczynski,Rocky Mountain,non-GNAC,,22.0,-1.3,-9.4,6.7,-3.4,2.1,-2.11,1.0,Rocky Mountain|baczynski|a,4.9,-3.83,1.73,-1.11,-0.14,22.2,-3.83,1.73,,,False
+Kyra Beckman,Minot St.,non-GNAC,,66.0,-1.3,-9.3,6.6,-1.9,0.6,-1.68,1.0,Minot St.|beckman|k,4.8,-2.0,0.31,-1.33,-0.3,66.08,-2.0,0.31,,,False
+Emmalee Secrest,Northwest (WA),non-GNAC,,39.0,-1.3,-9.3,6.7,-0.4,-0.9,-0.57,1.0,Northwest (WA)|secrest|e,4.9,-0.34,-0.23,0.65,0.39,39.28,-0.34,-0.23,,,False
+Rilyn Quirke,Simon Fraser,returning,Sr,664.0,-1.3,-8.7,6.0,-0.7,-0.6,-0.71,0.43,Simon Fraser|quirke|r,4.4,-1.8,1.09,-1.1,1.05,664.16,-1.4,1.07,Forward,"Gresham, Ore.",True
+Lailah Carey,Cal St. East Bay,non-GNAC,,87.0,-1.4,-9.4,6.5,-2.0,0.6,-1.44,1.0,Cal St. East Bay|carey|l,4.8,-1.78,0.34,-1.5,-0.68,87.36,-1.78,0.34,,,False
+Andri Wilkinson,Point Loma,non-GNAC,,65.0,-1.4,-9.3,6.6,-1.1,-0.3,-2.02,1.0,Point Loma|wilkinson|a,4.8,-1.75,-0.27,0.67,-0.37,65.04,-1.75,-0.27,,,False
+Keona McGee,Chicago St.,non-GNAC,,111.0,-1.4,-9.3,6.5,-1.4,-0.1,-1.31,1.0,Chicago St.|mcgee|k,4.8,-0.65,-0.66,-2.71,0.48,111.16,-0.65,-0.66,,,False
+Marisa Gant,Chicago St.,non-GNAC,,59.0,-1.4,-9.4,6.5,-0.7,-0.7,-1.31,1.0,Chicago St.|gant|m,4.8,-0.65,-0.66,-1.09,-0.46,59.4,-0.65,-0.66,,,False
+Helena Kuck,Minot St.,non-GNAC,,56.0,-1.4,-9.4,6.6,-2.1,0.7,-1.68,1.0,Minot St.|kuck|h,4.8,-2.0,0.31,-0.68,-0.51,56.44,-2.0,0.31,,,False
+Pua'ena Herrington,Hawaii Hilo,non-GNAC,,270.0,-1.4,-9.1,6.3,0.0,-1.4,-2.3,1.0,Hawaii Hilo|herrington|p,4.7,-0.21,-2.08,1.75,0.07,270.44,-0.21,-2.08,,,False
+Myia Collins,Concordia Irvine,non-GNAC,,82.0,-1.5,-9.4,6.5,-1.6,0.1,-1.95,1.0,Concordia Irvine|collins|m,4.8,-1.75,-0.2,-0.28,-0.05,81.72,-1.75,-0.2,,,False
+Leilani Blecha,San Fran. St.,non-GNAC,,100.0,-1.5,-9.4,6.4,-2.0,0.5,-0.69,1.0,San Fran. St.|blecha|l,4.8,-1.12,0.43,-1.08,0.46,100.04,-1.12,0.43,,,False
+Sierra Morris,Cal State East Bay,non-GNAC,,36.0,-1.5,-9.5,6.5,1.4,-2.9,-0.28,1.0,Cal State East Bay|morris|s,4.9,1.18,-1.46,-0.3,-0.23,35.6,1.18,-1.46,,,False
+Siri Lindsey,Alaska,newcomer,Fr,839.0,-1.5,-8.7,5.7,0.4,-1.9,-5.06,0.37,Alaska|lindsey|s,4.4,-2.15,-2.91,0.83,-0.05,838.88,-0.28,-1.12,G,"Portland, Ore. / Lincoln High School",True
+Kaleah Medeiros,Northwest (WA),non-GNAC,,132.0,-1.5,-9.4,6.3,-1.3,-0.2,-0.57,1.0,Northwest (WA)|medeiros|k,4.8,-0.34,-0.23,0.26,0.69,131.84,-0.34,-0.23,,,False
+Synise Byrd,Cal St. East Bay,non-GNAC,,9.0,-1.6,-9.7,6.4,-2.2,0.5,-1.44,1.0,Cal St. East Bay|byrd|s,4.9,-1.78,0.34,-0.92,-0.16,9.0,-1.78,0.34,,,False
+Hallie Neibauer,Montana Tech,non-GNAC,,84.0,-1.6,-9.6,6.3,-2.3,0.6,-1.44,1.0,Montana Tech|neibauer|h,4.8,-1.74,0.3,-0.89,-0.04,83.56,-1.74,0.3,,,False
+Tori Beck,Rocky Mountain,non-GNAC,,29.0,-1.6,-9.6,6.5,-3.6,2.1,-2.11,1.0,Rocky Mountain|beck|t,4.9,-3.83,1.73,-0.58,-0.25,28.96,-3.83,1.73,,,False
+Layla Senderson,Seattle Pacific,returning,So,504.0,-1.6,-9.0,5.7,-0.9,-0.8,-2.04,0.5,Seattle Pacific|senderson|l,4.5,-0.98,-1.06,-0.87,-0.22,504.04,-0.92,-0.64,G,"Vancouver, WA / Mountainview High School",True
+Presley Berry,Concordia Irvine,non-GNAC,,40.0,-1.6,-9.6,6.4,-1.1,-0.5,-1.95,1.0,Concordia Irvine|berry|p,4.9,-1.75,-0.2,-0.82,-0.35,40.2,-1.75,-0.2,,,False
+Asia Darcuiel,Concordia Irvine,non-GNAC,,103.0,-1.6,-9.5,6.3,-1.6,-0.0,-1.95,1.0,Concordia Irvine|darcuiel|a,4.8,-1.75,-0.2,-1.39,0.01,103.04,-1.75,-0.2,,,False
+Serenity Santos,Hawaii Pacific,non-GNAC,,46.0,-1.6,-9.6,6.4,0.8,-2.4,-1.35,1.0,Hawaii Pacific|santos|s,4.9,0.83,-2.18,-0.92,-0.28,46.16,0.83,-2.18,,,False
+Izzy Om,Concordia Irvine,non-GNAC,,71.0,-1.7,-9.6,6.3,-1.6,-0.1,-1.95,1.0,Concordia Irvine|om|i,4.8,-1.75,-0.2,-1.65,-0.48,71.2,-1.75,-0.2,,,False
+Chloe Sisco,Chicago St.,non-GNAC,,163.0,-1.7,-9.5,6.1,-0.9,-0.8,-1.31,1.0,Chicago St.|sisco|c,4.8,-0.65,-0.66,-0.04,-0.02,163.2,-0.65,-0.66,,,False
+Mikela Salazar-Harrell,Hawaii Hilo,non-GNAC,,293.0,-1.7,-9.3,6.0,-0.5,-1.2,-2.3,1.0,Hawaii Hilo|salazar harrell|m,4.7,-0.21,-2.08,0.67,-1.28,292.76,-0.21,-2.08,,,False
+Iliana Moran,Rocky Mountain,non-GNAC,,81.0,-1.7,-9.6,6.3,-4.3,2.6,-2.11,1.0,Rocky Mountain|moran|i,4.8,-3.83,1.73,-2.07,0.46,80.72,-3.83,1.73,,,False
+Molly Burns,Minot St.,non-GNAC,,34.0,-1.7,-9.7,6.3,-2.4,0.7,-1.68,1.0,Minot St.|burns|m,4.9,-2.0,0.31,-1.19,-0.01,33.6,-2.0,0.31,,,False
+Taimane Auwae-Faleafine,Northwest (WA),non-GNAC,,74.0,-1.7,-9.7,6.2,-0.9,-0.8,-0.57,1.0,Northwest (WA)|auwae faleafine|t,4.8,-0.34,-0.23,-0.7,0.74,73.92,-0.34,-0.23,,,False
+Makenzie` Strachan,Rocky Mountain,non-GNAC,,17.0,-1.8,-9.8,6.2,-4.0,2.2,-2.11,1.0,Rocky Mountain|strachan|m,4.9,-3.83,1.73,-0.26,0.43,17.2,-3.83,1.73,,,False
+Aunyai' Deere,Chicago St.,non-GNAC,,102.0,-1.8,-9.7,6.1,-1.2,-0.6,-1.31,1.0,Chicago St.|deere|a,4.8,-0.65,-0.66,-0.5,-0.22,101.92,-0.65,-0.66,,,False
+Sage Winslow,Point Loma,non-GNAC,,128.0,-1.8,-9.7,6.1,-1.8,-0.0,-2.02,1.0,Point Loma|winslow|s,4.8,-1.75,-0.27,-0.97,0.23,127.92,-1.75,-0.27,,,False
+Kylie Konen,Montana Tech,non-GNAC,,71.0,-1.8,-9.7,6.2,-2.2,0.4,-1.44,1.0,Montana Tech|konen|k,4.8,-1.74,0.3,-1.65,-0.08,70.92,-1.74,0.3,,,False
+Kyla Momberg,Alaska Anchorage,transfer,Gr,458.0,-1.8,-9.2,5.6,-1.9,0.1,0.7,0.52,Alaska Anchorage|momberg|k,4.5,0.36,0.35,-1.75,-0.6,458.04,-0.65,-0.1,G,"Box Elder, Mont.",True
+Cadence Williams,Concordia Irvine,non-GNAC,,2.0,-1.9,-10.0,6.2,-1.8,-0.1,-1.95,1.0,Concordia Irvine|williams|c,4.9,-1.75,-0.2,-0.54,-0.13,2.0,-1.75,-0.2,,,False
+Kara Wilson,Seattle Pacific,returning,So,456.0,-1.9,-9.4,5.5,-2.7,0.8,-2.12,0.52,Seattle Pacific|wilson|k,4.5,-1.43,-0.69,-4.0,-0.37,456.48,-2.65,-0.54,G,"Spokane, WA / Gonzaga Prep High School",True
+Macy Freeze,Concordia Irvine,non-GNAC,,2.0,-1.9,-10.0,6.2,-1.8,-0.1,-1.95,1.0,Concordia Irvine|freeze|m,4.9,-1.75,-0.2,-0.54,-0.13,2.0,-1.75,-0.2,,,False
+Jocelyn Pascual,Point Loma,non-GNAC,,63.0,-1.9,-9.9,6.1,-2.1,0.2,-2.02,1.0,Point Loma|pascual|j,4.8,-1.75,-0.27,-0.18,0.16,63.4,-1.75,-0.27,,,False
+Gabby Wright,Cal St. East Bay,non-GNAC,,70.0,-1.9,-9.8,6.1,-2.5,0.6,-1.44,1.0,Cal St. East Bay|wright|g,4.8,-1.78,0.34,0.75,-0.07,69.84,-1.78,0.34,,,False
+Sierra Morris,Cal St. East Bay,non-GNAC,,41.0,-1.9,-9.9,6.1,-2.1,0.2,-1.44,1.0,Cal St. East Bay|morris|s,4.9,-1.78,0.34,-1.25,-0.41,40.52,-1.78,0.34,,,False
+Jordan McMahon,Minot St.,non-GNAC,,53.0,-1.9,-9.9,6.1,-2.3,0.4,-1.68,1.0,Minot St.|mcmahon|j,4.9,-2.0,0.31,-1.02,0.13,52.64,-2.0,0.31,,,False
+Fernanda Alexandre,Cal St. East Bay,non-GNAC,,17.0,-1.9,-10.0,6.1,-2.2,0.3,-1.44,1.0,Cal St. East Bay|alexandre|f,4.9,-1.78,0.34,-0.47,-0.24,16.88,-1.78,0.34,,,False
+Mia Aberle,Minot St.,non-GNAC,,41.0,-1.9,-9.9,6.1,-2.0,0.1,-1.68,1.0,Minot St.|aberle|m,4.9,-2.0,0.31,-1.06,-0.42,41.08,-2.0,0.31,,,False
+Naysa O'Connor,Rocky Mountain,non-GNAC,,63.0,-1.9,-9.9,6.1,-4.0,2.2,-2.11,1.0,Rocky Mountain|oconnor|n,4.8,-3.83,1.73,-1.46,0.13,63.16,-3.83,1.73,,,False
+Paris Bass,Chicago St.,non-GNAC,,57.0,-2.0,-10.0,6.0,-0.4,-1.6,-1.31,1.0,Chicago St.|bass|p,4.8,-0.65,-0.66,-0.44,-0.08,56.92,-0.65,-0.66,,,False
+Brooklynn Brennan,MSU Billings,returning,Jr,823.0,-2.0,-9.1,5.1,-2.4,0.4,1.75,0.38,MSU Billings|brennan|b,4.3,1.15,0.6,-0.43,-0.04,823.2,0.17,0.2,G,"Post Falls, Idaho",True
+Finley Wichers,Seattle Pacific,newcomer,Fr,48.0,-2.0,-10.0,6.0,-1.5,-0.5,-1.4,0.91,Seattle Pacific|wichers|f,4.9,-0.77,-0.63,-1.46,0.05,47.84,-0.83,-0.57,G,"Edmonds, WA / Edmonds-Woodway High School",True
+Audrey Counts,Concordia Irvine,non-GNAC,,41.0,-2.0,-10.0,6.0,-2.2,0.2,-1.95,1.0,Concordia Irvine|counts|a,4.9,-1.75,-0.2,-0.81,-0.43,40.88,-1.75,-0.2,,,False
+Hannah Golan,Point Loma,non-GNAC,,110.0,-2.0,-9.9,5.9,-1.8,-0.3,-2.02,1.0,Point Loma|golan|h,4.8,-1.75,-0.27,-0.67,-0.13,110.28,-1.75,-0.27,,,False
+Chloe Larsen,Montana Tech,non-GNAC,,88.0,-2.0,-9.9,6.0,-2.2,0.3,-1.44,1.0,Montana Tech|larsen|c,4.8,-1.74,0.3,-0.67,-0.04,87.92,-1.74,0.3,,,False
+Savana Chase,Cal St. East Bay,non-GNAC,,95.0,-2.0,-9.9,5.9,-1.9,-0.1,-1.44,1.0,Cal St. East Bay|chase|s,4.8,-1.78,0.34,-2.03,-0.27,95.32,-1.78,0.34,,,False
+Sydnie Lendsey,Cal St. East Bay,non-GNAC,,12.0,-2.1,-10.2,5.9,-2.2,0.1,-1.44,1.0,Cal St. East Bay|lendsey|s,4.9,-1.78,0.34,-0.45,-0.2,12.0,-1.78,0.34,,,False
+Olivia Nielson,Montana Tech,non-GNAC,,69.0,-2.1,-10.1,5.8,-2.1,-0.1,-1.44,1.0,Montana Tech|nielson|o,4.8,-1.74,0.3,-2.52,-0.45,68.84,-1.74,0.3,,,False
+Angelique Moreno,Benedictine Mesa,non-GNAC,,155.0,-2.1,-10.0,5.7,-0.3,-1.8,-4.01,1.0,Benedictine Mesa|moreno|a,4.8,-1.47,-2.54,-1.31,-0.75,155.16,-1.47,-2.54,,,False
+Karew Lamoureux,Minot St.,non-GNAC,,50.0,-2.1,-10.1,5.9,-2.1,0.0,-1.68,1.0,Minot St.|lamoureux|k,4.9,-2.0,0.31,-0.69,-0.46,49.72,-2.0,0.31,,,False
+Bralyn Peck,Midwestern St.,non-GNAC,,81.0,-2.1,-10.1,5.8,-1.5,-0.6,-0.07,1.0,Midwestern St.|peck|b,4.8,-0.64,0.58,-0.91,-0.02,81.24,-0.64,0.58,,,False
+Milly Rojas,Concordia Irvine,non-GNAC,,31.0,-2.2,-10.2,5.8,-1.9,-0.3,-1.95,1.0,Concordia Irvine|rojas|m,4.9,-1.75,-0.2,-1.5,-0.2,30.76,-1.75,-0.2,,,False
+Josline Martinez,Cal St. East Bay,non-GNAC,,88.0,-2.2,-10.2,5.7,-2.3,0.0,-1.44,1.0,Cal St. East Bay|martinez|j,4.8,-1.78,0.34,-1.95,0.18,87.56,-1.78,0.34,,,False
+Kacie Febo-Santiago,Hawaii Hilo,non-GNAC,,264.0,-2.2,-9.9,5.5,-0.2,-2.0,-2.3,1.0,Hawaii Hilo|febo santiago|k,4.7,-0.21,-2.08,-0.88,-0.8,264.2,-0.21,-2.08,,,False
+Taryn Hamling,Minot St.,non-GNAC,,101.0,-2.3,-10.2,5.6,-2.8,0.5,-1.68,1.0,Minot St.|hamling|t,4.8,-2.0,0.31,-1.79,0.86,101.16,-2.0,0.31,,,False
+Taury Hight,Minot St.,non-GNAC,,64.0,-2.3,-10.3,5.7,-2.4,0.1,-1.68,1.0,Minot St.|hight|t,4.8,-2.0,0.31,-1.48,-0.46,63.84,-2.0,0.31,,,False
+Grace Kent,Minot St.,non-GNAC,,45.0,-2.3,-10.3,5.7,-2.4,0.2,-1.68,1.0,Minot St.|kent|g,4.9,-2.0,0.31,-1.08,-0.29,44.52,-2.0,0.31,,,False
+Naomi Hotchkiss,Seattle Pacific,returning,Sr,170.0,-2.3,-10.1,5.5,-2.3,-0.0,-3.22,0.75,Seattle Pacific|hotchkiss|n,4.7,-2.8,-0.42,-0.57,-0.23,169.56,-2.24,-0.37,C,"Puyallup, WA / Puyallup High School",True
+Berlyn Zimmerer,Rocky Mountain,non-GNAC,,49.0,-2.3,-10.3,5.7,-4.0,1.8,-2.11,1.0,Rocky Mountain|zimmerer|b,4.9,-3.83,1.73,0.46,0.01,49.16,-3.83,1.73,,,False
+Halle Haber,Montana Tech,non-GNAC,,73.0,-2.3,-10.3,5.6,-1.9,-0.4,-1.44,1.0,Montana Tech|haber|h,4.8,-1.74,0.3,-0.71,-0.23,73.4,-1.74,0.3,,,False
+Kendall Oda,Hawaii Hilo,non-GNAC,,126.0,-2.4,-10.3,5.5,0.1,-2.5,-2.3,1.0,Hawaii Hilo|oda|k,4.8,-0.21,-2.08,-1.11,-0.69,125.88,-0.21,-2.08,,,False
+Avery Carlson,Montana Tech,non-GNAC,,87.0,-2.4,-10.3,5.5,-2.0,-0.4,-1.44,1.0,Montana Tech|carlson|a,4.8,-1.74,0.3,-0.25,-0.1,87.48,-1.74,0.3,,,False
+Kiya Foran,Rocky Mountain,non-GNAC,,67.0,-2.4,-10.3,5.6,-3.7,1.3,-2.11,1.0,Rocky Mountain|foran|k,4.8,-3.83,1.73,-0.99,0.76,66.6,-3.83,1.73,,,False
+Skotti Beck,Minot St.,non-GNAC,,74.0,-2.4,-10.3,5.6,-2.1,-0.3,-1.68,1.0,Minot St.|beck|s,4.8,-2.0,0.31,-0.79,0.32,74.4,-2.0,0.31,,,False
+Jordan Labrador-Hallett,Rocky Mountain,non-GNAC,,38.0,-2.4,-10.4,5.6,-4.4,2.0,-2.11,1.0,Rocky Mountain|labrador hallett|j,4.9,-3.83,1.73,-1.51,-0.24,37.52,-3.83,1.73,,,False
+Brooke Beresford,Col. of Idaho,non-GNAC,,178.0,-2.4,-10.2,5.4,2.0,-4.4,-0.76,1.0,Col. of Idaho|beresford|b,4.7,1.9,-2.66,-2.3,-0.95,178.32,1.9,-2.66,,,False
+Kamryn Wille,Point Loma,non-GNAC,,26.0,-2.5,-10.6,5.5,-1.7,-0.8,-2.02,1.0,Point Loma|wille|k,4.9,-1.75,-0.27,-0.68,0.08,25.76,-1.75,-0.27,,,False
+Brooke Badonie,N.M. Highlands,non-GNAC,,130.0,-2.5,-10.4,5.3,-3.0,0.4,-2.84,1.0,N.M. Highlands|badonie|b,4.8,-3.36,0.52,0.54,-0.75,129.64,-3.36,0.52,,,False
+Janaya Williams,Point Loma,non-GNAC,,9.0,-2.5,-10.6,5.6,-2.1,-0.4,-2.02,1.0,Point Loma|williams|j,4.9,-1.75,-0.27,-0.51,-0.03,9.0,-1.75,-0.27,,,False
+Everett Roach,Hawaii Hilo,non-GNAC,,94.0,-2.5,-10.4,5.4,0.1,-2.6,-2.3,1.0,Hawaii Hilo|roach|e,4.8,-0.21,-2.08,-1.77,-0.82,93.88,-0.21,-2.08,,,False
+Aaliyah Clarke,N.M. Highlands,non-GNAC,,101.0,-2.6,-10.5,5.3,-3.8,1.2,-2.84,1.0,N.M. Highlands|clarke|a,4.8,-3.36,0.52,-2.25,-0.53,101.48,-3.36,0.52,,,False
+Kai Staniland,Point Loma,non-GNAC,,70.0,-2.6,-10.6,5.4,-2.2,-0.4,-2.02,1.0,Point Loma|staniland|k,4.8,-1.75,-0.27,-1.93,-0.45,69.84,-1.75,-0.27,,,False
+Olivia Sturdivant,Concordia Irvine,non-GNAC,,57.0,-2.6,-10.6,5.4,-2.0,-0.6,-1.95,1.0,Concordia Irvine|sturdivant|o,4.8,-1.75,-0.2,-1.29,-0.38,56.52,-1.75,-0.2,,,False
+Ellana Klemp,Concordia Irvine,non-GNAC,,10.0,-2.6,-10.7,5.4,-2.1,-0.6,-1.95,1.0,Concordia Irvine|klemp|e,4.9,-1.75,-0.2,-0.59,-0.19,9.88,-1.75,-0.2,,,False
+Zoey Davis,Western Oregon,newcomer,Jr,343.0,-2.6,-10.2,5.0,-1.6,-1.1,0.68,0.59,Western Oregon|davis|z,4.6,0.82,-0.13,-1.43,0.23,343.04,-0.1,0.02,F,"Portland, Ore.",True
+Brooke Badovinac,Montana Tech,non-GNAC,,94.0,-2.6,-10.5,5.4,-2.6,0.0,-1.44,1.0,Montana Tech|badovinac|b,4.8,-1.74,0.3,-2.61,0.55,94.0,-1.74,0.3,,,False
+Kimberly Macias,Hawaii Hilo,non-GNAC,,122.0,-2.7,-10.6,5.2,-0.4,-2.3,-2.3,1.0,Hawaii Hilo|macias|k,4.8,-0.21,-2.08,-1.8,-0.17,122.2,-0.21,-2.08,,,False
+Denae Skelton,Alaska,newcomer,Jr,830.0,-2.7,-10.0,4.6,-0.1,-2.6,-5.06,0.38,Alaska|skelton|d,4.4,-2.15,-2.91,0.32,-0.05,830.44,-0.61,-1.12,G,"West Kelowna, B.C. / Champlain College Saint-Lambert",True
+Maelyn McNealy,Concordia Irvine,non-GNAC,,9.0,-2.7,-10.8,5.3,-2.1,-0.7,-1.95,1.0,Concordia Irvine|mcnealy|m,4.9,-1.75,-0.2,-0.8,-0.18,9.0,-1.75,-0.2,,,False
+Tailyn Black,Rocky Mountain,non-GNAC,,90.0,-2.8,-10.8,5.1,-4.7,1.9,-2.11,1.0,Rocky Mountain|black|t,4.8,-3.83,1.73,-1.46,-0.14,90.04,-3.83,1.73,,,False
+Luna Moreno,N.M. Highlands,non-GNAC,,7.0,-2.8,-10.9,5.3,-3.2,0.5,-2.84,1.0,N.M. Highlands|moreno|l,4.9,-3.36,0.52,-1.09,0.01,6.88,-3.36,0.52,,,False
+Allison Shumate,Concordia Irvine,non-GNAC,,44.0,-2.8,-10.8,5.2,-2.1,-0.7,-1.95,1.0,Concordia Irvine|shumate|a,4.9,-1.75,-0.2,-0.9,-0.44,43.96,-1.75,-0.2,,,False
+Sophie McWatt,Concordia Irvine,non-GNAC,,36.0,-2.9,-10.9,5.1,-2.3,-0.6,-1.95,1.0,Concordia Irvine|mcwatt|s,4.9,-1.75,-0.2,-0.83,0.09,35.88,-1.75,-0.2,,,False
+Abby Hardy,N.M. Highlands,non-GNAC,,11.0,-2.9,-10.9,5.2,-3.4,0.5,-2.84,1.0,N.M. Highlands|hardy|a,4.9,-3.36,0.52,-1.26,-0.39,10.64,-3.36,0.52,,,False
+Angelina Cavanaugh,Rocky Mountain,non-GNAC,,44.0,-2.9,-10.8,5.1,-4.7,1.9,-2.11,1.0,Rocky Mountain|cavanaugh|a,4.9,-3.83,1.73,-1.32,-0.39,44.2,-3.83,1.73,,,False
+Erica McGadney,N.M. Highlands,non-GNAC,,93.0,-2.9,-10.8,5.0,-3.5,0.6,-2.84,1.0,N.M. Highlands|mcgadney|e,4.8,-3.36,0.52,-2.02,-0.6,92.76,-3.36,0.52,,,False
+Maddie Morrow,Point Loma,non-GNAC,,61.0,-2.9,-10.9,5.0,-2.6,-0.4,-2.02,1.0,Point Loma|morrow|m,4.8,-1.75,-0.27,-2.01,0.26,60.64,-1.75,-0.27,,,False
+Paisy Perkins,Hawaii Hilo,non-GNAC,,35.0,-2.9,-10.9,5.2,-0.2,-2.7,-2.3,1.0,Hawaii Hilo|perkins|p,4.9,-0.21,-2.08,-0.73,-0.59,34.8,-0.21,-2.08,,,False
+Addison Beck,Simon Fraser,newcomer,Fr,830.0,-2.9,-10.2,4.3,-0.5,-2.5,-0.03,0.38,Simon Fraser|beck|a,4.4,-0.01,-0.02,-2.07,-1.19,829.92,-1.3,-0.75,Guard,"Denver, Colo.",True
+Siona Sauvao,Northwest Nazarene,newcomer,So,216.0,-2.9,-10.6,4.8,-1.6,-1.4,1.83,0.7,Northwest Nazarene|sauvao|s,4.7,0.89,0.93,-2.03,-0.33,215.76,0.01,0.55,PG,"Saratoga Springs, Utah / Westlake HS",True
+KalysaMarie Ng,Hawaii Pacific,non-GNAC,,180.0,-3.0,-10.8,4.8,0.3,-3.3,-1.35,1.0,Hawaii Pacific|ng|k,4.7,0.83,-2.18,-0.71,-0.33,180.08,0.83,-2.18,,,False
+Lara Dobbins,Minot St.,non-GNAC,,63.0,-3.0,-11.0,4.9,-2.8,-0.2,-1.68,1.0,Minot St.|dobbins|l,4.8,-2.0,0.31,-1.41,-0.35,62.84,-2.0,0.31,,,False
+Ariella Goren,N.M. Highlands,non-GNAC,,65.0,-3.0,-10.9,5.0,-3.6,0.6,-2.84,1.0,N.M. Highlands|goren|a,4.8,-3.36,0.52,-1.08,-0.3,64.72,-3.36,0.52,,,False
+Emma Sales,Point Loma,non-GNAC,,82.0,-3.0,-10.9,5.0,-2.0,-0.9,-2.02,1.0,Point Loma|sales|e,4.8,-1.75,-0.27,-2.96,-0.22,82.4,-1.75,-0.27,,,False
+Unesu Machiri,Rocky Mountain,non-GNAC,,17.0,-3.1,-11.1,5.0,-4.2,1.1,-2.11,1.0,Rocky Mountain|machiri|u,4.9,-3.83,1.73,-1.09,-0.17,16.52,-3.83,1.73,,,False
+Lauryn Keilman,Concordia Irvine,non-GNAC,,40.0,-3.1,-11.1,4.9,-2.6,-0.5,-1.95,1.0,Concordia Irvine|keilman|l,4.9,-1.75,-0.2,-1.26,0.54,39.96,-1.75,-0.2,,,False
+Lexy Burnham,Rocky Mountain,non-GNAC,,57.0,-3.2,-11.1,4.8,-4.3,1.2,-2.11,1.0,Rocky Mountain|burnham|l,4.8,-3.83,1.73,-1.04,-0.06,56.84,-3.83,1.73,,,False
+Brynn Hargrove,N.M. Highlands,non-GNAC,,189.0,-3.2,-11.0,4.6,-4.4,1.3,-2.84,1.0,N.M. Highlands|hargrove|b,4.7,-3.36,0.52,-1.91,-0.56,189.04,-3.36,0.52,,,False
+Kylie Marquez,N.M. Highlands,non-GNAC,,41.0,-3.2,-11.2,4.8,-3.5,0.3,-2.84,1.0,N.M. Highlands|marquez|k,4.9,-3.36,0.52,-0.54,-0.2,40.6,-3.36,0.52,,,False
+Aniya Johnson,N.M. Highlands,non-GNAC,,176.0,-3.3,-11.1,4.5,-3.3,-0.0,-2.84,1.0,N.M. Highlands|johnson|a,4.7,-3.36,0.52,-1.56,-0.2,175.92,-3.36,0.52,,,False
+Mandi Pham,Alaska,newcomer,Jr,540.0,-3.3,-10.7,4.1,-1.4,-1.9,-5.06,0.48,Alaska|pham|m,4.5,-2.15,-2.91,-2.7,0.02,540.0,-2.44,-1.39,G,"Seattle, Wash. / Decatur High School",True
+Faith Mersburgh,Hawaii Hilo,non-GNAC,,127.0,-3.3,-11.1,4.6,0.0,-3.3,-2.3,1.0,Hawaii Hilo|mersburgh|f,4.8,-0.21,-2.08,-2.29,-0.6,126.6,-0.21,-2.08,,,False
+Oakley Homer,Alaska,newcomer,Jr,619.0,-3.3,-10.7,4.2,-0.5,-2.7,-5.06,0.45,Alaska|homer|o,4.5,-2.15,-2.91,0.02,-0.07,619.08,-0.95,-1.34,G,"Pocatello, Idaho / Layton High School",True
+Alyssa Buwalda,Simon Fraser,returning,So,211.0,-3.3,-11.1,4.4,-2.5,-0.9,-0.74,0.7,Simon Fraser|buwalda|a,4.7,-0.31,-0.43,-4.35,-0.87,211.08,-1.51,-0.56,Forward,"Calgary, Alta.",True
+Kamalani Anitielu,N.M. Highlands,non-GNAC,,178.0,-3.3,-11.1,4.5,-3.5,0.2,-2.84,1.0,N.M. Highlands|anitielu|k,4.7,-3.36,0.52,-2.32,-0.25,177.76,-3.36,0.52,,,False
+Maya Barnes,N.M. Highlands,non-GNAC,,144.0,-3.3,-11.1,4.6,-3.7,0.4,-2.84,1.0,N.M. Highlands|barnes|m,4.8,-3.36,0.52,-1.63,-0.21,144.28,-3.36,0.52,,,False
+Faye Borchert,Menlo,non-GNAC,,56.0,-3.3,-11.2,4.7,-4.0,0.7,-3.66,1.0,Menlo|borchert|f,4.8,-3.39,-0.27,-0.95,-0.29,56.08,-3.39,-0.27,,,False
+Brookelynn Burke,Pacific (OR),non-GNAC,,105.0,-3.3,-11.2,4.6,-1.7,-1.6,-4.01,1.0,Pacific (OR)|burke|b,4.8,-1.93,-2.08,-1.9,-0.34,104.76,-1.93,-2.08,,,False
+Mehkia Applewhite,Menlo,non-GNAC,,47.0,-3.4,-11.4,4.6,-4.0,0.6,-3.66,1.0,Menlo|applewhite|m,4.9,-3.39,-0.27,-1.2,-0.75,46.64,-3.39,-0.27,,,False
+Cori Wilcox,Hawaii Pacific,non-GNAC,,99.0,-3.4,-11.3,4.5,0.5,-3.9,-1.35,1.0,Hawaii Pacific|wilcox|c,4.8,0.83,-2.18,-1.34,-0.26,98.8,0.83,-2.18,,,False
+Kiara Stone,Alaska Anchorage,newcomer,Jr,934.0,-3.5,-10.5,3.5,-1.3,-2.1,1.1,0.35,Alaska Anchorage|stone|k,4.3,0.91,0.19,0.32,-0.92,934.28,0.53,-0.54,G,"Tacoma, Wash.",True
+Isabelle Heggem,Rocky Mountain,non-GNAC,,103.0,-3.5,-11.5,4.4,-5.0,1.4,-2.11,1.0,Rocky Mountain|heggem|i,4.8,-3.83,1.73,-2.72,-0.15,103.48,-3.83,1.73,,,False
+Cascadia Yates,Seattle Pacific,returning,So,355.0,-3.5,-11.1,4.0,-2.6,-0.9,-2.02,0.59,Seattle Pacific|yates|c,4.6,-0.88,-1.14,-2.02,-0.68,354.6,-1.36,-0.95,F/C,"Monroe, WA / Monroe High School",True
+Ruby Vlahov,Point Loma,non-GNAC,,55.0,-3.5,-11.4,4.5,-2.6,-0.9,-2.02,1.0,Point Loma|vlahov|r,4.8,-1.75,-0.27,-1.75,0.09,55.4,-1.75,-0.27,,,False
+Maddy Bader,Menlo,non-GNAC,,28.0,-3.6,-11.6,4.4,-3.7,0.1,-3.66,1.0,Menlo|bader|m,4.9,-3.39,-0.27,-1.27,-0.61,28.08,-3.39,-0.27,,,False
+Kayden Cosgrove,Benedictine Mesa,non-GNAC,,88.0,-3.6,-11.5,4.3,-1.8,-1.8,-4.01,1.0,Benedictine Mesa|cosgrove|k,4.8,-1.47,-2.54,-2.28,-0.56,88.44,-1.47,-2.54,,,False
+Zoe Sharpe,Simon Fraser,returning,Jr,563.0,-3.7,-11.0,3.7,-3.7,0.1,-1.64,0.47,Simon Fraser|sharpe|z,4.5,-0.87,-0.77,-5.02,-1.66,562.6,-3.07,-1.24,Guard,"Glasgow, Scotland",True
+Angel Allen,Menlo,non-GNAC,,51.0,-3.7,-11.7,4.3,-3.7,-0.0,-3.66,1.0,Menlo|allen|a,4.9,-3.39,-0.27,-1.71,-0.18,50.6,-3.39,-0.27,,,False
+Arndis Matthiasdottir,Simon Fraser,newcomer,Fr,450.0,-3.9,-11.3,3.6,-4.4,0.5,-0.03,0.53,Simon Fraser|matthiasdottir|a,4.5,-0.01,-0.02,-5.23,-0.73,449.88,-2.48,-0.36,Forward / guard,"Reykjavík, Iceland",True
+Bianca Bell,Pacific (OR),non-GNAC,,35.0,-3.9,-11.9,4.1,-1.9,-2.0,-4.01,1.0,Pacific (OR)|bell|b,4.9,-1.93,-2.08,-1.25,-0.59,34.96,-1.93,-2.08,,,False
+Aysha Peter,Alaska,newcomer,Jr,45.0,-3.9,-11.9,4.1,-1.9,-2.0,-5.06,0.92,Alaska|peter|a,4.9,-2.15,-2.91,0.06,-0.55,44.52,-1.97,-2.71,G,"Fairbanks, Alaska / West Valley High School",True
+Kanzas Mills,Benedictine Mesa,non-GNAC,,213.0,-4.0,-11.8,3.7,-1.2,-2.8,-4.01,1.0,Benedictine Mesa|mills|k,4.7,-1.47,-2.54,-1.97,-0.94,212.68,-1.47,-2.54,,,False
+Keytonna Ross Wilson,Menlo,non-GNAC,,96.0,-4.0,-11.9,3.9,-3.4,-0.7,-3.66,1.0,Menlo|ross wilson|k,4.8,-3.39,-0.27,-0.64,-0.03,95.88,-3.39,-0.27,,,False
+Makolla Toure B,Menlo,non-GNAC,,91.0,-4.1,-12.0,3.8,-3.8,-0.3,-3.66,1.0,Menlo|toure b|m,4.8,-3.39,-0.27,-3.05,0.29,90.92,-3.39,-0.27,,,False
+Leanna Lepe,Benedictine Mesa,non-GNAC,,223.0,-4.1,-11.9,3.6,-1.7,-2.4,-4.01,1.0,Benedictine Mesa|lepe|l,4.7,-1.47,-2.54,-0.92,-1.13,223.36,-1.47,-2.54,,,False
+Amya Bekele,N.M. Highlands,non-GNAC,,183.0,-4.1,-11.9,3.7,-4.7,0.6,-2.84,1.0,N.M. Highlands|bekele|a,4.7,-3.36,0.52,-1.75,-0.92,182.68,-3.36,0.52,,,False
+Evan Hamey,Alaska Anchorage,newcomer,So,314.0,-4.1,-11.7,3.5,-2.7,-1.4,1.1,0.61,Alaska Anchorage|hamey|e,4.6,0.91,0.19,-2.43,-0.04,314.24,-0.38,0.1,F,"Anchorage, Alaska",True
+Audrina Wenze-Atencio,Benedictine Mesa,non-GNAC,,5.0,-4.1,-12.2,3.9,-1.3,-2.8,-4.01,1.0,Benedictine Mesa|wenze atencio|a,4.9,-1.47,-2.54,-1.0,-0.59,4.88,-1.47,-2.54,,,False
+Camryn Ngo,Pacific (OR),non-GNAC,,107.0,-4.2,-12.1,3.7,-2.0,-2.2,-4.01,1.0,Pacific (OR)|ngo|c,4.8,-1.93,-2.08,-2.06,-0.48,106.76,-1.93,-2.08,,,False
+Amelia McDaniel,Pacific (OR),non-GNAC,,81.0,-4.2,-12.1,3.8,-1.8,-2.4,-4.01,1.0,Pacific (OR)|mcdaniel|a,4.8,-1.93,-2.08,-1.5,-0.36,81.24,-1.93,-2.08,,,False
+Mia Beliveau,Simon Fraser,newcomer,Fr,218.0,-4.3,-12.0,3.4,-3.3,-1.0,-0.03,0.7,Simon Fraser|beliveau|m,4.7,-0.01,-0.02,-4.23,-1.14,217.72,-1.29,-0.36,Guard,"White Rock, B.C.",True
+Alycia Shelley,Alaska,returning,So,342.0,-4.3,-11.9,3.2,-1.9,-2.4,-4.77,0.59,Alaska|shelley|a,4.6,-2.47,-2.3,-1.24,-0.57,342.32,-1.97,-1.6,G,"Wasilla, Alaska / Colony High School",True
+Brooke Callahan,Pacific (OR),non-GNAC,,21.0,-4.4,-12.5,3.6,-2.2,-2.3,-4.01,1.0,Pacific (OR)|callahan|b,4.9,-1.93,-2.08,-1.59,-0.48,21.2,-1.93,-2.08,,,False
+Kady Ledbetter,Pacific (OR),non-GNAC,,21.0,-4.4,-12.5,3.6,-2.2,-2.3,-4.01,1.0,Pacific (OR)|ledbetter|k,4.9,-1.93,-2.08,-0.74,-0.41,21.2,-1.93,-2.08,,,False
+Alyssa McMullen,Pacific (OR),non-GNAC,,90.0,-4.4,-12.3,3.5,-2.3,-2.1,-4.01,1.0,Pacific (OR)|mcmullen|a,4.8,-1.93,-2.08,-0.99,-0.66,89.92,-1.93,-2.08,,,False
+Shanntay Stroman,Pacific (OR),non-GNAC,,69.0,-4.5,-12.5,3.5,-2.1,-2.4,-4.01,1.0,Pacific (OR)|stroman|s,4.8,-1.93,-2.08,-0.84,-0.35,68.8,-1.93,-2.08,,,False
+Karina Franco,Pacific (OR),non-GNAC,,111.0,-4.5,-12.4,3.4,-2.2,-2.3,-4.01,1.0,Pacific (OR)|franco|k,4.8,-1.93,-2.08,-0.71,0.01,110.76,-1.93,-2.08,,,False
+Zoe Carrillo,Menlo,non-GNAC,,97.0,-4.6,-12.5,3.3,-4.3,-0.3,-3.66,1.0,Menlo|carrillo|z,4.8,-3.39,-0.27,-0.84,-0.43,97.2,-3.39,-0.27,,,False
+Mia Henson,Menlo,non-GNAC,,71.0,-4.6,-12.5,3.4,-3.7,-0.9,-3.66,1.0,Menlo|henson|m,4.8,-3.39,-0.27,-1.51,-0.56,70.68,-3.39,-0.27,,,False
+Alannah Northam,Benedictine Mesa,non-GNAC,,225.0,-4.6,-12.4,3.2,-1.7,-2.9,-4.01,1.0,Benedictine Mesa|northam|a,4.7,-1.47,-2.54,-0.5,-0.6,224.92,-1.47,-2.54,,,False
+Alexia Wilcox,Benedictine Mesa,non-GNAC,,81.0,-4.7,-12.7,3.2,-1.6,-3.1,-4.01,1.0,Benedictine Mesa|wilcox|a,4.8,-1.47,-2.54,-1.73,-0.98,81.04,-1.47,-2.54,,,False
+Maya Cobb,Benedictine Mesa,non-GNAC,,92.0,-4.7,-12.6,3.2,-2.2,-2.5,-4.01,1.0,Benedictine Mesa|cobb|m,4.8,-1.47,-2.54,-0.94,-0.57,91.88,-1.47,-2.54,,,False
+Nadia Brown,Menlo,non-GNAC,,82.0,-4.8,-12.8,3.1,-3.7,-1.1,-3.66,1.0,Menlo|brown|n,4.8,-3.39,-0.27,-1.77,-0.89,82.44,-3.39,-0.27,,,False
+Aly Boyd,Hawaii Hilo,non-GNAC,,125.0,-4.8,-12.6,3.1,-0.4,-4.4,-2.3,1.0,Hawaii Hilo|boyd|a,4.8,-0.21,-2.08,-0.84,-0.52,124.52,-0.21,-2.08,,,False
+Taylor Westbrook,Menlo,non-GNAC,,58.0,-4.8,-12.8,3.2,-3.5,-1.3,-3.66,1.0,Menlo|westbrook|t,4.8,-3.39,-0.27,-2.54,-0.37,58.48,-3.39,-0.27,,,False
+Kendel Kuehl,Pacific (OR),non-GNAC,,49.0,-4.9,-12.9,3.1,-2.3,-2.6,-4.01,1.0,Pacific (OR)|kuehl|k,4.9,-1.93,-2.08,-0.81,-0.69,49.28,-1.93,-2.08,,,False
+Mylie Lempea,Pacific (OR),non-GNAC,,35.0,-4.9,-12.9,3.1,-2.4,-2.5,-4.01,1.0,Pacific (OR)|lempea|m,4.9,-1.93,-2.08,-1.46,-0.58,35.08,-1.93,-2.08,,,False
+Ella Kletti,Chaminade,non-GNAC,,331.0,-5.0,-12.6,2.6,-3.1,-1.9,-6.33,1.0,Chaminade|kletti|e,4.6,-3.86,-2.47,-1.28,-0.91,331.04,-3.86,-2.47,,,False
+Shannel Kovalsky,Alaska,newcomer,So,0.0,-5.06,,,-2.15,-2.91,-5.06,1.0,Alaska|kovalsky|s,,-2.15,-2.91,,,0.0,-2.15,-2.91,F,"Fairbanks, Alaska / Monroe Catholic High School",True
+Alynn Crooms,Pacific (OR),non-GNAC,,45.0,-5.1,-13.1,2.9,-2.5,-2.6,-4.01,1.0,Pacific (OR)|crooms|a,4.9,-1.93,-2.08,-1.6,-0.51,44.64,-1.93,-2.08,,,False
+Grace Gillespie,Alaska,returning,Jr,147.0,-5.4,-13.3,2.4,-2.7,-2.8,-5.4,0.77,Alaska|gillespie|g,4.8,-2.9,-2.5,-0.59,-1.2,146.52,-2.37,-2.21,G,"Houston, Alaska / Houston High School",True
+Haley de Walle,Simon Fraser,returning,,631.0,-5.4,-12.7,1.9,-3.0,-2.4,-0.2,0.44,Simon Fraser|de walle|h,4.4,0.35,-0.55,-2.55,-1.53,630.6,-1.27,-1.1,,,True
+Olivia Arvallo,Benedictine Mesa,non-GNAC,,228.0,-5.4,-13.2,2.3,-2.2,-3.2,-4.01,1.0,Benedictine Mesa|arvallo|o,4.7,-1.47,-2.54,-2.81,-0.27,227.56,-1.47,-2.54,,,False
+Sienna Lamblack,Chaminade,non-GNAC,,181.0,-5.5,-13.2,2.3,-3.6,-1.9,-6.33,1.0,Chaminade|lamblack|s,4.7,-3.86,-2.47,-1.42,-1.39,181.32,-3.86,-2.47,,,False
+Lucille Clason,Chaminade,non-GNAC,,7.0,-5.7,-13.8,2.4,-3.4,-2.3,-6.33,1.0,Chaminade|clason|l,4.9,-3.86,-2.47,-1.51,-1.12,6.88,-3.86,-2.47,,,False
+Jadlyn Senderson,Seattle Pacific,returning,So,256.0,-5.9,-13.6,1.8,-3.6,-2.3,-3.1,0.66,Seattle Pacific|senderson|j,4.7,-1.67,-1.42,-2.33,0.37,255.88,-1.9,-0.82,G,"Vancouver, WA / Mountainview High School",True
+Finley Gonzales,Chaminade,non-GNAC,,16.0,-5.9,-13.9,2.2,-3.8,-2.1,-6.33,1.0,Chaminade|gonzales|f,4.9,-3.86,-2.47,-1.4,-0.82,15.88,-3.86,-2.47,,,False
+Ledjan Pahukoa,Chaminade,non-GNAC,,258.0,-6.1,-13.8,1.6,-3.9,-2.2,-6.33,1.0,Chaminade|pahukoa|l,4.7,-3.86,-2.47,-2.67,-1.74,258.08,-3.86,-2.47,,,False
+Ella Prelog,Chaminade,non-GNAC,,32.0,-6.1,-14.2,1.9,-3.5,-2.7,-6.33,1.0,Chaminade|prelog|e,4.9,-3.86,-2.47,-2.06,-1.3,32.4,-3.86,-2.47,,,False
+Holly Dolny,Chaminade,non-GNAC,,295.0,-6.1,-13.8,1.5,-3.8,-2.3,-6.33,1.0,Chaminade|dolny|h,4.7,-3.86,-2.47,-2.59,-1.67,294.76,-3.86,-2.47,,,False
+Ava Wiley,Alaska,newcomer,Fr,253.0,-6.2,-13.9,1.5,-1.5,-4.7,-5.06,0.66,Alaska|wiley|a,4.7,-2.15,-2.91,-1.25,-0.45,252.88,-1.85,-2.08,G,"Anaheim, Calif. / Buena Park High School",True
+Sofia Gagnier,Benedictine Mesa,non-GNAC,,180.0,-6.5,-14.3,1.3,-2.6,-3.9,-4.01,1.0,Benedictine Mesa|gagnier|s,4.7,-1.47,-2.54,-1.44,-1.16,180.28,-1.47,-2.54,,,False
+Addison Sirianni,Chaminade,non-GNAC,,7.0,-6.5,-14.6,1.5,-4.2,-2.4,-6.33,1.0,Chaminade|sirianni|a,4.9,-3.86,-2.47,-1.52,-0.73,7.0,-3.86,-2.47,,,False
+Julien Parado,Chaminade,non-GNAC,,302.0,-6.6,-14.3,1.0,-4.0,-2.6,-6.33,1.0,Chaminade|parado|j,4.6,-3.86,-2.47,-1.85,-1.77,301.84,-3.86,-2.47,,,False
+Oceanne Paradis,Simon Fraser,returning,So,377.0,-6.8,-14.3,0.8,-4.7,-2.1,-2.24,0.57,Simon Fraser|paradis|o,4.6,-1.11,-1.13,-2.18,-1.19,376.64,-1.57,-1.16,Forward,"Quebec City, Que.",True
+MaKayla Figuereo,Alaska,newcomer,Jr,699.0,-7.2,-14.6,0.1,-3.9,-3.4,-5.06,0.42,Alaska|figuereo|m,4.5,-2.15,-2.91,-2.21,-1.4,698.64,-2.19,-2.03,G,"Lompoc, Calif. / Lompoc High School",True
+Cayden Parado,Chaminade,non-GNAC,,269.0,-7.2,-14.8,0.5,-4.2,-3.0,-6.33,1.0,Chaminade|parado|c,4.7,-3.86,-2.47,-2.18,-1.54,269.12,-3.86,-2.47,,,False
+Aariah Fox,Chaminade,non-GNAC,,86.0,-7.2,-15.1,0.7,-4.2,-3.0,-6.33,1.0,Chaminade|fox|a,4.8,-3.86,-2.47,-1.66,-0.76,86.08,-3.86,-2.47,,,False
+Kylie Squier,Chaminade,non-GNAC,,216.0,-7.5,-15.3,0.2,-4.1,-3.4,-6.33,1.0,Chaminade|squier|k,4.7,-3.86,-2.47,-3.12,-1.62,215.88,-3.86,-2.47,,,False
+Alyssa Schuetze,Chaminade,non-GNAC,,233.0,-7.8,-15.5,-0.0,-4.1,-3.6,-6.33,1.0,Chaminade|schuetze|a,4.7,-3.86,-2.47,-2.86,-1.09,233.04,-3.86,-2.47,,,False
+Maddy Weaver,Chaminade,non-GNAC,,131.0,-7.8,-15.6,0.1,-5.4,-2.3,-6.33,1.0,Chaminade|weaver|m,4.8,-3.86,-2.47,-2.02,-1.01,131.12,-3.86,-2.47,,,False
+Jordyn Luna,Chaminade,non-GNAC,,174.0,-8.1,-15.9,-0.3,-5.2,-2.9,-6.33,1.0,Chaminade|luna|j,4.7,-3.86,-2.47,-4.21,-0.93,173.76,-3.86,-2.47,,,False
+Khamryn Hopkins,Alaska,newcomer,Jr,509.0,-9.4,-16.8,-2.0,-4.8,-4.6,-5.06,0.5,Alaska|hopkins|k,4.5,-2.15,-2.91,-2.6,-0.48,509.32,-2.38,-1.68,G,"Plano, Texas / Plano West Senior High School",True
+Desiree Redfox,Alaska,returning,So,439.0,-9.6,-17.1,-2.2,-4.2,-5.5,-6.51,0.53,Alaska|redfox|d,4.5,-2.72,-3.79,-1.47,-1.75,438.68,-2.14,-2.83,G,"Nenana, Alaska / Monroe Catholic High School",True
+Sidney Folkenberg,Walla Walla,non-GNAC,,189.0,-9.9,-17.7,-2.1,-6.0,-3.9,-10.6,1.0,Walla Walla|folkenberg|s,4.7,-6.3,-4.3,-3.07,-2.11,188.64,-6.3,-4.3,,,False
+Atira Moore,Walla Walla,non-GNAC,,159.0,-10.8,-18.6,-2.9,-5.4,-5.3,-10.6,1.0,Walla Walla|moore|a,4.8,-6.3,-4.3,-4.89,-2.28,158.68,-6.3,-4.3,,,False
+Kellee Dixon,Walla Walla,non-GNAC,,10.0,-10.8,-18.8,-2.7,-6.5,-4.2,-10.6,1.0,Walla Walla|dixon|k,4.9,-6.3,-4.3,-2.21,-1.82,10.0,-6.3,-4.3,,,False
+Allison Haslam,Walla Walla,non-GNAC,,200.0,-11.0,-18.8,-3.3,-6.5,-4.5,-10.6,1.0,Walla Walla|haslam|a,4.7,-6.3,-4.3,-2.65,-1.75,199.84,-6.3,-4.3,,,False
+Ashlyn Johnson,Walla Walla,non-GNAC,,39.0,-11.0,-19.0,-3.0,-6.0,-5.0,-10.6,1.0,Walla Walla|johnson|a,4.9,-6.3,-4.3,-2.25,-1.95,39.16,-6.3,-4.3,,,False
+Jorgi Rogers,Walla Walla,non-GNAC,,137.0,-11.3,-19.2,-3.5,-7.2,-4.2,-10.6,1.0,Walla Walla|rogers|j,4.8,-6.3,-4.3,-4.29,-1.54,137.0,-6.3,-4.3,,,False
+Ileeyah Soon,Walla Walla,non-GNAC,,106.0,-11.4,-19.3,-3.5,-6.9,-4.5,-10.6,1.0,Walla Walla|soon|i,4.8,-6.3,-4.3,-3.63,-1.63,105.72,-6.3,-4.3,,,False
+Delaney Gunther,Walla Walla,non-GNAC,,127.0,-11.7,-19.6,-3.9,-6.8,-4.9,-10.6,1.0,Walla Walla|gunther|d,4.8,-6.3,-4.3,-3.66,-2.29,127.0,-6.3,-4.3,,,False
+Zaydie Peterson,Walla Walla,non-GNAC,,196.0,-12.2,-20.0,-4.4,-7.3,-4.9,-10.6,1.0,Walla Walla|peterson|z,4.7,-6.3,-4.3,-5.47,-2.76,195.96,-6.3,-4.3,,,False
+Lyla Libby,Walla Walla,non-GNAC,,106.0,-12.6,-20.5,-4.7,-7.5,-5.1,-10.6,1.0,Walla Walla|libby|l,4.8,-6.3,-4.3,-4.13,-1.53,106.0,-6.3,-4.3,,,False
+Abigail Howington,Walla Walla,non-GNAC,,261.0,-12.6,-20.3,-4.8,-8.3,-4.2,-10.6,1.0,Walla Walla|howington|a,4.7,-6.3,-4.3,-4.81,-1.77,260.8,-6.3,-4.3,,,False
+MaTaya Amen-Sherman,Pacific Union,non-GNAC,,320.0,-14.2,-21.8,-6.5,-9.1,-5.1,-14.1,1.0,Pacific Union|amen sherman|m,4.7,-8.65,-5.45,-3.41,-2.56,319.72,-8.65,-5.45,,,False
+Kamryn Leverette,Pacific Union,non-GNAC,,304.0,-14.6,-22.3,-6.9,-9.3,-5.3,-14.1,1.0,Pacific Union|leverette|k,4.7,-8.65,-5.45,-5.11,-2.02,304.08,-8.65,-5.45,,,False
+Krystal Pineda,Pacific Union,non-GNAC,,231.0,-14.7,-22.4,-6.9,-8.1,-6.6,-14.1,1.0,Pacific Union|pineda|k,4.7,-8.65,-5.45,-3.16,-2.17,231.08,-8.65,-5.45,,,False
+Ronna-Lee Henry,Pacific Union,non-GNAC,,85.0,-15.0,-22.9,-7.1,-9.1,-5.9,-14.1,1.0,Pacific Union|henry|r,4.8,-8.65,-5.45,-3.48,-1.95,85.04,-8.65,-5.45,,,False
+Amaya Macandog,Pacific Union,non-GNAC,,210.0,-15.1,-22.8,-7.3,-8.4,-6.7,-14.1,1.0,Pacific Union|macandog|a,4.7,-8.65,-5.45,-2.39,-2.23,210.28,-8.65,-5.45,,,False
+Kamilah Tiongco,Pacific Union,non-GNAC,,308.0,-15.1,-22.8,-7.4,-9.6,-5.5,-14.1,1.0,Pacific Union|tiongco|k,4.7,-8.65,-5.45,-7.04,-2.58,307.92,-8.65,-5.45,,,False
+Michelle Lugo-Hermosillo,Pacific Union,non-GNAC,,213.0,-15.5,-23.2,-7.7,-10.2,-5.2,-14.1,1.0,Pacific Union|lugo hermosillo|m,4.7,-8.65,-5.45,-5.89,-1.33,213.4,-8.65,-5.45,,,False
+Stephanie Zuniga,Pacific Union,non-GNAC,,276.0,-16.6,-24.3,-8.8,-10.1,-6.4,-14.1,1.0,Pacific Union|zuniga|s,4.7,-8.65,-5.45,-5.04,-2.22,275.88,-8.65,-5.45,,,False

@@ -1,0 +1,2372 @@
+=== EXCLUDED  https://alaskananooks.com/sports/womens-basketball/stats/2024-25/jessup-university-calif-/boxscore/4787
+Alas. Fairbanks (Alaska) 66 @ Jessup (Jessup) 48  date=11/09/24
+  away starters: ['Reimers, Destiny', 'Freeman, Emily', 'Pilot, Taylor', 'Brady, Amelia', 'Van Dyke, Jayda']
+  away bench   : ['Nevison, Anna', 'Lomax, Miranda', 'Johnson, Kayla', 'Hart, McKayla', 'Martin, Tristian', 'Tiulana, Taylor', 'Waram, Halle']
+  home starters: ['Jovicevic,Andrea', 'Kulow,Jacklyn', 'Vieira,Kayla', 'Newsome,Tatiana', 'Byrnes,Brianna']
+  home bench   : ['Dogan,Giselle', 'Arnoldi,Janea', 'Aurelio,Andheya', 'Guiton,Amari', 'Tago,Rayne', 'Hoff,Hailey', 'Meadows,Maddy', 'Crannell,Jessica', 'Moulos,Natalie', 'Pala,Laia']
+  644 events by kind: {'sub': 206, 'shot': 131, 'reb': 105, 'other': 60, 'ft': 34, 'foul': 33, 'ast': 27, 'to': 25, 'stl': 10, 'timeout': 9, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: ['could not identify running-score columns; points computed from made shots', 'no running score in PBP; points computed from made shots']
+  events with no team: 26
+     P1 9:05 REBOUND OFF by TEAM
+     P1 8:04 REBOUND OFF by TEAM
+     P1 6:06 REBOUND DEF by TEAM
+     P1 6:05 TIMEOUT 30SEC by TEAM
+     P1 6:05 TIMEOUT MEDIA by TEAM
+     P1 4:40 REBOUND DEF by TEAM
+     P1 4:26 REBOUND DEF by TEAM
+     P1 4:13 REBOUND DEF by TEAM
+     P1 2:35 REBOUND OFF by TEAM
+     P1 0:00 REBOUND DEF by TEAM
+  unclassified plays: 60
+     F-12 3-0 (+3)
+     F-12 6-0 (+6)
+     F-12 8-0 (+8)
+     F-12 9-0 (+9)
+     F-12 11-0 (+11)
+     F-12 12-0 (+12)
+     F-12 15-0 (+15)
+     F-30262 15-1 (+14)
+     F-30262 15-2 (+13)
+     F-12 18-2 (+16)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'UAA', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'Jessup', 'Game Score', 'Team Indicator', 'Play']
+     ['09:35', '', '', '', '', 'MISS JUMPER by JOVICEVIC,ANDREA', '', '', 'MISS JUMPER by JOVICEVIC,ANDREA']
+     ['--', '', '', '', '', 'REBOUND DEF by PILOT,TAYLOR', '', '', 'REBOUND DEF by PILOT,TAYLOR']
+     ['09:27', '', '', '', '', 'MISS 3PTR by FREEMAN,EMILY', '', '', 'MISS 3PTR by FREEMAN,EMILY']
+  first 15 events:
+     P1  9:35 home  shot    ['Jovicevic,Andrea'] | MISS JUMPER by JOVICEVIC,ANDREA
+     P1  9:35 away  reb     ['Pilot, Taylor'] | REBOUND DEF by PILOT,TAYLOR
+     P1  9:27 away  shot    ['Freeman, Emily'] | MISS 3PTR by FREEMAN,EMILY
+     P1  9:27 home  reb     ['Newsome,Tatiana'] | REBOUND DEF by NEWSOME,TATIANA
+     P1  9:05 home  shot    ['Kulow,Jacklyn'] | MISS LAYUP by KULOW,JACKLYN(in the paint)
+     P1  9:05 away  blk     ['Brady, Amelia'] | BLOCK by BRADY,AMELIA
+     P1  9:05 None  reb     [] | REBOUND OFF by TEAM
+     P1  8:59 home  shot    ['Newsome,Tatiana'] | MISS 3PTR by NEWSOME,TATIANA
+     P1  8:59 away  reb     ['Brady, Amelia'] | REBOUND DEF by BRADY,AMELIA
+     P1  8:50 away  shot    ['Van Dyke, Jayda'] | GOOD 3PTR by VAN DYKE,JAYDA
+     P1  8:50 away  other   [] | F-12 3-0 (+3)
+     P1  8:50 away  ast     ['Reimers, Destiny'] | ASSIST by REIMERS,DESTINY
+     P1  8:40 home  to      ['Kulow,Jacklyn'] | TURNOVER by KULOW,JACKLYN
+     P1  8:24 away  shot    ['Pilot, Taylor'] | MISS LAYUP by PILOT,TAYLOR(in the paint)
+     P1  8:24 home  reb     ['Vieira,Kayla'] | REBOUND DEF by VIEIRA,KAYLA
+  35 segments covering 40.0 min; 2 lineup issues
+     - could not identify running-score columns; points computed from made shots
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Reimers, Destiny         box  20.0  rebuilt  19.6
+     away Freeman, Emily           box  25.0  rebuilt  25.4
+     away Pilot, Taylor            box  26.0  rebuilt  26.4
+     away Brady, Amelia            box  21.0  rebuilt  21.2
+     away Van Dyke, Jayda          box  20.0  rebuilt  19.6
+     away Nevison, Anna            box  14.0  rebuilt  14.2
+     away Lomax, Miranda           box  16.0  rebuilt  15.8
+     away Johnson, Kayla           box  14.0  rebuilt  14.1
+     away Hart, McKayla            box   9.0  rebuilt   7.8
+     away Martin, Tristian         box  14.0  rebuilt  15.0
+     away Tiulana, Taylor          box  15.0  rebuilt  14.7
+     away Waram, Halle             box   6.0  rebuilt   6.2
+     home Jovicevic,Andrea         box  30.0  rebuilt  29.3
+     home Kulow,Jacklyn            box  23.0  rebuilt  23.6
+     home Vieira,Kayla             box   8.0  rebuilt   8.2
+     home Newsome,Tatiana          box  17.0  rebuilt  18.1
+     home Byrnes,Brianna           box   9.0  rebuilt   9.4
+     home Dogan,Giselle            box  14.0  rebuilt  14.7
+     home Arnoldi,Janea            box   5.0  rebuilt   4.6
+     home Aurelio,Andheya          box  20.0  rebuilt  19.8
+     home Guiton,Amari             box  14.0  rebuilt  14.0
+     home Tago,Rayne               box  20.0  rebuilt  19.8
+     home Hoff,Hailey              box  10.0  rebuilt   9.6
+     home Meadows,Maddy            box   7.0  rebuilt   6.8
+     home Crannell,Jessica         box   5.0  rebuilt   4.7
+     home Moulos,Natalie           box  11.0  rebuilt  10.2
+     home Pala,Laia                box   7.0  rebuilt   7.1
+  verdict: EXCLUDED: running score not found
+
+=== EXCLUDED  https://alaskananooks.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/4786
+Corban (Corban) 67 @ Alas. Fairbanks (Alaska) 92  date=11/16/24
+  away starters: ['Bennett,Lizzy', 'Hodnett,Madison', 'Albrecht,Jenna', 'Younker,Tori', 'Jensen,Mandie']
+  away bench   : ['Wyllie,Alyssa', 'Peterson,Nina', 'LaVergne,Gemma', 'Yost,Tayla', 'Van De Riet,Sevannah', 'Hoard,Teayona']
+  home starters: ['Reimers, Destiny', 'Pilot, Taylor', 'Van Dyke, Jayda', 'Freeman, Emily', 'Brady, Amelia']
+  home bench   : ['Lomax, Miranda', 'Johnson, Kayla', 'Tiulana, Taylor', 'Waram, Halle', 'Nevison, Anna', 'Martin, Tristian', 'Hart, McKayla', 'Gillespie, Grace']
+  0 events by kind: {}  periods: []
+  warnings: ['no play-by-play tables found', 'no running score in PBP; points computed from made shots']
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  first 15 events:
+  0 segments covering 0.0 min; 2 lineup issues
+     - no play-by-play tables found
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Bennett,Lizzy            box  22.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Hodnett,Madison          box  16.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Albrecht,Jenna           box  27.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Younker,Tori             box  28.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Jensen,Mandie            box  13.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Wyllie,Alyssa            box  24.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Peterson,Nina            box  17.0  rebuilt   0.0  <-- off (parsing problem?)
+     away LaVergne,Gemma           box  16.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Yost,Tayla               box  11.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Van De Riet,Sevannah     box  19.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Hoard,Teayona            box   7.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Reimers, Destiny         box  26.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Pilot, Taylor            box  25.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Van Dyke, Jayda          box  21.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Freeman, Emily           box  28.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Brady, Amelia            box  17.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Lomax, Miranda           box  15.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Johnson, Kayla           box  15.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Tiulana, Taylor          box  12.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Waram, Halle             box   8.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Nevison, Anna            box  16.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Martin, Tristian         box  13.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Hart, McKayla            box   2.0  rebuilt   0.0  <- lineup repair
+     home Gillespie, Grace         box   2.0  rebuilt   0.0  <- lineup repair
+  verdict: EXCLUDED: no play-by-play found
+
+=== EXCLUDED  https://alaskananooks.com/sports/womens-basketball/stats/2024-25/hawaii-pacific-university/boxscore/4791
+Alas. Fairbanks (Alaska) 65 @ Hawaii Pacific (Hawaii Pacific) 75  date=11/23/24
+  away starters: ['Reimers, Destiny', 'Freeman, Emily', 'Pilot, Taylor', 'Van Dyke, Jayda', 'Waram, Halle']
+  away bench   : ['Lomax, Miranda', 'Johnson, Kayla', 'Hart, McKayla', 'Tiulana, Taylor', 'Nevison, Anna', 'Martin, Tristian']
+  home starters: ['Berge,Ella', 'Glenn,Erika', 'Ross,Allison', 'Jones,Megan', 'Masaki,Haley']
+  home bench   : ['Vazquez,Lupe', 'Hawkins,Morgan', 'Santos,Serenity', 'Wetenberger,Nicole', 'Tait,Sarah', 'King,Mary Kate', 'Roberts,Alana', 'Mojica,Leslie']
+  631 events by kind: {'sub': 252, 'shot': 128, 'reb': 98, 'foul': 41, 'ft': 41, 'to': 25, 'ast': 25, 'stl': 14, 'timeout': 4, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'UAF', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'HPU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:51', '', '', '', '', 'TURNOVER by GLENN,ERIKA', '', '', 'TURNOVER by GLENN,ERIKA']
+     ['09:51', 'STEAL by REIMERS,DESTINY', '', '', '', '', '', '', 'STEAL by REIMERS,DESTINY']
+     ['09:14', '', '', '', '', 'MISS LAYUP by JONES,MEGAN(in the paint)', '', '', 'MISS LAYUP by JONES,MEGAN(in the paint)']
+  first 15 events:
+     P1  9:51 home  to      ['Glenn,Erika'] | TURNOVER by GLENN,ERIKA
+     P1  9:51 away  stl     ['Reimers, Destiny'] | STEAL by REIMERS,DESTINY
+     P1  9:14 home  shot    ['Jones,Megan'] | MISS LAYUP by JONES,MEGAN(in the paint)
+     P1  9:14 home  reb     ['Jones,Megan'] | REBOUND OFF by JONES,MEGAN
+     P1  9:07 home  shot    ['Jones,Megan'] | GOOD LAYUP by JONES,MEGAN(in the paint)
+     P1  8:46 away  sub     ['Waram, Halle'] | SUB OUT by WARAM,HALLE
+     P1  8:46 away  sub     ['Lomax, Miranda'] | SUB IN by LOMAX,MIRANDA
+     P1  8:42 away  shot    ['Lomax, Miranda'] | MISS 3PTR by LOMAX,MIRANDA
+     P1  8:42 home  reb     [] | REBOUND DEF by TEAM
+     P1  8:31 home  shot    ['Berge,Ella'] | GOOD 3PTR by BERGE,ELLA
+     P1  8:31 home  ast     ['Glenn,Erika'] | ASSIST by GLENN,ERIKA
+     P1  8:25 away  to      ['Van Dyke, Jayda'] | TURNOVER by VAN DYKE,JAYDA
+     P1  8:25 home  stl     ['Glenn,Erika'] | STEAL by GLENN,ERIKA
+     P1  8:10 home  shot    ['Berge,Ella'] | GOOD 3PTR by BERGE,ELLA
+     P1  8:10 home  ast     ['Glenn,Erika'] | ASSIST by GLENN,ERIKA
+  57 segments covering 40.0 min; 8 lineup issues
+     - P1 home: 6 players inferred on floor at start
+     - P1 359s: Wetenberger,Nicole subbed in but already on floor
+     - P1 359s: Ross,Allison subbed out but not on floor
+     - P2 away: 6 players inferred on floor at start
+     - P2 241s: Reimers, Destiny in play but not on floor (REBOUND DEF by REIMERS,DESTINY)
+     - P2 230s: Hart, McKayla in play but not on floor (GOOD JUMPER by HART,MCKAYLA)
+     - P2 224s: Hart, McKayla subbed in but already on floor
+     - P2 224s: Reimers, Destiny subbed in but already on floor
+  minutes check (box MIN vs rebuilt):
+     away Reimers, Destiny         box  24.0  rebuilt  24.5
+     away Freeman, Emily           box  30.0  rebuilt  30.0
+     away Pilot, Taylor            box  28.0  rebuilt  28.9
+     away Van Dyke, Jayda          box  18.0  rebuilt  18.1
+     away Waram, Halle             box  11.0  rebuilt  11.2
+     away Lomax, Miranda           box  20.0  rebuilt  19.5
+     away Johnson, Kayla           box  20.0  rebuilt  19.4
+     away Hart, McKayla            box  13.0  rebuilt  13.0
+     away Tiulana, Taylor          box  14.0  rebuilt  12.8
+     away Nevison, Anna            box  12.0  rebuilt  12.0
+     away Martin, Tristian         box  10.0  rebuilt  11.0
+     home Berge,Ella               box  23.0  rebuilt  23.1
+     home Glenn,Erika              box  15.0  rebuilt  16.0
+     home Ross,Allison             box  24.0  rebuilt  19.3  <-- off (parsing problem?)
+     home Jones,Megan              box  23.0  rebuilt  23.4
+     home Masaki,Haley             box  29.0  rebuilt  27.9
+     home Vazquez,Lupe             box  15.0  rebuilt  15.9
+     home Hawkins,Morgan           box  22.0  rebuilt  22.0
+     home Santos,Serenity          box  10.0  rebuilt   9.9
+     home Wetenberger,Nicole       box   8.0  rebuilt  12.0  <-- off (parsing problem?)
+     home Tait,Sarah               box   6.0  rebuilt   5.3
+     home King,Mary Kate           box   6.0  rebuilt   6.3
+     home Roberts,Alana            box  12.0  rebuilt  12.3
+     home Mojica,Leslie            box   7.0  rebuilt   6.6
+  verdict: EXCLUDED: 2 players' minutes differ from box score by >4
+
+=== CHECK  https://alaskananooks.com/sports/womens-basketball/stats/2024-25/seattle-pacific-university/boxscore/4783
+Seattle Pacific (Seattle Pacific) 73 @ Alas. Fairbanks (Alaska) 67  date=02/20/25
+  away starters: ['Weatherspoon,Lolo', 'Beirne,Hunter', 'Kearns,Layne', 'Rubino,Madison', 'Turley,Grace']
+  away bench   : ['Bishop,Emilia', 'Ohta,Haylie-Anne', 'Leasure,Grace', 'Lavigne,Julia', 'Mertes,Grace']
+  home starters: ['Lomax, Miranda', 'Reimers, Destiny', 'Freeman, Emily', 'Brady, Amelia', 'Pilot, Taylor']
+  home bench   : ['Van Dyke, Jayda', 'Martin, Tristian', 'Clark, Bobbi', 'Tiulana, Taylor']
+  507 events by kind: {'shot': 136, 'sub': 126, 'reb': 92, 'to': 35, 'ast': 29, 'foul': 28, 'ft': 26, 'stl': 16, 'timeout': 10, 'blk': 9}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'UAF', 'Game Score', 'Team Indicator', 'Play']
+     ['09:54', 'MISS LAYUP by TURLEY,GRACE(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by TURLEY,GRACE(in the paint)']
+     ['--', '', '', '', '', 'REBOUND DEF by BRADY,AMELIA', '', '', 'REBOUND DEF by BRADY,AMELIA']
+     ['09:38', '', '', '', '', 'MISS 3PTR by FREEMAN,EMILY', '', '', 'MISS 3PTR by FREEMAN,EMILY']
+  first 15 events:
+     P1  9:54 away  shot    ['Turley,Grace'] | MISS LAYUP by TURLEY,GRACE(in the paint)
+     P1  9:54 home  reb     ['Brady, Amelia'] | REBOUND DEF by BRADY,AMELIA
+     P1  9:38 home  shot    ['Freeman, Emily'] | MISS 3PTR by FREEMAN,EMILY
+     P1  9:38 away  reb     ['Turley,Grace'] | REBOUND DEF by TURLEY,GRACE
+     P1  9:18 away  shot    ['Kearns,Layne'] | GOOD LAYUP by KEARNS,LAYNE(in the paint)
+     P1  9:18 away  ast     ['Turley,Grace'] | ASSIST by TURLEY,GRACE
+     P1  8:59 home  to      ['Lomax, Miranda'] | TURNOVER by LOMAX,MIRANDA
+     P1  8:59 away  stl     ['Weatherspoon,Lolo'] | STEAL by WEATHERSPOON,LOLO
+     P1  8:53 away  shot    ['Beirne,Hunter'] | MISS LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:53 home  reb     ['Lomax, Miranda'] | REBOUND DEF by LOMAX,MIRANDA
+     P1  8:41 home  shot    ['Lomax, Miranda'] | GOOD LAYUP by LOMAX,MIRANDA(in the paint)
+     P1  8:18 away  shot    ['Rubino,Madison'] | GOOD LAYUP by RUBINO,MADISON(in the paint)
+     P1  8:05 home  shot    ['Brady, Amelia'] | MISS LAYUP by BRADY,AMELIA(in the paint)
+     P1  8:05 away  blk     ['Rubino,Madison'] | BLOCK by RUBINO,MADISON
+     P1  8:05 away  reb     [] | REBOUND DEF by TEAM
+  41 segments covering 40.0 min; 2 lineup issues
+     - P3 241s: Martin, Tristian in play but not on floor (BLOCK by MARTIN,TRISTIAN)
+     - P3 192s: repaired home lineup (6 on): +[] -['Martin, Tristian']
+  minutes check (box MIN vs rebuilt):
+     away Weatherspoon,Lolo        box  36.0  rebuilt  36.3
+     away Beirne,Hunter            box  36.0  rebuilt  35.9
+     away Kearns,Layne             box  35.0  rebuilt  35.8
+     away Rubino,Madison           box  29.0  rebuilt  28.8
+     away Turley,Grace             box  32.0  rebuilt  32.0
+     away Bishop,Emilia            box   9.0  rebuilt   8.6
+     away Ohta,Haylie-Anne         box  11.0  rebuilt   9.4  <- lineup repair
+     away Leasure,Grace            box   7.0  rebuilt   8.1
+     away Lavigne,Julia            box   4.0  rebuilt   3.8
+     away Mertes,Grace             box   1.0  rebuilt   1.2
+     home Lomax, Miranda           box  38.0  rebuilt  37.9
+     home Reimers, Destiny         box  36.0  rebuilt  35.7
+     home Freeman, Emily           box  31.0  rebuilt  30.9
+     home Brady, Amelia            box  19.0  rebuilt  17.9
+     home Pilot, Taylor            box  28.0  rebuilt  27.9
+     home Van Dyke, Jayda          box  25.0  rebuilt  25.8
+     home Martin, Tristian         box  12.0  rebuilt  13.7  <- lineup repair
+     home Clark, Bobbi             box   8.0  rebuilt   8.2
+     home Tiulana, Taylor          box   3.0  rebuilt   2.8
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://goseawolves.com/sports/womens-basketball/stats/2024-25/jessup/boxscore/7369
+Alas. Anchorage (Alaska Anchorage) 69 @ Jessup (Jessup) 57  date=11/08/24
+  away starters: ['Mack, Elaina', 'Gamble, Jaisa', 'Long, Emilia', 'Rean, Ashlyn', 'Hollingshead, Tori']
+  away bench   : ['Evans, Jazzpher', 'Koehne, Hedda', 'Sirowich, Kenzie', "Alexander, Ja'Niah", 'Graham, Telia']
+  home starters: ['Jovicevic,Andrea', 'Vieira,Kayla', 'Newsome,Tatiana', 'Byrnes,Brianna', 'Glynn,Makaila']
+  home bench   : ['Guiton,Amari', 'Meadows,Maddy', 'Kulow,Jacklyn', 'Moulos,Natalie', 'Aurelio,Andheya', 'Arnoldi,Janea', 'Pala,Laia', 'Tago,Rayne', 'Hoff,Hailey']
+  578 events by kind: {'sub': 162, 'shot': 110, 'reb': 80, 'other': 68, 'foul': 40, 'ft': 38, 'to': 29, 'ast': 23, 'stl': 11, 'timeout': 9, 'blk': 8}  periods: [1, 2, 3, 4]
+  warnings: ['could not identify running-score columns; points computed from made shots', 'no running score in PBP; points computed from made shots']
+  events with no team: 0
+  unclassified plays: 68
+     F-11 2-0 (+2)
+     F-30262 2-1 (+1)
+     F-30262 2-2 (0)
+     F-11 5-2 (+3)
+     F-11 8-2 (+6)
+     F-30262 8-4 (+4)
+     F-11 11-4 (+7)
+     F-30262 11-6 (+5)
+     F-11 13-6 (+7)
+     F-11 14-6 (+8)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'F-11', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'F-30262', 'Game Score', 'Team Indicator', 'Play']
+     ['09:54', 'MISS 3PTR by GAMBLE,JAISA', '', '', '', '', '', '', 'MISS 3PTR by GAMBLE,JAISA']
+     ['09:54', '', '', '', '', 'BLOCK by BYRNES,BRIANNA', '', '', 'BLOCK by BYRNES,BRIANNA']
+     ['--', 'REBOUND OFF by TEAM', '', '', '', '', '', '', 'REBOUND OFF by TEAM']
+  first 15 events:
+     P1  9:54 away  shot    ['Gamble, Jaisa'] | MISS 3PTR by GAMBLE,JAISA
+     P1  9:54 home  blk     ['Byrnes,Brianna'] | BLOCK by BYRNES,BRIANNA
+     P1  9:54 away  reb     [] | REBOUND OFF by TEAM
+     P1  9:52 away  shot    ['Hollingshead, Tori'] | MISS LAYUP by HOLLINGSHEAD,TORI(in the paint)
+     P1  9:52 home  blk     ['Glynn,Makaila'] | BLOCK by GLYNN,MAKAILA
+     P1  9:52 away  reb     [] | REBOUND OFF by TEAM
+     P1  9:41 away  shot    ['Long, Emilia'] | MISS JUMPER by LONG,EMILIA(in the paint)
+     P1  9:41 home  reb     ['Vieira,Kayla'] | REBOUND DEF by VIEIRA,KAYLA
+     P1  9:16 home  shot    ['Jovicevic,Andrea'] | MISS LAYUP by JOVICEVIC,ANDREA(in the paint)
+     P1  9:16 away  reb     ['Long, Emilia'] | REBOUND DEF by LONG,EMILIA
+     P1  9:08 away  shot    ['Mack, Elaina'] | MISS 3PTR by MACK,ELAINA
+     P1  9:08 away  reb     ['Hollingshead, Tori'] | REBOUND OFF by HOLLINGSHEAD,TORI
+     P1  9:03 away  shot    ['Mack, Elaina'] | MISS 3PTR by MACK,ELAINA
+     P1  9:03 home  reb     ['Byrnes,Brianna'] | REBOUND DEF by BYRNES,BRIANNA
+     P1  8:50 home  shot    ['Jovicevic,Andrea'] | MISS LAYUP by JOVICEVIC,ANDREA(in the paint)
+  46 segments covering 40.0 min; 2 lineup issues
+     - could not identify running-score columns; points computed from made shots
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Mack, Elaina             box  35.0  rebuilt  34.9
+     away Gamble, Jaisa            box  31.0  rebuilt  31.1
+     away Long, Emilia             box  24.0  rebuilt  25.3
+     away Rean, Ashlyn             box  28.0  rebuilt  28.1
+     away Hollingshead, Tori       box  10.0  rebuilt  10.9
+     away Evans, Jazzpher          box  20.0  rebuilt  19.1
+     away Koehne, Hedda            box  28.0  rebuilt  27.0
+     away Sirowich, Kenzie         box  13.0  rebuilt  13.4
+     away Alexander, Ja'Niah       box   9.0  rebuilt   8.6
+     away Graham, Telia            box   2.0  rebuilt   1.6
+     home Jovicevic,Andrea         box  34.0  rebuilt  33.9
+     home Vieira,Kayla             box  32.0  rebuilt  32.1
+     home Newsome,Tatiana          box  26.0  rebuilt  25.8
+     home Byrnes,Brianna           box  16.0  rebuilt  15.5
+     home Glynn,Makaila            box   2.0  rebuilt   2.1
+     home Guiton,Amari             box  21.0  rebuilt  21.8
+     home Meadows,Maddy            box  16.0  rebuilt  16.0
+     home Kulow,Jacklyn            box  23.0  rebuilt  22.3
+     home Moulos,Natalie           box  18.0  rebuilt  18.0
+     home Aurelio,Andheya          box   3.0  rebuilt   3.4
+     home Arnoldi,Janea            box   3.0  rebuilt   2.7
+     home Pala,Laia                box   3.0  rebuilt   3.4
+     home Tago,Rayne               box   3.0  rebuilt   2.6
+  verdict: EXCLUDED: running score not found
+
+=== EXCLUDED  https://goseawolves.com/sports/womens-basketball/stats/2024-25/stanton/boxscore/7371
+Alas. Anchorage (Alaska Anchorage) 139 @ Stanton (Stanton) 22  date=11/16/24
+  away starters: ['Mack, Elaina', 'Long, Emilia', 'Rean, Ashlyn', 'Gamble, Jaisa', 'Koehne, Hedda']
+  away bench   : ['Hollingshead, Tori', 'Muranaka,Noa', 'Sirowich, Kenzie', 'Evans, Jazzpher', "Alexander, Ja'Niah"]
+  home starters: ['Doe,Jane', 'Beltran,Naia', 'Higushijima,Mizuki', 'Akgun,Tuana', 'Gonzales,Mary']
+  home bench   : ['Wei,Jang']
+  592 events by kind: {'sub': 134, 'shot': 133, 'other': 79, 'reb': 76, 'to': 55, 'stl': 37, 'ast': 29, 'foul': 24, 'ft': 22, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: ['could not identify running-score columns; points computed from made shots', 'no running score in PBP; points computed from made shots']
+  events with no team: 0
+  unclassified plays: 79
+     F-11 1-0 (+1)
+     F-506567 1-2 (-1)
+     F-11 3-2 (+1)
+     F-11 5-2 (+3)
+     F-11 7-2 (+5)
+     F-11 9-2 (+7)
+     F-11 11-2 (+9)
+     F-11 13-2 (+11)
+     F-11 15-2 (+13)
+     F-11 16-2 (+14)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'F-11', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'F-506567', 'Game Score', 'Team Indicator', 'Play']
+     ['09:55', '', '', '', '', 'FOUL by AKGUN,TUANA', '', '', 'FOUL by AKGUN,TUANA']
+     ['09:51', 'MISS FT by REAN,ASHLYN(fastbreak)', '', '', '', '', '', '', 'MISS FT by REAN,ASHLYN(fastbreak)']
+     ['09:51', 'GOOD FT by REAN,ASHLYN(fastbreak)', '1 (+1)', '', '0', '', 'F-11 1-0 (+1)', '', 'GOOD FT by REAN,ASHLYN(fastbreak)']
+  first 15 events:
+     P1  9:55 home  foul    ['Akgun,Tuana'] | FOUL by AKGUN,TUANA
+     P1  9:51 away  ft      ['Rean, Ashlyn'] | MISS FT by REAN,ASHLYN(fastbreak)
+     P1  9:51 away  ft      ['Rean, Ashlyn'] | GOOD FT by REAN,ASHLYN(fastbreak)
+     P1  9:51 away  other   [] | F-11 1-0 (+1)
+     P1  9:51 away  reb     [] | REBOUND DEADB by TEAM
+     P1  9:51 home  to      ['Doe,Jane'] | TURNOVER by DOE,JANE
+     P1  9:51 away  stl     ['Long, Emilia'] | STEAL by LONG,EMILIA
+     P1  9:51 away  shot    ['Long, Emilia'] | MISS LAYUP by LONG,EMILIA(in the paint)
+     P1  9:51 away  reb     ['Mack, Elaina'] | REBOUND OFF by MACK,ELAINA
+     P1  9:51 away  shot    ['Mack, Elaina'] | MISS JUMPER by MACK,ELAINA
+     P1  9:51 home  reb     ['Higushijima,Mizuki'] | REBOUND DEF by HIGUSHIJIMA,MIZUKI
+     P1  9:44 home  shot    ['Doe,Jane'] | GOOD JUMPER by DOE,JANE
+     P1  9:44 home  other   [] | F-506567 1-2 (-1)
+     P1  9:25 away  shot    ['Koehne, Hedda'] | GOOD JUMPER by KOEHNE,HEDDA(in the paint)
+     P1  9:25 away  other   [] | F-11 3-2 (+1)
+  21 segments covering 40.0 min; 2 lineup issues
+     - could not identify running-score columns; points computed from made shots
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Mack, Elaina             box  21.0  rebuilt  21.2
+     away Long, Emilia             box  20.0  rebuilt  20.7
+     away Rean, Ashlyn             box  21.0  rebuilt  21.2
+     away Gamble, Jaisa            box  20.0  rebuilt  20.7
+     away Koehne, Hedda            box  18.0  rebuilt  18.6
+     away Hollingshead, Tori       box  22.0  rebuilt  21.4
+     away Muranaka,Noa             box  20.0  rebuilt  19.3
+     away Sirowich, Kenzie         box  19.0  rebuilt  18.8
+     away Evans, Jazzpher          box  19.0  rebuilt  18.8
+     away Alexander, Ja'Niah       box  20.0  rebuilt  19.3
+     home Doe,Jane                 box  40.0  rebuilt  40.0
+     home Beltran,Naia             box  40.0  rebuilt  40.0
+     home Higushijima,Mizuki       box  33.0  rebuilt  32.9
+     home Akgun,Tuana              box  40.0  rebuilt  40.0
+     home Gonzales,Mary            box  25.0  rebuilt  25.3
+     home Wei,Jang                 box  22.0  rebuilt  21.8
+  verdict: EXCLUDED: running score not found
+
+=== EXCLUDED  https://gobison.com/sports/womens-basketball/stats/2024-25/vermont/boxscore/16760
+Vermont (Vermont) 50 @ North Dakota St. (North Dakota St.) 58  date=11/22/24
+  away starters: ['Olson, Anna', 'Vito, Bella', 'Hanson, Keira', 'Gilwee, Catherine', 'Priede, Nikola']
+  away bench   : ['Lenz, Malia', 'Ericson, Sarah', 'Lazar, Sarah', 'Haan, Emma']
+  home starters: ['Lenz, Molly', 'Koenen, Avery', 'Schulte, Abby', 'Draper, Abbie', 'Graham, Abby']
+  home bench   : ['Krzewinski, Abby', 'Frost, Marisa', 'Mackenzie, Leah', 'Simon, Miriley']
+  0 events by kind: {}  periods: []
+  warnings: ['no play-by-play tables found', 'no running score in PBP; points computed from made shots']
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  first 15 events:
+  0 segments covering 0.0 min; 2 lineup issues
+     - no play-by-play tables found
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Olson, Anna              box  36.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Vito, Bella              box  31.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Hanson, Keira            box  36.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Gilwee, Catherine        box  33.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Priede, Nikola           box  12.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Lenz, Malia              box  24.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Ericson, Sarah           box  15.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Lazar, Sarah             box   9.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Haan, Emma               box   4.0  rebuilt   0.0  <- lineup repair
+     home Lenz, Molly              box  29.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Koenen, Avery            box  30.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Schulte, Abby            box  28.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Draper, Abbie            box  24.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Graham, Abby             box  21.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Krzewinski, Abby         box  23.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Frost, Marisa            box  22.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Mackenzie, Leah          box  10.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Simon, Miriley           box  13.0  rebuilt   0.0  <-- off (parsing problem?)
+  verdict: EXCLUDED: no play-by-play found
+
+=== EXCLUDED  https://troytrojans.com/sports/womens-basketball/stats/2024-25/north-dakota-state/boxscore/10334
+Troy (Troy) 86 @ North Dakota St. (North Dakota St.) 69  date=11/23/24
+  away starters: ['Dyer, Zay', 'Baez, Ashley', 'Morris, Khila', 'Ngnawo, Fortuna', 'Wagner, Shaulana']
+  away bench   : ['Imevbore, Emma', 'Peguero, Briana', 'Jenkins, Emani', 'Jones, Adriana', 'Guion, Leilani', 'Roberson, Jamirica', 'Jackson, Brianna']
+  home starters: ['Koenen, Avery', 'Draper, Abbie', 'Schulte, Abby', 'Lenz, Molly', 'Graham, Abby']
+  home bench   : ['Krzewinski, Abby', 'Mackenzie, Leah', 'Frost, Marisa', 'Simon, Miriley', 'Stern, Claire', 'Vanderpool, Sacia', 'Hobson, Amelia']
+  0 events by kind: {}  periods: []
+  warnings: ['no play-by-play tables found', 'no running score in PBP; points computed from made shots']
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  first 15 events:
+  0 segments covering 0.0 min; 2 lineup issues
+     - no play-by-play tables found
+     - no running score in PBP; points computed from made shots
+  minutes check (box MIN vs rebuilt):
+     away Dyer, Zay                box  18.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Baez, Ashley             box  24.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Morris, Khila            box  23.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Ngnawo, Fortuna          box  19.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Wagner, Shaulana         box  29.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Imevbore, Emma           box  22.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Peguero, Briana          box  17.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Jenkins, Emani           box  13.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Jones, Adriana           box   6.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Guion, Leilani           box  13.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Roberson, Jamirica       box  14.0  rebuilt   0.0  <-- off (parsing problem?)
+     away Jackson, Brianna         box   2.0  rebuilt   0.0  <- lineup repair
+     home Koenen, Avery            box  32.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Draper, Abbie            box  10.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Schulte, Abby            box  34.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Lenz, Molly              box  18.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Graham, Abby             box  11.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Krzewinski, Abby         box  27.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Mackenzie, Leah          box  16.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Frost, Marisa            box  28.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Simon, Miriley           box  16.0  rebuilt   0.0  <-- off (parsing problem?)
+     home Stern, Claire            box   2.0  rebuilt   0.0  <- lineup repair
+     home Vanderpool, Sacia        box   2.0  rebuilt   0.0  <- lineup repair
+     home Hobson, Amelia           box   4.0  rebuilt   0.0  <- lineup repair
+  verdict: EXCLUDED: no play-by-play found
+
+=== CHECK  https://goseawolves.com/sports/womens-basketball/stats/2024-25/hawaii-pacific/boxscore/7381
+Alas. Anchorage (Alaska Anchorage) 51 @ Hawaii Pacific (Hawaii Pacific) 54  date=12/19/24
+  away starters: ['Hollingshead, Tori', 'Mack, Elaina', 'Gamble, Jaisa', 'Rean, Ashlyn', 'Long, Emilia']
+  away bench   : ['Evans, Jazzpher', 'Sirowich, Kenzie', "Alexander, Ja'Niah", 'Koehne, Hedda']
+  home starters: ['Hawkins,Morgan', 'Berge,Ella', 'Jones,Megan', 'Ross,Allison', 'Masaki,Haley']
+  home bench   : ['Tait,Sarah', 'Vazquez,Lupe', 'Roberts,Alana', 'Wetenberger,Nicole', 'Santos,Serenity', 'Mojica,Leslie', 'King,Mary Kate']
+  584 events by kind: {'sub': 210, 'shot': 126, 'reb': 99, 'ft': 36, 'foul': 34, 'to': 32, 'stl': 21, 'ast': 13, 'blk': 11, 'timeout': 2}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'UAA', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'HPU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:48', '', '', '', '', 'MISS JUMPER by BERGE,ELLA', '', '', 'MISS JUMPER by BERGE,ELLA']
+     ['--', 'REBOUND DEF by HOLLINGSHEAD,TORI', '', '', '', '', '', '', 'REBOUND DEF by HOLLINGSHEAD,TORI']
+     ['09:41', 'MISS LAYUP by REAN,ASHLYN(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by REAN,ASHLYN(in the paint)']
+  first 15 events:
+     P1  9:48 home  shot    ['Berge,Ella'] | MISS JUMPER by BERGE,ELLA
+     P1  9:48 away  reb     ['Hollingshead, Tori'] | REBOUND DEF by HOLLINGSHEAD,TORI
+     P1  9:41 away  shot    ['Rean, Ashlyn'] | MISS LAYUP by REAN,ASHLYN(in the paint)
+     P1  9:41 away  reb     ['Hollingshead, Tori'] | REBOUND OFF by HOLLINGSHEAD,TORI
+     P1  9:35 away  shot    ['Hollingshead, Tori'] | MISS LAYUP by HOLLINGSHEAD,TORI(in the paint)
+     P1  9:35 away  reb     ['Mack, Elaina'] | REBOUND OFF by MACK,ELAINA
+     P1  9:26 home  foul    ['Hawkins,Morgan'] | FOUL by HAWKINS,MORGAN
+     P1  9:24 away  shot    ['Hollingshead, Tori'] | GOOD LAYUP by HOLLINGSHEAD,TORI(in the paint)
+     P1  9:24 away  ast     ['Long, Emilia'] | ASSIST by LONG,EMILIA
+     P1  8:59 home  to      ['Berge,Ella'] | TURNOVER by BERGE,ELLA
+     P1  8:59 away  stl     ['Mack, Elaina'] | STEAL by MACK,ELAINA
+     P1  8:51 away  shot    ['Long, Emilia'] | MISS JUMPER by LONG,EMILIA
+     P1  8:51 home  reb     ['Hawkins,Morgan'] | REBOUND DEF by HAWKINS,MORGAN
+     P1  8:42 home  shot    ['Ross,Allison'] | GOOD 3PTR by ROSS,ALLISON
+     P1  8:42 home  ast     ['Masaki,Haley'] | ASSIST by MASAKI,HALEY
+  51 segments covering 40.0 min; 11 lineup issues
+     - P4 home: 6 players inferred on floor at start
+     - P4 108s: Wetenberger,Nicole in play but not on floor; swapped for Ross,Allison
+     - P4 78s: Rean, Ashlyn in play but not on floor (REBOUND DEF by REAN,ASHLYN)
+     - P4 62s: Wetenberger,Nicole subbed in but already on floor
+     - P4 62s: repaired away lineup (6 on): +[] -['Rean, Ashlyn']
+     - P4 62s: repaired home lineup (4 on): +['Berge,Ella'] -[]
+     - P4 27s: Berge,Ella subbed in but already on floor
+     - P4 27s: repaired home lineup (4 on): +[] -[]
+     - P4 27s: home has 4 on floor
+     - P4 23s: repaired home lineup (4 on): +[] -[]
+     - P4 23s: home has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Hollingshead, Tori       box  29.0  rebuilt  29.4
+     away Mack, Elaina             box  29.0  rebuilt  29.0
+     away Gamble, Jaisa            box  28.0  rebuilt  26.7
+     away Rean, Ashlyn             box  22.0  rebuilt  22.9
+     away Long, Emilia             box  25.0  rebuilt  24.4
+     away Evans, Jazzpher          box  25.0  rebuilt  24.7
+     away Sirowich, Kenzie         box  17.0  rebuilt  17.3
+     away Alexander, Ja'Niah       box  14.0  rebuilt  15.2
+     away Koehne, Hedda            box  11.0  rebuilt  10.6
+     home Hawkins,Morgan           box  25.0  rebuilt  25.6
+     home Berge,Ella               box  17.0  rebuilt  18.2
+     home Jones,Megan              box  28.0  rebuilt  28.0
+     home Ross,Allison             box  27.0  rebuilt  25.1  <- lineup repair
+     home Masaki,Haley             box  27.0  rebuilt  26.6
+     home Tait,Sarah               box  17.0  rebuilt  16.8
+     home Vazquez,Lupe             box  10.0  rebuilt   9.9
+     home Roberts,Alana            box  13.0  rebuilt  12.0
+     home Wetenberger,Nicole       box  14.0  rebuilt  15.3
+     home Santos,Serenity          box  12.0  rebuilt  11.7
+     home Mojica,Leslie            box   6.0  rebuilt   6.8
+     home King,Mary Kate           box   4.0  rebuilt   3.5
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://goseawolves.com/sports/womens-basketball/stats/2024-25/daemen/boxscore/7382
+Daemen (Daemen) 37 @ Alas. Anchorage (Alaska Anchorage) 68  date=12/20/24
+  away starters: ["Buntley,Ne'vaeh", 'Auer,Sophie', 'Pikett,Claire', 'DiCintio,Danielle', 'White,Morgan']
+  away bench   : ['Raposo,Joline', 'Lapertosa,Cecilia', 'Barros,Tayla', 'Chapman,Kyleigh', 'Beaver,Reece', 'Trimarchi,Macie', 'Trapper,Meghan']
+  home starters: ['Rean, Ashlyn', 'Long, Emilia', 'Mack, Elaina', 'Hollingshead, Tori', 'Gamble, Jaisa']
+  home bench   : ['Evans, Jazzpher', 'Sirowich, Kenzie', 'Koehne, Hedda', "Alexander, Ja'Niah"]
+  504 events by kind: {'sub': 170, 'shot': 108, 'reb': 80, 'to': 36, 'ft': 32, 'foul': 28, 'stl': 23, 'ast': 21, 'blk': 3, 'timeout': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'Daemen', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'UAA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:42', 'GOOD LAYUP by AUER,SOPHIE(in the paint)', '2 (+2)', '', '0', '', 'Daemen 2-0 (-2)', '', 'GOOD LAYUP by AUER,SOPHIE(in the paint)']
+     ['--', 'ASSIST by PIKETT,CLAIRE', '', '', '', '', '', '', 'ASSIST by PIKETT,CLAIRE']
+     ['09:19', '', '2', '', '2', 'GOOD JUMPER by REAN,ASHLYN', 'UAA 2-2 (0)', '', 'GOOD JUMPER by REAN,ASHLYN']
+  first 15 events:
+     P1  9:42 away  shot    ['Auer,Sophie'] | GOOD LAYUP by AUER,SOPHIE(in the paint)
+     P1  9:42 away  ast     ['Pikett,Claire'] | ASSIST by PIKETT,CLAIRE
+     P1  9:19 home  shot    ['Rean, Ashlyn'] | GOOD JUMPER by REAN,ASHLYN
+     P1  9:19 home  ast     ['Gamble, Jaisa'] | ASSIST by GAMBLE,JAISA
+     P1  8:58 away  shot    ['Pikett,Claire'] | MISS LAYUP by PIKETT,CLAIRE(in the paint)
+     P1  8:58 home  reb     ['Hollingshead, Tori'] | REBOUND DEF by HOLLINGSHEAD,TORI
+     P1  8:47 home  shot    ['Long, Emilia'] | MISS JUMPER by LONG,EMILIA(in the paint)
+     P1  8:47 home  reb     ['Rean, Ashlyn'] | REBOUND OFF by REAN,ASHLYN
+     P1  8:42 home  shot    ['Rean, Ashlyn'] | MISS JUMPER by REAN,ASHLYN(in the paint)
+     P1  8:42 away  reb     ["Buntley,Ne'vaeh"] | REBOUND DEF by BUNTLEY,NE'VAEH
+     P1  8:30 away  shot    ['Pikett,Claire'] | MISS 3PTR by PIKETT,CLAIRE
+     P1  8:30 home  reb     ['Rean, Ashlyn'] | REBOUND DEF by REAN,ASHLYN
+     P1  8:07 home  shot    ['Rean, Ashlyn'] | MISS JUMPER by REAN,ASHLYN
+     P1  8:07 away  blk     ["Buntley,Ne'vaeh"] | BLOCK by BUNTLEY,NE'VAEH
+     P1  8:07 away  reb     ["Buntley,Ne'vaeh"] | REBOUND DEF by BUNTLEY,NE'VAEH
+  42 segments covering 40.0 min; 10 lineup issues
+     - P1 317s: Rean, Ashlyn in play but not on floor (ASSIST by REAN,ASHLYN)
+     - P1 310s: Rean, Ashlyn subbed in but already on floor
+     - P2 464s: Mack, Elaina in play but not on floor (MISS JUMPER by MACK,ELAINA)
+     - P2 450s: Mack, Elaina subbed in but already on floor
+     - P3 164s: Buntley,Ne'vaeh in play but not on floor; swapped for White,Morgan
+     - P3 138s: Buntley,Ne'vaeh subbed in but already on floor
+     - P3 138s: repaired away lineup (4 on): +[] -[]
+     - P3 138s: away has 4 on floor
+     - P3 92s: repaired away lineup (4 on): +[] -[]
+     - P3 92s: away has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Buntley,Ne'vaeh          box  30.0  rebuilt  30.0
+     away Auer,Sophie              box  25.0  rebuilt  25.2
+     away Pikett,Claire            box  26.0  rebuilt  25.2
+     away DiCintio,Danielle        box  28.0  rebuilt  28.1
+     away White,Morgan             box  14.0  rebuilt  12.1  <- lineup repair
+     away Raposo,Joline            box  16.0  rebuilt  15.2
+     away Lapertosa,Cecilia        box  14.0  rebuilt  14.5
+     away Barros,Tayla             box  21.0  rebuilt  20.6
+     away Chapman,Kyleigh          box  14.0  rebuilt  14.9
+     away Beaver,Reece             box   5.0  rebuilt   5.1
+     away Trimarchi,Macie          box   4.0  rebuilt   3.7
+     away Trapper,Meghan           box   3.0  rebuilt   3.0
+     home Rean, Ashlyn             box  26.0  rebuilt  25.9
+     home Long, Emilia             box  27.0  rebuilt  27.8
+     home Mack, Elaina             box  30.0  rebuilt  29.7
+     home Hollingshead, Tori       box  19.0  rebuilt  19.8
+     home Gamble, Jaisa            box  21.0  rebuilt  21.0
+     home Evans, Jazzpher          box  23.0  rebuilt  22.0
+     home Sirowich, Kenzie         box  14.0  rebuilt  14.2
+     home Koehne, Hedda            box  21.0  rebuilt  20.4
+     home Alexander, Ja'Niah       box  19.0  rebuilt  19.6
+  verdict: EXCLUDED: 7% of time without exactly 5 per side
+
+=== CHECK  https://goseawolves.com/sports/womens-basketball/stats/2024-25/western-oregon/boxscore/7397
+Alas. Anchorage (Alaska Anchorage) 89 @ Western Ore. (Western Oregon) 66  date=02/27/25
+  away starters: ['Rean, Ashlyn', 'Hollingshead, Tori', 'Mack, Elaina', 'Long, Emilia', 'Gamble, Jaisa']
+  away bench   : ['Evans, Jazzpher', 'Koehne, Hedda', "Alexander, Ja'Niah"]
+  home starters: ['Vaifanua,Enid', 'Pedrojetti,Bella', 'Brown,Natalie', 'Youngblood,Salma', 'Wells,Ciona']
+  home bench   : ['Badonie,Brianna', "Woods-Singleton,De'Andrea", 'Thomas,Mya India', 'Tau,MilaSarai', 'Niu,Selai']
+  520 events by kind: {'sub': 158, 'shot': 132, 'reb': 81, 'ft': 37, 'ast': 29, 'foul': 28, 'to': 25, 'stl': 16, 'timeout': 8, 'blk': 6}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'UAA', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WOU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:47', 'TURNOVER by GAMBLE,JAISA', '', '', '', '', '', '', 'TURNOVER by GAMBLE,JAISA']
+     ['09:47', '', '', '', '', 'STEAL by WELLS,CIONA', '', '', 'STEAL by WELLS,CIONA']
+     ['09:22', '', '0', '', '2 (+2)', 'GOOD LAYUP by BROWN,NATALIE(in the paint)', 'WOU 0-2 (-2)', '', 'GOOD LAYUP by BROWN,NATALIE(in the paint)']
+  first 15 events:
+     P1  9:47 away  to      ['Gamble, Jaisa'] | TURNOVER by GAMBLE,JAISA
+     P1  9:47 home  stl     ['Wells,Ciona'] | STEAL by WELLS,CIONA
+     P1  9:22 home  shot    ['Brown,Natalie'] | GOOD LAYUP by BROWN,NATALIE(in the paint)
+     P1  9:22 home  ast     ['Wells,Ciona'] | ASSIST by WELLS,CIONA
+     P1  9:04 away  shot    ['Gamble, Jaisa'] | GOOD JUMPER by GAMBLE,JAISA
+     P1  9:04 away  ast     ['Long, Emilia'] | ASSIST by LONG,EMILIA
+     P1  8:56 home  to      ['Vaifanua,Enid'] | TURNOVER by VAIFANUA,ENID
+     P1  8:56 away  stl     ['Gamble, Jaisa'] | STEAL by GAMBLE,JAISA
+     P1  8:51 away  shot    ['Rean, Ashlyn'] | GOOD LAYUP by REAN,ASHLYN(fastbreak)(in the paint)
+     P1  8:51 away  ast     ['Gamble, Jaisa'] | ASSIST by GAMBLE,JAISA
+     P1  8:37 home  to      ['Wells,Ciona'] | TURNOVER by WELLS,CIONA
+     P1  8:37 away  stl     ['Gamble, Jaisa'] | STEAL by GAMBLE,JAISA
+     P1  8:34 away  shot    ['Gamble, Jaisa'] | GOOD LAYUP by GAMBLE,JAISA(fastbreak)(in the paint)
+     P1  8:34 away  ast     ['Hollingshead, Tori'] | ASSIST by HOLLINGSHEAD,TORI
+     P1  8:16 home  shot    ['Wells,Ciona'] | MISS 3PTR by WELLS,CIONA
+  47 segments covering 40.0 min; 1 lineup issues
+     - P3 91s: Alexander, Ja'Niah in play but not on floor; swapped for Evans, Jazzpher
+  minutes check (box MIN vs rebuilt):
+     away Rean, Ashlyn             box  38.0  rebuilt  37.4
+     away Hollingshead, Tori       box  21.0  rebuilt  20.5
+     away Mack, Elaina             box  23.0  rebuilt  22.9
+     away Long, Emilia             box  27.0  rebuilt  28.0
+     away Gamble, Jaisa            box  26.0  rebuilt  26.0
+     away Evans, Jazzpher          box  29.0  rebuilt  27.0  <- lineup repair
+     away Koehne, Hedda            box  22.0  rebuilt  22.1
+     away Alexander, Ja'Niah       box  14.0  rebuilt  16.1  <- lineup repair
+     home Vaifanua,Enid            box  36.0  rebuilt  36.2
+     home Pedrojetti,Bella         box  32.0  rebuilt  31.9
+     home Brown,Natalie            box  26.0  rebuilt  25.8
+     home Youngblood,Salma         box  30.0  rebuilt  30.2
+     home Wells,Ciona              box  38.0  rebuilt  38.0
+     home Badonie,Brianna          box  12.0  rebuilt  11.9
+     home Woods-Singleton,De'Andrea box   6.0  rebuilt   6.7
+     home Thomas,Mya India         box  12.0  rebuilt  12.1
+     home Tau,MilaSarai            box   4.0  rebuilt   3.4
+     home Niu,Selai                box   4.0  rebuilt   3.7
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://wildcatsports.com/sports/womens-basketball/stats/2024-25/cal-state-east-bay/boxscore/9636
+Cal St. East Bay (Cal St. East Bay) 57 @ Central Wash. (Central Washington) 92  date=11/09/24
+  away starters: ['Eldredge,Taylor', 'Smith,Ariyah', 'Sheaffer,Krista', 'Hornung,Aunika', 'Carey,Lailah']
+  away bench   : ['Donnelly,Brooke', 'Morris,Sierra', 'Valencia,Kelsey', 'Aasland,Gwendilyn', 'Rosemon,Kayla']
+  home starters: ['Huerta, Sunny', 'Cai, Asher', 'Blodgett, Shelby', 'Sims, Capri', 'Coronado, Annalee']
+  home bench   : ['Finch, Aliyah', 'Marsh, Keira', 'Smith, Malia', 'Shaw, Emily', 'Leishman, Rylee', 'DeMott, Jordy']
+  545 events by kind: {'sub': 162, 'shot': 106, 'reb': 68, 'to': 59, 'foul': 46, 'ft': 39, 'ast': 33, 'stl': 24, 'timeout': 6, 'blk': 2}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'CSUEB', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CentWA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:56', 'MISS LAYUP by HORNUNG,AUNIKA(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by HORNUNG,AUNIKA(in the paint)']
+     ['--', '', '', '', '', 'REBOUND DEF by CAI,ASHER', '', '', 'REBOUND DEF by CAI,ASHER']
+     ['09:39', '', '0', '', '3 (+3)', 'GOOD 3PTR by HUERTA,SUNNY', 'CentWA 0-3 (+3)', '', 'GOOD 3PTR by HUERTA,SUNNY']
+  first 15 events:
+     P1  9:56 away  shot    ['Hornung,Aunika'] | MISS LAYUP by HORNUNG,AUNIKA(in the paint)
+     P1  9:56 home  reb     ['Cai, Asher'] | REBOUND DEF by CAI,ASHER
+     P1  9:39 home  shot    ['Huerta, Sunny'] | GOOD 3PTR by HUERTA,SUNNY
+     P1  9:39 home  ast     ['Coronado, Annalee'] | ASSIST by CORONADO,ANNALEE
+     P1  9:14 away  shot    ['Eldredge,Taylor'] | MISS LAYUP by ELDREDGE,TAYLOR(in the paint)
+     P1  9:14 home  reb     ['Huerta, Sunny'] | REBOUND DEF by HUERTA,SUNNY
+     P1  9:05 home  to      ['Sims, Capri'] | TURNOVER by SIMS,CAPRI
+     P1  8:56 away  to      ['Carey,Lailah'] | TURNOVER by CAREY,LAILAH
+     P1  8:56 home  stl     ['Blodgett, Shelby'] | STEAL by BLODGETT,SHELBY
+     P1  8:42 home  shot    ['Sims, Capri'] | GOOD LAYUP by SIMS,CAPRI(in the paint)
+     P1  8:42 home  ast     ['Blodgett, Shelby'] | ASSIST by BLODGETT,SHELBY
+     P1  8:31 away  shot    ['Carey,Lailah'] | MISS JUMPER by CAREY,LAILAH(in the paint)
+     P1  8:31 home  reb     ['Blodgett, Shelby'] | REBOUND DEF by BLODGETT,SHELBY
+     P1  8:20 home  shot    ['Huerta, Sunny'] | GOOD 3PTR by HUERTA,SUNNY
+     P1  8:20 home  ast     ['Coronado, Annalee'] | ASSIST by CORONADO,ANNALEE
+  44 segments covering 40.0 min; 15 lineup issues
+     - P1 away: 7 players inferred on floor at start
+     - P1 home: 6 players inferred on floor at start
+     - P1 377s: Aasland,Gwendilyn in play but not on floor (TURNOVER by AASLAND,GWENDILYN)
+     - P1 377s: repaired away lineup (6 on): +[] -['Morris,Sierra']
+     - P1 377s: Valencia,Kelsey in play but not on floor (STEAL by VALENCIA,KELSEY)
+     - P1 377s: Blodgett, Shelby in play but not on floor; swapped for Huerta, Sunny
+     - P1 377s: Smith, Malia subbed out but not on floor
+     - P1 377s: repaired away lineup (6 on): +[] -['Carey,Lailah']
+     - P1 377s: repaired home lineup (6 on): +[] -['Sims, Capri']
+     - P1 377s: Donnelly,Brooke in play but not on floor; swapped for Aasland,Gwendilyn
+     - P1 377s: Sims, Capri in play but not on floor; swapped for Blodgett, Shelby
+     - P1 216s: Huerta, Sunny subbed in but already on floor
+     - P1 216s: Smith, Malia subbed out but not on floor
+     - P1 216s: Morris,Sierra subbed out but not on floor
+     - P1 216s: repaired away lineup (6 on): +[] -['Smith,Ariyah']
+  minutes check (box MIN vs rebuilt):
+     away Eldredge,Taylor          box  29.0  rebuilt  29.4
+     away Smith,Ariyah             box  32.0  rebuilt  28.6  <- lineup repair
+     away Sheaffer,Krista          box  21.0  rebuilt  21.1
+     away Hornung,Aunika           box  12.0  rebuilt  12.2
+     away Carey,Lailah             box  15.0  rebuilt   8.8  <-- off (parsing problem?)
+     away Donnelly,Brooke          box  18.0  rebuilt  24.2  <-- off (parsing problem?)
+     away Morris,Sierra            box  25.0  rebuilt  21.9  <- lineup repair
+     away Valencia,Kelsey          box  27.0  rebuilt  33.0  <-- off (parsing problem?)
+     away Aasland,Gwendilyn        box  19.0  rebuilt  18.6
+     away Rosemon,Kayla            box   2.0  rebuilt   2.4
+     home Huerta, Sunny            box  17.0  rebuilt  21.7  <-- off (parsing problem?)
+     home Cai, Asher               box  25.0  rebuilt  24.0
+     home Blodgett, Shelby         box  18.0  rebuilt  17.9
+     home Sims, Capri              box  24.0  rebuilt  22.7
+     home Coronado, Annalee        box  21.0  rebuilt  20.2
+     home Finch, Aliyah            box  21.0  rebuilt  21.6
+     home Marsh, Keira             box  25.0  rebuilt  23.5  <- lineup repair
+     home Smith, Malia             box  21.0  rebuilt  20.6
+     home Shaw, Emily              box  10.0  rebuilt  10.1
+     home Leishman, Rylee          box  10.0  rebuilt   9.8
+     home DeMott, Jordy            box   8.0  rebuilt   7.9
+  verdict: EXCLUDED: 4 players' minutes differ from box score by >4
+
+=== EXCLUDED  https://wildcatsports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/9606
+Central Wash. (Central Washington) 70 @ Vanguard (Vanguard) 66  date=11/15/24
+  away starters: ['Cai, Asher', 'Huerta, Sunny', 'Blodgett, Shelby', 'Coronado, Annalee', 'Sims, Capri']
+  away bench   : ['Smith, Malia', 'DeMott, Jordy', 'Marsh, Keira', 'Finch, Aliyah', 'Shaw, Emily', 'Huntsinger, Olivia']
+  home starters: ["Si'i,Halle", 'Matossian,Sarah', 'Madsen,Jaryn', 'Schaaf,Emma', 'Silva,Alexa']
+  home bench   : ['Hudson,Aryanna', 'Simon,Hunter', 'Crabtree,Ashlin', 'Kubi,Akilah', 'Tran,Brittney', 'Hotchkiss,Naomi']
+  526 events by kind: {'sub': 142, 'shot': 120, 'reb': 75, 'other': 65, 'foul': 33, 'ast': 28, 'ft': 20, 'to': 19, 'timeout': 12, 'stl': 8, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: ["away: 'Huntsinger, Olivia' appears in 2 plays but not in the box score; added to the roster", 'final PBP score 25-25 != box 70-66']
+  events with no team: 0
+  unclassified plays: 65
+     F-1010 3-0 (+3)
+     F-30263 3-2 (+1)
+     F-1010 5-2 (+3)
+     F-1010 6-2 (+4)
+     F-1010 7-2 (+5)
+     F-30263 7-4 (+3)
+     F-1010 10-4 (+6)
+     F-1010 13-4 (+9)
+     F-30263 13-6 (+7)
+     F-1010 15-6 (+9)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'F-1010', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'F-30263', 'Game Score', 'Team Indicator', 'Play']
+     ['09:36', '', '', '', '', "MISS 3PTR by SI'I,HALLE", '', '', "MISS 3PTR by SI'I,HALLE"]
+     ['--', 'REBOUND DEF by SIMS,CAPRI', '', '', '', '', '', '', 'REBOUND DEF by SIMS,CAPRI']
+     ['09:15', 'GOOD 3PTR by HUERTA,SUNNY', '3 (+3)', '', '0', '', 'F-1010 3-0 (+3)', '', 'GOOD 3PTR by HUERTA,SUNNY']
+  first 15 events:
+     P1  9:36 home  shot    ["Si'i,Halle"] | MISS 3PTR by SI'I,HALLE
+     P1  9:36 away  reb     ['Sims, Capri'] | REBOUND DEF by SIMS,CAPRI
+     P1  9:15 away  shot    ['Huerta, Sunny'] | GOOD 3PTR by HUERTA,SUNNY
+     P1  9:15 away  other   [] | F-1010 3-0 (+3)
+     P1  8:53 home  shot    ['Schaaf,Emma'] | GOOD JUMPER by SCHAAF,EMMA
+     P1  8:53 home  other   [] | F-30263 3-2 (+1)
+     P1  8:53 home  ast     ['Matossian,Sarah'] | ASSIST by MATOSSIAN,SARAH
+     P1  8:39 away  shot    ['Coronado, Annalee'] | GOOD JUMPER by CORONADO,ANNALEE
+     P1  8:39 away  other   [] | F-1010 5-2 (+3)
+     P1  8:39 away  ast     ['Blodgett, Shelby'] | ASSIST by BLODGETT,SHELBY
+     P1  8:09 home  shot    ["Si'i,Halle"] | MISS 3PTR by SI'I,HALLE
+     P1  8:09 away  reb     ['Cai, Asher'] | REBOUND DEF by CAI,ASHER
+     P1  7:50 home  foul    ['Schaaf,Emma'] | FOUL by SCHAAF,EMMA
+     P1  7:50 away  sub     ['Coronado, Annalee'] | SUB OUT by CORONADO,ANNALEE
+     P1  7:50 away  sub     ['Blodgett, Shelby'] | SUB OUT by BLODGETT,SHELBY
+  37 segments covering 40.0 min; 2 lineup issues
+     - away: 'Huntsinger, Olivia' appears in 2 plays but not in the box score; added to the roster
+     - final PBP score 25-25 != box 70-66
+  minutes check (box MIN vs rebuilt):
+     away Cai, Asher               box  33.0  rebuilt  32.6
+     away Huerta, Sunny            box  39.0  rebuilt  39.3
+     away Blodgett, Shelby         box  25.0  rebuilt  25.2
+     away Coronado, Annalee        box  23.0  rebuilt  22.4
+     away Sims, Capri              box  17.0  rebuilt  16.1
+     away Smith, Malia             box  14.0  rebuilt  13.7
+     away DeMott, Jordy            box  14.0  rebuilt  15.0
+     away Marsh, Keira             box  18.0  rebuilt  18.2
+     away Finch, Aliyah            box  17.0  rebuilt  17.2
+     home Si'i,Halle               box  25.0  rebuilt  25.4
+     home Matossian,Sarah          box  31.0  rebuilt  31.0
+     home Madsen,Jaryn             box  29.0  rebuilt  28.4
+     home Schaaf,Emma              box  23.0  rebuilt  22.7
+     home Silva,Alexa              box  19.0  rebuilt  20.3
+     home Hudson,Aryanna           box  30.0  rebuilt  29.7
+     home Simon,Hunter             box   8.0  rebuilt   8.5
+     home Crabtree,Ashlin          box  14.0  rebuilt  13.4
+     home Kubi,Akilah              box  17.0  rebuilt  16.2
+     home Tran,Brittney            box   3.0  rebuilt   3.2
+     home Hotchkiss,Naomi          box   1.0  rebuilt   1.2
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== EXCLUDED  https://wildcatsports.com/sports/womens-basketball/stats/2024-25/westmont/boxscore/9607
+Central Wash. (Central Washington) 66 @ Westmont (Westmont) 55  date=11/16/24
+  away starters: ['Huerta, Sunny', 'Cai, Asher', 'Sims, Capri', 'Coronado, Annalee', 'Blodgett, Shelby']
+  away bench   : ['Finch, Aliyah', 'Marsh, Keira', 'DeMott, Jordy', 'Smith, Malia']
+  home starters: ['Bariteau,Noemie', 'Kramer,Sage', 'Kiefer,Lisa', 'Goostrey,Kate', 'Garnand,Molly']
+  home bench   : ['Fong,Bailey', 'Shipp,Jazmyn', 'Brown,Mariah', 'Mallon,Navine', 'Gibbons,Annie']
+  432 events by kind: {'shot': 107, 'sub': 106, 'reb': 75, 'foul': 40, 'to': 36, 'ft': 35, 'stl': 12, 'ast': 12, 'timeout': 8, 'blk': 1}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'CentWA', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'West', 'Game Score', 'Team Indicator', 'Play']
+     ['09:35', '', '', '', '', 'MISS JUMPER by BARITEAU,NOEMIE', '', '', 'MISS JUMPER by BARITEAU,NOEMIE']
+     ['--', '', '', '', '', 'REBOUND OFF by KIEFER,LISA', '', '', 'REBOUND OFF by KIEFER,LISA']
+     ['09:29', '', '', '', '', 'MISS LAYUP by BARITEAU,NOEMIE(in the paint)', '', '', 'MISS LAYUP by BARITEAU,NOEMIE(in the paint)']
+  first 15 events:
+     P1  9:35 home  shot    ['Bariteau,Noemie'] | MISS JUMPER by BARITEAU,NOEMIE
+     P1  9:35 home  reb     ['Kiefer,Lisa'] | REBOUND OFF by KIEFER,LISA
+     P1  9:29 home  shot    ['Bariteau,Noemie'] | MISS LAYUP by BARITEAU,NOEMIE(in the paint)
+     P1  9:29 away  reb     ['Blodgett, Shelby'] | REBOUND DEF by BLODGETT,SHELBY
+     P1  9:04 away  shot    ['Blodgett, Shelby'] | MISS 3PTR by BLODGETT,SHELBY
+     P1  9:04 away  reb     ['Sims, Capri'] | REBOUND OFF by SIMS,CAPRI
+     P1  8:57 away  to      ['Sims, Capri'] | TURNOVER by SIMS,CAPRI
+     P1  8:41 away  foul    ['Blodgett, Shelby'] | FOUL by BLODGETT,SHELBY
+     P1  8:41 away  sub     ['Blodgett, Shelby'] | SUB OUT by BLODGETT,SHELBY
+     P1  8:41 away  sub     ['Finch, Aliyah'] | SUB IN by FINCH,ALIYAH
+     P1  8:41 home  ft      ['Kiefer,Lisa'] | GOOD FT by KIEFER,LISA
+     P1  8:41 home  ft      ['Kiefer,Lisa'] | MISS FT by KIEFER,LISA
+     P1  8:41 away  reb     ['Finch, Aliyah'] | REBOUND DEF by FINCH,ALIYAH
+     P1  8:33 away  to      ['Huerta, Sunny'] | TURNOVER by HUERTA,SUNNY
+     P1  8:33 home  stl     ['Goostrey,Kate'] | STEAL by GOOSTREY,KATE
+  40 segments covering 40.0 min; 11 lineup issues
+     - P2 away: 7 players inferred on floor at start
+     - P2 home: 7 players inferred on floor at start
+     - P2 592s: Finch, Aliyah subbed in but already on floor
+     - P2 592s: repaired away lineup (4 on): +['Coronado, Annalee'] -[]
+     - P2 465s: Cai, Asher in play but not on floor (GOOD JUMPER by CAI,ASHER)
+     - P2 378s: Bariteau,Noemie subbed in but already on floor
+     - P2 378s: Cai, Asher subbed in but already on floor
+     - P2 378s: Brown,Mariah subbed out but not on floor
+     - P2 326s: Kramer,Sage in play but not on floor; swapped for Goostrey,Kate
+     - P3 561s: Kramer,Sage in play but not on floor (MISS JUMPER by KRAMER,SAGE)
+     - P3 526s: Kramer,Sage subbed in but already on floor
+  minutes check (box MIN vs rebuilt):
+     away Huerta, Sunny            box  40.0  rebuilt  40.0
+     away Cai, Asher               box  34.0  rebuilt  35.9  <- lineup repair
+     away Sims, Capri              box  39.0  rebuilt  38.6
+     away Coronado, Annalee        box  24.0  rebuilt  24.2
+     away Blodgett, Shelby         box  11.0  rebuilt  11.9
+     away Finch, Aliyah            box  24.0  rebuilt  23.7
+     away Marsh, Keira             box  13.0  rebuilt  12.8
+     away DeMott, Jordy            box  11.0  rebuilt   9.6
+     away Smith, Malia             box   4.0  rebuilt   4.8
+     home Bariteau,Noemie          box  32.0  rebuilt  36.4  <-- off (parsing problem?)
+     home Kramer,Sage              box  33.0  rebuilt  28.8  <-- off (parsing problem?)
+     home Kiefer,Lisa              box  39.0  rebuilt  38.9
+     home Goostrey,Kate            box  15.0  rebuilt  18.9  <- lineup repair
+     home Garnand,Molly            box  13.0  rebuilt  12.2
+     home Fong,Bailey              box  24.0  rebuilt  23.9
+     home Shipp,Jazmyn             box  25.0  rebuilt  25.6
+     home Brown,Mariah             box  16.0  rebuilt  12.6  <- lineup repair
+     home Mallon,Navine            box   3.0  rebuilt   3.0
+  verdict: EXCLUDED: 2 players' minutes differ from box score by >4; 5% of time without exactly 5 per side
+
+=== CHECK  https://wildcatsports.com/sports/womens-basketball/stats/2024-25/western-washington/boxscore/9342
+Western Wash. (Western Washington) 63 @ Central Wash. (Central Washington) 74  date=02/06/25
+  away starters: ['Deaver,Alyson', 'Oberg,Mason', 'Wikstrom,Olivia', 'Dykstra,Demi', 'Grandbois,Maddy']
+  away bench   : ['Watts,Jadyn', 'Stump,Libby', 'Brockman,Ellee']
+  home starters: ['Huerta, Sunny', 'Cai, Asher', 'Sims, Capri', 'Smith, Malia', 'Blodgett, Shelby']
+  home bench   : ['Coronado, Annalee', 'Marsh, Keira', 'Finch, Aliyah', 'Leishman, Rylee', 'Shaw, Emily']
+  435 events by kind: {'shot': 112, 'sub': 110, 'reb': 65, 'foul': 32, 'to': 29, 'ft': 27, 'ast': 26, 'stl': 14, 'blk': 12, 'timeout': 8}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'WWU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CentWA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:38', 'GOOD 3PTR by WIKSTROM,OLIVIA', '3 (+3)', '', '0', '', 'WWU 3-0 (-3)', '', 'GOOD 3PTR by WIKSTROM,OLIVIA']
+     ['--', 'ASSIST by OBERG,MASON', '', '', '', '', '', '', 'ASSIST by OBERG,MASON']
+     ['09:09', '', '', '', '', 'MISS LAYUP by HUERTA,SUNNY(in the paint)', '', '', 'MISS LAYUP by HUERTA,SUNNY(in the paint)']
+  first 15 events:
+     P1  9:38 away  shot    ['Wikstrom,Olivia'] | GOOD 3PTR by WIKSTROM,OLIVIA
+     P1  9:38 away  ast     ['Oberg,Mason'] | ASSIST by OBERG,MASON
+     P1  9:09 home  shot    ['Huerta, Sunny'] | MISS LAYUP by HUERTA,SUNNY(in the paint)
+     P1  9:09 home  reb     ['Sims, Capri'] | REBOUND OFF by SIMS,CAPRI
+     P1  9:05 home  to      ['Smith, Malia'] | TURNOVER by SMITH,MALIA
+     P1  8:53 away  shot    ['Wikstrom,Olivia'] | MISS LAYUP by WIKSTROM,OLIVIA(in the paint)
+     P1  8:53 home  reb     ['Sims, Capri'] | REBOUND DEF by SIMS,CAPRI
+     P1  8:43 home  shot    ['Blodgett, Shelby'] | GOOD LAYUP by BLODGETT,SHELBY(in the paint)
+     P1  8:43 home  ast     ['Smith, Malia'] | ASSIST by SMITH,MALIA
+     P1  8:31 away  shot    ['Deaver,Alyson'] | MISS LAYUP by DEAVER,ALYSON(in the paint)
+     P1  8:31 home  reb     ['Sims, Capri'] | REBOUND DEF by SIMS,CAPRI
+     P1  8:20 home  shot    ['Blodgett, Shelby'] | GOOD LAYUP by BLODGETT,SHELBY(in the paint)
+     P1  8:20 home  ast     ['Cai, Asher'] | ASSIST by CAI,ASHER
+     P1  8:07 away  shot    ['Deaver,Alyson'] | GOOD LAYUP by DEAVER,ALYSON(in the paint)
+     P1  7:56 home  shot    ['Huerta, Sunny'] | MISS LAYUP by HUERTA,SUNNY(in the paint)
+  38 segments covering 40.0 min; 1 lineup issues
+     - P1 247s: Watts,Jadyn in play but not on floor; swapped for Stump,Libby
+  minutes check (box MIN vs rebuilt):
+     away Deaver,Alyson            box  28.0  rebuilt  26.1  <- lineup repair
+     away Oberg,Mason              box  34.0  rebuilt  34.4
+     away Wikstrom,Olivia          box  29.0  rebuilt  28.5
+     away Dykstra,Demi             box  38.0  rebuilt  37.4
+     away Grandbois,Maddy          box  38.0  rebuilt  37.5
+     away Watts,Jadyn              box  13.0  rebuilt  16.2  <- lineup repair
+     away Stump,Libby              box  19.0  rebuilt  18.4
+     away Brockman,Ellee           box   1.0  rebuilt   1.4
+     home Huerta, Sunny            box  40.0  rebuilt  40.0
+     home Cai, Asher               box  39.0  rebuilt  39.1
+     home Sims, Capri              box  30.0  rebuilt  29.7
+     home Smith, Malia             box  29.0  rebuilt  30.1
+     home Blodgett, Shelby         box  11.0  rebuilt  11.1
+     home Coronado, Annalee        box  26.0  rebuilt  25.8
+     home Marsh, Keira             box  11.0  rebuilt   9.9
+     home Finch, Aliyah            box  10.0  rebuilt  10.3
+     home Leishman, Rylee          box   3.0  rebuilt   3.1
+     home Shaw, Emily              box   1.0  rebuilt   0.9
+  verdict: OK - used in rankings
+
+=== CHECK  https://wildcatsports.com/sports/womens-basketball/stats/2024-25/saint-martin-s/boxscore/9347
+Saint Martin's (Saint Martin's) 74 @ Central Wash. (Central Washington) 81  date=02/22/25
+  away starters: ['Travis,Jada', 'Lamet,Sarah', 'Oaster,Avery', 'Rios,Kiana', 'Brown,Madelyn']
+  away bench   : ['Hatchett,Mya', 'Booster,Kasey', 'Smith,Keeli Jade', 'Reed,Iternite', 'Hill,Laiken', 'Lopez,Sabrina']
+  home starters: ['Huerta, Sunny', 'Cai, Asher', 'Sims, Capri', 'Blodgett, Shelby', 'Smith, Malia']
+  home bench   : ['Coronado, Annalee', 'Marsh, Keira', 'DeMott, Jordy', 'Finch, Aliyah', 'Shaw, Emily']
+  556 events by kind: {'sub': 170, 'shot': 130, 'reb': 88, 'ft': 47, 'foul': 44, 'ast': 32, 'to': 22, 'timeout': 12, 'stl': 7, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SM', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CentWA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:51', 'MISS JUMPER by TRAVIS,JADA', '', '', '', '', '', '', 'MISS JUMPER by TRAVIS,JADA']
+     ['--', '', '', '', '', 'REBOUND DEF by CAI,ASHER', '', '', 'REBOUND DEF by CAI,ASHER']
+     ['09:41', '', '', '', '', 'MISS 3PTR by SMITH,MALIA', '', '', 'MISS 3PTR by SMITH,MALIA']
+  first 15 events:
+     P1  9:51 away  shot    ['Travis,Jada'] | MISS JUMPER by TRAVIS,JADA
+     P1  9:51 home  reb     ['Cai, Asher'] | REBOUND DEF by CAI,ASHER
+     P1  9:41 home  shot    ['Smith, Malia'] | MISS 3PTR by SMITH,MALIA
+     P1  9:41 away  reb     ['Oaster,Avery'] | REBOUND DEF by OASTER,AVERY
+     P1  9:28 away  shot    ['Lamet,Sarah'] | MISS LAYUP by LAMET,SARAH(in the paint)
+     P1  9:28 home  reb     ['Cai, Asher'] | REBOUND DEF by CAI,ASHER
+     P1  9:10 home  to      ['Sims, Capri'] | TURNOVER by SIMS,CAPRI
+     P1  9:10 away  stl     ['Oaster,Avery'] | STEAL by OASTER,AVERY
+     P1  8:56 away  to      ['Rios,Kiana'] | TURNOVER by RIOS,KIANA
+     P1  8:56 home  stl     ['Smith, Malia'] | STEAL by SMITH,MALIA
+     P1  8:37 home  shot    ['Huerta, Sunny'] | GOOD LAYUP by HUERTA,SUNNY(in the paint)
+     P1  8:18 away  foul    ['Lamet,Sarah'] | FOUL by LAMET,SARAH
+     P1  8:18 away  to      ['Lamet,Sarah'] | TURNOVER by LAMET,SARAH
+     P1  8:07 home  shot    ['Cai, Asher'] | MISS LAYUP by CAI,ASHER(in the paint)
+     P1  8:07 away  blk     ['Lamet,Sarah'] | BLOCK by LAMET,SARAH
+  55 segments covering 40.0 min; 3 lineup issues
+     - P2 421s: Booster,Kasey in play but not on floor (REBOUND DEF by BOOSTER,KASEY)
+     - P2 390s: repaired away lineup (6 on): +[] -['Booster,Kasey']
+     - P4 443s: Rios,Kiana in play but not on floor; swapped for Brown,Madelyn
+  minutes check (box MIN vs rebuilt):
+     away Travis,Jada              box  40.0  rebuilt  40.0
+     away Lamet,Sarah              box  20.0  rebuilt  19.9
+     away Oaster,Avery             box  22.0  rebuilt  21.4
+     away Rios,Kiana               box  27.0  rebuilt  30.8  <- lineup repair
+     away Brown,Madelyn            box  24.0  rebuilt  19.0  <-- off (parsing problem?)
+     away Hatchett,Mya             box  17.0  rebuilt  17.4
+     away Booster,Kasey            box  23.0  rebuilt  24.0
+     away Smith,Keeli Jade         box  13.0  rebuilt  13.8
+     away Reed,Iternite            box   9.0  rebuilt   8.7
+     away Hill,Laiken              box   4.0  rebuilt   4.1
+     away Lopez,Sabrina            box   1.0  rebuilt   1.4
+     home Huerta, Sunny            box  40.0  rebuilt  40.0
+     home Cai, Asher               box  26.0  rebuilt  26.2
+     home Sims, Capri              box  15.0  rebuilt  15.0
+     home Blodgett, Shelby         box  25.0  rebuilt  24.5
+     home Smith, Malia             box  37.0  rebuilt  37.3
+     home Coronado, Annalee        box  28.0  rebuilt  28.3
+     home Marsh, Keira             box  15.0  rebuilt  14.3
+     home DeMott, Jordy            box   2.0  rebuilt   3.0
+     home Finch, Aliyah            box  10.0  rebuilt   9.8
+     home Shaw, Emily              box   2.0  rebuilt   1.7
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://msubsports.com/sports/womens-basketball/stats/2024-25/vanguard-university-calif-/boxscore/9969
+Mont. St. Billings (MSU Billings) 68 @ Vanguard (Vanguard) 48  date=11/09/24
+  away starters: ['Williams, Chloe', 'Grossman, Kaitlin', 'Giese, Aspen', 'Boyce, Dyauni', 'Nelson, Kortney']
+  away bench   : ['Baumann, Layla', 'Louie, Chenoa', 'Finn, Bailey', 'Ligocki, Alli', 'Browning, Indie', 'Burkhart, Avery', 'Hamilton, Katelyn']
+  home starters: ["Si'i,Halle", 'Matossian,Sarah', 'Hudson,Aryanna', 'Madsen,Jaryn', 'Schaaf,Emma']
+  home bench   : ['Crabtree,Ashlin', 'Silva,Alexa', 'Simon,Hunter', 'Tran,Brittney', 'Kubi,Akilah', 'Hotchkiss,Naomi', 'Cabine,Nyla']
+  576 events by kind: {'sub': 152, 'shot': 112, 'reb': 81, 'other': 66, 'foul': 38, 'ft': 35, 'to': 33, 'ast': 22, 'stl': 18, 'blk': 10, 'timeout': 9}  periods: [1, 2, 3, 4]
+  warnings: ['final PBP score 9-9 != box 68-48']
+  events with no team: 0
+  unclassified plays: 66
+     F-30263 2-0 (+2)
+     F-205 2-2 (0)
+     F-205 2-5 (-3)
+     F-205 2-6 (-4)
+     F-205 2-7 (-5)
+     F-30263 4-7 (-3)
+     F-205 4-9 (-5)
+     F-30263 6-9 (-3)
+     F-30263 9-9 (0)
+     F-205 9-10 (-1)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'F-205', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'F-30263', 'Game Score', 'Team Indicator', 'Play']
+     ['09:39', '', '', '', '', 'MISS JUMPER by SCHAAF,EMMA', '', '', 'MISS JUMPER by SCHAAF,EMMA']
+     ['--', '', '', '', '', "REBOUND OFF by SI'I,HALLE", '', '', "REBOUND OFF by SI'I,HALLE"]
+     ['09:30', '', '', '', '', "TURNOVER by SI'I,HALLE", '', '', "TURNOVER by SI'I,HALLE"]
+  first 15 events:
+     P1  9:39 home  shot    ['Schaaf,Emma'] | MISS JUMPER by SCHAAF,EMMA
+     P1  9:39 home  reb     ["Si'i,Halle"] | REBOUND OFF by SI'I,HALLE
+     P1  9:30 home  to      ["Si'i,Halle"] | TURNOVER by SI'I,HALLE
+     P1  9:30 away  stl     ['Nelson, Kortney'] | STEAL by NELSON,KORTNEY
+     P1  9:19 away  to      ['Grossman, Kaitlin'] | TURNOVER by GROSSMAN,KAITLIN
+     P1  9:19 home  stl     ["Si'i,Halle"] | STEAL by SI'I,HALLE
+     P1  9:12 home  shot    ['Schaaf,Emma'] | MISS LAYUP by SCHAAF,EMMA(in the paint)
+     P1  9:12 away  reb     ['Nelson, Kortney'] | REBOUND DEF by NELSON,KORTNEY
+     P1  9:04 away  to      ['Giese, Aspen'] | TURNOVER by GIESE,ASPEN
+     P1  9:04 home  stl     ["Si'i,Halle"] | STEAL by SI'I,HALLE
+     P1  8:58 home  shot    ["Si'i,Halle"] | GOOD LAYUP by SI'I,HALLE(fastbreak)(in the paint)
+     P1  8:58 home  other   [] | F-30263 2-0 (+2)
+     P1  8:39 away  shot    ['Boyce, Dyauni'] | MISS 3PTR by BOYCE,DYAUNI
+     P1  8:39 home  reb     ['Schaaf,Emma'] | REBOUND DEF by SCHAAF,EMMA
+     P1  8:14 home  shot    ['Madsen,Jaryn'] | MISS 3PTR by MADSEN,JARYN
+  45 segments covering 40.0 min; 1 lineup issues
+     - final PBP score 9-9 != box 68-48
+  minutes check (box MIN vs rebuilt):
+     away Williams, Chloe          box  31.0  rebuilt  31.6
+     away Grossman, Kaitlin        box  24.0  rebuilt  23.4
+     away Giese, Aspen             box  30.0  rebuilt  30.2
+     away Boyce, Dyauni            box  23.0  rebuilt  24.0
+     away Nelson, Kortney          box  32.0  rebuilt  32.6
+     away Baumann, Layla           box  24.0  rebuilt  24.1
+     away Louie, Chenoa            box  19.0  rebuilt  18.2
+     away Finn, Bailey             box   5.0  rebuilt   4.6
+     away Ligocki, Alli            box   4.0  rebuilt   4.1
+     away Browning, Indie          box   5.0  rebuilt   4.7
+     away Burkhart, Avery          box   2.0  rebuilt   1.9
+     away Hamilton, Katelyn        box   1.0  rebuilt   0.7
+     home Si'i,Halle               box  37.0  rebuilt  37.6
+     home Matossian,Sarah          box  36.0  rebuilt  36.6
+     home Hudson,Aryanna           box  29.0  rebuilt  29.4
+     home Madsen,Jaryn             box  23.0  rebuilt  22.8
+     home Schaaf,Emma              box  14.0  rebuilt  13.7
+     home Crabtree,Ashlin          box  17.0  rebuilt  17.6
+     home Silva,Alexa              box  15.0  rebuilt  14.4
+     home Simon,Hunter             box   5.0  rebuilt   5.4
+     home Tran,Brittney            box   4.0  rebuilt   3.5
+     home Kubi,Akilah              box  14.0  rebuilt  13.7
+     home Hotchkiss,Naomi          box   4.0  rebuilt   3.5
+     home Cabine,Nyla              box   2.0  rebuilt   1.9
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== CHECK  https://msubsports.com/sports/womens-basketball/stats/2024-25/cal-poly-pomona/boxscore/9978
+Mont. St. Billings (MSU Billings) 69 @ Cal Poly Pomona (Cal Poly Pomona) 72  date=12/17/24
+  away starters: ['Boyce, Dyauni', 'Nelson, Kortney', 'Giese, Aspen', 'Williams, Chloe', 'Grossman, Kaitlin']
+  away bench   : ['Louie, Chenoa', 'Browning, Indie', 'Finn, Bailey']
+  home starters: ['Nelson,Sydney', 'Ha,Breanne', 'Buggs,Kalaya', 'Marques,Cookie', 'Moore,Mydrea']
+  home bench   : ['Minor,Brielle', 'Woodson,Alexis', 'Anderson,Khamiyah']
+  450 events by kind: {'shot': 103, 'sub': 92, 'reb': 67, 'foul': 47, 'ft': 44, 'to': 38, 'ast': 32, 'timeout': 13, 'stl': 13, 'blk': 1}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'MSUB', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CPP', 'Game Score', 'Team Indicator', 'Play']
+     ['09:46', 'MISS 3PTR by NELSON,KORTNEY', '', '', '', '', '', '', 'MISS 3PTR by NELSON,KORTNEY']
+     ['--', 'REBOUND OFF by BOYCE,DYAUNI', '', '', '', '', '', '', 'REBOUND OFF by BOYCE,DYAUNI']
+     ['09:35', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)']
+  first 15 events:
+     P1  9:46 away  shot    ['Nelson, Kortney'] | MISS 3PTR by NELSON,KORTNEY
+     P1  9:46 away  reb     ['Boyce, Dyauni'] | REBOUND OFF by BOYCE,DYAUNI
+     P1  9:35 away  shot    ['Williams, Chloe'] | MISS LAYUP by WILLIAMS,CHLOE(in the paint)
+     P1  9:35 home  reb     ['Nelson,Sydney'] | REBOUND DEF by NELSON,SYDNEY
+     P1  9:21 home  shot    ['Marques,Cookie'] | MISS 3PTR by MARQUES,COOKIE
+     P1  9:21 home  reb     ['Nelson,Sydney'] | REBOUND OFF by NELSON,SYDNEY
+     P1  9:03 home  shot    ['Buggs,Kalaya'] | MISS 3PTR by BUGGS,KALAYA
+     P1  9:03 home  reb     ['Marques,Cookie'] | REBOUND OFF by MARQUES,COOKIE
+     P1  8:59 home  shot    ['Ha,Breanne'] | MISS 3PTR by HA,BREANNE
+     P1  8:59 home  reb     [] | REBOUND OFF by TEAM
+     P1  8:37 home  shot    ['Moore,Mydrea'] | MISS JUMPER by MOORE,MYDREA
+     P1  8:37 away  reb     ['Williams, Chloe'] | REBOUND DEF by WILLIAMS,CHLOE
+     P1  8:14 away  shot    ['Grossman, Kaitlin'] | MISS LAYUP by GROSSMAN,KAITLIN(in the paint)
+     P1  8:14 away  reb     ['Grossman, Kaitlin'] | REBOUND OFF by GROSSMAN,KAITLIN
+     P1  8:10 away  shot    ['Grossman, Kaitlin'] | GOOD LAYUP by GROSSMAN,KAITLIN(in the paint)
+  35 segments covering 40.0 min; 4 lineup issues
+     - P1 174s: Louie, Chenoa in play but not on floor; swapped for Boyce, Dyauni
+     - P1 18s: Louie, Chenoa subbed in but already on floor
+     - P1 18s: repaired away lineup (4 on): +[] -[]
+     - P1 18s: away has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Boyce, Dyauni            box  40.0  rebuilt  37.1  <- lineup repair
+     away Nelson, Kortney          box  39.0  rebuilt  38.8
+     away Giese, Aspen             box  29.0  rebuilt  29.4
+     away Williams, Chloe          box  36.0  rebuilt  35.2
+     away Grossman, Kaitlin        box  26.0  rebuilt  24.7
+     away Louie, Chenoa            box  20.0  rebuilt  24.0  <- lineup repair
+     away Browning, Indie          box  10.0  rebuilt  10.4
+     home Nelson,Sydney            box  38.0  rebuilt  38.3
+     home Ha,Breanne               box  30.0  rebuilt  30.5
+     home Buggs,Kalaya             box  27.0  rebuilt  27.3
+     home Marques,Cookie           box  32.0  rebuilt  31.7
+     home Moore,Mydrea             box  35.0  rebuilt  34.7
+     home Minor,Brielle            box  25.0  rebuilt  24.1
+     home Woodson,Alexis           box   9.0  rebuilt   9.1
+     home Anderson,Khamiyah        box   4.0  rebuilt   4.2
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://msubsports.com/sports/womens-basketball/stats/2024-25/seattle-pacific-university/boxscore/9981
+Seattle Pacific (Seattle Pacific) 57 @ Mont. St. Billings (MSU Billings) 97  date=01/04/25
+  away starters: ['Beirne,Hunter', 'Kearns,Layne', 'Rubino,Madison', 'Turley,Grace', 'Berry,Schuyler']
+  away bench   : ['Lavigne,Julia', 'Mertes,Grace', 'Ohta,Haylie-Anne', 'Sharp,Phoenix']
+  home starters: ['Boyce, Dyauni', 'Williams, Chloe', 'Grossman, Kaitlin', 'Nelson, Kortney', 'Giese, Aspen']
+  home bench   : ['Baumann, Layla', 'Louie, Chenoa', 'Burkhart, Avery', 'Hamilton, Katelyn', 'Koester, Camryn', 'Browning, Indie', 'Ligocki, Alli', 'Finn, Bailey']
+  453 events by kind: {'shot': 127, 'sub': 122, 'reb': 71, 'ast': 37, 'to': 26, 'ft': 23, 'foul': 20, 'stl': 12, 'timeout': 10, 'blk': 5}  periods: [1, 2, 3, 4]
+  warnings: ['final PBP score 57-94 != box 57-97']
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'MSUB', 'Game Score', 'Team Indicator', 'Play']
+     ['09:35', '', '', '', '', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)', '', '', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)']
+     ['--', 'REBOUND DEF by BERRY,SCHUYLER', '', '', '', '', '', '', 'REBOUND DEF by BERRY,SCHUYLER']
+     ['09:13', 'TURNOVER by BERRY,SCHUYLER', '', '', '', '', '', '', 'TURNOVER by BERRY,SCHUYLER']
+  first 15 events:
+     P1  9:35 home  shot    ['Williams, Chloe'] | MISS LAYUP by WILLIAMS,CHLOE(in the paint)
+     P1  9:35 away  reb     ['Berry,Schuyler'] | REBOUND DEF by BERRY,SCHUYLER
+     P1  9:13 away  to      ['Berry,Schuyler'] | TURNOVER by BERRY,SCHUYLER
+     P1  9:13 home  stl     ['Giese, Aspen'] | STEAL by GIESE,ASPEN
+     P1  8:55 home  shot    ['Grossman, Kaitlin'] | MISS LAYUP by GROSSMAN,KAITLIN(in the paint)
+     P1  8:55 away  reb     ['Rubino,Madison'] | REBOUND DEF by RUBINO,MADISON
+     P1  8:46 away  shot    ['Beirne,Hunter'] | GOOD LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:29 home  shot    ['Boyce, Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(in the paint)
+     P1  8:29 home  ast     ['Giese, Aspen'] | ASSIST by GIESE,ASPEN
+     P1  8:12 away  shot    ['Berry,Schuyler'] | MISS JUMPER by BERRY,SCHUYLER
+     P1  8:12 home  reb     ['Grossman, Kaitlin'] | REBOUND DEF by GROSSMAN,KAITLIN
+     P1  8:00 home  shot    ['Boyce, Dyauni'] | GOOD JUMPER by BOYCE,DYAUNI(in the paint)
+     P1  7:47 away  to      ['Kearns,Layne'] | TURNOVER by KEARNS,LAYNE
+     P1  7:47 home  stl     ['Nelson, Kortney'] | STEAL by NELSON,KORTNEY
+     P1  7:42 home  shot    ['Boyce, Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(fastbreak)(in the paint)
+  29 segments covering 40.0 min; 1 lineup issues
+     - final PBP score 57-94 != box 57-97
+  minutes check (box MIN vs rebuilt):
+     away Beirne,Hunter            box  34.0  rebuilt  34.5
+     away Kearns,Layne             box  35.0  rebuilt  35.3
+     away Rubino,Madison           box  19.0  rebuilt  18.9
+     away Turley,Grace             box  22.0  rebuilt  22.2
+     away Berry,Schuyler           box  13.0  rebuilt  12.7
+     away Lavigne,Julia            box  24.0  rebuilt  24.3
+     away Mertes,Grace             box  21.0  rebuilt  21.0
+     away Ohta,Haylie-Anne         box  23.0  rebuilt  23.0
+     away Sharp,Phoenix            box   9.0  rebuilt   8.1
+     home Boyce, Dyauni            box  28.0  rebuilt  28.3
+     home Williams, Chloe          box  30.0  rebuilt  29.2
+     home Grossman, Kaitlin        box  23.0  rebuilt  23.4
+     home Nelson, Kortney          box  29.0  rebuilt  29.6
+     home Giese, Aspen             box  27.0  rebuilt  27.1
+     home Baumann, Layla           box  21.0  rebuilt  21.4
+     home Louie, Chenoa            box  12.0  rebuilt  12.6
+     home Burkhart, Avery          box   5.0  rebuilt   4.8
+     home Hamilton, Katelyn        box   2.0  rebuilt   1.9
+     home Koester, Camryn          box   2.0  rebuilt   1.9
+     home Browning, Indie          box  11.0  rebuilt  10.0
+     home Ligocki, Alli            box   6.0  rebuilt   6.2
+     home Finn, Bailey             box   4.0  rebuilt   3.7
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== EXCLUDED  https://msubsports.com/sports/womens-basketball/stats/2024-25/saint-martins-university/boxscore/9983
+Saint Martin's (Saint Martin's) 63 @ Mont. St. Billings (MSU Billings) 75  date=01/11/25
+  away starters: ['Travis,Jada', 'Rios,Kiana', 'Oaster,Avery', 'Lamet,Sarah', 'Brown,Madelyn']
+  away bench   : ['Smith,Keeli Jade', 'Booster,Kasey', 'Hatchett,Mya', 'Hill,Laiken']
+  home starters: ['Giese, Aspen', 'Boyce, Dyauni', 'Nelson, Kortney', 'Williams, Chloe', 'Grossman, Kaitlin']
+  home bench   : ['Louie, Chenoa', 'Baumann, Layla', 'Finn, Bailey']
+  441 events by kind: {'sub': 116, 'shot': 104, 'reb': 60, 'to': 36, 'ast': 32, 'foul': 29, 'ft': 24, 'stl': 23, 'timeout': 11, 'blk': 6}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SM', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'MSUB', 'Game Score', 'Team Indicator', 'Play']
+     ['09:40', 'GOOD 3PTR by RIOS,KIANA', '3 (+3)', '', '0', '', 'SM 3-0 (-3)', '', 'GOOD 3PTR by RIOS,KIANA']
+     ['--', 'ASSIST by TRAVIS,JADA', '', '', '', '', '', '', 'ASSIST by TRAVIS,JADA']
+     ['09:14', '', '', '', '', 'MISS 3PTR by GIESE,ASPEN', '', '', 'MISS 3PTR by GIESE,ASPEN']
+  first 15 events:
+     P1  9:40 away  shot    ['Rios,Kiana'] | GOOD 3PTR by RIOS,KIANA
+     P1  9:40 away  ast     ['Travis,Jada'] | ASSIST by TRAVIS,JADA
+     P1  9:14 home  shot    ['Giese, Aspen'] | MISS 3PTR by GIESE,ASPEN
+     P1  9:14 away  reb     ['Travis,Jada'] | REBOUND DEF by TRAVIS,JADA
+     P1  8:40 away  to      ['Travis,Jada'] | TURNOVER by TRAVIS,JADA
+     P1  8:40 home  stl     ['Giese, Aspen'] | STEAL by GIESE,ASPEN
+     P1  8:31 home  shot    ['Boyce, Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(in the paint)
+     P1  8:31 home  ast     ['Giese, Aspen'] | ASSIST by GIESE,ASPEN
+     P1  8:10 away  shot    ['Oaster,Avery'] | GOOD 3PTR by OASTER,AVERY
+     P1  8:10 away  ast     ['Rios,Kiana'] | ASSIST by RIOS,KIANA
+     P1  7:55 home  to      ['Giese, Aspen'] | TURNOVER by GIESE,ASPEN
+     P1  7:55 away  stl     ['Oaster,Avery'] | STEAL by OASTER,AVERY
+     P1  7:33 away  shot    ['Rios,Kiana'] | GOOD LAYUP by RIOS,KIANA(in the paint)
+     P1  7:33 away  ast     ['Oaster,Avery'] | ASSIST by OASTER,AVERY
+     P1  7:17 home  shot    ['Grossman, Kaitlin'] | MISS LAYUP by GROSSMAN,KAITLIN(in the paint)
+  35 segments covering 40.0 min; 2 lineup issues
+     - P3 away: 6 players inferred on floor at start
+     - P3 286s: Brown,Madelyn in play but not on floor; swapped for Booster,Kasey
+  minutes check (box MIN vs rebuilt):
+     away Travis,Jada              box  40.0  rebuilt  40.0
+     away Rios,Kiana               box  32.0  rebuilt  32.0
+     away Oaster,Avery             box  30.0  rebuilt  30.4
+     away Lamet,Sarah              box  23.0  rebuilt  23.2
+     away Brown,Madelyn            box  34.0  rebuilt  28.0  <-- off (parsing problem?)
+     away Smith,Keeli Jade         box  20.0  rebuilt  19.8
+     away Booster,Kasey            box   8.0  rebuilt  13.3  <-- off (parsing problem?)
+     away Hatchett,Mya             box   9.0  rebuilt   9.5
+     away Hill,Laiken              box   4.0  rebuilt   3.8
+     home Giese, Aspen             box  38.0  rebuilt  38.4
+     home Boyce, Dyauni            box  39.0  rebuilt  38.9
+     home Nelson, Kortney          box  35.0  rebuilt  35.0
+     home Williams, Chloe          box  35.0  rebuilt  36.0
+     home Grossman, Kaitlin        box  25.0  rebuilt  24.8
+     home Louie, Chenoa            box  12.0  rebuilt  11.5
+     home Baumann, Layla           box  14.0  rebuilt  13.6
+     home Finn, Bailey             box   2.0  rebuilt   2.0
+  verdict: EXCLUDED: 2 players' minutes differ from box score by >4
+
+=== EXCLUDED  https://nnusports.com/sports/womens-basketball/stats/2024-25/college-of-idaho/boxscore/8474
+Northwest Nazarene University (Northwest Nazarene) 78 @ College of Idaho (College of Idaho) 75  date=10/25/24
+  away starters: ['Clark, Kendall', 'Gebers, Madeline', 'Clark, Kate', 'Davis, Shawnacee', 'Wells, Jené']
+  away bench   : ['Deharo, Chloe', 'Waid, Loy', 'Starr, Danika', 'Bruegman, Beaux', 'Edlefsen Kessinger, Rylie', 'Herber, Aly']
+  home starters: ['Mia Austin', 'Kylie Waltermeyer', 'Brooke Beresford', 'Ashton Adamson', 'Taryn Riley']
+  home bench   : ['Anna Mooney', 'McKenzie Hirsch', 'Bryanna Graham', 'Lainee Houillon', 'Brooke Zimmermann', "D'Nia Williams"]
+  587 events by kind: {'sub': 152, 'shot': 119, 'reb': 95, 'ft': 65, 'foul': 55, 'to': 43, 'stl': 24, 'ast': 24, 'timeout': 6, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: ["away: play-by-play name 'Edlefsen, Rylie' (15 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play"]
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'NNU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CI', 'Game Score', 'Team Indicator', 'Play']
+     ['09:46', '', '', '', '', 'TURNOVER by BERESFORD,BROOKE', '', '', 'TURNOVER by BERESFORD,BROOKE']
+     ['09:43', 'STEAL by WELLS,JEN', '', '', '', '', '', '', 'STEAL by WELLS,JEN']
+     ['09:23', '', '', '', '', 'FOUL by RILEY,TARYN', '', '', 'FOUL by RILEY,TARYN']
+  first 15 events:
+     P1  9:46 home  to      ['Brooke Beresford'] | TURNOVER by BERESFORD,BROOKE
+     P1  9:43 away  stl     ['Wells, Jené'] | STEAL by WELLS,JEN
+     P1  9:23 home  foul    ['Taryn Riley'] | FOUL by RILEY,TARYN
+     P1  9:14 away  shot    ['Clark, Kendall'] | MISS JUMPER by CLARK,KENDALL
+     P1  9:14 home  reb     ['Brooke Beresford'] | REBOUND DEF by BERESFORD,BROOKE
+     P1  9:00 home  shot    ['Taryn Riley'] | MISS LAYUP by RILEY,TARYN
+     P1  9:00 away  blk     ['Clark, Kate'] | BLOCK by CLARK,KATE
+     P1  9:00 home  reb     ['Taryn Riley'] | REBOUND OFF by RILEY,TARYN
+     P1  8:50 home  shot    ['Ashton Adamson'] | GOOD 3PTR by ADAMSON,ASHTON
+     P1  8:50 home  ast     ['Kylie Waltermeyer'] | ASSIST by WALTERMEYER,KYLIE
+     P1  8:36 away  shot    ['Clark, Kendall'] | GOOD LAYUP by CLARK,KENDALL(in the paint)
+     P1  8:36 away  ast     ['Clark, Kate'] | ASSIST by CLARK,KATE
+     P1  7:56 home  to      ['Ashton Adamson'] | TURNOVER by ADAMSON,ASHTON
+     P1  7:56 away  stl     ['Davis, Shawnacee'] | STEAL by DAVIS,SHAWNACEE
+     P1  7:56 away  shot    ['Davis, Shawnacee'] | GOOD LAYUP by DAVIS,SHAWNACEE(in the paint)
+  57 segments covering 40.0 min; 36 lineup issues
+     - away: play-by-play name 'Edlefsen, Rylie' (15 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play
+     - P1 away: 6 players inferred on floor at start
+     - P1 home: 6 players inferred on floor at start
+     - P1 378s: Deharo, Chloe subbed in but already on floor
+     - P1 378s: repaired away lineup (4 on): +['Gebers, Madeline'] -[]
+     - P1 316s: Anna Mooney in play but not on floor (TURNOVER by MOONEY,ANNA)
+     - P1 309s: Bryanna Graham in play but not on floor; swapped for Anna Mooney
+     - P1 286s: Bryanna Graham subbed in but already on floor
+     - P1 234s: Mia Austin in play but not on floor (MISS 3PTR by AUSTIN,MIA)
+     - P1 215s: Clark, Kate in play but not on floor (TURNOVER by CLARK,KATE)
+     - P1 211s: Taryn Riley in play but not on floor; swapped for Mia Austin
+     - P1 197s: Clark, Kate subbed in but already on floor
+     - P1 197s: repaired home lineup (6 on): +[] -['Taryn Riley']
+     - P1 107s: Waid, Loy in play but not on floor (GOOD LAYUP by WAID,LOY(in the paint))
+     - P1 93s: repaired away lineup (6 on): +[] -['Waid, Loy']
+  minutes check (box MIN vs rebuilt):
+     away Clark, Kendall           box  30.0  rebuilt  30.2
+     away Gebers, Madeline         box  33.0  rebuilt  23.1  <-- off (parsing problem?)
+     away Clark, Kate              box  32.0  rebuilt  25.8  <-- off (parsing problem?)
+     away Davis, Shawnacee         box  23.0  rebuilt  22.6
+     away Wells, Jené              box  18.0  rebuilt  17.9
+     away Deharo, Chloe            box  22.0  rebuilt  31.8  <-- off (parsing problem?)
+     away Waid, Loy                box  12.0  rebuilt  11.9
+     away Starr, Danika            box  12.0  rebuilt  18.2  <-- off (parsing problem?)
+     away Bruegman, Beaux          box  14.0  rebuilt  16.5  <- lineup repair
+     away Edlefsen Kessinger, Rylie box   4.0  rebuilt   8.9  <-- off (parsing problem?)
+     away Herber, Aly              box   0.0  rebuilt   0.0
+     home Mia Austin               box  34.0  rebuilt  30.2  <- lineup repair
+     home Kylie Waltermeyer        box  28.0  rebuilt  27.6
+     home Brooke Beresford         box  34.0  rebuilt  30.8  <- lineup repair
+     home Ashton Adamson           box  33.0  rebuilt  32.8
+     home Taryn Riley              box  21.0  rebuilt  18.3  <- lineup repair
+     home Anna Mooney              box  21.0  rebuilt  26.3  <-- off (parsing problem?)
+     home McKenzie Hirsch          box  11.0  rebuilt  13.5  <- lineup repair
+     home Bryanna Graham           box   6.0  rebuilt   9.6  <- lineup repair
+     home Lainee Houillon          box   9.0  rebuilt  10.3
+     home Brooke Zimmermann        box   5.0  rebuilt   5.7
+     home D'Nia Williams           box   0.0  rebuilt   1.2
+  verdict: EXCLUDED: 6 players' minutes differ from box score by >4; 13% of time without exactly 5 per side
+
+=== CHECK  https://nnusports.com/sports/womens-basketball/stats/2024-25/oregon-state/boxscore/8502
+Northwest Nazarene (Northwest Nazarene) 52 @ Oregon St. (Oregon St.) 80  date=11/12/24
+  away starters: ['Deharo, Chloe', 'Waid, Loy', 'Clark, Kendall', 'Clark, Kate', 'Gebers, Madeline']
+  away bench   : ['Davis, Shawnacee', 'Edlefsen Kessinger, Rylie', 'Starr, Danika', 'Bruegman, Beaux', 'Wells, Jené', 'Lee, Elliett', 'Clemons, Sadi']
+  home starters: ['Heide,Sela', 'Rees,Kelsey', 'Shuler,Kennedie', 'Marotte,AJ', 'Schimel,Ally']
+  home bench   : ['Bolden,Tiara', 'Ferreira,Catarina', 'Yepes,Susana', 'Vecina,Cloe', 'Navarro,Lucia', 'Mehyar,Elisa']
+  536 events by kind: {'sub': 172, 'shot': 119, 'reb': 75, 'to': 45, 'foul': 33, 'ast': 28, 'ft': 26, 'stl': 24, 'timeout': 10, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: ["away: play-by-play name 'Edlefsen, Rylie' (11 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play"]
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'NNU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'OSU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:33', '', '', '', '', 'MISS JUMPER by SHULER,KENNEDIE', '', '', 'MISS JUMPER by SHULER,KENNEDIE']
+     ['09:33', 'BLOCK by CLARK,KATE', '', '', '', '', '', '', 'BLOCK by CLARK,KATE']
+     ['--', '', '', '', '', 'REBOUND OFF by HEIDE,SELA', '', '', 'REBOUND OFF by HEIDE,SELA']
+  first 15 events:
+     P1  9:33 home  shot    ['Shuler,Kennedie'] | MISS JUMPER by SHULER,KENNEDIE
+     P1  9:33 away  blk     ['Clark, Kate'] | BLOCK by CLARK,KATE
+     P1  9:33 home  reb     ['Heide,Sela'] | REBOUND OFF by HEIDE,SELA
+     P1  9:29 home  shot    ['Heide,Sela'] | MISS TIPIN by HEIDE,SELA(in the paint)
+     P1  9:29 away  reb     ['Gebers, Madeline'] | REBOUND DEF by GEBERS,MADELINE
+     P1  9:20 away  shot    ['Gebers, Madeline'] | MISS LAYUP by GEBERS,MADELINE(in the paint)
+     P1  9:20 home  reb     ['Heide,Sela'] | REBOUND DEF by HEIDE,SELA
+     P1  9:09 home  to      ['Rees,Kelsey'] | TURNOVER by REES,KELSEY
+     P1  9:09 away  stl     ['Clark, Kate'] | STEAL by CLARK,KATE
+     P1  9:03 away  to      ['Clark, Kate'] | TURNOVER by CLARK,KATE
+     P1  9:03 home  stl     ['Rees,Kelsey'] | STEAL by REES,KELSEY
+     P1  8:51 home  to      ['Marotte,AJ'] | TURNOVER by MAROTTE,AJ
+     P1  8:34 away  to      ['Clark, Kate'] | TURNOVER by CLARK,KATE
+     P1  8:34 home  stl     ['Schimel,Ally'] | STEAL by SCHIMEL,ALLY
+     P1  8:25 away  foul    ['Gebers, Madeline'] | FOUL by GEBERS,MADELINE
+  44 segments covering 40.0 min; 1 lineup issues
+     - away: play-by-play name 'Edlefsen, Rylie' (11 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play
+  minutes check (box MIN vs rebuilt):
+     away Deharo, Chloe            box  33.0  rebuilt  31.5  <- lineup repair
+     away Waid, Loy                box  18.0  rebuilt  18.0
+     away Clark, Kendall           box  26.0  rebuilt  25.3
+     away Clark, Kate              box  28.0  rebuilt  27.5
+     away Gebers, Madeline         box  19.0  rebuilt  19.5
+     away Davis, Shawnacee         box  19.0  rebuilt  18.5
+     away Edlefsen Kessinger, Rylie box   9.0  rebuilt   8.9
+     away Starr, Danika            box  18.0  rebuilt  18.5
+     away Bruegman, Beaux          box  16.0  rebuilt  16.3
+     away Wells, Jené              box   7.0  rebuilt   8.5  <- lineup repair
+     away Lee, Elliett             box   4.0  rebuilt   4.2
+     away Clemons, Sadi            box   3.0  rebuilt   3.3
+     home Heide,Sela               box  23.0  rebuilt  22.6
+     home Rees,Kelsey              box  23.0  rebuilt  23.3
+     home Shuler,Kennedie          box  25.0  rebuilt  24.0
+     home Marotte,AJ               box  24.0  rebuilt  23.7
+     home Schimel,Ally             box  16.0  rebuilt  16.2
+     home Bolden,Tiara             box  19.0  rebuilt  18.9
+     home Ferreira,Catarina        box  23.0  rebuilt  22.4
+     home Yepes,Susana             box  21.0  rebuilt  21.2
+     home Vecina,Cloe              box  15.0  rebuilt  16.0
+     home Navarro,Lucia            box   7.0  rebuilt   7.5
+     home Mehyar,Elisa             box   4.0  rebuilt   4.1
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://nnusports.com/sports/womens-basketball/stats/2024-25/vanguard/boxscore/8479
+Vanguard (Vanguard) 53 @ Northwest Nazarene (Northwest Nazarene) 56  date=11/16/24
+  away starters: ['Matossian,Sarah', 'Schaaf,Emma', 'Madsen,Jaryn', 'Crabtree,Ashlin', "Si'i,Halle"]
+  away bench   : ['Hudson,Aryanna', 'Silva,Alexa', 'Simon,Hunter', 'Kubi,Akilah', 'Tran,Brittney']
+  home starters: ['Gebers, Madeline', 'Deharo, Chloe', 'Starr, Danika', 'Waid, Loy', 'Clark, Kendall']
+  home bench   : ['Bruegman, Beaux', 'Wells, Jené', 'Edlefsen Kessinger, Rylie', 'Clemons, Sadi']
+  518 events by kind: {'shot': 120, 'sub': 114, 'reb': 84, 'other': 59, 'to': 32, 'foul': 29, 'ft': 23, 'stl': 22, 'ast': 20, 'timeout': 12, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: ["home: play-by-play name 'Edlefsen, Rylie' (10 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play", 'final PBP score 36-36 != box 53-56']
+  events with no team: 0
+  unclassified plays: 59
+     F-1274 0-2 (+2)
+     F-1274 0-4 (+4)
+     F-1274 0-7 (+7)
+     F-30263 2-7 (+5)
+     F-30263 5-7 (+2)
+     F-30263 6-7 (+1)
+     F-30263 7-7 (0)
+     F-1274 7-9 (+2)
+     F-30263 10-9 (-1)
+     F-30263 11-9 (-2)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'F-30263', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'F-1274', 'Game Score', 'Team Indicator', 'Play']
+     ['09:33', 'TURNOVER by SCHAAF,EMMA', '', '', '', '', '', '', 'TURNOVER by SCHAAF,EMMA']
+     ['09:33', '', '', '', '', 'STEAL by GEBERS,MADELINE', '', '', 'STEAL by GEBERS,MADELINE']
+     ['09:21', '', '', '', '', 'MISS JUMPER by GEBERS,MADELINE', '', '', 'MISS JUMPER by GEBERS,MADELINE']
+  first 15 events:
+     P1  9:33 away  to      ['Schaaf,Emma'] | TURNOVER by SCHAAF,EMMA
+     P1  9:33 home  stl     ['Gebers, Madeline'] | STEAL by GEBERS,MADELINE
+     P1  9:21 home  shot    ['Gebers, Madeline'] | MISS JUMPER by GEBERS,MADELINE
+     P1  9:21 away  reb     [] | REBOUND DEF by TEAM
+     P1  9:18 home  sub     ['Clark, Kendall'] | SUB OUT by CLARK,KENDALL
+     P1  9:18 home  sub     ['Bruegman, Beaux'] | SUB IN by BRUEGMAN,BEAUX
+     P1  9:07 away  shot    ['Crabtree,Ashlin'] | MISS 3PTR by CRABTREE,ASHLIN
+     P1  9:07 home  reb     ['Bruegman, Beaux'] | REBOUND DEF by BRUEGMAN,BEAUX
+     P1  8:56 home  shot    ['Bruegman, Beaux'] | MISS 3PTR by BRUEGMAN,BEAUX
+     P1  8:56 away  reb     ["Si'i,Halle"] | REBOUND DEF by SI'I,HALLE
+     P1  8:50 home  foul    ['Waid, Loy'] | FOUL by WAID,LOY
+     P1  8:50 home  foul    ['Deharo, Chloe'] | FOUL by DEHARO,CHLOE
+     P1  8:50 home  sub     ['Deharo, Chloe'] | SUB OUT by DEHARO,CHLOE
+     P1  8:50 home  sub     ['Wells, Jené'] | SUB IN by WELLS,JENé
+     P1  8:40 away  shot    ['Matossian,Sarah'] | MISS JUMPER by MATOSSIAN,SARAH
+  38 segments covering 40.0 min; 6 lineup issues
+     - home: play-by-play name 'Edlefsen, Rylie' (10 plays) linked to box score player 'Edlefsen Kessinger, Rylie', who otherwise never appears in the play-by-play
+     - final PBP score 36-36 != box 53-56
+     - P4 294s: Wells, Jené subbed in but already on floor
+     - P4 294s: repaired home lineup (4 on): +['Wells, Jené'] -[]
+     - P4 82s: Waid, Loy subbed in but already on floor
+     - P4 82s: Starr, Danika subbed out but not on floor
+  minutes check (box MIN vs rebuilt):
+     away Matossian,Sarah          box  37.0  rebuilt  36.5
+     away Schaaf,Emma              box  25.0  rebuilt  25.6
+     away Madsen,Jaryn             box  26.0  rebuilt  25.1
+     away Crabtree,Ashlin          box  26.0  rebuilt  26.3
+     away Si'i,Halle               box  35.0  rebuilt  34.9
+     away Hudson,Aryanna           box  20.0  rebuilt  21.3
+     away Silva,Alexa              box  13.0  rebuilt  12.3
+     away Simon,Hunter             box   8.0  rebuilt   7.1
+     away Kubi,Akilah              box   7.0  rebuilt   7.3
+     away Tran,Brittney            box   3.0  rebuilt   3.5
+     home Gebers, Madeline         box  34.0  rebuilt  33.9
+     home Deharo, Chloe            box  35.0  rebuilt  35.1
+     home Starr, Danika            box  25.0  rebuilt  24.3
+     home Waid, Loy                box  16.0  rebuilt  19.0  <- lineup repair
+     home Clark, Kendall           box  29.0  rebuilt  28.2
+     home Bruegman, Beaux          box  25.0  rebuilt  23.3  <- lineup repair
+     home Wells, Jené              box  25.0  rebuilt  25.5
+     home Edlefsen Kessinger, Rylie box   8.0  rebuilt   7.8
+     home Clemons, Sadi            box   3.0  rebuilt   3.0
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== CHECK  https://smusaints.com/sports/womens-basketball/stats/2024-25/concordia-university-irvine/boxscore/5960
+Saint Martin's (Saint Martin's) 61 @ CUI (CUI) 51  date=11/09/24
+  away starters: ['Rios, Kiana', 'Travis, Jada', 'Lamet, Sarah', 'Brown, Madelyn', 'Smith, Keeli Jade']
+  away bench   : ['Oaster, Avery', 'Hill, Laiken', 'Lopez, Sabrina', 'Hatchett, Mya', 'Reed, Iternite', 'Booster, Kasey']
+  home starters: ['Kiernan,Camryn', 'Navarro,Izzy', 'Maggard,Erika', 'Vela,Hannah', 'Teven,Maggie']
+  home bench   : ['Dominguez,Ava', 'Clark,Sierra', 'Young,Michaela', 'Pulsipher,Aly', 'Tarrant,Cadence']
+  536 events by kind: {'sub': 176, 'shot': 100, 'reb': 77, 'ft': 51, 'foul': 46, 'to': 38, 'ast': 18, 'stl': 16, 'timeout': 10, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SM', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CUI', 'Game Score', 'Team Indicator', 'Play']
+     ['09:36', 'MISS LAYUP by SMITH,KEELI JADE(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by SMITH,KEELI JADE(in the paint)']
+     ['--', 'REBOUND OFF by LAMET,SARAH', '', '', '', '', '', '', 'REBOUND OFF by LAMET,SARAH']
+     ['09:25', 'TURNOVER by TRAVIS,JADA', '', '', '', '', '', '', 'TURNOVER by TRAVIS,JADA']
+  first 15 events:
+     P1  9:36 away  shot    ['Smith, Keeli Jade'] | MISS LAYUP by SMITH,KEELI JADE(in the paint)
+     P1  9:36 away  reb     ['Lamet, Sarah'] | REBOUND OFF by LAMET,SARAH
+     P1  9:25 away  to      ['Travis, Jada'] | TURNOVER by TRAVIS,JADA
+     P1  9:25 home  stl     ['Vela,Hannah'] | STEAL by VELA,HANNAH
+     P1  9:02 home  shot    ['Maggard,Erika'] | GOOD LAYUP by MAGGARD,ERIKA(in the paint)
+     P1  9:02 home  ast     ['Vela,Hannah'] | ASSIST by VELA,HANNAH
+     P1  8:53 away  to      ['Travis, Jada'] | TURNOVER by TRAVIS,JADA
+     P1  8:53 home  stl     ['Teven,Maggie'] | STEAL by TEVEN,MAGGIE
+     P1  8:33 home  shot    ['Kiernan,Camryn'] | GOOD JUMPER by KIERNAN,CAMRYN
+     P1  8:15 away  to      ['Rios, Kiana'] | TURNOVER by RIOS,KIANA
+     P1  8:15 home  stl     ['Kiernan,Camryn'] | STEAL by KIERNAN,CAMRYN
+     P1  8:01 home  to      ['Navarro,Izzy'] | TURNOVER by NAVARRO,IZZY
+     P1  7:37 home  foul    ['Navarro,Izzy'] | FOUL by NAVARRO,IZZY
+     P1  7:37 away  ft      ['Smith, Keeli Jade'] | GOOD FT by SMITH,KEELI JADE
+     P1  7:37 away  ft      ['Smith, Keeli Jade'] | GOOD FT by SMITH,KEELI JADE
+  41 segments covering 40.0 min; 4 lineup issues
+     - P2 205s: Kiernan,Camryn in play but not on floor; swapped for Clark,Sierra
+     - P2 89s: Kiernan,Camryn subbed in but already on floor
+     - P2 89s: repaired home lineup (4 on): +[] -[]
+     - P2 89s: home has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Rios, Kiana              box  38.0  rebuilt  38.0
+     away Travis, Jada             box  27.0  rebuilt  26.5
+     away Lamet, Sarah             box  22.0  rebuilt  22.0
+     away Brown, Madelyn           box  20.0  rebuilt  19.6
+     away Smith, Keeli Jade        box   4.0  rebuilt   3.5
+     away Oaster, Avery            box  30.0  rebuilt  30.9
+     away Hill, Laiken             box  24.0  rebuilt  24.2
+     away Lopez, Sabrina           box  17.0  rebuilt  17.4
+     away Hatchett, Mya            box   9.0  rebuilt   9.1
+     away Reed, Iternite           box   5.0  rebuilt   5.1
+     away Booster, Kasey           box   4.0  rebuilt   3.5
+     home Kiernan,Camryn           box  34.0  rebuilt  35.9  <- lineup repair
+     home Navarro,Izzy             box  22.0  rebuilt  22.7
+     home Maggard,Erika            box  32.0  rebuilt  31.3
+     home Vela,Hannah              box  31.0  rebuilt  30.2
+     home Teven,Maggie             box  16.0  rebuilt  16.1
+     home Dominguez,Ava            box  15.0  rebuilt  16.4
+     home Clark,Sierra             box  19.0  rebuilt  15.6  <- lineup repair
+     home Young,Michaela           box   9.0  rebuilt   8.2
+     home Pulsipher,Aly            box   6.0  rebuilt   6.2
+     home Tarrant,Cadence          box  16.0  rebuilt  15.8
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://smusaints.com/sports/womens-basketball/stats/2024-25/montana-state-billings/boxscore/5971
+Saint Martin's (Saint Martin's) 63 @ Mont. St. Billings (MSU Billings) 75  date=01/11/25
+  away starters: ['Travis, Jada', 'Rios, Kiana', 'Oaster, Avery', 'Lamet, Sarah', 'Brown, Madelyn']
+  away bench   : ['Smith, Keeli Jade', 'Booster, Kasey', 'Hatchett, Mya', 'Hill, Laiken']
+  home starters: ['Giese,Aspen', 'Boyce,Dyauni', 'Nelson,Kortney', 'Williams,Chloe', 'Grossman,Kaitlin']
+  home bench   : ['Louie,Chenoa', 'Baumann,Layla', 'Finn,Bailey']
+  441 events by kind: {'sub': 116, 'shot': 104, 'reb': 60, 'to': 36, 'ast': 32, 'foul': 29, 'ft': 24, 'stl': 23, 'timeout': 11, 'blk': 6}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SM', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'MSUB', 'Game Score', 'Team Indicator', 'Play']
+     ['09:40', 'GOOD 3PTR by RIOS,KIANA', '3 (+3)', '', '0', '', 'SM 3-0 (+3)', '', 'GOOD 3PTR by RIOS,KIANA']
+     ['--', 'ASSIST by TRAVIS,JADA', '', '', '', '', '', '', 'ASSIST by TRAVIS,JADA']
+     ['09:14', '', '', '', '', 'MISS 3PTR by GIESE,ASPEN', '', '', 'MISS 3PTR by GIESE,ASPEN']
+  first 15 events:
+     P1  9:40 away  shot    ['Rios, Kiana'] | GOOD 3PTR by RIOS,KIANA
+     P1  9:40 away  ast     ['Travis, Jada'] | ASSIST by TRAVIS,JADA
+     P1  9:14 home  shot    ['Giese,Aspen'] | MISS 3PTR by GIESE,ASPEN
+     P1  9:14 away  reb     ['Travis, Jada'] | REBOUND DEF by TRAVIS,JADA
+     P1  8:40 away  to      ['Travis, Jada'] | TURNOVER by TRAVIS,JADA
+     P1  8:40 home  stl     ['Giese,Aspen'] | STEAL by GIESE,ASPEN
+     P1  8:31 home  shot    ['Boyce,Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(in the paint)
+     P1  8:31 home  ast     ['Giese,Aspen'] | ASSIST by GIESE,ASPEN
+     P1  8:10 away  shot    ['Oaster, Avery'] | GOOD 3PTR by OASTER,AVERY
+     P1  8:10 away  ast     ['Rios, Kiana'] | ASSIST by RIOS,KIANA
+     P1  7:55 home  to      ['Giese,Aspen'] | TURNOVER by GIESE,ASPEN
+     P1  7:55 away  stl     ['Oaster, Avery'] | STEAL by OASTER,AVERY
+     P1  7:33 away  shot    ['Rios, Kiana'] | GOOD LAYUP by RIOS,KIANA(in the paint)
+     P1  7:33 away  ast     ['Oaster, Avery'] | ASSIST by OASTER,AVERY
+     P1  7:17 home  shot    ['Grossman,Kaitlin'] | MISS LAYUP by GROSSMAN,KAITLIN(in the paint)
+  35 segments covering 40.0 min; 2 lineup issues
+     - P3 away: 6 players inferred on floor at start
+     - P3 286s: Brown, Madelyn in play but not on floor; swapped for Booster, Kasey
+  minutes check (box MIN vs rebuilt):
+     away Travis, Jada             box  40.0  rebuilt  40.0
+     away Rios, Kiana              box  32.0  rebuilt  32.0
+     away Oaster, Avery            box  30.0  rebuilt  30.4
+     away Lamet, Sarah             box  23.0  rebuilt  23.2
+     away Brown, Madelyn           box  34.0  rebuilt  28.0  <-- off (parsing problem?)
+     away Smith, Keeli Jade        box  20.0  rebuilt  19.8
+     away Booster, Kasey           box   8.0  rebuilt  13.3  <-- off (parsing problem?)
+     away Hatchett, Mya            box   9.0  rebuilt   9.5
+     away Hill, Laiken             box   4.0  rebuilt   3.8
+     home Giese,Aspen              box  38.0  rebuilt  38.4
+     home Boyce,Dyauni             box  39.0  rebuilt  38.9
+     home Nelson,Kortney           box  35.0  rebuilt  35.0
+     home Williams,Chloe           box  35.0  rebuilt  36.0
+     home Grossman,Kaitlin         box  25.0  rebuilt  24.8
+     home Louie,Chenoa             box  12.0  rebuilt  11.5
+     home Baumann,Layla            box  14.0  rebuilt  13.6
+     home Finn,Bailey              box   2.0  rebuilt   2.0
+  verdict: EXCLUDED: 2 players' minutes differ from box score by >4
+
+=== EXCLUDED  https://smusaints.com/sports/womens-basketball/stats/2024-25/western-oregon/boxscore/5972
+Western Ore. (Western Oregon) 53 @ Saint Martin's (Saint Martin's) 59  date=01/18/25
+  away starters: ['Vaifanua,Enid', 'Youngblood,Salma', 'Wells,Ciona', 'Brown,Natalie', 'Niu,Selai']
+  away bench   : ['Thomas,Mya India', "Woods-Singleton,De'Andrea", 'Tau,MilaSarai', 'Badonie,Brianna']
+  home starters: ['Rios, Kiana', 'Travis, Jada', 'Brown, Madelyn', 'Smith, Keeli Jade', 'Lamet, Sarah']
+  home bench   : ['Booster, Kasey', 'Reed, Iternite', 'Oaster, Avery', 'Hatchett, Mya']
+  486 events by kind: {'sub': 126, 'shot': 106, 'reb': 85, 'foul': 42, 'ft': 40, 'to': 33, 'ast': 24, 'stl': 20, 'timeout': 7, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'WOU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'SM', 'Game Score', 'Team Indicator', 'Play']
+     ['09:44', '', '', '', '', 'MISS LAYUP by RIOS,KIANA(in the paint)', '', '', 'MISS LAYUP by RIOS,KIANA(in the paint)']
+     ['--', 'REBOUND DEF by YOUNGBLOOD,SALMA', '', '', '', '', '', '', 'REBOUND DEF by YOUNGBLOOD,SALMA']
+     ['09:29', 'GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)', '2 (+2)', '', '0', '', 'WOU 2-0 (-2)', '', 'GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)']
+  first 15 events:
+     P1  9:44 home  shot    ['Rios, Kiana'] | MISS LAYUP by RIOS,KIANA(in the paint)
+     P1  9:44 away  reb     ['Youngblood,Salma'] | REBOUND DEF by YOUNGBLOOD,SALMA
+     P1  9:29 away  shot    ['Youngblood,Salma'] | GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)
+     P1  9:29 away  ast     ['Wells,Ciona'] | ASSIST by WELLS,CIONA
+     P1  9:20 home  to      ['Travis, Jada'] | TURNOVER by TRAVIS,JADA
+     P1  8:50 away  shot    ['Youngblood,Salma'] | MISS LAYUP by YOUNGBLOOD,SALMA(in the paint)
+     P1  8:50 away  reb     ['Niu,Selai'] | REBOUND OFF by NIU,SELAI
+     P1  8:43 away  shot    ['Niu,Selai'] | MISS TIPIN by NIU,SELAI(in the paint)
+     P1  8:43 home  reb     ['Smith, Keeli Jade'] | REBOUND DEF by SMITH,KEELI JADE
+     P1  8:29 home  shot    ['Smith, Keeli Jade'] | MISS 3PTR by SMITH,KEELI JADE
+     P1  8:29 away  reb     ['Youngblood,Salma'] | REBOUND DEF by YOUNGBLOOD,SALMA
+     P1  8:07 away  shot    ['Niu,Selai'] | GOOD LAYUP by NIU,SELAI(in the paint)
+     P1  8:07 away  ast     ['Wells,Ciona'] | ASSIST by WELLS,CIONA
+     P1  7:42 home  shot    ['Travis, Jada'] | MISS 3PTR by TRAVIS,JADA
+     P1  7:42 away  reb     ['Vaifanua,Enid'] | REBOUND DEF by VAIFANUA,ENID
+  42 segments covering 40.0 min; 14 lineup issues
+     - P1 204s: Woods-Singleton,De'Andrea in play but not on floor; swapped for Wells,Ciona
+     - P1 165s: Woods-Singleton,De'Andrea subbed in but already on floor
+     - P1 165s: repaired away lineup (4 on): +[] -[]
+     - P1 165s: away has 4 on floor
+     - P1 97s: repaired away lineup (4 on): +[] -[]
+     - P1 97s: away has 4 on floor
+     - P1 58s: repaired away lineup (4 on): +[] -[]
+     - P1 58s: away has 4 on floor
+     - P1 33s: repaired away lineup (4 on): +[] -[]
+     - P1 33s: away has 4 on floor
+     - P1 4s: repaired away lineup (4 on): +[] -[]
+     - P1 4s: away has 4 on floor
+     - P3 71s: Booster, Kasey subbed in but already on floor
+     - P3 71s: Lamet, Sarah subbed out but not on floor
+  minutes check (box MIN vs rebuilt):
+     away Vaifanua,Enid            box  36.0  rebuilt  36.4
+     away Youngblood,Salma         box  36.0  rebuilt  36.0
+     away Wells,Ciona              box  39.0  rebuilt  35.3  <- lineup repair
+     away Brown,Natalie            box  20.0  rebuilt  19.7
+     away Niu,Selai                box  15.0  rebuilt  15.6
+     away Thomas,Mya India         box  33.0  rebuilt  32.4
+     away Woods-Singleton,De'Andrea box  14.0  rebuilt  14.5
+     away Tau,MilaSarai            box   7.0  rebuilt   7.0
+     home Rios, Kiana              box  31.0  rebuilt  29.7
+     home Travis, Jada             box  38.0  rebuilt  37.3
+     home Brown, Madelyn           box  28.0  rebuilt  27.8
+     home Smith, Keeli Jade        box  15.0  rebuilt  14.9
+     home Lamet, Sarah             box  20.0  rebuilt  20.1
+     home Booster, Kasey           box  22.0  rebuilt  22.4
+     home Reed, Iternite           box  24.0  rebuilt  24.9
+     home Oaster, Avery            box  20.0  rebuilt  20.0
+     home Hatchett, Mya            box   2.0  rebuilt   2.9
+  verdict: EXCLUDED: 7% of time without exactly 5 per side
+
+=== CHECK  https://smusaints.com/sports/womens-basketball/stats/2024-25/central-washington/boxscore/5982
+Saint Martin's (Saint Martin's) 74 @ Central Wash. (Central Washington) 81  date=02/22/25
+  away starters: ['Travis, Jada', 'Lamet, Sarah', 'Oaster, Avery', 'Rios, Kiana', 'Brown, Madelyn']
+  away bench   : ['Hatchett, Mya', 'Booster, Kasey', 'Smith, Keeli Jade', 'Reed, Iternite', 'Hill, Laiken', 'Lopez, Sabrina']
+  home starters: ['Huerta,Sunny', 'Cai,Asher', 'Sims,Capri', 'Blodgett,Shelby', 'Smith,Malia']
+  home bench   : ['Coronado,Annalee', 'Marsh,Keira', 'DeMott,Jordy', 'Finch,Aliyah', 'Shaw,Emily']
+  556 events by kind: {'sub': 170, 'shot': 130, 'reb': 88, 'ft': 47, 'foul': 44, 'ast': 32, 'to': 22, 'timeout': 12, 'stl': 7, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SM', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CentWA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:51', 'MISS JUMPER by TRAVIS,JADA', '', '', '', '', '', '', 'MISS JUMPER by TRAVIS,JADA']
+     ['--', '', '', '', '', 'REBOUND DEF by CAI,ASHER', '', '', 'REBOUND DEF by CAI,ASHER']
+     ['09:41', '', '', '', '', 'MISS 3PTR by SMITH,MALIA', '', '', 'MISS 3PTR by SMITH,MALIA']
+  first 15 events:
+     P1  9:51 away  shot    ['Travis, Jada'] | MISS JUMPER by TRAVIS,JADA
+     P1  9:51 home  reb     ['Cai,Asher'] | REBOUND DEF by CAI,ASHER
+     P1  9:41 home  shot    ['Smith,Malia'] | MISS 3PTR by SMITH,MALIA
+     P1  9:41 away  reb     ['Oaster, Avery'] | REBOUND DEF by OASTER,AVERY
+     P1  9:28 away  shot    ['Lamet, Sarah'] | MISS LAYUP by LAMET,SARAH(in the paint)
+     P1  9:28 home  reb     ['Cai,Asher'] | REBOUND DEF by CAI,ASHER
+     P1  9:10 home  to      ['Sims,Capri'] | TURNOVER by SIMS,CAPRI
+     P1  9:10 away  stl     ['Oaster, Avery'] | STEAL by OASTER,AVERY
+     P1  8:56 away  to      ['Rios, Kiana'] | TURNOVER by RIOS,KIANA
+     P1  8:56 home  stl     ['Smith,Malia'] | STEAL by SMITH,MALIA
+     P1  8:37 home  shot    ['Huerta,Sunny'] | GOOD LAYUP by HUERTA,SUNNY(in the paint)
+     P1  8:18 away  foul    ['Lamet, Sarah'] | FOUL by LAMET,SARAH
+     P1  8:18 away  to      ['Lamet, Sarah'] | TURNOVER by LAMET,SARAH
+     P1  8:07 home  shot    ['Cai,Asher'] | MISS LAYUP by CAI,ASHER(in the paint)
+     P1  8:07 away  blk     ['Lamet, Sarah'] | BLOCK by LAMET,SARAH
+  55 segments covering 40.0 min; 3 lineup issues
+     - P2 421s: Booster, Kasey in play but not on floor (REBOUND DEF by BOOSTER,KASEY)
+     - P2 390s: repaired away lineup (6 on): +[] -['Booster, Kasey']
+     - P4 443s: Rios, Kiana in play but not on floor; swapped for Brown, Madelyn
+  minutes check (box MIN vs rebuilt):
+     away Travis, Jada             box  40.0  rebuilt  40.0
+     away Lamet, Sarah             box  20.0  rebuilt  19.9
+     away Oaster, Avery            box  22.0  rebuilt  21.4
+     away Rios, Kiana              box  27.0  rebuilt  30.8  <- lineup repair
+     away Brown, Madelyn           box  24.0  rebuilt  19.0  <-- off (parsing problem?)
+     away Hatchett, Mya            box  17.0  rebuilt  17.4
+     away Booster, Kasey           box  23.0  rebuilt  24.0
+     away Smith, Keeli Jade        box  13.0  rebuilt  13.8
+     away Reed, Iternite           box   9.0  rebuilt   8.7
+     away Hill, Laiken             box   4.0  rebuilt   4.1
+     away Lopez, Sabrina           box   1.0  rebuilt   1.4
+     home Huerta,Sunny             box  40.0  rebuilt  40.0
+     home Cai,Asher                box  26.0  rebuilt  26.2
+     home Sims,Capri               box  15.0  rebuilt  15.0
+     home Blodgett,Shelby          box  25.0  rebuilt  24.5
+     home Smith,Malia              box  37.0  rebuilt  37.3
+     home Coronado,Annalee         box  28.0  rebuilt  28.3
+     home Marsh,Keira              box  15.0  rebuilt  14.3
+     home DeMott,Jordy             box   2.0  rebuilt   3.0
+     home Finch,Aliyah             box  10.0  rebuilt   9.8
+     home Shaw,Emily               box   2.0  rebuilt   1.7
+  verdict: OK - used in rankings
+
+=== CHECK  https://spufalcons.com/sports/womens-basketball/stats/2024-25/metro-state/boxscore/4750
+Seattle Pacific (Seattle Pacific) 92 @ MSU Denver (MSU Denver) 74  date=12/21/24
+  away starters: ['Weatherspoon, Lolo', 'Kearns, Layne', 'Turley, Grace', 'Berry, Schuyler', 'Beirne, Hunter']
+  away bench   : ['Ohta, Haylie-Anne', 'Rubino, Madison', 'Bishop, Emilia', 'Mertes, Grace']
+  home starters: ['Yow,Ashlyn', 'Millard,Nevaeh', 'Pippett,Jackie', 'Silva Pereira,Mariana', 'Espinosa,Mikylah']
+  home bench   : ['Roffle,Laci', 'Jones,Brooklynn', 'Sealy,Brianna', 'Rollo,Stella', 'Byrnes,Amanda', 'Young,Shayne']
+  473 events by kind: {'shot': 130, 'sub': 122, 'reb': 74, 'ast': 42, 'ft': 30, 'foul': 26, 'to': 24, 'stl': 16, 'timeout': 6, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'MSUD', 'Game Score', 'Team Indicator', 'Play']
+     ['09:40', '', '', '', '', 'MISS 3PTR by ESPINOSA,MIKYLAH', '', '', 'MISS 3PTR by ESPINOSA,MIKYLAH']
+     ['--', 'REBOUND DEF by BERRY,SCHUYLER', '', '', '', '', '', '', 'REBOUND DEF by BERRY,SCHUYLER']
+     ['09:15', 'TURNOVER by BEIRNE,HUNTER', '', '', '', '', '', '', 'TURNOVER by BEIRNE,HUNTER']
+  first 15 events:
+     P1  9:40 home  shot    ['Espinosa,Mikylah'] | MISS 3PTR by ESPINOSA,MIKYLAH
+     P1  9:40 away  reb     ['Berry, Schuyler'] | REBOUND DEF by BERRY,SCHUYLER
+     P1  9:15 away  to      ['Beirne, Hunter'] | TURNOVER by BEIRNE,HUNTER
+     P1  8:51 home  shot    ['Silva Pereira,Mariana'] | GOOD 3PTR by SILVA PEREIRA,MARIAN
+     P1  8:51 home  ast     ['Pippett,Jackie'] | ASSIST by PIPPETT,JACKIE
+     P1  8:46 away  shot    ['Kearns, Layne'] | MISS 3PTR by KEARNS,LAYNE
+     P1  8:46 home  reb     ['Pippett,Jackie'] | REBOUND DEF by PIPPETT,JACKIE
+     P1  8:38 home  shot    ['Millard,Nevaeh'] | MISS 3PTR by MILLARD,NEVAEH
+     P1  8:38 home  reb     ['Silva Pereira,Mariana'] | REBOUND OFF by SILVA PEREIRA,MARIAN
+     P1  8:28 home  shot    ['Espinosa,Mikylah'] | MISS 3PTR by ESPINOSA,MIKYLAH
+     P1  8:28 home  reb     ['Millard,Nevaeh'] | REBOUND OFF by MILLARD,NEVAEH
+     P1  8:19 home  foul    ['Silva Pereira,Mariana'] | FOUL by SILVA PEREIRA,MARIAN
+     P1  8:19 away  shot    ['Beirne, Hunter'] | MISS JUMPER by BEIRNE,HUNTER(in the paint)
+     P1  8:19 home  reb     [] | REBOUND DEF by TEAM
+     P1  8:17 away  shot    ['Berry, Schuyler'] | GOOD JUMPER by BERRY,SCHUYLER(in the paint)
+  34 segments covering 40.0 min; 4 lineup issues
+     - P4 86s: Jones,Brooklynn in play but not on floor; swapped for Espinosa,Mikylah
+     - P4 14s: Jones,Brooklynn subbed in but already on floor
+     - P4 14s: repaired home lineup (4 on): +[] -[]
+     - P4 14s: home has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Weatherspoon, Lolo       box  32.0  rebuilt  31.5
+     away Kearns, Layne            box  27.0  rebuilt  27.5
+     away Turley, Grace            box  25.0  rebuilt  25.2
+     away Berry, Schuyler          box  21.0  rebuilt  20.8
+     away Beirne, Hunter           box  32.0  rebuilt  31.9
+     away Ohta, Haylie-Anne        box  25.0  rebuilt  24.6
+     away Rubino, Madison          box  16.0  rebuilt  15.8
+     away Bishop, Emilia           box  10.0  rebuilt  10.2
+     away Mertes, Grace            box  12.0  rebuilt  12.4
+     home Yow,Ashlyn               box  32.0  rebuilt  31.2
+     home Millard,Nevaeh           box  26.0  rebuilt  26.3
+     home Pippett,Jackie           box  14.0  rebuilt  14.2
+     home Silva Pereira,Mariana    box  33.0  rebuilt  32.6
+     home Espinosa,Mikylah         box  31.0  rebuilt  28.5  <- lineup repair
+     home Roffle,Laci              box  10.0  rebuilt  10.1
+     home Jones,Brooklynn          box   9.0  rebuilt  10.5  <- lineup repair
+     home Sealy,Brianna            box  16.0  rebuilt  15.8
+     home Rollo,Stella             box  12.0  rebuilt  12.4
+     home Byrnes,Amanda            box  10.0  rebuilt  10.5
+     home Young,Shayne             box   7.0  rebuilt   7.7
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://spufalcons.com/sports/womens-basketball/stats/2024-25/-6-montana-state-billings/boxscore/4751
+Seattle Pacific (Seattle Pacific) 57 @ Mont. St. Billings (MSU Billings) 97  date=01/04/25
+  away starters: ['Beirne, Hunter', 'Kearns, Layne', 'Rubino, Madison', 'Turley, Grace', 'Berry, Schuyler']
+  away bench   : ['Lavigne, Julia', 'Mertes, Grace', 'Ohta, Haylie-Anne', 'Sharp, Phoenix']
+  home starters: ['Boyce,Dyauni', 'Williams,Chloe', 'Grossman,Kaitlin', 'Nelson,Kortney', 'Giese,Aspen']
+  home bench   : ['Baumann,Layla', 'Louie,Chenoa', 'Burkhart,Avery', 'Hamilton,Katelyn', 'Koester,Camryn', 'Browning,Indie', 'Ligocki,Alli', 'Finn,Bailey']
+  453 events by kind: {'shot': 127, 'sub': 122, 'reb': 71, 'ast': 37, 'to': 26, 'ft': 23, 'foul': 20, 'stl': 12, 'timeout': 10, 'blk': 5}  periods: [1, 2, 3, 4]
+  warnings: ['final PBP score 57-94 != box 57-97']
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'MSUB', 'Game Score', 'Team Indicator', 'Play']
+     ['09:35', '', '', '', '', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)', '', '', 'MISS LAYUP by WILLIAMS,CHLOE(in the paint)']
+     ['--', 'REBOUND DEF by BERRY,SCHUYLER', '', '', '', '', '', '', 'REBOUND DEF by BERRY,SCHUYLER']
+     ['09:13', 'TURNOVER by BERRY,SCHUYLER', '', '', '', '', '', '', 'TURNOVER by BERRY,SCHUYLER']
+  first 15 events:
+     P1  9:35 home  shot    ['Williams,Chloe'] | MISS LAYUP by WILLIAMS,CHLOE(in the paint)
+     P1  9:35 away  reb     ['Berry, Schuyler'] | REBOUND DEF by BERRY,SCHUYLER
+     P1  9:13 away  to      ['Berry, Schuyler'] | TURNOVER by BERRY,SCHUYLER
+     P1  9:13 home  stl     ['Giese,Aspen'] | STEAL by GIESE,ASPEN
+     P1  8:55 home  shot    ['Grossman,Kaitlin'] | MISS LAYUP by GROSSMAN,KAITLIN(in the paint)
+     P1  8:55 away  reb     ['Rubino, Madison'] | REBOUND DEF by RUBINO,MADISON
+     P1  8:46 away  shot    ['Beirne, Hunter'] | GOOD LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:29 home  shot    ['Boyce,Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(in the paint)
+     P1  8:29 home  ast     ['Giese,Aspen'] | ASSIST by GIESE,ASPEN
+     P1  8:12 away  shot    ['Berry, Schuyler'] | MISS JUMPER by BERRY,SCHUYLER
+     P1  8:12 home  reb     ['Grossman,Kaitlin'] | REBOUND DEF by GROSSMAN,KAITLIN
+     P1  8:00 home  shot    ['Boyce,Dyauni'] | GOOD JUMPER by BOYCE,DYAUNI(in the paint)
+     P1  7:47 away  to      ['Kearns, Layne'] | TURNOVER by KEARNS,LAYNE
+     P1  7:47 home  stl     ['Nelson,Kortney'] | STEAL by NELSON,KORTNEY
+     P1  7:42 home  shot    ['Boyce,Dyauni'] | GOOD LAYUP by BOYCE,DYAUNI(fastbreak)(in the paint)
+  29 segments covering 40.0 min; 1 lineup issues
+     - final PBP score 57-94 != box 57-97
+  minutes check (box MIN vs rebuilt):
+     away Beirne, Hunter           box  34.0  rebuilt  34.5
+     away Kearns, Layne            box  35.0  rebuilt  35.3
+     away Rubino, Madison          box  19.0  rebuilt  18.9
+     away Turley, Grace            box  22.0  rebuilt  22.2
+     away Berry, Schuyler          box  13.0  rebuilt  12.7
+     away Lavigne, Julia           box  24.0  rebuilt  24.3
+     away Mertes, Grace            box  21.0  rebuilt  21.0
+     away Ohta, Haylie-Anne        box  23.0  rebuilt  23.0
+     away Sharp, Phoenix           box   9.0  rebuilt   8.1
+     home Boyce,Dyauni             box  28.0  rebuilt  28.3
+     home Williams,Chloe           box  30.0  rebuilt  29.2
+     home Grossman,Kaitlin         box  23.0  rebuilt  23.4
+     home Nelson,Kortney           box  29.0  rebuilt  29.6
+     home Giese,Aspen              box  27.0  rebuilt  27.1
+     home Baumann,Layla            box  21.0  rebuilt  21.4
+     home Louie,Chenoa             box  12.0  rebuilt  12.6
+     home Burkhart,Avery           box   5.0  rebuilt   4.8
+     home Hamilton,Katelyn         box   2.0  rebuilt   1.9
+     home Koester,Camryn           box   2.0  rebuilt   1.9
+     home Browning,Indie           box  11.0  rebuilt  10.0
+     home Ligocki,Alli             box   6.0  rebuilt   6.2
+     home Finn,Bailey              box   4.0  rebuilt   3.7
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== CHECK  https://spufalcons.com/sports/womens-basketball/stats/2024-25/western-oregon/boxscore/4757
+Seattle Pacific (Seattle Pacific) 53 @ Western Ore. (Western Oregon) 58  date=02/06/25
+  away starters: ['Beirne, Hunter', 'Weatherspoon, Lolo', 'Turley, Grace', 'Bishop, Emilia', 'Kearns, Layne']
+  away bench   : ['Rubino, Madison', 'Ohta, Haylie-Anne', 'Mertes, Grace', 'Lavigne, Julia', 'Leasure, Grace']
+  home starters: ['Pedrojetti,Bella', 'Youngblood,Salma', 'Vaifanua,Enid', 'Brown,Natalie', 'Wells,Ciona']
+  home bench   : ['Thomas,Mya India', 'Tau,MilaSarai', "Woods-Singleton,De'Andrea", 'Niu,Selai', 'Badonie,Brianna']
+  485 events by kind: {'shot': 131, 'reb': 106, 'sub': 106, 'ft': 37, 'foul': 33, 'to': 22, 'ast': 18, 'stl': 11, 'timeout': 11, 'blk': 10}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WOU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:56', 'GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)', '2 (+2)', '', '0', '', 'SPU 2-0 (+2)', '', 'GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)']
+     ['--', 'ASSIST by KEARNS,LAYNE', '', '', '', '', '', '', 'ASSIST by KEARNS,LAYNE']
+     ['09:27', '', '', '', '', 'TURNOVER by BROWN,NATALIE', '', '', 'TURNOVER by BROWN,NATALIE']
+  first 15 events:
+     P1  9:56 away  shot    ['Bishop, Emilia'] | GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)
+     P1  9:56 away  ast     ['Kearns, Layne'] | ASSIST by KEARNS,LAYNE
+     P1  9:27 home  to      ['Brown,Natalie'] | TURNOVER by BROWN,NATALIE
+     P1  9:27 away  stl     ['Bishop, Emilia'] | STEAL by BISHOP,EMILIA
+     P1  9:18 away  shot    ['Weatherspoon, Lolo'] | MISS JUMPER by WEATHERSPOON,LOLO
+     P1  9:18 home  reb     ['Pedrojetti,Bella'] | REBOUND DEF by PEDROJETTI,BELLA
+     P1  9:04 home  shot    ['Pedrojetti,Bella'] | GOOD JUMPER by PEDROJETTI,BELLA
+     P1  8:46 away  shot    ['Beirne, Hunter'] | MISS JUMPER by BEIRNE,HUNTER
+     P1  8:46 home  reb     ['Wells,Ciona'] | REBOUND DEF by WELLS,CIONA
+     P1  8:29 home  shot    ['Vaifanua,Enid'] | MISS JUMPER by VAIFANUA,ENID
+     P1  8:29 away  reb     ['Beirne, Hunter'] | REBOUND DEF by BEIRNE,HUNTER
+     P1  8:23 away  shot    ['Beirne, Hunter'] | GOOD LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:23 away  ast     ['Bishop, Emilia'] | ASSIST by BISHOP,EMILIA
+     P1  8:11 home  shot    ['Wells,Ciona'] | MISS JUMPER by WELLS,CIONA
+     P1  8:11 away  reb     ['Beirne, Hunter'] | REBOUND DEF by BEIRNE,HUNTER
+  38 segments covering 40.0 min; 3 lineup issues
+     - P4 away: 6 players inferred on floor at start
+     - P4 461s: Kearns, Layne subbed in but already on floor
+     - P4 461s: repaired away lineup (4 on): +['Ohta, Haylie-Anne'] -[]
+  minutes check (box MIN vs rebuilt):
+     away Beirne, Hunter           box  37.0  rebuilt  37.4
+     away Weatherspoon, Lolo       box  27.0  rebuilt  27.1
+     away Turley, Grace            box  24.0  rebuilt  23.5
+     away Bishop, Emilia           box  10.0  rebuilt  10.0
+     away Kearns, Layne            box  31.0  rebuilt  33.7  <- lineup repair
+     away Rubino, Madison          box  31.0  rebuilt  31.2
+     away Ohta, Haylie-Anne        box  23.0  rebuilt  19.7  <- lineup repair
+     away Mertes, Grace            box   4.0  rebuilt   4.1
+     away Lavigne, Julia           box   8.0  rebuilt   8.4
+     away Leasure, Grace           box   5.0  rebuilt   4.8
+     home Pedrojetti,Bella         box  38.0  rebuilt  38.3
+     home Youngblood,Salma         box  27.0  rebuilt  26.6
+     home Vaifanua,Enid            box  39.0  rebuilt  38.7
+     home Brown,Natalie            box  28.0  rebuilt  29.0
+     home Wells,Ciona              box  37.0  rebuilt  37.2
+     home Thomas,Mya India         box  17.0  rebuilt  16.4
+     home Tau,MilaSarai            box   3.0  rebuilt   2.4
+     home Woods-Singleton,De'Andrea box   9.0  rebuilt   9.1
+     home Niu,Selai                box   2.0  rebuilt   2.0
+  verdict: OK - used in rankings
+
+=== CHECK  https://spufalcons.com/sports/womens-basketball/stats/2024-25/alaska-fairbanks/boxscore/4765
+Seattle Pacific (Seattle Pacific) 73 @ Alas. Fairbanks (Alaska) 67  date=02/20/25
+  away starters: ['Weatherspoon, Lolo', 'Beirne, Hunter', 'Kearns, Layne', 'Rubino, Madison', 'Turley, Grace']
+  away bench   : ['Bishop, Emilia', 'Ohta, Haylie-Anne', 'Leasure, Grace', 'Lavigne, Julia', 'Mertes, Grace']
+  home starters: ['Lomax,Miranda', 'Reimers,Destiny', 'Freeman,Emily', 'Brady,Amelia', 'Pilot,Taylor']
+  home bench   : ['Van Dyke,Jayda', 'Martin,Tristian', 'Clark,Bobbi', 'Tiulana,Taylor']
+  507 events by kind: {'shot': 136, 'sub': 126, 'reb': 92, 'to': 35, 'ast': 29, 'foul': 28, 'ft': 26, 'stl': 16, 'timeout': 10, 'blk': 9}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'UAF', 'Game Score', 'Team Indicator', 'Play']
+     ['09:54', 'MISS LAYUP by TURLEY,GRACE(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by TURLEY,GRACE(in the paint)']
+     ['--', '', '', '', '', 'REBOUND DEF by BRADY,AMELIA', '', '', 'REBOUND DEF by BRADY,AMELIA']
+     ['09:38', '', '', '', '', 'MISS 3PTR by FREEMAN,EMILY', '', '', 'MISS 3PTR by FREEMAN,EMILY']
+  first 15 events:
+     P1  9:54 away  shot    ['Turley, Grace'] | MISS LAYUP by TURLEY,GRACE(in the paint)
+     P1  9:54 home  reb     ['Brady,Amelia'] | REBOUND DEF by BRADY,AMELIA
+     P1  9:38 home  shot    ['Freeman,Emily'] | MISS 3PTR by FREEMAN,EMILY
+     P1  9:38 away  reb     ['Turley, Grace'] | REBOUND DEF by TURLEY,GRACE
+     P1  9:18 away  shot    ['Kearns, Layne'] | GOOD LAYUP by KEARNS,LAYNE(in the paint)
+     P1  9:18 away  ast     ['Turley, Grace'] | ASSIST by TURLEY,GRACE
+     P1  8:59 home  to      ['Lomax,Miranda'] | TURNOVER by LOMAX,MIRANDA
+     P1  8:59 away  stl     ['Weatherspoon, Lolo'] | STEAL by WEATHERSPOON,LOLO
+     P1  8:53 away  shot    ['Beirne, Hunter'] | MISS LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:53 home  reb     ['Lomax,Miranda'] | REBOUND DEF by LOMAX,MIRANDA
+     P1  8:41 home  shot    ['Lomax,Miranda'] | GOOD LAYUP by LOMAX,MIRANDA(in the paint)
+     P1  8:18 away  shot    ['Rubino, Madison'] | GOOD LAYUP by RUBINO,MADISON(in the paint)
+     P1  8:05 home  shot    ['Brady,Amelia'] | MISS LAYUP by BRADY,AMELIA(in the paint)
+     P1  8:05 away  blk     ['Rubino, Madison'] | BLOCK by RUBINO,MADISON
+     P1  8:05 away  reb     [] | REBOUND DEF by TEAM
+  41 segments covering 40.0 min; 2 lineup issues
+     - P3 241s: Martin,Tristian in play but not on floor (BLOCK by MARTIN,TRISTIAN)
+     - P3 192s: repaired home lineup (6 on): +[] -['Martin,Tristian']
+  minutes check (box MIN vs rebuilt):
+     away Weatherspoon, Lolo       box  36.0  rebuilt  36.3
+     away Beirne, Hunter           box  36.0  rebuilt  35.9
+     away Kearns, Layne            box  35.0  rebuilt  35.8
+     away Rubino, Madison          box  29.0  rebuilt  28.8
+     away Turley, Grace            box  32.0  rebuilt  32.0
+     away Bishop, Emilia           box   9.0  rebuilt   8.6
+     away Ohta, Haylie-Anne        box  11.0  rebuilt   9.4  <- lineup repair
+     away Leasure, Grace           box   7.0  rebuilt   8.1
+     away Lavigne, Julia           box   4.0  rebuilt   3.8
+     away Mertes, Grace            box   1.0  rebuilt   1.2
+     home Lomax,Miranda            box  38.0  rebuilt  37.9
+     home Reimers,Destiny          box  36.0  rebuilt  35.7
+     home Freeman,Emily            box  31.0  rebuilt  30.9
+     home Brady,Amelia             box  19.0  rebuilt  17.9
+     home Pilot,Taylor             box  28.0  rebuilt  27.9
+     home Van Dyke,Jayda           box  25.0  rebuilt  25.8
+     home Martin,Tristian          box  12.0  rebuilt  13.7  <- lineup repair
+     home Clark,Bobbi              box   8.0  rebuilt   8.2
+     home Tiulana,Taylor           box   3.0  rebuilt   2.8
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/dominican-calif-/boxscore/5983
+Dominican (Calif.) (Dominican (Calif.)) 67 @ Simon Fraser (Simon Fraser) 77  date=11/02/24
+  away starters: ['Cooper,Abigail', 'San Juan,Alaiyah', 'Linzie,Taylor', 'Salise,Alex', 'Amoroso,Mikayla']
+  away bench   : ['Walker,Adia', 'Perez,Andraya', 'Barnes,Jazmine', 'Cotterill,Julianne', 'Crosswhite,Isobel', 'Alvarado,Alyssa', 'Buchanon-Lamb,Kaylyn']
+  home starters: ['Wisotzki, Sophia', 'Shelvey, Myrlaine', 'Gardner, Makenna', 'Dulai, Arman', 'Quirke, Rilyn']
+  home bench   : ['Tetteh-Wayoe, Kaitlin', 'Bergeron, Sophie', 'Loukes, Rachel', 'Morton, Sophia', 'Neufeld, Bree', 'de Walle, Haley', 'Gill, Sahnya']
+  537 events by kind: {'shot': 123, 'sub': 120, 'reb': 85, 'to': 52, 'ft': 45, 'foul': 40, 'ast': 28, 'stl': 27, 'timeout': 13, 'blk': 4}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'DUC', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'SFU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:46', '', '0', '', '2 (+2)', 'GOOD LAYUP by DULAI,ARMAN(in the paint)', 'SF 0-2 (+2)', '', 'GOOD LAYUP by DULAI,ARMAN(in the paint)']
+     ['09:41', '', '', '', '', 'FOUL by QUIRKE,RILYN', '', '', 'FOUL by QUIRKE,RILYN']
+     ['09:41', 'GOOD FT by COOPER,ABIGAIL', '1', '', '2 (+1)', '', 'DUC 1-2 (+1)', '', 'GOOD FT by COOPER,ABIGAIL']
+  first 15 events:
+     P1  9:46 home  shot    ['Dulai, Arman'] | GOOD LAYUP by DULAI,ARMAN(in the paint)
+     P1  9:41 home  foul    ['Quirke, Rilyn'] | FOUL by QUIRKE,RILYN
+     P1  9:41 away  ft      ['Cooper,Abigail'] | GOOD FT by COOPER,ABIGAIL
+     P1  9:41 away  ft      ['Cooper,Abigail'] | GOOD FT by COOPER,ABIGAIL
+     P1  9:22 home  shot    ['Quirke, Rilyn'] | MISS JUMPER by QUIRKE,RILYN
+     P1  9:22 away  reb     ['Salise,Alex'] | REBOUND DEF by SALISE,ALEX
+     P1  9:16 away  to      ['Salise,Alex'] | TURNOVER by SALISE,ALEX
+     P1  9:05 home  to      [] | TURNOVER by TEAM
+     P1  8:40 away  to      ['Cooper,Abigail'] | TURNOVER by COOPER,ABIGAIL
+     P1  8:40 home  stl     ['Wisotzki, Sophia'] | STEAL by WISOTZKI,SOPHIA
+     P1  8:27 home  to      ['Shelvey, Myrlaine'] | TURNOVER by SHELVEY,MYRLAINE
+     P1  8:27 away  stl     ['Salise,Alex'] | STEAL by SALISE,ALEX
+     P1  8:11 home  foul    ['Wisotzki, Sophia'] | FOUL by WISOTZKI,SOPHIA
+     P1  7:55 home  foul    ['Dulai, Arman'] | FOUL by DULAI,ARMAN
+     P1  7:49 away  shot    ['Cooper,Abigail'] | GOOD JUMPER by COOPER,ABIGAIL(in the paint)
+  40 segments covering 40.0 min; 4 lineup issues
+     - P1 133s: San Juan,Alaiyah in play but not on floor; swapped for Perez,Andraya
+     - P1 129s: San Juan,Alaiyah subbed in but already on floor
+     - P1 129s: repaired away lineup (4 on): +[] -[]
+     - P1 129s: away has 4 on floor
+  minutes check (box MIN vs rebuilt):
+     away Cooper,Abigail           box  32.0  rebuilt  32.6
+     away San Juan,Alaiyah         box  34.0  rebuilt  34.4
+     away Linzie,Taylor            box  20.0  rebuilt  20.4
+     away Salise,Alex              box  36.0  rebuilt  35.1
+     away Amoroso,Mikayla          box  12.0  rebuilt  12.2
+     away Walker,Adia              box  21.0  rebuilt  20.8
+     away Perez,Andraya            box   7.0  rebuilt   5.2  <- lineup repair
+     away Barnes,Jazmine           box   7.0  rebuilt   7.2
+     away Cotterill,Julianne       box   9.0  rebuilt   9.0
+     away Crosswhite,Isobel        box   2.0  rebuilt   2.2
+     away Alvarado,Alyssa          box  10.0  rebuilt   9.7
+     away Buchanon-Lamb,Kaylyn     box  10.0  rebuilt   9.2
+     home Wisotzki, Sophia         box  34.0  rebuilt  35.0
+     home Shelvey, Myrlaine        box  33.0  rebuilt  32.5
+     home Gardner, Makenna         box  32.0  rebuilt  32.8
+     home Dulai, Arman             box  20.0  rebuilt  20.6
+     home Quirke, Rilyn            box  11.0  rebuilt  11.5
+     home Tetteh-Wayoe, Kaitlin    box  20.0  rebuilt  18.7
+     home Bergeron, Sophie         box  26.0  rebuilt  25.8
+     home Loukes, Rachel           box  15.0  rebuilt  14.3
+     home Morton, Sophia           box   3.0  rebuilt   3.4
+     home Neufeld, Bree            box   3.0  rebuilt   2.9
+     home de Walle, Haley          box   2.0  rebuilt   1.7
+     home Gill, Sahnya             box   1.0  rebuilt   0.9
+  verdict: EXCLUDED: 5% of time without exactly 5 per side
+
+=== EXCLUDED  https://athletics.sfu.ca/sports/womens-basketball/stats/2024-25/vanguard-calif-/boxscore/5947
+Vanguard (Vanguard) 71 @ Simon Fraser (Simon Fraser) 77  date=11/08/24
+  away starters: ['Matossian,Sarah', "Si'i,Halle", 'Madsen,Jaryn', 'Schaaf,Emma', 'Hudson,Aryanna']
+  away bench   : ['Simon,Hunter', 'Kubi,Akilah', 'Silva,Alexa', 'Crabtree,Ashlin']
+  home starters: ['Wisotzki, Sophia', 'Shelvey, Myrlaine', 'Gardner, Makenna', 'Quirke, Rilyn', 'Dulai, Arman']
+  home bench   : ['Loukes, Rachel', 'Bergeron, Sophie', 'Tetteh-Wayoe, Kaitlin', 'Neufeld, Bree', 'Tjernagel, Anja']
+  539 events by kind: {'shot': 126, 'sub': 90, 'reb': 79, 'other': 79, 'to': 38, 'ft': 32, 'foul': 31, 'ast': 24, 'stl': 20, 'blk': 10, 'timeout': 10}  periods: [1, 2, 3, 4]
+  warnings: ['final PBP score 55-55 != box 71-77']
+  events with no team: 0
+  unclassified plays: 79
+     F-30263 2-0 (-2)
+     F-30127 2-2 (0)
+     F-30263 5-2 (-3)
+     F-30263 7-2 (-5)
+     F-30127 7-5 (-2)
+     F-30127 7-6 (-1)
+     F-30127 7-7 (0)
+     F-30263 8-7 (-1)
+     F-30263 9-7 (-2)
+     F-30263 11-7 (-4)
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'VAN', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'SFU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:54', '', '', '', '', 'TURNOVER by DULAI,ARMAN', '', '', 'TURNOVER by DULAI,ARMAN']
+     ['09:40', '', '', '', '', "TURNOVER by SI'I,HALLE", '', '', "TURNOVER by SI'I,HALLE"]
+     ['09:26', '', '', '', '', 'MISS 3PTR by WISOTZKI,SOPHIA', '', '', 'MISS 3PTR by WISOTZKI,SOPHIA']
+  first 15 events:
+     P1  9:54 home  to      ['Dulai, Arman'] | TURNOVER by DULAI,ARMAN
+     P1  9:40 away  to      ["Si'i,Halle"] | TURNOVER by SI'I,HALLE
+     P1  9:26 home  shot    ['Wisotzki, Sophia'] | MISS 3PTR by WISOTZKI,SOPHIA
+     P1  9:26 home  reb     ['Dulai, Arman'] | REBOUND OFF by DULAI,ARMAN
+     P1  9:23 home  to      ['Dulai, Arman'] | TURNOVER by DULAI,ARMAN
+     P1  9:11 away  to      ['Schaaf,Emma'] | TURNOVER by SCHAAF,EMMA
+     P1  9:11 home  stl     ['Dulai, Arman'] | STEAL by DULAI,ARMAN
+     P1  9:05 home  shot    ['Wisotzki, Sophia'] | MISS LAYUP by WISOTZKI,SOPHIA(in the paint)
+     P1  9:05 away  reb     ['Matossian,Sarah'] | REBOUND DEF by MATOSSIAN,SARAH
+     P1  8:56 away  shot    ['Madsen,Jaryn'] | GOOD JUMPER by MADSEN,JARYN
+     P1  8:56 away  other   [] | F-30263 2-0 (-2)
+     P1  8:50 home  shot    ['Wisotzki, Sophia'] | GOOD LAYUP by WISOTZKI,SOPHIA(fastbreak)(in the paint)
+     P1  8:50 home  other   [] | F-30127 2-2 (0)
+     P1  8:32 away  shot    ['Madsen,Jaryn'] | GOOD 3PTR by MADSEN,JARYN
+     P1  8:32 away  other   [] | F-30263 5-2 (-3)
+  26 segments covering 40.0 min; 1 lineup issues
+     - final PBP score 55-55 != box 71-77
+  minutes check (box MIN vs rebuilt):
+     away Matossian,Sarah          box  40.0  rebuilt  40.0
+     away Si'i,Halle               box  30.0  rebuilt  30.3
+     away Madsen,Jaryn             box  25.0  rebuilt  24.9
+     away Schaaf,Emma              box  28.0  rebuilt  28.7
+     away Hudson,Aryanna           box  21.0  rebuilt  21.0
+     away Simon,Hunter             box  11.0  rebuilt  11.6
+     away Kubi,Akilah              box  17.0  rebuilt  16.9
+     away Silva,Alexa              box  22.0  rebuilt  21.4
+     away Crabtree,Ashlin          box   6.0  rebuilt   5.2
+     home Wisotzki, Sophia         box  35.0  rebuilt  34.7
+     home Shelvey, Myrlaine        box  32.0  rebuilt  32.1
+     home Gardner, Makenna         box  37.0  rebuilt  36.7
+     home Quirke, Rilyn            box  14.0  rebuilt  13.6
+     home Dulai, Arman             box  21.0  rebuilt  21.5
+     home Loukes, Rachel           box  31.0  rebuilt  31.6
+     home Bergeron, Sophie         box  21.0  rebuilt  21.4
+     home Tetteh-Wayoe, Kaitlin    box   4.0  rebuilt   3.4
+     home Neufeld, Bree            box   4.0  rebuilt   4.1
+     home Tjernagel, Anja          box   1.0  rebuilt   0.9
+  verdict: EXCLUDED: final PBP score doesn't match box score
+
+=== CHECK  https://wouwolves.com/sports/womens-basketball/stats/2024-25/corban-university-ore-/boxscore/6599
+Corban (Corban) 70 @ Western Ore. (Western Oregon) 74  date=11/15/24
+  away starters: ['Younker,Tori', 'Bennett,Lizzy', 'Albrecht,Jenna', 'Hodnett,Madison', 'Jensen,Mandie']
+  away bench   : ['Wyllie,Alyssa', 'Hoard,Teayona', 'Van De Riet,Sevannah', 'LaVergne,Gemma', 'Peterson,Nina', 'Yost,Tayla']
+  home starters: ['Vaifanua, Enid', 'Pedrojetti, Bella', 'Brown, Natalie', 'Youngblood, Salma', 'Niu, Selai']
+  home bench   : ['Tau, MilaSarai', 'Wells, Ciona', 'Gluvic,Violeta']
+  586 events by kind: {'sub': 170, 'shot': 148, 'reb': 111, 'ft': 37, 'foul': 36, 'to': 29, 'ast': 25, 'stl': 15, 'timeout': 12, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'Corban', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WOU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:47', '', '0', '', '3 (+3)', 'GOOD 3PTR by PEDROJETTI,BELLA', 'WOU 0-3 (+3)', '', 'GOOD 3PTR by PEDROJETTI,BELLA']
+     ['--', '', '', '', '', 'ASSIST by VAIFANUA,ENID', '', '', 'ASSIST by VAIFANUA,ENID']
+     ['09:32', 'GOOD JUMPER by HODNETT,MADISON', '2', '', '3 (+1)', '', 'Corban 2-3 (+1)', '', 'GOOD JUMPER by HODNETT,MADISON']
+  first 15 events:
+     P1  9:47 home  shot    ['Pedrojetti, Bella'] | GOOD 3PTR by PEDROJETTI,BELLA
+     P1  9:47 home  ast     ['Vaifanua, Enid'] | ASSIST by VAIFANUA,ENID
+     P1  9:32 away  shot    ['Hodnett,Madison'] | GOOD JUMPER by HODNETT,MADISON
+     P1  9:32 away  ast     ['Younker,Tori'] | ASSIST by YOUNKER,TORI
+     P1  9:19 home  shot    ['Pedrojetti, Bella'] | MISS LAYUP by PEDROJETTI,BELLA(in the paint)
+     P1  9:19 away  reb     ['Hodnett,Madison'] | REBOUND DEF by HODNETT,MADISON
+     P1  9:06 away  shot    ['Albrecht,Jenna'] | MISS JUMPER by ALBRECHT,JENNA(in the paint)
+     P1  9:06 home  reb     ['Vaifanua, Enid'] | REBOUND DEF by VAIFANUA,ENID
+     P1  8:57 home  shot    ['Youngblood, Salma'] | GOOD 3PTR by YOUNGBLOOD,SALMA
+     P1  8:57 home  ast     ['Brown, Natalie'] | ASSIST by BROWN,NATALIE
+     P1  8:38 away  shot    ['Hodnett,Madison'] | MISS JUMPER by HODNETT,MADISON
+     P1  8:38 home  reb     ['Brown, Natalie'] | REBOUND DEF by BROWN,NATALIE
+     P1  8:27 home  shot    ['Vaifanua, Enid'] | MISS JUMPER by VAIFANUA,ENID
+     P1  8:27 away  reb     ['Albrecht,Jenna'] | REBOUND DEF by ALBRECHT,JENNA
+     P1  8:18 home  foul    ['Niu, Selai'] | FOUL by NIU,SELAI
+  49 segments covering 40.0 min; 3 lineup issues
+     - P1 7s: Pedrojetti, Bella in play but not on floor; swapped for Youngblood, Salma
+     - P4 home: 6 players inferred on floor at start
+     - P4 76s: Pedrojetti, Bella in play but not on floor; swapped for Wells, Ciona
+  minutes check (box MIN vs rebuilt):
+     away Younker,Tori             box  25.0  rebuilt  24.7
+     away Bennett,Lizzy            box  21.0  rebuilt  20.9
+     away Albrecht,Jenna           box  24.0  rebuilt  23.9
+     away Hodnett,Madison          box  14.0  rebuilt  13.7
+     away Jensen,Mandie            box   8.0  rebuilt   8.5
+     away Wyllie,Alyssa            box  29.0  rebuilt  29.4
+     away Hoard,Teayona            box  16.0  rebuilt  15.6
+     away Van De Riet,Sevannah     box  20.0  rebuilt  20.4
+     away LaVergne,Gemma           box  18.0  rebuilt  18.1
+     away Peterson,Nina            box   9.0  rebuilt   8.6
+     away Yost,Tayla               box  16.0  rebuilt  16.3
+     home Vaifanua, Enid           box  37.0  rebuilt  37.0
+     home Pedrojetti, Bella        box  20.0  rebuilt  27.4  <-- off (parsing problem?)
+     home Brown, Natalie           box  33.0  rebuilt  31.9
+     home Youngblood, Salma        box  31.0  rebuilt  30.7
+     home Niu, Selai               box  21.0  rebuilt  20.9
+     home Tau, MilaSarai           box  18.0  rebuilt  17.0
+     home Wells, Ciona             box  30.0  rebuilt  27.3  <- lineup repair
+     home Gluvic,Violeta           box  10.0  rebuilt   7.8  <- lineup repair
+  verdict: OK - used in rankings
+
+=== EXCLUDED  https://wouwolves.com/sports/womens-basketball/stats/2024-25/saint-martins-university/boxscore/6587
+Western Ore. (Western Oregon) 53 @ Saint Martin's (Saint Martin's) 59  date=01/18/25
+  away starters: ['Vaifanua, Enid', 'Youngblood, Salma', 'Wells, Ciona', 'Brown, Natalie', 'Niu, Selai']
+  away bench   : ['Thomas, Mya India', "Woods-Singleton, De'Andrea", 'Tau, MilaSarai', 'Badonie, Brianna']
+  home starters: ['Rios,Kiana', 'Travis,Jada', 'Brown,Madelyn', 'Smith,Keeli Jade', 'Lamet,Sarah']
+  home bench   : ['Booster,Kasey', 'Reed,Iternite', 'Oaster,Avery', 'Hatchett,Mya']
+  486 events by kind: {'sub': 126, 'shot': 106, 'reb': 85, 'foul': 42, 'ft': 40, 'to': 33, 'ast': 24, 'stl': 20, 'timeout': 7, 'blk': 3}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'WOU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'SM', 'Game Score', 'Team Indicator', 'Play']
+     ['09:44', '', '', '', '', 'MISS LAYUP by RIOS,KIANA(in the paint)', '', '', 'MISS LAYUP by RIOS,KIANA(in the paint)']
+     ['--', 'REBOUND DEF by YOUNGBLOOD,SALMA', '', '', '', '', '', '', 'REBOUND DEF by YOUNGBLOOD,SALMA']
+     ['09:29', 'GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)', '2 (+2)', '', '0', '', 'WOU 2-0 (+2)', '', 'GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)']
+  first 15 events:
+     P1  9:44 home  shot    ['Rios,Kiana'] | MISS LAYUP by RIOS,KIANA(in the paint)
+     P1  9:44 away  reb     ['Youngblood, Salma'] | REBOUND DEF by YOUNGBLOOD,SALMA
+     P1  9:29 away  shot    ['Youngblood, Salma'] | GOOD LAYUP by YOUNGBLOOD,SALMA(in the paint)
+     P1  9:29 away  ast     ['Wells, Ciona'] | ASSIST by WELLS,CIONA
+     P1  9:20 home  to      ['Travis,Jada'] | TURNOVER by TRAVIS,JADA
+     P1  8:50 away  shot    ['Youngblood, Salma'] | MISS LAYUP by YOUNGBLOOD,SALMA(in the paint)
+     P1  8:50 away  reb     ['Niu, Selai'] | REBOUND OFF by NIU,SELAI
+     P1  8:43 away  shot    ['Niu, Selai'] | MISS TIPIN by NIU,SELAI(in the paint)
+     P1  8:43 home  reb     ['Smith,Keeli Jade'] | REBOUND DEF by SMITH,KEELI JADE
+     P1  8:29 home  shot    ['Smith,Keeli Jade'] | MISS 3PTR by SMITH,KEELI JADE
+     P1  8:29 away  reb     ['Youngblood, Salma'] | REBOUND DEF by YOUNGBLOOD,SALMA
+     P1  8:07 away  shot    ['Niu, Selai'] | GOOD LAYUP by NIU,SELAI(in the paint)
+     P1  8:07 away  ast     ['Wells, Ciona'] | ASSIST by WELLS,CIONA
+     P1  7:42 home  shot    ['Travis,Jada'] | MISS 3PTR by TRAVIS,JADA
+     P1  7:42 away  reb     ['Vaifanua, Enid'] | REBOUND DEF by VAIFANUA,ENID
+  42 segments covering 40.0 min; 14 lineup issues
+     - P1 204s: Woods-Singleton, De'Andrea in play but not on floor; swapped for Wells, Ciona
+     - P1 165s: Woods-Singleton, De'Andrea subbed in but already on floor
+     - P1 165s: repaired away lineup (4 on): +[] -[]
+     - P1 165s: away has 4 on floor
+     - P1 97s: repaired away lineup (4 on): +[] -[]
+     - P1 97s: away has 4 on floor
+     - P1 58s: repaired away lineup (4 on): +[] -[]
+     - P1 58s: away has 4 on floor
+     - P1 33s: repaired away lineup (4 on): +[] -[]
+     - P1 33s: away has 4 on floor
+     - P1 4s: repaired away lineup (4 on): +[] -[]
+     - P1 4s: away has 4 on floor
+     - P3 71s: Booster,Kasey subbed in but already on floor
+     - P3 71s: Lamet,Sarah subbed out but not on floor
+  minutes check (box MIN vs rebuilt):
+     away Vaifanua, Enid           box  36.0  rebuilt  36.4
+     away Youngblood, Salma        box  36.0  rebuilt  36.0
+     away Wells, Ciona             box  39.0  rebuilt  35.3  <- lineup repair
+     away Brown, Natalie           box  20.0  rebuilt  19.7
+     away Niu, Selai               box  15.0  rebuilt  15.6
+     away Thomas, Mya India        box  33.0  rebuilt  32.4
+     away Woods-Singleton, De'Andrea box  14.0  rebuilt  14.5
+     away Tau, MilaSarai           box   7.0  rebuilt   7.0
+     home Rios,Kiana               box  31.0  rebuilt  29.7
+     home Travis,Jada              box  38.0  rebuilt  37.3
+     home Brown,Madelyn            box  28.0  rebuilt  27.8
+     home Smith,Keeli Jade         box  15.0  rebuilt  14.9
+     home Lamet,Sarah              box  20.0  rebuilt  20.1
+     home Booster,Kasey            box  22.0  rebuilt  22.4
+     home Reed,Iternite            box  24.0  rebuilt  24.9
+     home Oaster,Avery             box  20.0  rebuilt  20.0
+     home Hatchett,Mya             box   2.0  rebuilt   2.9
+  verdict: EXCLUDED: 7% of time without exactly 5 per side
+
+=== CHECK  https://wouwolves.com/sports/womens-basketball/stats/2024-25/seattle-pacific-university/boxscore/6592
+Seattle Pacific (Seattle Pacific) 53 @ Western Ore. (Western Oregon) 58  date=02/06/25
+  away starters: ['Beirne,Hunter', 'Weatherspoon,Lolo', 'Turley,Grace', 'Bishop,Emilia', 'Kearns,Layne']
+  away bench   : ['Rubino,Madison', 'Ohta,Haylie-Anne', 'Mertes,Grace', 'Lavigne,Julia', 'Leasure,Grace']
+  home starters: ['Pedrojetti, Bella', 'Youngblood, Salma', 'Vaifanua, Enid', 'Brown, Natalie', 'Wells, Ciona']
+  home bench   : ['Thomas, Mya India', 'Tau, MilaSarai', "Woods-Singleton, De'Andrea", 'Niu, Selai', 'Badonie, Brianna']
+  485 events by kind: {'shot': 131, 'reb': 106, 'sub': 106, 'ft': 37, 'foul': 33, 'to': 22, 'ast': 18, 'stl': 11, 'timeout': 11, 'blk': 10}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'SPU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WOU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:56', 'GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)', '2 (+2)', '', '0', '', 'SPU 2-0 (-2)', '', 'GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)']
+     ['--', 'ASSIST by KEARNS,LAYNE', '', '', '', '', '', '', 'ASSIST by KEARNS,LAYNE']
+     ['09:27', '', '', '', '', 'TURNOVER by BROWN,NATALIE', '', '', 'TURNOVER by BROWN,NATALIE']
+  first 15 events:
+     P1  9:56 away  shot    ['Bishop,Emilia'] | GOOD JUMPER by BISHOP,EMILIA(fastbreak)(in the paint)
+     P1  9:56 away  ast     ['Kearns,Layne'] | ASSIST by KEARNS,LAYNE
+     P1  9:27 home  to      ['Brown, Natalie'] | TURNOVER by BROWN,NATALIE
+     P1  9:27 away  stl     ['Bishop,Emilia'] | STEAL by BISHOP,EMILIA
+     P1  9:18 away  shot    ['Weatherspoon,Lolo'] | MISS JUMPER by WEATHERSPOON,LOLO
+     P1  9:18 home  reb     ['Pedrojetti, Bella'] | REBOUND DEF by PEDROJETTI,BELLA
+     P1  9:04 home  shot    ['Pedrojetti, Bella'] | GOOD JUMPER by PEDROJETTI,BELLA
+     P1  8:46 away  shot    ['Beirne,Hunter'] | MISS JUMPER by BEIRNE,HUNTER
+     P1  8:46 home  reb     ['Wells, Ciona'] | REBOUND DEF by WELLS,CIONA
+     P1  8:29 home  shot    ['Vaifanua, Enid'] | MISS JUMPER by VAIFANUA,ENID
+     P1  8:29 away  reb     ['Beirne,Hunter'] | REBOUND DEF by BEIRNE,HUNTER
+     P1  8:23 away  shot    ['Beirne,Hunter'] | GOOD LAYUP by BEIRNE,HUNTER(in the paint)
+     P1  8:23 away  ast     ['Bishop,Emilia'] | ASSIST by BISHOP,EMILIA
+     P1  8:11 home  shot    ['Wells, Ciona'] | MISS JUMPER by WELLS,CIONA
+     P1  8:11 away  reb     ['Beirne,Hunter'] | REBOUND DEF by BEIRNE,HUNTER
+  38 segments covering 40.0 min; 3 lineup issues
+     - P4 away: 6 players inferred on floor at start
+     - P4 461s: Kearns,Layne subbed in but already on floor
+     - P4 461s: repaired away lineup (4 on): +['Ohta,Haylie-Anne'] -[]
+  minutes check (box MIN vs rebuilt):
+     away Beirne,Hunter            box  37.0  rebuilt  37.4
+     away Weatherspoon,Lolo        box  27.0  rebuilt  27.1
+     away Turley,Grace             box  24.0  rebuilt  23.5
+     away Bishop,Emilia            box  10.0  rebuilt  10.0
+     away Kearns,Layne             box  31.0  rebuilt  33.7  <- lineup repair
+     away Rubino,Madison           box  31.0  rebuilt  31.2
+     away Ohta,Haylie-Anne         box  23.0  rebuilt  19.7  <- lineup repair
+     away Mertes,Grace             box   4.0  rebuilt   4.1
+     away Lavigne,Julia            box   8.0  rebuilt   8.4
+     away Leasure,Grace            box   5.0  rebuilt   4.8
+     home Pedrojetti, Bella        box  38.0  rebuilt  38.3
+     home Youngblood, Salma        box  27.0  rebuilt  26.6
+     home Vaifanua, Enid           box  39.0  rebuilt  38.7
+     home Brown, Natalie           box  28.0  rebuilt  29.0
+     home Wells, Ciona             box  37.0  rebuilt  37.2
+     home Thomas, Mya India        box  17.0  rebuilt  16.4
+     home Tau, MilaSarai           box   3.0  rebuilt   2.4
+     home Woods-Singleton, De'Andrea box   9.0  rebuilt   9.1
+     home Niu, Selai               box   2.0  rebuilt   2.0
+  verdict: OK - used in rankings
+
+=== CHECK  https://wouwolves.com/sports/womens-basketball/stats/2024-25/university-of-alaska-anchorage/boxscore/6597
+Alas. Anchorage (Alaska Anchorage) 89 @ Western Ore. (Western Oregon) 66  date=02/27/25
+  away starters: ['Rean,Ashlyn', 'Hollingshead,Tori', 'Mack,Elaina', 'Long,Emilia', 'Gamble,Jaisa']
+  away bench   : ['Evans,Jazzpher', 'Koehne,Hedda', "Alexander,Ja'Niah"]
+  home starters: ['Vaifanua, Enid', 'Pedrojetti, Bella', 'Brown, Natalie', 'Youngblood, Salma', 'Wells, Ciona']
+  home bench   : ['Badonie, Brianna', "Woods-Singleton, De'Andrea", 'Thomas, Mya India', 'Tau, MilaSarai', 'Niu, Selai']
+  520 events by kind: {'sub': 158, 'shot': 132, 'reb': 81, 'ft': 37, 'ast': 29, 'foul': 28, 'to': 25, 'stl': 16, 'timeout': 8, 'blk': 6}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'UAA', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WOU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:47', 'TURNOVER by GAMBLE,JAISA', '', '', '', '', '', '', 'TURNOVER by GAMBLE,JAISA']
+     ['09:47', '', '', '', '', 'STEAL by WELLS,CIONA', '', '', 'STEAL by WELLS,CIONA']
+     ['09:22', '', '0', '', '2 (+2)', 'GOOD LAYUP by BROWN,NATALIE(in the paint)', 'WOU 0-2 (+2)', '', 'GOOD LAYUP by BROWN,NATALIE(in the paint)']
+  first 15 events:
+     P1  9:47 away  to      ['Gamble,Jaisa'] | TURNOVER by GAMBLE,JAISA
+     P1  9:47 home  stl     ['Wells, Ciona'] | STEAL by WELLS,CIONA
+     P1  9:22 home  shot    ['Brown, Natalie'] | GOOD LAYUP by BROWN,NATALIE(in the paint)
+     P1  9:22 home  ast     ['Wells, Ciona'] | ASSIST by WELLS,CIONA
+     P1  9:04 away  shot    ['Gamble,Jaisa'] | GOOD JUMPER by GAMBLE,JAISA
+     P1  9:04 away  ast     ['Long,Emilia'] | ASSIST by LONG,EMILIA
+     P1  8:56 home  to      ['Vaifanua, Enid'] | TURNOVER by VAIFANUA,ENID
+     P1  8:56 away  stl     ['Gamble,Jaisa'] | STEAL by GAMBLE,JAISA
+     P1  8:51 away  shot    ['Rean,Ashlyn'] | GOOD LAYUP by REAN,ASHLYN(fastbreak)(in the paint)
+     P1  8:51 away  ast     ['Gamble,Jaisa'] | ASSIST by GAMBLE,JAISA
+     P1  8:37 home  to      ['Wells, Ciona'] | TURNOVER by WELLS,CIONA
+     P1  8:37 away  stl     ['Gamble,Jaisa'] | STEAL by GAMBLE,JAISA
+     P1  8:34 away  shot    ['Gamble,Jaisa'] | GOOD LAYUP by GAMBLE,JAISA(fastbreak)(in the paint)
+     P1  8:34 away  ast     ['Hollingshead,Tori'] | ASSIST by HOLLINGSHEAD,TORI
+     P1  8:16 home  shot    ['Wells, Ciona'] | MISS 3PTR by WELLS,CIONA
+  47 segments covering 40.0 min; 1 lineup issues
+     - P3 91s: Alexander,Ja'Niah in play but not on floor; swapped for Evans,Jazzpher
+  minutes check (box MIN vs rebuilt):
+     away Rean,Ashlyn              box  38.0  rebuilt  37.4
+     away Hollingshead,Tori        box  21.0  rebuilt  20.5
+     away Mack,Elaina              box  23.0  rebuilt  22.9
+     away Long,Emilia              box  27.0  rebuilt  28.0
+     away Gamble,Jaisa             box  26.0  rebuilt  26.0
+     away Evans,Jazzpher           box  29.0  rebuilt  27.0  <- lineup repair
+     away Koehne,Hedda             box  22.0  rebuilt  22.1
+     away Alexander,Ja'Niah        box  14.0  rebuilt  16.1  <- lineup repair
+     home Vaifanua, Enid           box  36.0  rebuilt  36.2
+     home Pedrojetti, Bella        box  32.0  rebuilt  31.9
+     home Brown, Natalie           box  26.0  rebuilt  25.8
+     home Youngblood, Salma        box  30.0  rebuilt  30.2
+     home Wells, Ciona             box  38.0  rebuilt  38.0
+     home Badonie, Brianna         box  12.0  rebuilt  11.9
+     home Woods-Singleton, De'Andrea box   6.0  rebuilt   6.7
+     home Thomas, Mya India        box  12.0  rebuilt  12.1
+     home Tau, MilaSarai           box   4.0  rebuilt   3.4
+     home Niu, Selai               box   4.0  rebuilt   3.7
+  verdict: OK - used in rankings
+
+=== CHECK  https://wwuvikings.com/sports/womens-basketball/stats/2024-25/azusa-pacific/boxscore/9863
+Azusa Pacific (Azusa Pacific) 88 @ Western Washington (Western Washington) 77  date=11/15/24
+  away starters: ['Sayoc,Audrey', 'Heimburger,Kelly', 'Kirkman,Amayah', 'Jones,Lauren', 'Falcocchia,Rome']
+  away bench   : ['Belquist,Sabrina', 'Mitchell,Elyse', 'Hani,Sydney', 'Roderick,Rachel', 'Pierce,Mia']
+  home starters: ['Grandbois, Maddy', 'Oberg, Mason', 'Wikstrom, Olivia', 'Deaver, Alyson', 'Dykstra, Demi']
+  home bench   : ['Watts, Jadyn', 'Arosemena, Jaylyn', 'Brockman, Ellee', 'Size, CC']
+  492 events by kind: {'shot': 131, 'sub': 130, 'reb': 75, 'to': 34, 'ast': 32, 'foul': 31, 'ft': 26, 'stl': 19, 'timeout': 8, 'blk': 6}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'APU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'WWU', 'Game Score', 'Team Indicator', 'Play']
+     ['09:39', 'MISS 3PTR by KIRKMAN,AMAYAH', '', '', '', '', '', '', 'MISS 3PTR by KIRKMAN,AMAYAH']
+     ['--', 'REBOUND OFF by TEAM', '', '', '', '', '', '', 'REBOUND OFF by TEAM']
+     ['09:25', 'MISS LAYUP by JONES,LAUREN(in the paint)', '', '', '', '', '', '', 'MISS LAYUP by JONES,LAUREN(in the paint)']
+  first 15 events:
+     P1  9:39 away  shot    ['Kirkman,Amayah'] | MISS 3PTR by KIRKMAN,AMAYAH
+     P1  9:39 away  reb     [] | REBOUND OFF by TEAM
+     P1  9:25 away  shot    ['Jones,Lauren'] | MISS LAYUP by JONES,LAUREN(in the paint)
+     P1  9:25 home  reb     ['Oberg, Mason'] | REBOUND DEF by OBERG,MASON
+     P1  9:16 home  shot    ['Wikstrom, Olivia'] | GOOD 3PTR by WIKSTROM,OLIVIA
+     P1  8:52 away  shot    ['Heimburger,Kelly'] | MISS JUMPER by HEIMBURGER,KELLY(in the paint)
+     P1  8:52 home  blk     ['Dykstra, Demi'] | BLOCK by DYKSTRA,DEMI
+     P1  8:52 home  reb     ['Grandbois, Maddy'] | REBOUND DEF by GRANDBOIS,MADDY
+     P1  8:44 away  foul    ['Jones,Lauren'] | FOUL by JONES,LAUREN
+     P1  8:38 home  shot    ['Dykstra, Demi'] | GOOD JUMPER by DYKSTRA,DEMI
+     P1  8:15 away  to      ['Heimburger,Kelly'] | TURNOVER by HEIMBURGER,KELLY
+     P1  8:15 home  stl     ['Wikstrom, Olivia'] | STEAL by WIKSTROM,OLIVIA
+     P1  7:54 home  shot    ['Deaver, Alyson'] | MISS LAYUP by DEAVER,ALYSON(in the paint)
+     P1  7:54 home  reb     ['Wikstrom, Olivia'] | REBOUND OFF by WIKSTROM,OLIVIA
+     P1  7:51 home  shot    ['Wikstrom, Olivia'] | GOOD JUMPER by WIKSTROM,OLIVIA(in the paint)
+  39 segments covering 40.0 min; 0 lineup issues
+  minutes check (box MIN vs rebuilt):
+     away Sayoc,Audrey             box  38.0  rebuilt  38.2
+     away Heimburger,Kelly         box  28.0  rebuilt  27.5
+     away Kirkman,Amayah           box  31.0  rebuilt  31.2
+     away Jones,Lauren             box  28.0  rebuilt  27.2
+     away Falcocchia,Rome          box  19.0  rebuilt  17.4  <- lineup repair
+     away Belquist,Sabrina         box  15.0  rebuilt  16.2
+     away Mitchell,Elyse           box  11.0  rebuilt  11.9
+     away Hani,Sydney              box  16.0  rebuilt  16.4
+     away Roderick,Rachel          box  10.0  rebuilt  10.7
+     away Pierce,Mia               box   4.0  rebuilt   3.1
+     home Grandbois, Maddy         box  36.0  rebuilt  36.4
+     home Oberg, Mason             box  38.0  rebuilt  38.3
+     home Wikstrom, Olivia         box  39.0  rebuilt  39.0
+     home Deaver, Alyson           box  29.0  rebuilt  29.4
+     home Dykstra, Demi            box  31.0  rebuilt  31.4
+     home Watts, Jadyn             box  23.0  rebuilt  21.5  <- lineup repair
+     home Arosemena, Jaylyn        box   3.0  rebuilt   2.4
+     home Brockman, Ellee          box   1.0  rebuilt   1.2
+  verdict: OK - used in rankings
+
+=== CHECK  https://wwuvikings.com/sports/womens-basketball/stats/2024-25/central-washington/boxscore/9880
+Western Washington (Western Washington) 63 @ Central Washington (Central Washington) 74  date=02/06/25
+  away starters: ['Deaver, Alyson', 'Oberg, Mason', 'Wikstrom, Olivia', 'Dykstra, Demi', 'Grandbois, Maddy']
+  away bench   : ['Watts, Jadyn', 'Stump, Libby', 'Brockman, Ellee']
+  home starters: ['Huerta,Sunny', 'Cai,Asher', 'Sims,Capri', 'Smith,Malia', 'Blodgett,Shelby']
+  home bench   : ['Coronado,Annalee', 'Marsh,Keira', 'Finch,Aliyah', 'Leishman,Rylee', 'Shaw,Emily']
+  435 events by kind: {'shot': 112, 'sub': 110, 'reb': 65, 'foul': 32, 'to': 29, 'ft': 27, 'ast': 26, 'stl': 14, 'blk': 12, 'timeout': 8}  periods: [1, 2, 3, 4]
+  warnings: []
+  events with no team: 0
+  unclassified plays: 0
+  substitution lines naming no known player: 0
+  raw cells of first 4 play-by-play rows (to check the page layout):
+     ['Time Remaining', 'WWU', 'Away Team Score', 'Play Team Indicator', 'Home Team Score', 'CentWA', 'Game Score', 'Team Indicator', 'Play']
+     ['09:38', 'GOOD 3PTR by WIKSTROM,OLIVIA', '3 (+3)', '', '0', '', 'WWU 3-0 (+3)', '', 'GOOD 3PTR by WIKSTROM,OLIVIA']
+     ['--', 'ASSIST by OBERG,MASON', '', '', '', '', '', '', 'ASSIST by OBERG,MASON']
+     ['09:09', '', '', '', '', 'MISS LAYUP by HUERTA,SUNNY(in the paint)', '', '', 'MISS LAYUP by HUERTA,SUNNY(in the paint)']
+  first 15 events:
+     P1  9:38 away  shot    ['Wikstrom, Olivia'] | GOOD 3PTR by WIKSTROM,OLIVIA
+     P1  9:38 away  ast     ['Oberg, Mason'] | ASSIST by OBERG,MASON
+     P1  9:09 home  shot    ['Huerta,Sunny'] | MISS LAYUP by HUERTA,SUNNY(in the paint)
+     P1  9:09 home  reb     ['Sims,Capri'] | REBOUND OFF by SIMS,CAPRI
+     P1  9:05 home  to      ['Smith,Malia'] | TURNOVER by SMITH,MALIA
+     P1  8:53 away  shot    ['Wikstrom, Olivia'] | MISS LAYUP by WIKSTROM,OLIVIA(in the paint)
+     P1  8:53 home  reb     ['Sims,Capri'] | REBOUND DEF by SIMS,CAPRI
+     P1  8:43 home  shot    ['Blodgett,Shelby'] | GOOD LAYUP by BLODGETT,SHELBY(in the paint)
+     P1  8:43 home  ast     ['Smith,Malia'] | ASSIST by SMITH,MALIA
+     P1  8:31 away  shot    ['Deaver, Alyson'] | MISS LAYUP by DEAVER,ALYSON(in the paint)
+     P1  8:31 home  reb     ['Sims,Capri'] | REBOUND DEF by SIMS,CAPRI
+     P1  8:20 home  shot    ['Blodgett,Shelby'] | GOOD LAYUP by BLODGETT,SHELBY(in the paint)
+     P1  8:20 home  ast     ['Cai,Asher'] | ASSIST by CAI,ASHER
+     P1  8:07 away  shot    ['Deaver, Alyson'] | GOOD LAYUP by DEAVER,ALYSON(in the paint)
+     P1  7:56 home  shot    ['Huerta,Sunny'] | MISS LAYUP by HUERTA,SUNNY(in the paint)
+  38 segments covering 40.0 min; 1 lineup issues
+     - P1 247s: Watts, Jadyn in play but not on floor; swapped for Stump, Libby
+  minutes check (box MIN vs rebuilt):
+     away Deaver, Alyson           box  28.0  rebuilt  26.1  <- lineup repair
+     away Oberg, Mason             box  34.0  rebuilt  34.4
+     away Wikstrom, Olivia         box  29.0  rebuilt  28.5
+     away Dykstra, Demi            box  38.0  rebuilt  37.4
+     away Grandbois, Maddy         box  38.0  rebuilt  37.5
+     away Watts, Jadyn             box  13.0  rebuilt  16.2  <- lineup repair
+     away Stump, Libby             box  19.0  rebuilt  18.4
+     away Brockman, Ellee          box   1.0  rebuilt   1.4
+     home Huerta,Sunny             box  40.0  rebuilt  40.0
+     home Cai,Asher                box  39.0  rebuilt  39.1
+     home Sims,Capri               box  30.0  rebuilt  29.7
+     home Smith,Malia              box  29.0  rebuilt  30.1
+     home Blodgett,Shelby          box  11.0  rebuilt  11.1
+     home Coronado,Annalee         box  26.0  rebuilt  25.8
+     home Marsh,Keira              box  11.0  rebuilt   9.9
+     home Finch,Aliyah             box  10.0  rebuilt  10.3
+     home Leishman,Rylee           box   3.0  rebuilt   3.1
+     home Shaw,Emily               box   1.0  rebuilt   0.9
+  verdict: OK - used in rankings

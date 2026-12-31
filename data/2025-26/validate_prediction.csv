@@ -1,0 +1,5 @@
+model,games,margin_rmse,margin_corr,winner_correct_pct,stint_mse
+league average + home court,93,23.03,,51.6,6113.4
+team-only model,93,15.26,0.754,76.3,5974.9
+RAPM (default),93,15.52,0.741,79.6,5950.5
+"RAPM, team-centered (--model team)",93,15.46,0.743,79.6,5950.3

@@ -1,0 +1,91 @@
+stat,label,season,level
+off_rtg,Offensive rating (pts/100),2017-18,94.582
+off_rtg,Offensive rating (pts/100),2018-19,96.653
+off_rtg,Offensive rating (pts/100),2019-20,92.085
+off_rtg,Offensive rating (pts/100),2021-22,91.766
+off_rtg,Offensive rating (pts/100),2022-23,93.214
+off_rtg,Offensive rating (pts/100),2023-24,92.041
+off_rtg,Offensive rating (pts/100),2024-25,91.788
+off_rtg,Offensive rating (pts/100),2025-26,91.761
+off_rtg,Offensive rating (pts/100),2026-27,92.173
+exec_efg,eFG%,2017-18,45.989
+exec_efg,eFG%,2018-19,47.34
+exec_efg,eFG%,2019-20,45.684
+exec_efg,eFG%,2021-22,44.851
+exec_efg,eFG%,2022-23,45.772
+exec_efg,eFG%,2023-24,45.461
+exec_efg,eFG%,2024-25,45.237
+exec_efg,eFG%,2025-26,44.605
+exec_efg,eFG%,2026-27,44.181
+exec_tov_pct,Turnover %,2017-18,22.195
+exec_tov_pct,Turnover %,2018-19,22.008
+exec_tov_pct,Turnover %,2019-20,21.604
+exec_tov_pct,Turnover %,2021-22,22.003
+exec_tov_pct,Turnover %,2022-23,21.6
+exec_tov_pct,Turnover %,2023-24,22.354
+exec_tov_pct,Turnover %,2024-25,22.775
+exec_tov_pct,Turnover %,2025-26,22.846
+exec_tov_pct,Turnover %,2026-27,22.448
+oreb_pct,Off. rebound %,2017-18,31.357
+oreb_pct,Off. rebound %,2018-19,31.877
+oreb_pct,Off. rebound %,2019-20,28.902
+oreb_pct,Off. rebound %,2021-22,30.891
+oreb_pct,Off. rebound %,2022-23,29.751
+oreb_pct,Off. rebound %,2023-24,30.565
+oreb_pct,Off. rebound %,2024-25,30.946
+oreb_pct,Off. rebound %,2025-26,31.227
+oreb_pct,Off. rebound %,2026-27,31.843
+ft_rate,FTA per 100 FGA,2017-18,32.539
+ft_rate,FTA per 100 FGA,2018-19,31.424
+ft_rate,FTA per 100 FGA,2019-20,31.105
+ft_rate,FTA per 100 FGA,2021-22,28.47
+ft_rate,FTA per 100 FGA,2022-23,29.349
+ft_rate,FTA per 100 FGA,2023-24,27.666
+ft_rate,FTA per 100 FGA,2024-25,28.705
+ft_rate,FTA per 100 FGA,2025-26,28.56
+ft_rate,FTA per 100 FGA,2026-27,30.73
+fouls100,Fouls by the defense per 100 poss,2017-18,25.663
+fouls100,Fouls by the defense per 100 poss,2018-19,25.404
+fouls100,Fouls by the defense per 100 poss,2019-20,25.26
+fouls100,Fouls by the defense per 100 poss,2021-22,23.573
+fouls100,Fouls by the defense per 100 poss,2022-23,23.506
+fouls100,Fouls by the defense per 100 poss,2023-24,23.222
+fouls100,Fouls by the defense per 100 poss,2024-25,23.538
+fouls100,Fouls by the defense per 100 poss,2025-26,23.34
+fouls100,Fouls by the defense per 100 poss,2026-27,24.917
+three_rate_n,3PA share of shots %,2017-18,30.868
+three_rate_n,3PA share of shots %,2018-19,31.25
+three_rate_n,3PA share of shots %,2019-20,34.289
+three_rate_n,3PA share of shots %,2021-22,31.875
+three_rate_n,3PA share of shots %,2022-23,33.017
+three_rate_n,3PA share of shots %,2023-24,30.988
+three_rate_n,3PA share of shots %,2024-25,32.818
+three_rate_n,3PA share of shots %,2025-26,34.183
+three_rate_n,3PA share of shots %,2026-27,31.779
+rim_rate_n,Rim share of shots %,2017-18,41.137
+rim_rate_n,Rim share of shots %,2018-19,40.094
+rim_rate_n,Rim share of shots %,2019-20,32.481
+rim_rate_n,Rim share of shots %,2021-22,35.199
+rim_rate_n,Rim share of shots %,2022-23,36.042
+rim_rate_n,Rim share of shots %,2023-24,34.107
+rim_rate_n,Rim share of shots %,2024-25,40.39
+rim_rate_n,Rim share of shots %,2025-26,39.702
+rim_rate_n,Rim share of shots %,2026-27,41.696
+mid_rate_n,Midrange share of shots %,2017-18,24.315
+mid_rate_n,Midrange share of shots %,2018-19,24.101
+mid_rate_n,Midrange share of shots %,2019-20,21.509
+mid_rate_n,Midrange share of shots %,2021-22,18.207
+mid_rate_n,Midrange share of shots %,2022-23,16.395
+mid_rate_n,Midrange share of shots %,2023-24,16.738
+mid_rate_n,Midrange share of shots %,2024-25,14.973
+mid_rate_n,Midrange share of shots %,2025-26,14.676
+mid_rate_n,Midrange share of shots %,2026-27,15.353
+pace_n,"Pace (poss/40, close games)",2017-18,72.809
+pace_n,"Pace (poss/40, close games)",2018-19,70.436
+pace_n,"Pace (poss/40, close games)",2019-20,70.608
+pace_n,"Pace (poss/40, close games)",2021-22,72.131
+pace_n,"Pace (poss/40, close games)",2022-23,72.692
+pace_n,"Pace (poss/40, close games)",2023-24,71.954
+pace_n,"Pace (poss/40, close games)",2024-25,72.937
+pace_n,"Pace (poss/40, close games)",2025-26,73.769
+pace_n,"Pace (poss/40, close games)",2026-27,74.044

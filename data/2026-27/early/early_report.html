@@ -1,0 +1,1141 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNAC early-season trends</title><style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--page:#f9f9f7;--ink:#0b0b0b;--ink-2:#52514e;--muted:#898781;
+ --grid:#e1e0d9;--axis:#c3c2b7;--border:rgba(11,11,11,.10);--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;
+ --s4-ink:#0b0b0b;--good:#2a78d6;--bad:#e34948;--mid:#f0efec;
+ --dp1:#d7e6f8;--dp2:#a9c8ee;--dp3:#78a9e4;--dp4:#4b8cdb;--dp5:#2a78d6;
+ --dn1:#f5dcd9;--dn2:#efb5b1;--dn3:#ea8f8b;--dn4:#e66b69;--dn5:#e34948;--cell-ink-light:#0b0b0b;--cell-ink-dark:#ffffff}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;
+ --page:#0d0d0d;--ink:#f0efec;--ink-2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,.10);
+ --s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s4-ink:#0b0b0b;--good:#3987e5;--bad:#e66767;--mid:#383835;
+ --dp1:#36465a;--dp2:#36557e;--dp3:#3765a2;--dp4:#3876c3;--dp5:#3987e5;
+ --dn1:#4a3a39;--dn2:#6a4645;--dn3:#8b5251;--dn4:#ab5e5d;--dn5:#e66767;--cell-ink-light:#f0efec;--cell-ink-dark:#ffffff}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--page:#0d0d0d;--ink:#f0efec;--ink-2:#c3c2b7;
+ --muted:#898781;--grid:#2c2c2a;--axis:#383835;--border:rgba(255,255,255,.10);--s1:#3987e5;--s2:#d95926;--s3:#199e70;
+ --s4:#c98500;--s4-ink:#0b0b0b;--good:#3987e5;--bad:#e66767;--mid:#383835;
+ --dp1:#36465a;--dp2:#36557e;--dp3:#3765a2;--dp4:#3876c3;--dp5:#3987e5;
+ --dn1:#4a3a39;--dn2:#6a4645;--dn3:#8b5251;--dn4:#ab5e5d;--dn5:#e66767;--cell-ink-light:#f0efec;--cell-ink-dark:#ffffff}
+body{margin:0;background:var(--page)}
+.viz-root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--page);padding:24px;
+ max-width:1040px;margin:0 auto}
+h1{font-size:22px;font-weight:600;margin:0 0 4px}h2{font-size:16px;font-weight:600;margin:0 0 2px}
+.sub{color:var(--ink-2);font-size:13px;margin:0 0 14px;line-height:1.45}
+.bar{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:16px 0 20px;font-size:13px;color:var(--ink-2)}
+select,button{font:inherit;color:var(--ink);background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:5px 8px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:18px 18px 12px;margin:0 0 18px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:inherit;fill:var(--ink-2);font-size:11px}
+svg .lbl{fill:var(--ink);font-size:11px}svg .ttl{fill:var(--ink);font-size:12px;font-weight:600}
+svg .muted{fill:var(--muted)}.tick text{font-variant-numeric:tabular-nums}
+.grid{stroke:var(--grid);stroke-width:1}.axis{stroke:var(--axis);stroke-width:1}
+.dot{fill:var(--s1);stroke:var(--surface-1);stroke-width:2}.barp{fill:var(--good)}.barn{fill:var(--bad)}
+.mono{fill:var(--s1)}.z1{fill:var(--s1)}.z2{fill:var(--s2)}.z3{fill:var(--s3)}.z4{fill:var(--s4)}
+.zl{fill:#fff;font-size:10px}.zl4{fill:var(--s4-ink);font-size:10px}
+.dp1{fill:var(--dp1)}.dp2{fill:var(--dp2)}.dp3{fill:var(--dp3)}.dp4{fill:var(--dp4)}.dp5{fill:var(--dp5)}
+.dn1{fill:var(--dn1)}.dn2{fill:var(--dn2)}.dn3{fill:var(--dn3)}.dn4{fill:var(--dn4)}.dn5{fill:var(--dn5)}.d0{fill:var(--mid)}
+.cl{fill:var(--cell-ink-light);font-size:11px;font-variant-numeric:tabular-nums}.cd{fill:var(--cell-ink-dark);font-size:11px;font-variant-numeric:tabular-nums}
+.hit{fill:transparent;cursor:default}
+[data-team]{transition:opacity .15s}.dim{opacity:.18}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin:4px 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+details{margin-top:8px;font-size:12px;color:var(--ink-2)}summary{cursor:pointer}
+table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+th,td{padding:3px 9px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+th{color:var(--ink);font-weight:600}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--ink);border:1px solid var(--border);
+ border-radius:6px;padding:6px 9px;font-size:12px;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.12);display:none;z-index:9;white-space:pre}
+.note{font-size:12px;color:var(--muted);margin:6px 0 0}
+.grid2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 18px}
+@media (max-width:760px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.ring{fill:var(--surface-1);stroke:var(--ink-2);stroke-width:2}
+.rng{stroke:var(--s1);stroke-width:2;stroke-linecap:round;opacity:.55}
+.band{fill:var(--s1);opacity:.14}.ln{fill:none;stroke:var(--s1);stroke-width:2}
+.pj{stroke:var(--ink-2);stroke-width:1.5;stroke-dasharray:4 3}
+.prev{fill:var(--muted)}
+.dz{fill:transparent;stroke:var(--grid);stroke-width:1}.sq1{fill:color-mix(in srgb,var(--ink-2) 22%,var(--surface-1))}.sq2{fill:color-mix(in srgb,var(--ink-2) 30%,var(--surface-1))}
+.sq3{fill:color-mix(in srgb,var(--ink-2) 48%,var(--surface-1))}.sq4{fill:color-mix(in srgb,var(--ink-2) 68%,var(--surface-1))}
+.sq5{fill:color-mix(in srgb,var(--ink-2) 88%,var(--surface-1))}.sqt{fill:var(--surface-1);font-size:11px;font-variant-numeric:tabular-nums}.link{stroke:var(--axis);stroke-width:2}
+.sm{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 14px}
+@media (max-width:900px){.sm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sm4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 14px}
+@media (max-width:900px){.sm4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin:2px 0 8px;align-items:center}
+.key span{display:inline-flex;align-items:center;gap:5px}.key svg{width:auto!important;height:14px;flex:none}
+.callout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:4px 0 18px}
+@media (max-width:760px){.callout{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px 16px}
+.stat b{display:block;font-size:24px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--ink-2)}
+</style></head><body><div class="viz-root">
+<h1>GNAC early-season trends</h1><p class="sub">2026-27, games through 2026-12-05. Built from play-by-play by
+gnac_lineups. Before conference play every game is non-conference, so ratings are adjusted for opponents and lean on
+preseason projections from past GNAC seasons. Hover any mark for details; every chart has a table view.</p>
+<div class="callout"><div class="stat"><b>87</b><span>games built so far</span></div><div class="stat"><b>-3.3</b><span>average non-conference opponent vs an average GNAC team (per 100, ±6.2)</span></div><div class="stat"><b>WWU +21.5</b><span>strongest so far (adjusted)</span></div><div class="stat"><b>WWU +6.9</b><span>furthest above its preseason projection</span></div></div>
+<div class="bar"><label>Highlight a team <select id="hl"><option value="">None</option><option value="Western Washington">Western Washington</option><option value="Central Washington">Central Washington</option><option value="Northwest Nazarene">Northwest Nazarene</option><option value="MSU Billings">MSU Billings</option><option value="Saint Martin&#x27;s">Saint Martin&#x27;s</option><option value="Alaska Anchorage">Alaska Anchorage</option><option value="Western Oregon">Western Oregon</option><option value="Seattle Pacific">Seattle Pacific</option><option value="Simon Fraser">Simon Fraser</option><option value="Alaska">Alaska</option></select></label><button id="theme" type="button">Light / dark</button></div>
+<section class="card"><h2>Team strength now vs preseason</h2><p class="sub">Points per 100 possessions better or worse than an average GNAC team, adjusted for who each team has played and where. Early on, each rating leans on its preseason projection and moves toward the games as they accumulate, so a team far from its projection this early has earned it. “% likely above” is the chance the team is better than projected.</p><div class="key"><span><svg width="14" height="14"><circle class="dot" cx="7" cy="7" r="5"/></svg>now (adjusted)</span><span><svg width="14" height="14"><circle class="ring" cx="7" cy="7" r="4.5"/></svg>preseason projection</span><span><svg width="22" height="14"><line class="rng" x1="2" x2="20" y1="7" y2="7"/></svg>90% range</span></div><svg viewBox="0 0 820 354" role="img" aria-label="Team ratings now vs preseason projection"><line class="grid" x1="265.8" x2="265.8" y1="10" y2="318"/><g class="tick"><text x="265.8" y="332" text-anchor="middle">-20</text></g><line class="grid" x1="401.6" x2="401.6" y1="10" y2="318"/><g class="tick"><text x="401.6" y="332" text-anchor="middle">+0</text></g><line class="grid" x1="537.5" x2="537.5" y1="10" y2="318"/><g class="tick"><text x="537.5" y="332" text-anchor="middle">+20</text></g><line class="axis" x1="401.6" x2="401.6" y1="10" y2="318"/><g data-team="Western Washington" data-tip="Western Washington
+Now +21.5 per 100 (90% range +14.4 to +28.7)
+Preseason projection +14.6
+Offense +12.4, defense +9.2
+Raw net so far +29.0, schedule -1.3
+10 games"><rect class="hit" x="0" y="10.0" width="820" height="30"/><text class="lbl" x="148" y="29.0" text-anchor="end">Western Washington</text><line class="rng" x1="499.4" x2="596.4" y1="25.0" y2="25.0"/><circle class="ring" cx="500.8" cy="25.0" r="5"/><circle class="dot" cx="547.9" cy="25.0" r="6"/><text x="624" y="29.0">+6.9 vs projection · 94% likely above</text></g><g data-team="Central Washington" data-tip="Central Washington
+Now +12.1 per 100 (90% range +5.1 to +19.1)
+Preseason projection +12.5
+Offense +8.4, defense +3.7
+Raw net so far +12.1, schedule +1.2
+11 games"><rect class="hit" x="0" y="40.0" width="820" height="30"/><text class="lbl" x="148" y="59.0" text-anchor="end">Central Washington</text><line class="rng" x1="436.5" x2="531.3" y1="55.0" y2="55.0"/><circle class="ring" cx="486.8" cy="55.0" r="5"/><circle class="dot" cx="483.9" cy="55.0" r="6"/><text x="624" y="59.0">−0.4 vs projection · 46% likely above</text></g><g data-team="Northwest Nazarene" data-tip="Northwest Nazarene
+Now +9.8 per 100 (90% range +2.4 to +17.1)
+Preseason projection +5.2
+Offense +10.7, defense -1.0
+Raw net so far +18.5, schedule -5.6
+9 games"><rect class="hit" x="0" y="70.0" width="820" height="30"/><text class="lbl" x="148" y="89.0" text-anchor="end">Northwest Nazarene</text><line class="rng" x1="418.2" x2="517.6" y1="85.0" y2="85.0"/><circle class="ring" cx="437.2" cy="85.0" r="5"/><circle class="dot" cx="467.9" cy="85.0" r="6"/><text x="624" y="89.0">+4.5 vs projection · 84% likely above</text></g><g data-team="MSU Billings" data-tip="MSU Billings
+Now +8.6 per 100 (90% range +1.6 to +15.6)
+Preseason projection +8.7
+Offense +3.3, defense +5.3
+Raw net so far +7.2, schedule +5.6
+13 games"><rect class="hit" x="0" y="100.0" width="820" height="30"/><text class="lbl" x="148" y="119.0" text-anchor="end">MSU Billings</text><line class="rng" x1="412.4" x2="507.4" y1="115.0" y2="115.0"/><circle class="ring" cx="461.1" cy="115.0" r="5"/><circle class="dot" cx="459.9" cy="115.0" r="6"/><text x="624" y="119.0">−0.2 vs projection · 48% likely above</text></g><g data-team="Saint Martin&#x27;s" data-tip="Saint Martin&#x27;s
+Now +2.1 per 100 (90% range -5.3 to +9.5)
+Preseason projection +9.0
+Offense -1.5, defense +3.6
+Raw net so far -4.3, schedule +3.7
+10 games"><rect class="hit" x="0" y="130.0" width="820" height="30"/><text class="lbl" x="148" y="149.0" text-anchor="end">Saint Martin&#x27;s</text><line class="rng" x1="365.7" x2="466.1" y1="145.0" y2="145.0"/><circle class="ring" cx="462.9" cy="145.0" r="5"/><circle class="dot" cx="415.9" cy="145.0" r="6"/><text x="624" y="149.0">−6.9 vs projection · 6% likely above</text></g><g data-team="Alaska Anchorage" data-tip="Alaska Anchorage
+Now +0.8 per 100 (90% range -6.5 to +8.1)
+Preseason projection +0.3
+Offense +1.4, defense -0.6
+Raw net so far +8.3, schedule -6.5
+14 games"><rect class="hit" x="0" y="160.0" width="820" height="30"/><text class="lbl" x="148" y="179.0" text-anchor="end">Alaska Anchorage</text><line class="rng" x1="357.6" x2="457.0" y1="175.0" y2="175.0"/><circle class="ring" cx="403.8" cy="175.0" r="5"/><circle class="dot" cx="407.3" cy="175.0" r="6"/><text x="624" y="179.0">+0.5 vs projection · 55% likely above</text></g><g data-team="Western Oregon" data-tip="Western Oregon
+Now -3.2 per 100 (90% range -11.9 to +5.4)
+Preseason projection -2.1
+Offense -1.9, defense -1.4
+Raw net so far +15.0, schedule -16.4
+5 games"><rect class="hit" x="0" y="190.0" width="820" height="30"/><text class="lbl" x="148" y="209.0" text-anchor="end">Western Oregon</text><line class="rng" x1="321.0" x2="438.5" y1="205.0" y2="205.0"/><circle class="ring" cx="387.4" cy="205.0" r="5"/><circle class="dot" cx="379.7" cy="205.0" r="6"/><text x="624" y="209.0">−1.1 vs projection · 41% likely above</text></g><g data-team="Seattle Pacific" data-tip="Seattle Pacific
+Now -8.7 per 100 (90% range -16.2 to -1.2)
+Preseason projection -12.5
+Offense -6.5, defense -2.2
+Raw net so far -10.5, schedule +5.1
+8 games"><rect class="hit" x="0" y="220.0" width="820" height="30"/><text class="lbl" x="148" y="239.0" text-anchor="end">Seattle Pacific</text><line class="rng" x1="291.8" x2="393.5" y1="235.0" y2="235.0"/><circle class="ring" cx="316.7" cy="235.0" r="5"/><circle class="dot" cx="342.6" cy="235.0" r="6"/><text x="624" y="239.0">+3.8 vs projection · 80% likely above</text></g><g data-team="Simon Fraser" data-tip="Simon Fraser
+Now -17.0 per 100 (90% range -24.5 to -9.5)
+Preseason projection -4.1
+Offense -10.8, defense -6.2
+Raw net so far -21.8, schedule -1.5
+8 games"><rect class="hit" x="0" y="250.0" width="820" height="30"/><text class="lbl" x="148" y="269.0" text-anchor="end">Simon Fraser</text><line class="rng" x1="235.3" x2="337.4" y1="265.0" y2="265.0"/><circle class="ring" cx="373.5" cy="265.0" r="5"/><circle class="dot" cx="286.3" cy="265.0" r="6"/><text x="624" y="269.0">−12.8 vs projection · 0% likely above</text></g><g data-team="Alaska" data-tip="Alaska
+Now -26.0 per 100 (90% range -33.6 to -18.3)
+Preseason projection -31.7
+Offense -8.3, defense -17.7
+Raw net so far +4.9, schedule -29.4
+8 games"><rect class="hit" x="0" y="280.0" width="820" height="30"/><text class="lbl" x="148" y="299.0" text-anchor="end">Alaska</text><line class="rng" x1="173.6" x2="277.0" y1="295.0" y2="295.0"/><circle class="ring" cx="186.3" cy="295.0" r="5"/><circle class="dot" cx="225.3" cy="295.0" r="6"/><text x="624" y="299.0">+5.7 vs projection · 89% likely above</text></g><text x="385" y="352" text-anchor="middle" class="muted">points per 100 possessions vs an average GNAC team →</text></svg><details><summary>Table view</summary><table><tr><th>Team</th><th>Now</th><th>90% low</th><th>90% high</th><th>Projection</th><th>vs proj.</th><th>% likely above</th><th>Offense</th><th>Defense</th><th>Raw net</th><th>Schedule</th><th>Games</th></tr><tr><td>Western Washington</td><td>21.5</td><td>14.4</td><td>28.7</td><td>14.6</td><td>6.9</td><td>94.5</td><td>12.4</td><td>9.2</td><td>29.0</td><td>-1.3</td><td>10.0</td></tr><tr><td>Central Washington</td><td>12.1</td><td>5.1</td><td>19.1</td><td>12.5</td><td>-0.4</td><td>46.0</td><td>8.4</td><td>3.7</td><td>12.1</td><td>1.2</td><td>11.0</td></tr><tr><td>Northwest Nazarene</td><td>9.8</td><td>2.4</td><td>17.1</td><td>5.2</td><td>4.5</td><td>84.5</td><td>10.7</td><td>-1.0</td><td>18.5</td><td>-5.6</td><td>9.0</td></tr><tr><td>MSU Billings</td><td>8.6</td><td>1.6</td><td>15.6</td><td>8.7</td><td>-0.2</td><td>48.4</td><td>3.3</td><td>5.3</td><td>7.2</td><td>5.6</td><td>13.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>2.1</td><td>-5.3</td><td>9.5</td><td>9.0</td><td>-6.9</td><td>6.2</td><td>-1.5</td><td>3.6</td><td>-4.3</td><td>3.7</td><td>10.0</td></tr><tr><td>Alaska Anchorage</td><td>0.8</td><td>-6.5</td><td>8.1</td><td>0.3</td><td>0.5</td><td>54.6</td><td>1.4</td><td>-0.6</td><td>8.3</td><td>-6.5</td><td>14.0</td></tr><tr><td>Western Oregon</td><td>-3.2</td><td>-11.9</td><td>5.4</td><td>-2.1</td><td>-1.1</td><td>41.5</td><td>-1.9</td><td>-1.4</td><td>15.0</td><td>-16.4</td><td>5.0</td></tr><tr><td>Seattle Pacific</td><td>-8.7</td><td>-16.2</td><td>-1.2</td><td>-12.5</td><td>3.8</td><td>80.0</td><td>-6.5</td><td>-2.2</td><td>-10.5</td><td>5.1</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>-17.0</td><td>-24.5</td><td>-9.5</td><td>-4.1</td><td>-12.8</td><td>0.2</td><td>-10.8</td><td>-6.2</td><td>-21.8</td><td>-1.5</td><td>8.0</td></tr><tr><td>Alaska</td><td>-26.0</td><td>-33.6</td><td>-18.3</td><td>-31.7</td><td>5.7</td><td>89.3</td><td>-8.3</td><td>-17.7</td><td>4.9</td><td>-29.4</td><td>8.0</td></tr></table></details></section><section class="card"><h2>Week by week</h2><p class="sub">Each team's adjusted rating with games through each Sunday. The band is the 90% range; the dashed line is the preseason projection. All panels share one scale.</p><div class="key"><span><svg width="22" height="14"><rect class="band" x="1" y="2" width="20" height="10" rx="2"/><line class="ln" x1="1" x2="21" y1="7" y2="7"/></svg>rating and 90% range</span><span><svg width="22" height="14"><line class="pj" x1="1" x2="21" y1="7" y2="7"/></svg>preseason projection</span></div><div class="sm"><svg viewBox="0 0 200 130" role="img" data-team="Western Washington"><text class="ttl" x="30" y="12">WWU  +21.5</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,26.7 57.3,24.7 84.7,26.2 112.0,29.3 139.3,27.4 166.7,23.8 194.0,22.5 194.0,40.0 166.7,42.9 139.3,48.0 112.0,50.7 84.7,49.6 57.3,48.1 30.0,52.8"/><line class="pj" x1="30" x2="194" y1="39.7" y2="39.7"/><polyline class="ln" points="30.0,39.7 57.3,36.4 84.7,37.9 112.0,40.0 139.3,37.7 166.7,33.3 194.0,31.2"/><g data-tip="Western Washington, through 2026-10-25
++14.6 per 100 (±10.6)
+projection +14.6"><circle class="hit" cx="30.0" cy="39.7" r="9"/><circle class="dot" cx="30.0" cy="39.7" r="2.5"/></g><g data-tip="Western Washington, through 2026-11-01
++17.3 per 100 (±9.5)
+projection +14.6"><circle class="hit" cx="57.3" cy="36.4" r="9"/><circle class="dot" cx="57.3" cy="36.4" r="2.5"/></g><g data-tip="Western Washington, through 2026-11-08
++16.1 per 100 (±9.5)
+projection +14.6"><circle class="hit" cx="84.7" cy="37.9" r="9"/><circle class="dot" cx="84.7" cy="37.9" r="2.5"/></g><g data-tip="Western Washington, through 2026-11-15
++14.3 per 100 (±8.7)
+projection +14.6"><circle class="hit" cx="112.0" cy="40.0" r="9"/><circle class="dot" cx="112.0" cy="40.0" r="2.5"/></g><g data-tip="Western Washington, through 2026-11-22
++16.2 per 100 (±8.4)
+projection +14.6"><circle class="hit" cx="139.3" cy="37.7" r="9"/><circle class="dot" cx="139.3" cy="37.7" r="2.5"/></g><g data-tip="Western Washington, through 2026-11-29
++19.8 per 100 (±7.8)
+projection +14.6"><circle class="hit" cx="166.7" cy="33.3" r="9"/><circle class="dot" cx="166.7" cy="33.3" r="2.5"/></g><g data-tip="Western Washington, through 2026-12-06
++21.5 per 100 (±7.1)
+projection +14.6"><circle class="hit" cx="194.0" cy="31.2" r="9"/><circle class="dot" cx="194.0" cy="31.2" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Central Washington"><text class="ttl" x="30" y="12">CWU  +12.1</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,29.2 57.3,31.1 84.7,33.7 112.0,33.1 139.3,27.9 166.7,33.0 194.0,34.2 194.0,51.3 166.7,51.4 139.3,47.4 112.0,54.1 84.7,56.3 57.3,53.9 30.0,55.3"/><line class="pj" x1="30" x2="194" y1="42.2" y2="42.2"/><polyline class="ln" points="30.0,42.2 57.3,42.5 84.7,45.0 112.0,43.6 139.3,37.7 166.7,42.2 194.0,42.8"/><g data-tip="Central Washington, through 2026-10-25
++12.5 per 100 (±10.6)
+projection +12.5"><circle class="hit" cx="30.0" cy="42.2" r="9"/><circle class="dot" cx="30.0" cy="42.2" r="2.5"/></g><g data-tip="Central Washington, through 2026-11-01
++12.3 per 100 (±9.3)
+projection +12.5"><circle class="hit" cx="57.3" cy="42.5" r="9"/><circle class="dot" cx="57.3" cy="42.5" r="2.5"/></g><g data-tip="Central Washington, through 2026-11-08
++10.3 per 100 (±9.2)
+projection +12.5"><circle class="hit" cx="84.7" cy="45.0" r="9"/><circle class="dot" cx="84.7" cy="45.0" r="2.5"/></g><g data-tip="Central Washington, through 2026-11-15
++11.4 per 100 (±8.6)
+projection +12.5"><circle class="hit" cx="112.0" cy="43.6" r="9"/><circle class="dot" cx="112.0" cy="43.6" r="2.5"/></g><g data-tip="Central Washington, through 2026-11-22
++16.3 per 100 (±7.9)
+projection +12.5"><circle class="hit" cx="139.3" cy="37.7" r="9"/><circle class="dot" cx="139.3" cy="37.7" r="2.5"/></g><g data-tip="Central Washington, through 2026-11-29
++12.6 per 100 (±7.5)
+projection +12.5"><circle class="hit" cx="166.7" cy="42.2" r="9"/><circle class="dot" cx="166.7" cy="42.2" r="2.5"/></g><g data-tip="Central Washington, through 2026-12-06
++12.1 per 100 (±7.0)
+projection +12.5"><circle class="hit" cx="194.0" cy="42.8" r="9"/><circle class="dot" cx="194.0" cy="42.8" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Northwest Nazarene"><text class="ttl" x="30" y="12">NNU  +9.8</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,38.2 57.3,38.2 84.7,31.6 112.0,32.9 139.3,39.4 166.7,39.2 194.0,36.7 194.0,54.6 166.7,58.8 139.3,59.7 112.0,55.8 84.7,56.7 57.3,64.2 30.0,64.2"/><line class="pj" x1="30" x2="194" y1="51.2" y2="51.2"/><polyline class="ln" points="30.0,51.2 57.3,51.2 84.7,44.2 112.0,44.3 139.3,49.5 166.7,49.0 194.0,45.7"/><g data-tip="Northwest Nazarene, through 2026-10-25
++5.2 per 100 (±10.6)
+projection +5.2"><circle class="hit" cx="30.0" cy="51.2" r="9"/><circle class="dot" cx="30.0" cy="51.2" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-11-01
++5.2 per 100 (±10.6)
+projection +5.2"><circle class="hit" cx="57.3" cy="51.2" r="9"/><circle class="dot" cx="57.3" cy="51.2" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-11-08
++11.0 per 100 (±10.2)
+projection +5.2"><circle class="hit" cx="84.7" cy="44.2" r="9"/><circle class="dot" cx="84.7" cy="44.2" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-11-15
++10.8 per 100 (±9.3)
+projection +5.2"><circle class="hit" cx="112.0" cy="44.3" r="9"/><circle class="dot" cx="112.0" cy="44.3" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-11-22
++6.6 per 100 (±8.3)
+projection +5.2"><circle class="hit" cx="139.3" cy="49.5" r="9"/><circle class="dot" cx="139.3" cy="49.5" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-11-29
++7.0 per 100 (±8.0)
+projection +5.2"><circle class="hit" cx="166.7" cy="49.0" r="9"/><circle class="dot" cx="166.7" cy="49.0" r="2.5"/></g><g data-tip="Northwest Nazarene, through 2026-12-06
++9.8 per 100 (±7.3)
+projection +5.2"><circle class="hit" cx="194.0" cy="45.7" r="9"/><circle class="dot" cx="194.0" cy="45.7" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="MSU Billings"><text class="ttl" x="30" y="12">MSUB  +8.6</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,33.6 57.3,38.8 84.7,44.5 112.0,36.1 139.3,36.2 166.7,38.4 194.0,38.5 194.0,55.7 166.7,56.7 139.3,55.7 112.0,56.4 84.7,66.5 57.3,61.4 30.0,59.6"/><line class="pj" x1="30" x2="194" y1="46.9" y2="46.9"/><polyline class="ln" points="30.0,46.6 57.3,50.1 84.7,55.5 112.0,46.2 139.3,46.0 166.7,47.6 194.0,47.1"/><g data-tip="MSU Billings, through 2026-10-25
++9.0 per 100 (±10.6)
+projection +8.7"><circle class="hit" cx="30.0" cy="46.6" r="9"/><circle class="dot" cx="30.0" cy="46.6" r="2.5"/></g><g data-tip="MSU Billings, through 2026-11-01
++6.1 per 100 (±9.2)
+projection +8.7"><circle class="hit" cx="57.3" cy="50.1" r="9"/><circle class="dot" cx="57.3" cy="50.1" r="2.5"/></g><g data-tip="MSU Billings, through 2026-11-08
++1.7 per 100 (±9.0)
+projection +8.7"><circle class="hit" cx="84.7" cy="55.5" r="9"/><circle class="dot" cx="84.7" cy="55.5" r="2.5"/></g><g data-tip="MSU Billings, through 2026-11-15
++9.3 per 100 (±8.3)
+projection +8.7"><circle class="hit" cx="112.0" cy="46.2" r="9"/><circle class="dot" cx="112.0" cy="46.2" r="2.5"/></g><g data-tip="MSU Billings, through 2026-11-22
++9.5 per 100 (±7.9)
+projection +8.7"><circle class="hit" cx="139.3" cy="46.0" r="9"/><circle class="dot" cx="139.3" cy="46.0" r="2.5"/></g><g data-tip="MSU Billings, through 2026-11-29
++8.2 per 100 (±7.5)
+projection +8.7"><circle class="hit" cx="166.7" cy="47.6" r="9"/><circle class="dot" cx="166.7" cy="47.6" r="2.5"/></g><g data-tip="MSU Billings, through 2026-12-06
++8.6 per 100 (±7.0)
+projection +8.7"><circle class="hit" cx="194.0" cy="47.1" r="9"/><circle class="dot" cx="194.0" cy="47.1" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Saint Martin&#x27;s"><text class="ttl" x="30" y="12">SMU  +2.1</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,33.5 57.3,33.5 84.7,38.7 112.0,41.5 139.3,43.5 166.7,48.4 194.0,46.0 194.0,64.1 166.7,67.3 139.3,64.4 112.0,64.1 84.7,63.8 57.3,59.6 30.0,59.6"/><line class="pj" x1="30" x2="194" y1="46.6" y2="46.6"/><polyline class="ln" points="30.0,46.6 57.3,46.6 84.7,51.3 112.0,52.8 139.3,54.0 166.7,57.9 194.0,55.0"/><g data-tip="Saint Martin&#x27;s, through 2026-10-25
++9.0 per 100 (±10.6)
+projection +9.0"><circle class="hit" cx="30.0" cy="46.6" r="9"/><circle class="dot" cx="30.0" cy="46.6" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-11-01
++9.0 per 100 (±10.6)
+projection +9.0"><circle class="hit" cx="57.3" cy="46.6" r="9"/><circle class="dot" cx="57.3" cy="46.6" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-11-08
++5.2 per 100 (±10.3)
+projection +9.0"><circle class="hit" cx="84.7" cy="51.3" r="9"/><circle class="dot" cx="84.7" cy="51.3" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-11-15
++3.9 per 100 (±9.2)
+projection +9.0"><circle class="hit" cx="112.0" cy="52.8" r="9"/><circle class="dot" cx="112.0" cy="52.8" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-11-22
++3.0 per 100 (±8.5)
+projection +9.0"><circle class="hit" cx="139.3" cy="54.0" r="9"/><circle class="dot" cx="139.3" cy="54.0" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-11-29
+-0.2 per 100 (±7.7)
+projection +9.0"><circle class="hit" cx="166.7" cy="57.9" r="9"/><circle class="dot" cx="166.7" cy="57.9" r="2.5"/></g><g data-tip="Saint Martin&#x27;s, through 2026-12-06
++2.1 per 100 (±7.4)
+projection +9.0"><circle class="hit" cx="194.0" cy="55.0" r="9"/><circle class="dot" cx="194.0" cy="55.0" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Alaska Anchorage"><text class="ttl" x="30" y="12">UAA  +0.8</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,44.2 57.3,44.9 84.7,48.4 112.0,46.1 139.3,51.1 166.7,49.0 194.0,47.6 194.0,65.6 166.7,68.5 139.3,71.0 112.0,67.4 84.7,71.9 57.3,69.2 30.0,70.3"/><line class="pj" x1="30" x2="194" y1="57.2" y2="57.2"/><polyline class="ln" points="30.0,57.2 57.3,57.1 84.7,60.2 112.0,56.8 139.3,61.1 166.7,58.8 194.0,56.6"/><g data-tip="Alaska Anchorage, through 2026-10-25
++0.3 per 100 (±10.6)
+projection +0.3"><circle class="hit" cx="30.0" cy="57.2" r="9"/><circle class="dot" cx="30.0" cy="57.2" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-11-01
++0.4 per 100 (±9.9)
+projection +0.3"><circle class="hit" cx="57.3" cy="57.1" r="9"/><circle class="dot" cx="57.3" cy="57.1" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-11-08
+-2.1 per 100 (±9.6)
+projection +0.3"><circle class="hit" cx="84.7" cy="60.2" r="9"/><circle class="dot" cx="84.7" cy="60.2" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-11-15
++0.7 per 100 (±8.7)
+projection +0.3"><circle class="hit" cx="112.0" cy="56.8" r="9"/><circle class="dot" cx="112.0" cy="56.8" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-11-22
+-2.8 per 100 (±8.1)
+projection +0.3"><circle class="hit" cx="139.3" cy="61.1" r="9"/><circle class="dot" cx="139.3" cy="61.1" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-11-29
+-0.9 per 100 (±8.0)
+projection +0.3"><circle class="hit" cx="166.7" cy="58.8" r="9"/><circle class="dot" cx="166.7" cy="58.8" r="2.5"/></g><g data-tip="Alaska Anchorage, through 2026-12-06
++0.8 per 100 (±7.3)
+projection +0.3"><circle class="hit" cx="194.0" cy="56.6" r="9"/><circle class="dot" cx="194.0" cy="56.6" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Western Oregon"><text class="ttl" x="30" y="12">WOU  -3.2</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,47.1 57.3,47.1 84.7,47.1 112.0,49.6 139.3,46.6 166.7,46.4 194.0,51.0 194.0,72.2 166.7,68.9 139.3,69.1 112.0,73.9 84.7,73.2 57.3,73.2 30.0,73.2"/><line class="pj" x1="30" x2="194" y1="60.2" y2="60.2"/><polyline class="ln" points="30.0,60.2 57.3,60.2 84.7,60.2 112.0,61.8 139.3,57.8 166.7,57.6 194.0,61.6"/><g data-tip="Western Oregon, through 2026-10-25
+-2.1 per 100 (±10.6)
+projection -2.1"><circle class="hit" cx="30.0" cy="60.2" r="9"/><circle class="dot" cx="30.0" cy="60.2" r="2.5"/></g><g data-tip="Western Oregon, through 2026-11-01
+-2.1 per 100 (±10.6)
+projection -2.1"><circle class="hit" cx="57.3" cy="60.2" r="9"/><circle class="dot" cx="57.3" cy="60.2" r="2.5"/></g><g data-tip="Western Oregon, through 2026-11-08
+-2.1 per 100 (±10.6)
+projection -2.1"><circle class="hit" cx="84.7" cy="60.2" r="9"/><circle class="dot" cx="84.7" cy="60.2" r="2.5"/></g><g data-tip="Western Oregon, through 2026-11-15
+-3.4 per 100 (±9.9)
+projection -2.1"><circle class="hit" cx="112.0" cy="61.8" r="9"/><circle class="dot" cx="112.0" cy="61.8" r="2.5"/></g><g data-tip="Western Oregon, through 2026-11-22
+-0.2 per 100 (±9.2)
+projection -2.1"><circle class="hit" cx="139.3" cy="57.8" r="9"/><circle class="dot" cx="139.3" cy="57.8" r="2.5"/></g><g data-tip="Western Oregon, through 2026-11-29
+-0.0 per 100 (±9.2)
+projection -2.1"><circle class="hit" cx="166.7" cy="57.6" r="9"/><circle class="dot" cx="166.7" cy="57.6" r="2.5"/></g><g data-tip="Western Oregon, through 2026-12-06
+-3.2 per 100 (±8.6)
+projection -2.1"><circle class="hit" cx="194.0" cy="61.6" r="9"/><circle class="dot" cx="194.0" cy="61.6" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Seattle Pacific"><text class="ttl" x="30" y="12">SPU  -8.7</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,59.9 57.3,59.9 84.7,59.9 112.0,58.7 139.3,60.8 166.7,56.7 194.0,59.1 194.0,77.5 166.7,77.0 139.3,82.3 112.0,82.0 84.7,86.0 57.3,86.0 30.0,86.0"/><line class="pj" x1="30" x2="194" y1="73.0" y2="73.0"/><polyline class="ln" points="30.0,73.0 57.3,73.0 84.7,73.0 112.0,70.4 139.3,71.5 166.7,66.9 194.0,68.3"/><g data-tip="Seattle Pacific, through 2026-10-25
+-12.5 per 100 (±10.6)
+projection -12.5"><circle class="hit" cx="30.0" cy="73.0" r="9"/><circle class="dot" cx="30.0" cy="73.0" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-11-01
+-12.5 per 100 (±10.6)
+projection -12.5"><circle class="hit" cx="57.3" cy="73.0" r="9"/><circle class="dot" cx="57.3" cy="73.0" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-11-08
+-12.5 per 100 (±10.6)
+projection -12.5"><circle class="hit" cx="84.7" cy="73.0" r="9"/><circle class="dot" cx="84.7" cy="73.0" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-11-15
+-10.4 per 100 (±9.5)
+projection -12.5"><circle class="hit" cx="112.0" cy="70.4" r="9"/><circle class="dot" cx="112.0" cy="70.4" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-11-22
+-11.3 per 100 (±8.8)
+projection -12.5"><circle class="hit" cx="139.3" cy="71.5" r="9"/><circle class="dot" cx="139.3" cy="71.5" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-11-29
+-7.5 per 100 (±8.2)
+projection -12.5"><circle class="hit" cx="166.7" cy="66.9" r="9"/><circle class="dot" cx="166.7" cy="66.9" r="2.5"/></g><g data-tip="Seattle Pacific, through 2026-12-06
+-8.7 per 100 (±7.5)
+projection -12.5"><circle class="hit" cx="194.0" cy="68.3" r="9"/><circle class="dot" cx="194.0" cy="68.3" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Simon Fraser"><text class="ttl" x="30" y="12">SFU  -17.0</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,49.7 57.3,49.7 84.7,49.7 112.0,65.2 139.3,64.6 166.7,68.0 194.0,69.2 194.0,87.7 166.7,88.2 139.3,86.2 112.0,88.5 84.7,75.7 57.3,75.7 30.0,75.7"/><line class="pj" x1="30" x2="194" y1="62.7" y2="62.7"/><polyline class="ln" points="30.0,62.7 57.3,62.7 84.7,62.7 112.0,76.9 139.3,75.4 166.7,78.1 194.0,78.4"/><g data-tip="Simon Fraser, through 2026-10-25
+-4.1 per 100 (±10.6)
+projection -4.1"><circle class="hit" cx="30.0" cy="62.7" r="9"/><circle class="dot" cx="30.0" cy="62.7" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-11-01
+-4.1 per 100 (±10.6)
+projection -4.1"><circle class="hit" cx="57.3" cy="62.7" r="9"/><circle class="dot" cx="57.3" cy="62.7" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-11-08
+-4.1 per 100 (±10.6)
+projection -4.1"><circle class="hit" cx="84.7" cy="62.7" r="9"/><circle class="dot" cx="84.7" cy="62.7" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-11-15
+-15.7 per 100 (±9.5)
+projection -4.1"><circle class="hit" cx="112.0" cy="76.9" r="9"/><circle class="dot" cx="112.0" cy="76.9" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-11-22
+-14.5 per 100 (±8.8)
+projection -4.1"><circle class="hit" cx="139.3" cy="75.4" r="9"/><circle class="dot" cx="139.3" cy="75.4" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-11-29
+-16.7 per 100 (±8.2)
+projection -4.1"><circle class="hit" cx="166.7" cy="78.1" r="9"/><circle class="dot" cx="166.7" cy="78.1" r="2.5"/></g><g data-tip="Simon Fraser, through 2026-12-06
+-17.0 per 100 (±7.5)
+projection -4.1"><circle class="hit" cx="194.0" cy="78.4" r="9"/><circle class="dot" cx="194.0" cy="78.4" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Alaska"><text class="ttl" x="30" y="12">UAF  -26.0</text><line class="grid" x1="30" x2="194" y1="106.7" y2="106.7"/><g class="tick"><text x="26" y="109.7" text-anchor="end">-40</text></g><line class="grid" x1="30" x2="194" y1="82.2" y2="82.2"/><g class="tick"><text x="26" y="85.2" text-anchor="end">-20</text></g><line class="grid" x1="30" x2="194" y1="57.6" y2="57.6"/><g class="tick"><text x="26" y="60.6" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="33.1" y2="33.1"/><g class="tick"><text x="26" y="36.1" text-anchor="end">+20</text></g><polygon class="band" points="30.0,83.5 57.3,83.5 84.7,73.7 112.0,72.4 139.3,75.0 166.7,74.5 194.0,80.1 194.0,98.8 166.7,95.2 139.3,95.9 112.0,94.1 84.7,98.6 57.3,109.5 30.0,109.5"/><line class="pj" x1="30" x2="194" y1="96.5" y2="96.5"/><polyline class="ln" points="30.0,96.5 57.3,96.5 84.7,86.2 112.0,83.3 139.3,85.5 166.7,84.8 194.0,89.5"/><g data-tip="Alaska, through 2026-10-25
+-31.7 per 100 (±10.6)
+projection -31.7"><circle class="hit" cx="30.0" cy="96.5" r="9"/><circle class="dot" cx="30.0" cy="96.5" r="2.5"/></g><g data-tip="Alaska, through 2026-11-01
+-31.7 per 100 (±10.6)
+projection -31.7"><circle class="hit" cx="57.3" cy="96.5" r="9"/><circle class="dot" cx="57.3" cy="96.5" r="2.5"/></g><g data-tip="Alaska, through 2026-11-08
+-23.3 per 100 (±10.2)
+projection -31.7"><circle class="hit" cx="84.7" cy="86.2" r="9"/><circle class="dot" cx="84.7" cy="86.2" r="2.5"/></g><g data-tip="Alaska, through 2026-11-15
+-20.9 per 100 (±8.8)
+projection -31.7"><circle class="hit" cx="112.0" cy="83.3" r="9"/><circle class="dot" cx="112.0" cy="83.3" r="2.5"/></g><g data-tip="Alaska, through 2026-11-22
+-22.7 per 100 (±8.5)
+projection -31.7"><circle class="hit" cx="139.3" cy="85.5" r="9"/><circle class="dot" cx="139.3" cy="85.5" r="2.5"/></g><g data-tip="Alaska, through 2026-11-29
+-22.2 per 100 (±8.5)
+projection -31.7"><circle class="hit" cx="166.7" cy="84.8" r="9"/><circle class="dot" cx="166.7" cy="84.8" r="2.5"/></g><g data-tip="Alaska, through 2026-12-06
+-26.0 per 100 (±7.6)
+projection -31.7"><circle class="hit" cx="194.0" cy="89.5" r="9"/><circle class="dot" cx="194.0" cy="89.5" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg></div><details><summary>Table view</summary><table><tr><th>Team</th><th>2026-10-25</th><th>2026-11-01</th><th>2026-11-08</th><th>2026-11-15</th><th>2026-11-22</th><th>2026-11-29</th><th>2026-12-06</th></tr><tr><td>Alaska</td><td>-31.7</td><td>-31.7</td><td>-23.3</td><td>-20.9</td><td>-22.7</td><td>-22.2</td><td>-26.0</td></tr><tr><td>Alaska Anchorage</td><td>0.3</td><td>0.4</td><td>-2.1</td><td>0.7</td><td>-2.8</td><td>-0.9</td><td>0.8</td></tr><tr><td>Central Washington</td><td>12.5</td><td>12.3</td><td>10.3</td><td>11.4</td><td>16.3</td><td>12.6</td><td>12.1</td></tr><tr><td>MSU Billings</td><td>9.0</td><td>6.1</td><td>1.7</td><td>9.3</td><td>9.5</td><td>8.2</td><td>8.6</td></tr><tr><td>Northwest Nazarene</td><td>5.2</td><td>5.2</td><td>11.0</td><td>10.8</td><td>6.6</td><td>7.0</td><td>9.8</td></tr><tr><td>Saint Martin&#x27;s</td><td>9.0</td><td>9.0</td><td>5.2</td><td>3.9</td><td>3.0</td><td>-0.2</td><td>2.1</td></tr><tr><td>Seattle Pacific</td><td>-12.5</td><td>-12.5</td><td>-12.5</td><td>-10.4</td><td>-11.3</td><td>-7.5</td><td>-8.7</td></tr><tr><td>Simon Fraser</td><td>-4.1</td><td>-4.1</td><td>-4.1</td><td>-15.7</td><td>-14.5</td><td>-16.7</td><td>-17.0</td></tr><tr><td>Western Oregon</td><td>-2.1</td><td>-2.1</td><td>-2.1</td><td>-3.4</td><td>-0.2</td><td>-0.0</td><td>-3.2</td></tr><tr><td>Western Washington</td><td>14.6</td><td>17.3</td><td>16.1</td><td>14.3</td><td>16.2</td><td>19.8</td><td>21.5</td></tr></table></details></section><section class="card"><h2>Schedule so far</h2><p class="sub">Gray = the scoreboard so far (points per 100 for minus against); blue = the adjusted rating. Schedule is the average opponent faced, on the same scale (vs an average GNAC team). A big scoreboard number against weak opponents shrinks once adjusted. Opponents seen only once or twice are estimated mostly from the average opponent level, since there is little to go on.</p><div class="key"><span><svg width="14" height="14"><circle class="prev" cx="7" cy="7" r="4.5"/></svg>scoreboard (raw net)</span><span><svg width="14" height="14"><circle class="dot" cx="7" cy="7" r="5"/></svg>adjusted rating</span></div><svg viewBox="0 0 820 332" role="img" aria-label="Raw net rating vs adjusted rating by team"><line class="grid" x1="232.1" x2="232.1" y1="8" y2="296"/><g class="tick"><text x="232.1" y="310" text-anchor="middle">-20</text></g><line class="grid" x1="392.9" x2="392.9" y1="8" y2="296"/><g class="tick"><text x="392.9" y="310" text-anchor="middle">+0</text></g><line class="grid" x1="553.8" x2="553.8" y1="8" y2="296"/><g class="tick"><text x="553.8" y="310" text-anchor="middle">+20</text></g><line class="axis" x1="392.9" x2="392.9" y1="8" y2="296"/><g data-team="MSU Billings" data-tip="MSU Billings
+Scoreboard (raw net) +7.2
+Average opponent +5.6
+Adjusted +8.6"><rect class="hit" x="0" y="8.0" width="820" height="28"/><text class="lbl" x="148" y="26.0" text-anchor="end">MSU Billings</text><line class="link" x1="450.8" x2="461.9" y1="22.0" y2="22.0"/><circle class="prev" cx="450.8" cy="22.0" r="4.5"/><circle class="dot" cx="461.9" cy="22.0" r="5.5"/><text x="662" y="26.0">schedule +5.6</text></g><g data-team="Seattle Pacific" data-tip="Seattle Pacific
+Scoreboard (raw net) -10.5
+Average opponent +5.1
+Adjusted -8.7"><rect class="hit" x="0" y="36.0" width="820" height="28"/><text class="lbl" x="148" y="54.0" text-anchor="end">Seattle Pacific</text><line class="link" x1="308.2" x2="323.0" y1="50.0" y2="50.0"/><circle class="prev" cx="308.2" cy="50.0" r="4.5"/><circle class="dot" cx="323.0" cy="50.0" r="5.5"/><text x="662" y="54.0">schedule +5.1</text></g><g data-team="Saint Martin&#x27;s" data-tip="Saint Martin&#x27;s
+Scoreboard (raw net) -4.3
+Average opponent +3.7
+Adjusted +2.1"><rect class="hit" x="0" y="64.0" width="820" height="28"/><text class="lbl" x="148" y="82.0" text-anchor="end">Saint Martin&#x27;s</text><line class="link" x1="358.7" x2="409.9" y1="78.0" y2="78.0"/><circle class="prev" cx="358.7" cy="78.0" r="4.5"/><circle class="dot" cx="409.9" cy="78.0" r="5.5"/><text x="662" y="82.0">schedule +3.7</text></g><g data-team="Central Washington" data-tip="Central Washington
+Scoreboard (raw net) +12.1
+Average opponent +1.2
+Adjusted +12.1"><rect class="hit" x="0" y="92.0" width="820" height="28"/><text class="lbl" x="148" y="110.0" text-anchor="end">Central Washington</text><line class="link" x1="490.5" x2="490.3" y1="106.0" y2="106.0"/><circle class="prev" cx="490.5" cy="106.0" r="4.5"/><circle class="dot" cx="490.3" cy="106.0" r="5.5"/><text x="662" y="110.0">schedule +1.2</text></g><g data-team="Western Washington" data-tip="Western Washington
+Scoreboard (raw net) +29.0
+Average opponent -1.3
+Adjusted +21.5"><rect class="hit" x="0" y="120.0" width="820" height="28"/><text class="lbl" x="148" y="138.0" text-anchor="end">Western Washington</text><line class="link" x1="625.9" x2="566.1" y1="134.0" y2="134.0"/><circle class="prev" cx="625.9" cy="134.0" r="4.5"/><circle class="dot" cx="566.1" cy="134.0" r="5.5"/><text x="662" y="138.0">schedule -1.3</text></g><g data-team="Simon Fraser" data-tip="Simon Fraser
+Scoreboard (raw net) -21.8
+Average opponent -1.5
+Adjusted -17.0"><rect class="hit" x="0" y="148.0" width="820" height="28"/><text class="lbl" x="148" y="166.0" text-anchor="end">Simon Fraser</text><line class="link" x1="217.8" x2="256.4" y1="162.0" y2="162.0"/><circle class="prev" cx="217.8" cy="162.0" r="4.5"/><circle class="dot" cx="256.4" cy="162.0" r="5.5"/><text x="662" y="166.0">schedule -1.5</text></g><g data-team="Northwest Nazarene" data-tip="Northwest Nazarene
+Scoreboard (raw net) +18.5
+Average opponent -5.6
+Adjusted +9.8"><rect class="hit" x="0" y="176.0" width="820" height="28"/><text class="lbl" x="148" y="194.0" text-anchor="end">Northwest Nazarene</text><line class="link" x1="541.4" x2="471.4" y1="190.0" y2="190.0"/><circle class="prev" cx="541.4" cy="190.0" r="4.5"/><circle class="dot" cx="471.4" cy="190.0" r="5.5"/><text x="662" y="194.0">schedule -5.6</text></g><g data-team="Alaska Anchorage" data-tip="Alaska Anchorage
+Scoreboard (raw net) +8.3
+Average opponent -6.5
+Adjusted +0.8"><rect class="hit" x="0" y="204.0" width="820" height="28"/><text class="lbl" x="148" y="222.0" text-anchor="end">Alaska Anchorage</text><line class="link" x1="460.0" x2="399.6" y1="218.0" y2="218.0"/><circle class="prev" cx="460.0" cy="218.0" r="4.5"/><circle class="dot" cx="399.6" cy="218.0" r="5.5"/><text x="662" y="222.0">schedule -6.5</text></g><g data-team="Western Oregon" data-tip="Western Oregon
+Scoreboard (raw net) +15.0
+Average opponent -16.4
+Adjusted -3.2"><rect class="hit" x="0" y="232.0" width="820" height="28"/><text class="lbl" x="148" y="250.0" text-anchor="end">Western Oregon</text><line class="link" x1="513.9" x2="367.0" y1="246.0" y2="246.0"/><circle class="prev" cx="513.9" cy="246.0" r="4.5"/><circle class="dot" cx="367.0" cy="246.0" r="5.5"/><text x="662" y="250.0">schedule -16.4</text></g><g data-team="Alaska" data-tip="Alaska
+Scoreboard (raw net) +4.9
+Average opponent -29.4
+Adjusted -26.0"><rect class="hit" x="0" y="260.0" width="820" height="28"/><text class="lbl" x="148" y="278.0" text-anchor="end">Alaska</text><line class="link" x1="432.0" x2="184.1" y1="274.0" y2="274.0"/><circle class="prev" cx="432.0" cy="274.0" r="4.5"/><circle class="dot" cx="184.1" cy="274.0" r="5.5"/><text x="662" y="278.0">schedule -29.4</text></g><text x="405" y="330" text-anchor="middle" class="muted">points per 100 possessions (teams sorted toughest schedule first) →</text></svg><details><summary>Table view</summary><table><tr><th>Team</th><th>Raw net</th><th>Schedule</th><th>Adjusted</th></tr><tr><td>MSU Billings</td><td>7.2</td><td>5.6</td><td>8.6</td></tr><tr><td>Seattle Pacific</td><td>-10.5</td><td>5.1</td><td>-8.7</td></tr><tr><td>Saint Martin&#x27;s</td><td>-4.3</td><td>3.7</td><td>2.1</td></tr><tr><td>Central Washington</td><td>12.1</td><td>1.2</td><td>12.1</td></tr><tr><td>Western Washington</td><td>29.0</td><td>-1.3</td><td>21.5</td></tr><tr><td>Simon Fraser</td><td>-21.8</td><td>-1.5</td><td>-17.0</td></tr><tr><td>Northwest Nazarene</td><td>18.5</td><td>-5.6</td><td>9.8</td></tr><tr><td>Alaska Anchorage</td><td>8.3</td><td>-6.5</td><td>0.8</td></tr><tr><td>Western Oregon</td><td>15.0</td><td>-16.4</td><td>-3.2</td></tr><tr><td>Alaska</td><td>4.9</td><td>-29.4</td><td>-26.0</td></tr></table></details><details><summary>Non-conference opponents&#x27; estimated ratings</summary><table><tr><th>Opponent</th><th>Estimated rating</th><th>Games</th></tr><tr><td>Louisville</td><td>65.1</td><td>1.0</td></tr><tr><td>Oregon St.</td><td>25.2</td><td>1.0</td></tr><tr><td>Black Hills St.</td><td>22.5</td><td>2.0</td></tr><tr><td>Colorado Mesa</td><td>22.3</td><td>1.0</td></tr><tr><td>Tampa</td><td>21.5</td><td>2.0</td></tr><tr><td>Idaho</td><td>18.6</td><td>1.0</td></tr><tr><td>Carroll (MT)</td><td>16.8</td><td>1.0</td></tr><tr><td>Cal State LA</td><td>14.3</td><td>2.0</td></tr><tr><td>Cal Poly Pomona</td><td>14.0</td><td>1.0</td></tr><tr><td>Eastern N.M.</td><td>13.7</td><td>2.0</td></tr><tr><td>MSU Moorhead</td><td>13.3</td><td>3.0</td></tr><tr><td>UT Tyler</td><td>10.3</td><td>3.0</td></tr><tr><td>Lubbock Christian</td><td>8.1</td><td>1.0</td></tr><tr><td>Colo. Sch. of Mines</td><td>6.2</td><td>2.0</td></tr><tr><td>Fresno Pacific</td><td>5.4</td><td>1.0</td></tr><tr><td>Adams St.</td><td>5.3</td><td>2.0</td></tr><tr><td>Vanguard</td><td>4.0</td><td>4.0</td></tr><tr><td>Westmont</td><td>3.9</td><td>7.0</td></tr><tr><td>Midwestern State</td><td>2.8</td><td>1.0</td></tr><tr><td>Cal St. San Marcos</td><td>-0.1</td><td>3.0</td></tr><tr><td>Chico St.</td><td>-1.2</td><td>1.0</td></tr><tr><td>Willamette</td><td>-1.4</td><td>1.0</td></tr><tr><td>Cal St. Dom. Hills</td><td>-1.6</td><td>2.0</td></tr><tr><td>Cal Poly Humboldt</td><td>-4.7</td><td>3.0</td></tr><tr><td>Midwestern St.</td><td>-5.6</td><td>1.0</td></tr><tr><td>Cal State East Bay</td><td>-6.7</td><td>1.0</td></tr><tr><td>Northwest (WA)</td><td>-8.3</td><td>1.0</td></tr><tr><td>San Fran. St.</td><td>-8.9</td><td>1.0</td></tr><tr><td>Col. of Idaho</td><td>-9.1</td><td>2.0</td></tr><tr><td>Chicago St.</td><td>-11.9</td><td>1.0</td></tr><tr><td>Hawaii Pacific</td><td>-12.2</td><td>2.0</td></tr><tr><td>Cal St. East Bay</td><td>-12.5</td><td>1.0</td></tr><tr><td>Montana Tech</td><td>-12.7</td><td>1.0</td></tr><tr><td>Minot St.</td><td>-13.9</td><td>1.0</td></tr><tr><td>Concordia Irvine</td><td>-15.1</td><td>1.0</td></tr><tr><td>Point Loma</td><td>-15.6</td><td>1.0</td></tr><tr><td>Rocky Mountain</td><td>-16.0</td><td>1.0</td></tr><tr><td>Hawaii Hilo</td><td>-16.9</td><td>2.0</td></tr><tr><td>N.M. Highlands</td><td>-19.5</td><td>2.0</td></tr><tr><td>Menlo</td><td>-23.7</td><td>1.0</td></tr></table></details></section><section class="card"><h2>Player breakouts</h2><p class="sub">Rating now (projection updated with this season's lineups and box score) minus the preseason projection, for players with enough possessions. Blue = above projection, red = below. The percentage is the chance she is truly above her projection.</p><svg viewBox="0 0 820 532" role="img" aria-label="Players vs their preseason projection"><line class="grid" x1="270.5" x2="270.5" y1="8" y2="496"/><g class="tick"><text x="270.5" y="510" text-anchor="middle">-5</text></g><line class="grid" x1="360.2" x2="360.2" y1="8" y2="496"/><g class="tick"><text x="360.2" y="510" text-anchor="middle">-2.5</text></g><line class="grid" x1="450.0" x2="450.0" y1="8" y2="496"/><g class="tick"><text x="450.0" y="510" text-anchor="middle">+0</text></g><line class="grid" x1="539.8" x2="539.8" y1="8" y2="496"/><g class="tick"><text x="539.8" y="510" text-anchor="middle">+2.5</text></g><line class="grid" x1="629.5" x2="629.5" y1="8" y2="496"/><g class="tick"><text x="629.5" y="510" text-anchor="middle">+5</text></g><line class="axis" x1="450.0" x2="450.0" y1="8" y2="496"/><g data-team="Northwest Nazarene" data-tip="Chloe Deharo (Northwest Nazarene)
+Now +9.7, projected +4.5 (returning)
+Box score this season 8.2
+900 possessions · 88% likely above projection"><rect class="hit" x="0" y="8" width="820" height="24"/><text class="lbl" x="220" y="23" text-anchor="end">Chloe Deharo · NNU</text><rect class="barp" x="450.0" y="11" width="187.7" height="16" rx="3"/><text x="680" y="23">+5.2 · 88%</text></g><g data-team="Alaska" data-tip="Brandi Stanford (Alaska)
+Now -0.1, projected -5.1 (newcomer)
+Box score this season 2.6
+713 possessions · 87% likely above projection"><rect class="hit" x="0" y="32" width="820" height="24"/><text class="lbl" x="220" y="47" text-anchor="end">Brandi Stanford · UAF</text><rect class="barp" x="450.0" y="35" width="178.1" height="16" rx="3"/><text x="680" y="47">+5.0 · 87%</text></g><g data-team="Alaska" data-tip="Marney Rees (Alaska)
+Now -0.8, projected -5.5 (returning)
+Box score this season -1.5
+558 possessions · 85% likely above projection"><rect class="hit" x="0" y="56" width="820" height="24"/><text class="lbl" x="220" y="71" text-anchor="end">Marney Rees · UAF</text><rect class="barp" x="450.0" y="59" width="167.2" height="16" rx="3"/><text x="680" y="71">+4.7 · 85%</text></g><g data-team="Western Washington" data-tip="Olivia Loomis-Goltl (Western Washington)
+Now +7.9, projected +3.3 (newcomer)
+Box score this season 2.0
+595 possessions · 85% likely above projection"><rect class="hit" x="0" y="80" width="820" height="24"/><text class="lbl" x="220" y="95" text-anchor="end">Olivia Loomis-Goltl · WWU</text><rect class="barp" x="450.0" y="83" width="165.4" height="16" rx="3"/><text x="680" y="95">+4.6 · 85%</text></g><g data-team="Alaska" data-tip="Chloe Parker (Alaska)
+Now -0.5, projected -5.1 (newcomer)
+Box score this season 2.3
+482 possessions · 84% likely above projection"><rect class="hit" x="0" y="104" width="820" height="24"/><text class="lbl" x="220" y="119" text-anchor="end">Chloe Parker · UAF</text><rect class="barp" x="450.0" y="107" width="163.8" height="16" rx="3"/><text x="680" y="119">+4.6 · 84%</text></g><g data-team="Northwest Nazarene" data-tip="Kendall Clark (Northwest Nazarene)
+Now +5.9, projected +2.1 (returning)
+Box score this season 3.0
+811 possessions · 81% likely above projection"><rect class="hit" x="0" y="128" width="820" height="24"/><text class="lbl" x="220" y="143" text-anchor="end">Kendall Clark · NNU</text><rect class="barp" x="450.0" y="131" width="138.0" height="16" rx="3"/><text x="680" y="143">+3.8 · 81%</text></g><g data-team="Alaska Anchorage" data-tip="Bridgette Tello (Alaska Anchorage)
+Now +4.8, projected +1.1 (newcomer)
+Box score this season 3.9
+1241 possessions · 81% likely above projection"><rect class="hit" x="0" y="152" width="820" height="24"/><text class="lbl" x="220" y="167" text-anchor="end">Bridgette Tello · UAA</text><rect class="barp" x="450.0" y="155" width="133.0" height="16" rx="3"/><text x="680" y="167">+3.7 · 81%</text></g><g data-team="Western Washington" data-tip="Rakiyah Jackson (Western Washington)
+Now +5.8, projected +2.2 (returning)
+Box score this season 2.5
+622 possessions · 79% likely above projection"><rect class="hit" x="0" y="176" width="820" height="24"/><text class="lbl" x="220" y="191" text-anchor="end">Rakiyah Jackson · WWU</text><rect class="barp" x="450.0" y="179" width="129.2" height="16" rx="3"/><text x="680" y="191">+3.6 · 79%</text></g><g data-team="Western Washington" data-tip="Demi Dykstra (Western Washington)
+Now +7.8, projected +4.3 (returning)
+Box score this season 5.3
+1126 possessions · 79% likely above projection"><rect class="hit" x="0" y="200" width="820" height="24"/><text class="lbl" x="220" y="215" text-anchor="end">Demi Dykstra · WWU</text><rect class="barp" x="450.0" y="203" width="125.0" height="16" rx="3"/><text x="680" y="215">+3.5 · 79%</text></g><g data-team="Seattle Pacific" data-tip="Haylie-Anne Ohta (Seattle Pacific)
+Now +2.9, projected -0.4 (returning)
+Box score this season 1.7
+862 possessions · 77% likely above projection"><rect class="hit" x="0" y="224" width="820" height="24"/><text class="lbl" x="220" y="239" text-anchor="end">Haylie-Anne Ohta · SPU</text><rect class="barp" x="450.0" y="227" width="118.2" height="16" rx="3"/><text x="680" y="239">+3.3 · 77%</text></g><g data-team="Saint Martin&#x27;s" data-tip="Avery Oaster (Saint Martin&#x27;s)
+Now +0.2, projected +5.8 (returning)
+Box score this season -0.4
+920 possessions · 10% likely above projection"><rect class="hit" x="0" y="248" width="820" height="24"/><text class="lbl" x="220" y="263" text-anchor="end">Avery Oaster · SMU</text><rect class="barn" x="250.0" y="251" width="200.0" height="16" rx="3"/><text x="680" y="263">-5.6 · 10%</text></g><g data-team="Simon Fraser" data-tip="Haley de Walle (Simon Fraser)
+Now -5.0, projected -0.4 (returning)
+Box score this season -4.1
+631 possessions · 15% likely above projection"><rect class="hit" x="0" y="272" width="820" height="24"/><text class="lbl" x="220" y="287" text-anchor="end">Haley de Walle · SFU</text><rect class="barn" x="283.3" y="275" width="166.7" height="16" rx="3"/><text x="680" y="287">-4.6 · 15%</text></g><g data-team="Simon Fraser" data-tip="Oceanne Paradis (Simon Fraser)
+Now -6.5, projected -1.9 (returning)
+Box score this season -3.4
+377 possessions · 16% likely above projection"><rect class="hit" x="0" y="296" width="820" height="24"/><text class="lbl" x="220" y="311" text-anchor="end">Oceanne Paradis · SFU</text><rect class="barn" x="284.2" y="299" width="165.8" height="16" rx="3"/><text x="680" y="311">-4.6 · 16%</text></g><g data-team="Alaska" data-tip="Khamryn Hopkins (Alaska)
+Now -9.5, projected -5.1 (newcomer)
+Box score this season -3.1
+509 possessions · 16% likely above projection"><rect class="hit" x="0" y="320" width="820" height="24"/><text class="lbl" x="220" y="335" text-anchor="end">Khamryn Hopkins · UAF</text><rect class="barn" x="290.6" y="323" width="159.4" height="16" rx="3"/><text x="680" y="335">-4.4 · 16%</text></g><g data-team="Alaska Anchorage" data-tip="Evan Hamey (Alaska Anchorage)
+Now -3.3, projected +1.1 (newcomer)
+Box score this season -2.5
+314 possessions · 17% likely above projection"><rect class="hit" x="0" y="344" width="820" height="24"/><text class="lbl" x="220" y="359" text-anchor="end">Evan Hamey · UAA</text><rect class="barn" x="292.1" y="347" width="157.9" height="16" rx="3"/><text x="680" y="359">-4.4 · 17%</text></g><g data-team="Alaska Anchorage" data-tip="Kiara Stone (Alaska Anchorage)
+Now -3.1, projected +1.1 (newcomer)
+Box score this season -0.6
+934 possessions · 16% likely above projection"><rect class="hit" x="0" y="368" width="820" height="24"/><text class="lbl" x="220" y="383" text-anchor="end">Kiara Stone · UAA</text><rect class="barn" x="299.3" y="371" width="150.7" height="16" rx="3"/><text x="680" y="383">-4.2 · 16%</text></g><g data-team="Northwest Nazarene" data-tip="Siona Sauvao (Northwest Nazarene)
+Now -2.1, projected +1.8 (newcomer)
+Box score this season -2.4
+216 possessions · 20% likely above projection"><rect class="hit" x="0" y="392" width="820" height="24"/><text class="lbl" x="220" y="407" text-anchor="end">Siona Sauvao · NNU</text><rect class="barn" x="309.0" y="395" width="141.0" height="16" rx="3"/><text x="680" y="407">-3.9 · 20%</text></g><g data-team="Alaska" data-tip="Desiree Redfox (Alaska)
+Now -10.0, projected -6.5 (returning)
+Box score this season -3.2
+439 possessions · 22% likely above projection"><rect class="hit" x="0" y="416" width="820" height="24"/><text class="lbl" x="220" y="431" text-anchor="end">Desiree Redfox · UAF</text><rect class="barn" x="324.6" y="419" width="125.4" height="16" rx="3"/><text x="680" y="431">-3.5 · 22%</text></g><g data-team="Simon Fraser" data-tip="Mia Beliveau (Simon Fraser)
+Now -3.5, projected -0.0 (newcomer)
+Box score this season -5.4
+218 possessions · 23% likely above projection"><rect class="hit" x="0" y="440" width="820" height="24"/><text class="lbl" x="220" y="455" text-anchor="end">Mia Beliveau · SFU</text><rect class="barn" x="325.5" y="443" width="124.5" height="16" rx="3"/><text x="680" y="455">-3.5 · 23%</text></g><g data-team="MSU Billings" data-tip="Brooklynn Brennan (MSU Billings)
+Now -1.6, projected +1.8 (returning)
+Box score this season -0.5
+823 possessions · 21% likely above projection"><rect class="hit" x="0" y="464" width="820" height="24"/><text class="lbl" x="220" y="479" text-anchor="end">Brooklynn Brennan · MSUB</text><rect class="barn" x="327.8" y="467" width="122.2" height="16" rx="3"/><text x="680" y="479">-3.4 · 21%</text></g><text x="450" y="530" text-anchor="middle" class="muted">← below projection · rating now minus preseason projection (per 100) · above projection →</text></svg><details><summary>Table view</summary><table><tr><th>Player</th><th>Team</th><th>Last season</th><th>Poss.</th><th>Now</th><th>Projection</th><th>vs proj.</th><th>% likely above</th><th>Box score now</th></tr><tr><td>Chloe Deharo</td><td>Northwest Nazarene</td><td>returning</td><td>900.0</td><td>9.7</td><td>4.5</td><td>5.2</td><td>88.3</td><td>8.2</td></tr><tr><td>Brandi Stanford</td><td>Alaska</td><td>newcomer</td><td>713.0</td><td>-0.1</td><td>-5.1</td><td>5.0</td><td>87.0</td><td>2.6</td></tr><tr><td>Marney Rees</td><td>Alaska</td><td>returning</td><td>558.0</td><td>-0.8</td><td>-5.5</td><td>4.7</td><td>85.0</td><td>-1.5</td></tr><tr><td>Olivia Loomis-Goltl</td><td>Western Washington</td><td>newcomer</td><td>595.0</td><td>7.9</td><td>3.3</td><td>4.6</td><td>85.2</td><td>2.0</td></tr><tr><td>Chloe Parker</td><td>Alaska</td><td>newcomer</td><td>482.0</td><td>-0.5</td><td>-5.1</td><td>4.6</td><td>84.5</td><td>2.3</td></tr><tr><td>Kendall Clark</td><td>Northwest Nazarene</td><td>returning</td><td>811.0</td><td>5.9</td><td>2.1</td><td>3.8</td><td>80.9</td><td>3.0</td></tr><tr><td>Bridgette Tello</td><td>Alaska Anchorage</td><td>newcomer</td><td>1241.0</td><td>4.8</td><td>1.1</td><td>3.7</td><td>81.1</td><td>3.9</td></tr><tr><td>Rakiyah Jackson</td><td>Western Washington</td><td>returning</td><td>622.0</td><td>5.8</td><td>2.2</td><td>3.6</td><td>79.3</td><td>2.5</td></tr><tr><td>Demi Dykstra</td><td>Western Washington</td><td>returning</td><td>1126.0</td><td>7.8</td><td>4.3</td><td>3.5</td><td>79.1</td><td>5.3</td></tr><tr><td>Haylie-Anne Ohta</td><td>Seattle Pacific</td><td>returning</td><td>862.0</td><td>2.9</td><td>-0.4</td><td>3.3</td><td>77.3</td><td>1.7</td></tr><tr><td>Kayla Thornton</td><td>Central Washington</td><td>returning</td><td>1177.0</td><td>4.9</td><td>1.7</td><td>3.2</td><td>77.1</td><td>1.4</td></tr><tr><td>Lillee Duffin</td><td>Alaska Anchorage</td><td>returning</td><td>1032.0</td><td>5.4</td><td>2.2</td><td>3.2</td><td>76.8</td><td>1.6</td></tr><tr><td>Addie Prisciandaro</td><td>Alaska</td><td>newcomer</td><td>396.0</td><td>-2.1</td><td>-5.1</td><td>3.0</td><td>74.0</td><td>-0.1</td></tr><tr><td>Rylee Leishman</td><td>Central Washington</td><td>returning</td><td>318.0</td><td>5.5</td><td>2.6</td><td>2.9</td><td>73.8</td><td>1.9</td></tr><tr><td>Cassie Chesnut</td><td>MSU Billings</td><td>returning</td><td>1186.0</td><td>8.6</td><td>5.7</td><td>2.9</td><td>74.9</td><td>5.2</td></tr><tr><td>Siri Lindsey</td><td>Alaska</td><td>newcomer</td><td>839.0</td><td>-2.4</td><td>-5.1</td><td>2.7</td><td>72.7</td><td>0.8</td></tr><tr><td>Rachel Roderick</td><td>Western Washington</td><td>newcomer</td><td>778.0</td><td>5.6</td><td>3.3</td><td>2.3</td><td>70.0</td><td>6.0</td></tr><tr><td>Eden Sander</td><td>Northwest Nazarene</td><td>transfer</td><td>795.0</td><td>2.7</td><td>0.5</td><td>2.2</td><td>69.2</td><td>2.7</td></tr><tr><td>Jayden Smallwood</td><td>Alaska Anchorage</td><td>newcomer</td><td>767.0</td><td>3.2</td><td>1.1</td><td>2.1</td><td>68.8</td><td>1.5</td></tr><tr><td>Layla Baumann</td><td>MSU Billings</td><td>returning</td><td>1347.0</td><td>4.4</td><td>2.3</td><td>2.1</td><td>68.7</td><td>-2.2</td></tr><tr><td>Julia Lavigne</td><td>Seattle Pacific</td><td>returning</td><td>460.0</td><td>2.8</td><td>0.7</td><td>2.1</td><td>67.9</td><td>1.1</td></tr><tr><td>Vivienne Berrett</td><td>Western Washington</td><td>returning</td><td>496.0</td><td>5.1</td><td>3.2</td><td>1.9</td><td>66.1</td><td>6.3</td></tr><tr><td>Molly Hays</td><td>MSU Billings</td><td>newcomer</td><td>1321.0</td><td>3.4</td><td>1.6</td><td>1.8</td><td>66.5</td><td>2.8</td></tr><tr><td>Mandi Pham</td><td>Alaska</td><td>newcomer</td><td>540.0</td><td>-3.3</td><td>-5.1</td><td>1.8</td><td>65.2</td><td>-2.7</td></tr><tr><td>Grace Mertes</td><td>Seattle Pacific</td><td>returning</td><td>666.0</td><td>0.1</td><td>-1.6</td><td>1.7</td><td>65.1</td><td>-3.5</td></tr><tr><td>Mylee Anderson</td><td>Alaska Anchorage</td><td>returning</td><td>1411.0</td><td>2.8</td><td>1.2</td><td>1.6</td><td>64.8</td><td>2.1</td></tr><tr><td>Clare Lathrop</td><td>Northwest Nazarene</td><td>newcomer</td><td>169.0</td><td>3.4</td><td>1.8</td><td>1.6</td><td>63.1</td><td>0.2</td></tr><tr><td>Denae Skelton</td><td>Alaska</td><td>newcomer</td><td>830.0</td><td>-3.5</td><td>-5.1</td><td>1.6</td><td>63.9</td><td>0.3</td></tr><tr><td>Jaylah Brown</td><td>Saint Martin&#x27;s</td><td>returning</td><td>274.0</td><td>2.6</td><td>1.2</td><td>1.4</td><td>62.0</td><td>1.2</td></tr><tr><td>Siena Musson</td><td>Western Oregon</td><td>newcomer</td><td>264.0</td><td>2.0</td><td>0.7</td><td>1.3</td><td>61.0</td><td>1.3</td></tr><tr><td>Tailey Harris</td><td>MSU Billings</td><td>returning</td><td>1232.0</td><td>4.1</td><td>2.8</td><td>1.3</td><td>61.8</td><td>1.0</td></tr><tr><td>Grace Turley</td><td>Seattle Pacific</td><td>returning</td><td>891.0</td><td>-0.1</td><td>-1.3</td><td>1.2</td><td>60.7</td><td>-1.7</td></tr><tr><td>Kara Wilson</td><td>Seattle Pacific</td><td>returning</td><td>456.0</td><td>-2.0</td><td>-3.0</td><td>1.0</td><td>58.8</td><td>-4.4</td></tr><tr><td>Oakley Homer</td><td>Alaska</td><td>newcomer</td><td>619.0</td><td>-4.1</td><td>-5.1</td><td>1.0</td><td>58.5</td><td>-0.1</td></tr><tr><td>Libby Stump</td><td>Western Washington</td><td>returning</td><td>1023.0</td><td>7.6</td><td>6.7</td><td>0.9</td><td>58.4</td><td>5.1</td></tr><tr><td>Miquedah Taliman</td><td>Western Oregon</td><td>newcomer</td><td>572.0</td><td>1.6</td><td>0.7</td><td>0.9</td><td>58.1</td><td>0.3</td></tr><tr><td>Elizabeth Swift</td><td>Western Washington</td><td>returning</td><td>125.0</td><td>4.2</td><td>3.3</td><td>0.9</td><td>57.5</td><td>3.3</td></tr><tr><td>Tessa Orcutt</td><td>Seattle Pacific</td><td>newcomer</td><td>211.0</td><td>-0.6</td><td>-1.4</td><td>0.8</td><td>56.8</td><td>-1.5</td></tr><tr><td>Joy Haltom</td><td>Western Washington</td><td>returning</td><td>752.0</td><td>5.3</td><td>4.7</td><td>0.6</td><td>55.4</td><td>4.3</td></tr><tr><td>Daeja Hollands</td><td>Saint Martin&#x27;s</td><td>newcomer</td><td>427.0</td><td>2.7</td><td>2.1</td><td>0.6</td><td>55.0</td><td>-1.4</td></tr><tr><td>Rylie Edlefsen Kessinger</td><td>Northwest Nazarene</td><td>returning</td><td>491.0</td><td>0.9</td><td>0.4</td><td>0.5</td><td>54.8</td><td>1.1</td></tr><tr><td>Malaya LeSueur</td><td>Western Oregon</td><td>newcomer</td><td>227.0</td><td>1.2</td><td>0.7</td><td>0.5</td><td>54.4</td><td>1.6</td></tr><tr><td>Bella Hays</td><td>Alaska Anchorage</td><td>newcomer</td><td>731.0</td><td>1.6</td><td>1.1</td><td>0.5</td><td>54.6</td><td>-0.1</td></tr><tr><td>Naomi Hotchkiss</td><td>Seattle Pacific</td><td>returning</td><td>170.0</td><td>-2.4</td><td>-2.8</td><td>0.4</td><td>53.8</td><td>-0.8</td></tr><tr><td>Jaylo Bello</td><td>Western Oregon</td><td>newcomer</td><td>615.0</td><td>1.1</td><td>0.7</td><td>0.4</td><td>53.7</td><td>2.1</td></tr><tr><td>Baylee Maldonado</td><td>Central Washington</td><td>newcomer</td><td>1102.0</td><td>3.2</td><td>2.8</td><td>0.4</td><td>53.7</td><td>0.6</td></tr><tr><td>Jordyn Moss</td><td>Saint Martin&#x27;s</td><td>newcomer</td><td>404.0</td><td>2.4</td><td>2.1</td><td>0.3</td><td>52.3</td><td>-2.4</td></tr><tr><td>Layla Senderson</td><td>Seattle Pacific</td><td>returning</td><td>504.0</td><td>-1.8</td><td>-2.0</td><td>0.2</td><td>52.1</td><td>-1.1</td></tr><tr><td>Capri Sims</td><td>Central Washington</td><td>returning</td><td>1119.0</td><td>6.2</td><td>6.0</td><td>0.2</td><td>52.2</td><td>2.1</td></tr><tr><td>Claire Fischer</td><td>Northwest Nazarene</td><td>returning</td><td>598.0</td><td>3.8</td><td>3.7</td><td>0.1</td><td>51.2</td><td>2.8</td></tr><tr><td>Alycia Shelley</td><td>Alaska</td><td>returning</td><td>342.0</td><td>-4.7</td><td>-4.8</td><td>0.1</td><td>50.6</td><td>-1.8</td></tr><tr><td>Layne Kearns</td><td>Seattle Pacific</td><td>returning</td><td>867.0</td><td>-0.7</td><td>-0.7</td><td>0.0</td><td>50.4</td><td>-0.3</td></tr><tr><td>Nicole Wertenberger</td><td>Central Washington</td><td>returning</td><td>433.0</td><td>3.3</td><td>3.3</td><td>0.0</td><td>50.3</td><td>0.9</td></tr><tr><td>Kasey Booster</td><td>Saint Martin&#x27;s</td><td>returning</td><td>201.0</td><td>2.5</td><td>2.5</td><td>-0.0</td><td>49.6</td><td>0.1</td></tr><tr><td>Harper Wagner</td><td>Saint Martin&#x27;s</td><td>returning</td><td>667.0</td><td>0.8</td><td>1.0</td><td>-0.2</td><td>48.6</td><td>-2.2</td></tr><tr><td>Sadie Hollander</td><td>Western Washington</td><td>newcomer</td><td>376.0</td><td>3.1</td><td>3.3</td><td>-0.2</td><td>48.3</td><td>2.9</td></tr><tr><td>Kelly Garrity</td><td>Northwest Nazarene</td><td>returning</td><td>1013.0</td><td>3.2</td><td>3.5</td><td>-0.3</td><td>47.7</td><td>-0.1</td></tr><tr><td>Sheridan Liggett</td><td>Alaska Anchorage</td><td>newcomer</td><td>938.0</td><td>0.7</td><td>1.1</td><td>-0.4</td><td>46.3</td><td>-1.9</td></tr><tr><td>Grace Gillespie</td><td>Alaska</td><td>returning</td><td>147.0</td><td>-5.9</td><td>-5.5</td><td>-0.4</td><td>46.6</td><td>-1.8</td></tr><tr><td>Syra Toor</td><td>Simon Fraser</td><td>newcomer</td><td>156.0</td><td>-0.5</td><td>-0.0</td><td>-0.5</td><td>46.0</td><td>-2.9</td></tr></table></details></section><section class="card"><h2>Biggest movers, week by week</h2><p class="sub">The players furthest from their projection, with games through each Sunday. Band = 90% range; dashed line = projection.</p><div class="key"><span><svg width="22" height="14"><rect class="band" x="1" y="2" width="20" height="10" rx="2"/><line class="ln" x1="1" x2="21" y1="7" y2="7"/></svg>rating and 90% range</span><span><svg width="22" height="14"><line class="pj" x1="1" x2="21" y1="7" y2="7"/></svg>preseason projection</span></div><div class="sm4"><svg viewBox="0 0 200 130" role="img" data-team="Saint Martin&#x27;s"><text class="ttl" x="30" y="12">Avery Oaster · SMU</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,53.9 57.3,53.9 84.7,33.6 112.0,45.9 139.3,48.3 166.7,51.5 194.0,49.3 194.0,89.6 166.7,91.8 139.3,89.5 112.0,89.0 84.7,78.5 57.3,53.9 30.0,53.9"/><line class="pj" x1="30" x2="194" y1="53.9" y2="53.9"/><polyline class="ln" points="30.0,53.9 57.3,53.9 84.7,56.1 112.0,67.5 139.3,68.9 166.7,71.7 194.0,69.4"/><g data-tip="Avery Oaster, through 2026-10-25
++5.8 (±0.0), projected +5.8"><circle class="hit" cx="30.0" cy="53.9" r="9"/><circle class="dot" cx="30.0" cy="53.9" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-11-01
++5.8 (±0.0), projected +5.8"><circle class="hit" cx="57.3" cy="53.9" r="9"/><circle class="dot" cx="57.3" cy="53.9" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-11-08
++5.0 (±8.1), projected +5.8"><circle class="hit" cx="84.7" cy="56.1" r="9"/><circle class="dot" cx="84.7" cy="56.1" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-11-15
++0.9 (±7.7), projected +5.8"><circle class="hit" cx="112.0" cy="67.5" r="9"/><circle class="dot" cx="112.0" cy="67.5" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-11-22
++0.4 (±7.4), projected +5.8"><circle class="hit" cx="139.3" cy="68.9" r="9"/><circle class="dot" cx="139.3" cy="68.9" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-11-29
+-0.6 (±7.2), projected +5.8"><circle class="hit" cx="166.7" cy="71.7" r="9"/><circle class="dot" cx="166.7" cy="71.7" r="2.5"/></g><g data-tip="Avery Oaster, through 2026-12-06
++0.2 (±7.2), projected +5.8"><circle class="hit" cx="194.0" cy="69.4" r="9"/><circle class="dot" cx="194.0" cy="69.4" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Northwest Nazarene"><text class="ttl" x="30" y="12">Chloe Deharo · NNU</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,57.5 57.3,57.5 84.7,33.3 112.0,33.4 139.3,32.6 166.7,25.7 194.0,22.8 194.0,63.1 166.7,66.9 139.3,73.9 112.0,76.5 84.7,78.3 57.3,57.5 30.0,57.5"/><line class="pj" x1="30" x2="194" y1="57.5" y2="57.5"/><polyline class="ln" points="30.0,57.5 57.3,57.5 84.7,55.8 112.0,54.9 139.3,53.3 166.7,46.3 194.0,43.0"/><g data-tip="Chloe Deharo, through 2026-10-25
++4.5 (±0.0), projected +4.5"><circle class="hit" cx="30.0" cy="57.5" r="9"/><circle class="dot" cx="30.0" cy="57.5" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-11-01
++4.5 (±0.0), projected +4.5"><circle class="hit" cx="57.3" cy="57.5" r="9"/><circle class="dot" cx="57.3" cy="57.5" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-11-08
++5.1 (±8.1), projected +4.5"><circle class="hit" cx="84.7" cy="55.8" r="9"/><circle class="dot" cx="84.7" cy="55.8" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-11-15
++5.4 (±7.7), projected +4.5"><circle class="hit" cx="112.0" cy="54.9" r="9"/><circle class="dot" cx="112.0" cy="54.9" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-11-22
++6.0 (±7.4), projected +4.5"><circle class="hit" cx="139.3" cy="53.3" r="9"/><circle class="dot" cx="139.3" cy="53.3" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-11-29
++8.5 (±7.4), projected +4.5"><circle class="hit" cx="166.7" cy="46.3" r="9"/><circle class="dot" cx="166.7" cy="46.3" r="2.5"/></g><g data-tip="Chloe Deharo, through 2026-12-06
++9.7 (±7.2), projected +4.5"><circle class="hit" cx="194.0" cy="43.0" r="9"/><circle class="dot" cx="194.0" cy="43.0" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Alaska"><text class="ttl" x="30" y="12">Brandi Stanford · UAF</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,84.1 57.3,84.1 84.7,55.3 112.0,54.8 139.3,54.9 166.7,54.7 194.0,50.1 194.0,90.5 166.7,95.9 139.3,96.2 112.0,96.9 84.7,100.3 57.3,84.1 30.0,84.1"/><line class="pj" x1="30" x2="194" y1="84.1" y2="84.1"/><polyline class="ln" points="30.0,84.1 57.3,84.1 84.7,77.8 112.0,75.9 139.3,75.6 166.7,75.3 194.0,70.3"/><g data-tip="Brandi Stanford, through 2026-10-25
+-5.1 (±0.0), projected -5.1"><circle class="hit" cx="30.0" cy="84.1" r="9"/><circle class="dot" cx="30.0" cy="84.1" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-11-01
+-5.1 (±0.0), projected -5.1"><circle class="hit" cx="57.3" cy="84.1" r="9"/><circle class="dot" cx="57.3" cy="84.1" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-11-08
+-2.8 (±8.1), projected -5.1"><circle class="hit" cx="84.7" cy="77.8" r="9"/><circle class="dot" cx="84.7" cy="77.8" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-11-15
+-2.1 (±7.6), projected -5.1"><circle class="hit" cx="112.0" cy="75.9" r="9"/><circle class="dot" cx="112.0" cy="75.9" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-11-22
+-2.0 (±7.4), projected -5.1"><circle class="hit" cx="139.3" cy="75.6" r="9"/><circle class="dot" cx="139.3" cy="75.6" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-11-29
+-1.9 (±7.4), projected -5.1"><circle class="hit" cx="166.7" cy="75.3" r="9"/><circle class="dot" cx="166.7" cy="75.3" r="2.5"/></g><g data-tip="Brandi Stanford, through 2026-12-06
+-0.1 (±7.2), projected -5.1"><circle class="hit" cx="194.0" cy="70.3" r="9"/><circle class="dot" cx="194.0" cy="70.3" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Alaska"><text class="ttl" x="30" y="12">Marney Rees · UAF</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,85.2 57.3,85.2 84.7,56.7 112.0,50.1 139.3,48.1 166.7,47.8 194.0,51.6 194.0,92.9 166.7,90.0 139.3,90.3 112.0,93.2 84.7,101.7 57.3,85.2 30.0,85.2"/><line class="pj" x1="30" x2="194" y1="85.2" y2="85.2"/><polyline class="ln" points="30.0,85.2 57.3,85.2 84.7,79.2 112.0,71.7 139.3,69.2 166.7,68.9 194.0,72.2"/><g data-tip="Marney Rees, through 2026-10-25
+-5.5 (±0.0), projected -5.5"><circle class="hit" cx="30.0" cy="85.2" r="9"/><circle class="dot" cx="30.0" cy="85.2" r="2.5"/></g><g data-tip="Marney Rees, through 2026-11-01
+-5.5 (±0.0), projected -5.5"><circle class="hit" cx="57.3" cy="85.2" r="9"/><circle class="dot" cx="57.3" cy="85.2" r="2.5"/></g><g data-tip="Marney Rees, through 2026-11-08
+-3.3 (±8.1), projected -5.5"><circle class="hit" cx="84.7" cy="79.2" r="9"/><circle class="dot" cx="84.7" cy="79.2" r="2.5"/></g><g data-tip="Marney Rees, through 2026-11-15
+-0.6 (±7.7), projected -5.5"><circle class="hit" cx="112.0" cy="71.7" r="9"/><circle class="dot" cx="112.0" cy="71.7" r="2.5"/></g><g data-tip="Marney Rees, through 2026-11-22
++0.3 (±7.6), projected -5.5"><circle class="hit" cx="139.3" cy="69.2" r="9"/><circle class="dot" cx="139.3" cy="69.2" r="2.5"/></g><g data-tip="Marney Rees, through 2026-11-29
++0.4 (±7.6), projected -5.5"><circle class="hit" cx="166.7" cy="68.9" r="9"/><circle class="dot" cx="166.7" cy="68.9" r="2.5"/></g><g data-tip="Marney Rees, through 2026-12-06
+-0.8 (±7.4), projected -5.5"><circle class="hit" cx="194.0" cy="72.2" r="9"/><circle class="dot" cx="194.0" cy="72.2" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Simon Fraser"><text class="ttl" x="30" y="12">Haley de Walle · SFU</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,71.0 57.3,71.0 84.7,71.0 112.0,54.5 139.3,57.1 166.7,63.0 194.0,63.8 194.0,104.1 166.7,104.3 139.3,100.2 112.0,99.4 84.7,71.0 57.3,71.0 30.0,71.0"/><line class="pj" x1="30" x2="194" y1="71.0" y2="71.0"/><polyline class="ln" points="30.0,71.0 57.3,71.0 84.7,71.0 112.0,77.0 139.3,78.6 166.7,83.7 194.0,83.9"/><g data-tip="Haley de Walle, through 2026-10-25
+-0.4 (±0.0), projected -0.4"><circle class="hit" cx="30.0" cy="71.0" r="9"/><circle class="dot" cx="30.0" cy="71.0" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-11-01
+-0.4 (±0.0), projected -0.4"><circle class="hit" cx="57.3" cy="71.0" r="9"/><circle class="dot" cx="57.3" cy="71.0" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-11-08
+-0.4 (±0.0), projected -0.4"><circle class="hit" cx="84.7" cy="71.0" r="9"/><circle class="dot" cx="84.7" cy="71.0" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-11-15
+-2.5 (±8.1), projected -0.4"><circle class="hit" cx="112.0" cy="77.0" r="9"/><circle class="dot" cx="112.0" cy="77.0" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-11-22
+-3.1 (±7.7), projected -0.4"><circle class="hit" cx="139.3" cy="78.6" r="9"/><circle class="dot" cx="139.3" cy="78.6" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-11-29
+-4.9 (±7.4), projected -0.4"><circle class="hit" cx="166.7" cy="83.7" r="9"/><circle class="dot" cx="166.7" cy="83.7" r="2.5"/></g><g data-tip="Haley de Walle, through 2026-12-06
+-5.0 (±7.2), projected -0.4"><circle class="hit" cx="194.0" cy="83.9" r="9"/><circle class="dot" cx="194.0" cy="83.9" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Simon Fraser"><text class="ttl" x="30" y="12">Oceanne Paradis · SFU</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,75.3 57.3,75.3 84.7,75.3 112.0,58.9 139.3,62.4 166.7,64.2 194.0,67.0 194.0,109.2 166.7,106.4 139.3,105.5 112.0,102.9 84.7,75.3 57.3,75.3 30.0,75.3"/><line class="pj" x1="30" x2="194" y1="75.3" y2="75.3"/><polyline class="ln" points="30.0,75.3 57.3,75.3 84.7,75.3 112.0,80.9 139.3,83.9 166.7,85.3 194.0,88.1"/><g data-tip="Oceanne Paradis, through 2026-10-25
+-1.9 (±0.0), projected -1.9"><circle class="hit" cx="30.0" cy="75.3" r="9"/><circle class="dot" cx="30.0" cy="75.3" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-11-01
+-1.9 (±0.0), projected -1.9"><circle class="hit" cx="57.3" cy="75.3" r="9"/><circle class="dot" cx="57.3" cy="75.3" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-11-08
+-1.9 (±0.0), projected -1.9"><circle class="hit" cx="84.7" cy="75.3" r="9"/><circle class="dot" cx="84.7" cy="75.3" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-11-15
+-3.9 (±7.9), projected -1.9"><circle class="hit" cx="112.0" cy="80.9" r="9"/><circle class="dot" cx="112.0" cy="80.9" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-11-22
+-5.0 (±7.7), projected -1.9"><circle class="hit" cx="139.3" cy="83.9" r="9"/><circle class="dot" cx="139.3" cy="83.9" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-11-29
+-5.5 (±7.6), projected -1.9"><circle class="hit" cx="166.7" cy="85.3" r="9"/><circle class="dot" cx="166.7" cy="85.3" r="2.5"/></g><g data-tip="Oceanne Paradis, through 2026-12-06
+-6.5 (±7.6), projected -1.9"><circle class="hit" cx="194.0" cy="88.1" r="9"/><circle class="dot" cx="194.0" cy="88.1" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Western Washington"><text class="ttl" x="30" y="12">Olivia Loomis-Goltl · WWU</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,60.8 57.3,33.9 84.7,34.2 112.0,39.9 139.3,36.6 166.7,34.4 194.0,27.8 194.0,68.2 166.7,76.6 139.3,78.8 112.0,83.9 84.7,79.1 57.3,78.8 30.0,60.8"/><line class="pj" x1="30" x2="194" y1="60.8" y2="60.8"/><polyline class="ln" points="30.0,60.8 57.3,56.3 84.7,56.6 112.0,61.9 139.3,57.7 166.7,55.5 194.0,48.0"/><g data-tip="Olivia Loomis-Goltl, through 2026-10-25
++3.3 (±0.0), projected +3.3"><circle class="hit" cx="30.0" cy="60.8" r="9"/><circle class="dot" cx="30.0" cy="60.8" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-11-01
++4.9 (±8.1), projected +3.3"><circle class="hit" cx="57.3" cy="56.3" r="9"/><circle class="dot" cx="57.3" cy="56.3" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-11-08
++4.8 (±8.1), projected +3.3"><circle class="hit" cx="84.7" cy="56.6" r="9"/><circle class="dot" cx="84.7" cy="56.6" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-11-15
++2.9 (±7.9), projected +3.3"><circle class="hit" cx="112.0" cy="61.9" r="9"/><circle class="dot" cx="112.0" cy="61.9" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-11-22
++4.4 (±7.6), projected +3.3"><circle class="hit" cx="139.3" cy="57.7" r="9"/><circle class="dot" cx="139.3" cy="57.7" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-11-29
++5.2 (±7.6), projected +3.3"><circle class="hit" cx="166.7" cy="55.5" r="9"/><circle class="dot" cx="166.7" cy="55.5" r="2.5"/></g><g data-tip="Olivia Loomis-Goltl, through 2026-12-06
++7.9 (±7.2), projected +3.3"><circle class="hit" cx="194.0" cy="48.0" r="9"/><circle class="dot" cx="194.0" cy="48.0" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg><svg viewBox="0 0 200 130" role="img" data-team="Alaska"><text class="ttl" x="30" y="12">Chloe Parker · UAF</text><line class="grid" x1="30" x2="194" y1="97.9" y2="97.9"/><g class="tick"><text x="26" y="100.9" text-anchor="end">-10</text></g><line class="grid" x1="30" x2="194" y1="70.0" y2="70.0"/><g class="tick"><text x="26" y="73.0" text-anchor="end">+0</text></g><line class="grid" x1="30" x2="194" y1="42.1" y2="42.1"/><g class="tick"><text x="26" y="45.1" text-anchor="end">+10</text></g><polygon class="band" points="30.0,84.1 57.3,84.1 84.7,54.2 112.0,53.5 139.3,51.4 166.7,51.4 194.0,50.8 194.0,92.0 166.7,93.6 139.3,93.6 112.0,96.6 84.7,99.2 57.3,84.1 30.0,84.1"/><line class="pj" x1="30" x2="194" y1="84.1" y2="84.1"/><polyline class="ln" points="30.0,84.1 57.3,84.1 84.7,76.7 112.0,75.0 139.3,72.5 166.7,72.5 194.0,71.4"/><g data-tip="Chloe Parker, through 2026-10-25
+-5.1 (±0.0), projected -5.1"><circle class="hit" cx="30.0" cy="84.1" r="9"/><circle class="dot" cx="30.0" cy="84.1" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-11-01
+-5.1 (±0.0), projected -5.1"><circle class="hit" cx="57.3" cy="84.1" r="9"/><circle class="dot" cx="57.3" cy="84.1" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-11-08
+-2.4 (±8.1), projected -5.1"><circle class="hit" cx="84.7" cy="76.7" r="9"/><circle class="dot" cx="84.7" cy="76.7" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-11-15
+-1.8 (±7.7), projected -5.1"><circle class="hit" cx="112.0" cy="75.0" r="9"/><circle class="dot" cx="112.0" cy="75.0" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-11-22
+-0.9 (±7.6), projected -5.1"><circle class="hit" cx="139.3" cy="72.5" r="9"/><circle class="dot" cx="139.3" cy="72.5" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-11-29
+-0.9 (±7.6), projected -5.1"><circle class="hit" cx="166.7" cy="72.5" r="9"/><circle class="dot" cx="166.7" cy="72.5" r="2.5"/></g><g data-tip="Chloe Parker, through 2026-12-06
+-0.5 (±7.4), projected -5.1"><circle class="hit" cx="194.0" cy="71.4" r="9"/><circle class="dot" cx="194.0" cy="71.4" r="4"/></g><text x="30" y="126">10-25</text><text x="194" y="126" text-anchor="end">12-06</text></svg></div></section><section class="card"><h2>Role changes</h2><p class="sub">Share of her team's possessions she has been on the floor for, last season vs this season (players with a GNAC record last season). Hover for usage, scoring and shot-mix changes.</p><div class="key"><span><svg width="14" height="14"><circle class="prev" cx="7" cy="7" r="4.5"/></svg>last season</span><span><svg width="14" height="14"><circle class="dot" cx="7" cy="7" r="5"/></svg>this season</span></div><svg viewBox="0 0 820 388" role="img" aria-label="Share of team possessions on the floor, last season vs now"><line class="grid" x1="230.0" x2="230.0" y1="8" y2="352"/><g class="tick"><text x="230.0" y="366" text-anchor="middle">0%</text></g><line class="grid" x1="314.0" x2="314.0" y1="8" y2="352"/><g class="tick"><text x="314.0" y="366" text-anchor="middle">20%</text></g><line class="grid" x1="398.0" x2="398.0" y1="8" y2="352"/><g class="tick"><text x="398.0" y="366" text-anchor="middle">40%</text></g><line class="grid" x1="482.0" x2="482.0" y1="8" y2="352"/><g class="tick"><text x="482.0" y="366" text-anchor="middle">60%</text></g><line class="grid" x1="566.0" x2="566.0" y1="8" y2="352"/><g class="tick"><text x="566.0" y="366" text-anchor="middle">80%</text></g><line class="grid" x1="650.0" x2="650.0" y1="8" y2="352"/><g class="tick"><text x="650.0" y="366" text-anchor="middle">100%</text></g><g data-team="MSU Billings" data-tip="Layla Baumann (MSU Billings; last season same team)
+On the floor 9% → 76%
+Usage 34.8 → 22.5
+Points/100 32.3 → 16.0
+3PA share 31% → 55%"><rect class="hit" x="0" y="8.0" width="820" height="24"/><text class="lbl" x="220" y="24.0" text-anchor="end">Layla Baumann · MSUB</text><line class="link" x1="266.0" x2="549.5" y1="20.0" y2="20.0"/><circle class="prev" cx="266.0" cy="20.0" r="4.5"/><circle class="dot" cx="549.5" cy="20.0" r="5.5"/><text x="660" y="24.0">+67 pts · usage -12.3</text></g><g data-team="Western Oregon" data-tip="Jaelyn Jackson (Western Oregon; last season same team)
+On the floor 6% → 65%
+Usage 21.2 → 17.7
+Points/100 17.5 → 11.3
+3PA share 41% → 41%"><rect class="hit" x="0" y="32.0" width="820" height="24"/><text class="lbl" x="220" y="48.0" text-anchor="end">Jaelyn Jackson · WOU</text><line class="link" x1="256.5" x2="504.5" y1="44.0" y2="44.0"/><circle class="prev" cx="256.5" cy="44.0" r="4.5"/><circle class="dot" cx="504.5" cy="44.0" r="5.5"/><text x="660" y="48.0">+59 pts · usage -3.6</text></g><g data-team="Northwest Nazarene" data-tip="Chloe Deharo (Northwest Nazarene; last season same team)
+On the floor 15% → 67%
+Usage 27.5 → 29.1
+Points/100 30.6 → 37.1
+3PA share 46% → 61%"><rect class="hit" x="0" y="56.0" width="820" height="24"/><text class="lbl" x="220" y="72.0" text-anchor="end">Chloe Deharo · NNU</text><line class="link" x1="292.5" x2="512.7" y1="68.0" y2="68.0"/><circle class="prev" cx="292.5" cy="68.0" r="4.5"/><circle class="dot" cx="512.7" cy="68.0" r="5.5"/><text x="660" y="72.0">+52 pts · usage +1.6</text></g><g data-team="Saint Martin&#x27;s" data-tip="Karyss Lacanlale (Saint Martin&#x27;s; last season same team)
+On the floor 46% → 90%
+Usage 21.7 → 22.8
+Points/100 15.6 → 16.0
+3PA share 42% → 33%"><rect class="hit" x="0" y="80.0" width="820" height="24"/><text class="lbl" x="220" y="96.0" text-anchor="end">Karyss Lacanlale · SMU</text><line class="link" x1="423.2" x2="607.1" y1="92.0" y2="92.0"/><circle class="prev" cx="423.2" cy="92.0" r="4.5"/><circle class="dot" cx="607.1" cy="92.0" r="5.5"/><text x="660" y="96.0">+44 pts · usage +1.1</text></g><g data-team="Western Washington" data-tip="Annalee Coronado (Western Washington; last season from Central Washington)
+On the floor 44% → 73%
+Usage 26.0 → 24.8
+Points/100 21.5 → 19.0
+3PA share 35% → 40%"><rect class="hit" x="0" y="104.0" width="820" height="24"/><text class="lbl" x="220" y="120.0" text-anchor="end">Annalee Coronado · WWU</text><line class="link" x1="414.4" x2="536.7" y1="116.0" y2="116.0"/><circle class="prev" cx="414.4" cy="116.0" r="4.5"/><circle class="dot" cx="536.7" cy="116.0" r="5.5"/><text x="660" y="120.0">+29 pts · usage -1.2</text></g><g data-team="Northwest Nazarene" data-tip="Rylie Edlefsen Kessinger (Northwest Nazarene; last season same team)
+On the floor 10% → 37%
+Usage 28.5 → 21.8
+Points/100 22.6 → 14.8
+3PA share 60% → 63%"><rect class="hit" x="0" y="128.0" width="820" height="24"/><text class="lbl" x="220" y="144.0" text-anchor="end">Rylie Edlefsen Kessinger · NNU</text><line class="link" x1="271.9" x2="384.2" y1="140.0" y2="140.0"/><circle class="prev" cx="271.9" cy="140.0" r="4.5"/><circle class="dot" cx="384.2" cy="140.0" r="5.5"/><text x="660" y="144.0">+27 pts · usage -6.7</text></g><g data-team="Seattle Pacific" data-tip="Julia Lavigne (Seattle Pacific; last season same team)
+On the floor 14% → 40%
+Usage 21.0 → 27.1
+Points/100 16.5 → 23.1
+3PA share 3% → 3%"><rect class="hit" x="0" y="152.0" width="820" height="24"/><text class="lbl" x="220" y="168.0" text-anchor="end">Julia Lavigne · SPU</text><line class="link" x1="290.6" x2="397.3" y1="164.0" y2="164.0"/><circle class="prev" cx="290.6" cy="164.0" r="4.5"/><circle class="dot" cx="397.3" cy="164.0" r="5.5"/><text x="660" y="168.0">+25 pts · usage +6.2</text></g><g data-team="Seattle Pacific" data-tip="Layne Kearns (Seattle Pacific; last season same team)
+On the floor 51% → 76%
+Usage 29.3 → 38.1
+Points/100 21.5 → 31.0
+3PA share 30% → 26%"><rect class="hit" x="0" y="176.0" width="820" height="24"/><text class="lbl" x="220" y="192.0" text-anchor="end">Layne Kearns · SPU</text><line class="link" x1="443.1" x2="547.5" y1="188.0" y2="188.0"/><circle class="prev" cx="443.1" cy="188.0" r="4.5"/><circle class="dot" cx="547.5" cy="188.0" r="5.5"/><text x="660" y="192.0">+25 pts · usage +8.8</text></g><g data-team="Central Washington" data-tip="Mackenzie Schulz (Central Washington; last season same team)
+On the floor 2% → 25%
+Usage 9.3 → 10.8
+Points/100 3.7 → 8.7
+3PA share 50% → 23%"><rect class="hit" x="0" y="200.0" width="820" height="24"/><text class="lbl" x="220" y="216.0" text-anchor="end">Mackenzie Schulz · CWU</text><line class="link" x1="240.3" x2="337.0" y1="212.0" y2="212.0"/><circle class="prev" cx="240.3" cy="212.0" r="4.5"/><circle class="dot" cx="337.0" cy="212.0" r="5.5"/><text x="660" y="216.0">+23 pts · usage +1.4</text></g><g data-team="MSU Billings" data-tip="Lauren Kuhbacher (MSU Billings; last season same team)
+On the floor 10% → 33%
+Usage 16.0 → 14.9
+Points/100 11.0 → 11.3
+3PA share 63% → 39%"><rect class="hit" x="0" y="224.0" width="820" height="24"/><text class="lbl" x="220" y="240.0" text-anchor="end">Lauren Kuhbacher · MSUB</text><line class="link" x1="272.6" x2="368.1" y1="236.0" y2="236.0"/><circle class="prev" cx="272.6" cy="236.0" r="4.5"/><circle class="dot" cx="368.1" cy="236.0" r="5.5"/><text x="660" y="240.0">+23 pts · usage -1.2</text></g><g data-team="Central Washington" data-tip="Fiona Snashall (Central Washington; last season same team)
+On the floor 76% → 55%
+Usage 21.5 → 26.9
+Points/100 20.1 → 24.5
+3PA share 46% → 43%"><rect class="hit" x="0" y="248.0" width="820" height="24"/><text class="lbl" x="220" y="264.0" text-anchor="end">Fiona Snashall · CWU</text><line class="link" x1="548.9" x2="460.5" y1="260.0" y2="260.0"/><circle class="prev" cx="548.9" cy="260.0" r="4.5"/><circle class="dot" cx="460.5" cy="260.0" r="5.5"/><text x="660" y="264.0">-21 pts · usage +5.4</text></g><g data-team="Central Washington" data-tip="Rylee Leishman (Central Washington; last season same team)
+On the floor 42% → 21%
+Usage 8.1 → 6.4
+Points/100 6.4 → 11.4
+3PA share 91% → 100%"><rect class="hit" x="0" y="272.0" width="820" height="24"/><text class="lbl" x="220" y="288.0" text-anchor="end">Rylee Leishman · CWU</text><line class="link" x1="405.9" x2="316.4" y1="284.0" y2="284.0"/><circle class="prev" cx="405.9" cy="284.0" r="4.5"/><circle class="dot" cx="316.4" cy="284.0" r="5.5"/><text x="660" y="288.0">-21 pts · usage -1.8</text></g><g data-team="Simon Fraser" data-tip="Bree Neufeld (Simon Fraser; last season same team)
+On the floor 80% → 51%
+Usage 22.7 → 20.2
+Points/100 19.4 → 13.8
+3PA share 56% → 49%"><rect class="hit" x="0" y="296.0" width="820" height="24"/><text class="lbl" x="220" y="312.0" text-anchor="end">Bree Neufeld · SFU</text><line class="link" x1="565.7" x2="443.2" y1="308.0" y2="308.0"/><circle class="prev" cx="565.7" cy="308.0" r="4.5"/><circle class="dot" cx="443.2" cy="308.0" r="5.5"/><text x="660" y="312.0">-29 pts · usage -2.5</text></g><g data-team="Alaska Anchorage" data-tip="Kyla Momberg (Alaska Anchorage; last season from MSU Billings)
+On the floor 74% → 22%
+Usage 24.7 → 17.6
+Points/100 17.9 → 9.3
+3PA share 29% → 26%"><rect class="hit" x="0" y="320.0" width="820" height="24"/><text class="lbl" x="220" y="336.0" text-anchor="end">Kyla Momberg · UAA</text><line class="link" x1="538.9" x2="323.5" y1="332.0" y2="332.0"/><circle class="prev" cx="538.9" cy="332.0" r="4.5"/><circle class="dot" cx="323.5" cy="332.0" r="5.5"/><text x="660" y="336.0">-51 pts · usage -7.1</text></g><text x="440" y="386" text-anchor="middle" class="muted">share of her team's possessions on the floor →</text></svg><details><summary>Table view</summary><table><tr><th>Player</th><th>Team</th><th>Last season</th><th>Floor % before</th><th>Floor % now</th><th>Usage before</th><th>Usage now</th><th>Pts/100 before</th><th>Pts/100 now</th><th>3PA% before</th><th>3PA% now</th></tr><tr><td>Layla Baumann</td><td>MSU Billings</td><td>same team</td><td>8.6</td><td>76.1</td><td>34.8</td><td>22.5</td><td>32.3</td><td>16.0</td><td>30.9</td><td>54.6</td></tr><tr><td>Jaelyn Jackson</td><td>Western Oregon</td><td>same team</td><td>6.3</td><td>65.3</td><td>21.2</td><td>17.7</td><td>17.5</td><td>11.3</td><td>41.2</td><td>40.6</td></tr><tr><td>Chloe Deharo</td><td>Northwest Nazarene</td><td>same team</td><td>14.9</td><td>67.3</td><td>27.5</td><td>29.1</td><td>30.6</td><td>37.1</td><td>46.2</td><td>60.8</td></tr><tr><td>Karyss Lacanlale</td><td>Saint Martin&#x27;s</td><td>same team</td><td>46.0</td><td>89.8</td><td>21.7</td><td>22.8</td><td>15.6</td><td>16.0</td><td>42.4</td><td>32.6</td></tr><tr><td>Annalee Coronado</td><td>Western Washington</td><td>from Central Washington</td><td>43.9</td><td>73.0</td><td>26.0</td><td>24.8</td><td>21.5</td><td>19.0</td><td>35.0</td><td>39.8</td></tr><tr><td>Rylie Edlefsen Kessinger</td><td>Northwest Nazarene</td><td>same team</td><td>10.0</td><td>36.7</td><td>28.5</td><td>21.8</td><td>22.6</td><td>14.8</td><td>60.5</td><td>63.4</td></tr><tr><td>Julia Lavigne</td><td>Seattle Pacific</td><td>same team</td><td>14.4</td><td>39.8</td><td>21.0</td><td>27.1</td><td>16.5</td><td>23.1</td><td>2.6</td><td>2.6</td></tr><tr><td>Layne Kearns</td><td>Seattle Pacific</td><td>same team</td><td>50.7</td><td>75.6</td><td>29.3</td><td>38.1</td><td>21.5</td><td>31.0</td><td>30.0</td><td>25.8</td></tr><tr><td>Mackenzie Schulz</td><td>Central Washington</td><td>same team</td><td>2.5</td><td>25.5</td><td>9.3</td><td>10.8</td><td>3.7</td><td>8.7</td><td>50.0</td><td>23.1</td></tr><tr><td>Lauren Kuhbacher</td><td>MSU Billings</td><td>same team</td><td>10.1</td><td>32.9</td><td>16.0</td><td>14.9</td><td>11.0</td><td>11.3</td><td>63.0</td><td>39.3</td></tr><tr><td>Nicole Wertenberger</td><td>Central Washington</td><td>same team</td><td>8.0</td><td>27.6</td><td>22.7</td><td>18.1</td><td>18.9</td><td>16.6</td><td>67.9</td><td>72.7</td></tr><tr><td>Layla Senderson</td><td>Seattle Pacific</td><td>same team</td><td>23.6</td><td>42.9</td><td>17.7</td><td>19.8</td><td>11.4</td><td>12.9</td><td>72.7</td><td>66.7</td></tr><tr><td>Laiken Hill</td><td>Saint Martin&#x27;s</td><td>same team</td><td>74.5</td><td>92.6</td><td>19.7</td><td>24.9</td><td>19.4</td><td>20.8</td><td>56.8</td><td>57.5</td></tr><tr><td>Alli Ligocki</td><td>MSU Billings</td><td>same team</td><td>26.3</td><td>44.1</td><td>13.2</td><td>17.0</td><td>10.4</td><td>11.0</td><td>42.9</td><td>44.7</td></tr><tr><td>Eden Sander</td><td>Northwest Nazarene</td><td>from Western Washington</td><td>42.7</td><td>59.5</td><td>14.5</td><td>18.8</td><td>10.5</td><td>16.4</td><td>43.2</td><td>19.7</td></tr><tr><td>Kendall Clark</td><td>Northwest Nazarene</td><td>same team</td><td>45.9</td><td>61.6</td><td>27.3</td><td>33.1</td><td>23.4</td><td>29.8</td><td>3.2</td><td>1.0</td></tr><tr><td>Kara Wilson</td><td>Seattle Pacific</td><td>same team</td><td>28.3</td><td>39.7</td><td>16.7</td><td>21.7</td><td>7.7</td><td>10.1</td><td>42.2</td><td>26.7</td></tr><tr><td>Vivienne Berrett</td><td>Western Washington</td><td>same team</td><td>25.6</td><td>35.9</td><td>27.6</td><td>28.5</td><td>25.7</td><td>31.8</td><td>0.0</td><td>0.0</td></tr><tr><td>Rakiyah Jackson</td><td>Western Washington</td><td>same team</td><td>35.9</td><td>45.1</td><td>20.7</td><td>18.9</td><td>12.1</td><td>13.8</td><td>22.2</td><td>5.4</td></tr><tr><td>Rilyn Quirke</td><td>Simon Fraser</td><td>same team</td><td>51.1</td><td>59.5</td><td>21.9</td><td>25.1</td><td>12.0</td><td>22.9</td><td>0.0</td><td>6.9</td></tr><tr><td>Kelly Garrity</td><td>Northwest Nazarene</td><td>same team</td><td>69.9</td><td>76.6</td><td>16.9</td><td>14.3</td><td>10.8</td><td>7.9</td><td>54.7</td><td>50.0</td></tr><tr><td>Kayla Thornton</td><td>Central Washington</td><td>same team</td><td>70.8</td><td>76.2</td><td>16.8</td><td>18.5</td><td>10.8</td><td>16.0</td><td>33.2</td><td>50.0</td></tr><tr><td>Cascadia Yates</td><td>Seattle Pacific</td><td>same team</td><td>26.3</td><td>30.8</td><td>23.4</td><td>19.7</td><td>18.9</td><td>14.1</td><td>20.4</td><td>34.8</td></tr><tr><td>Rae Smart</td><td>MSU Billings</td><td>same team</td><td>67.3</td><td>71.3</td><td>19.5</td><td>23.3</td><td>16.0</td><td>18.3</td><td>21.9</td><td>15.6</td></tr><tr><td>Tailey Harris</td><td>MSU Billings</td><td>same team</td><td>66.1</td><td>68.9</td><td>25.6</td><td>21.3</td><td>18.8</td><td>16.0</td><td>53.0</td><td>44.8</td></tr><tr><td>Kasey Booster</td><td>Saint Martin&#x27;s</td><td>same team</td><td>14.2</td><td>16.2</td><td>15.1</td><td>19.9</td><td>16.6</td><td>16.8</td><td>94.6</td><td>85.7</td></tr><tr><td>Beaux Bruegman</td><td>Northwest Nazarene</td><td>same team</td><td>46.7</td><td>48.7</td><td>27.5</td><td>29.8</td><td>21.6</td><td>26.9</td><td>48.4</td><td>53.2</td></tr><tr><td>Grace Mertes</td><td>Seattle Pacific</td><td>same team</td><td>56.1</td><td>57.4</td><td>20.6</td><td>24.4</td><td>14.5</td><td>13.3</td><td>72.6</td><td>65.6</td></tr><tr><td>Claire Fischer</td><td>Northwest Nazarene</td><td>same team</td><td>44.1</td><td>44.9</td><td>28.9</td><td>27.1</td><td>21.5</td><td>20.8</td><td>38.9</td><td>20.9</td></tr><tr><td>Jadlyn Senderson</td><td>Seattle Pacific</td><td>same team</td><td>22.2</td><td>21.8</td><td>16.9</td><td>17.5</td><td>9.6</td><td>4.0</td><td>45.1</td><td>50.0</td></tr><tr><td>Cassie Chesnut</td><td>MSU Billings</td><td>same team</td><td>67.9</td><td>67.1</td><td>34.3</td><td>40.0</td><td>29.2</td><td>34.4</td><td>33.8</td><td>25.1</td></tr><tr><td>Jaylah Brown</td><td>Saint Martin&#x27;s</td><td>same team</td><td>22.5</td><td>20.9</td><td>15.4</td><td>14.9</td><td>11.2</td><td>20.4</td><td>67.2</td><td>75.0</td></tr><tr><td>Grace Turley</td><td>Seattle Pacific</td><td>same team</td><td>78.0</td><td>76.3</td><td>25.6</td><td>26.1</td><td>18.7</td><td>21.4</td><td>41.3</td><td>30.6</td></tr><tr><td>Joy Haltom</td><td>Western Washington</td><td>same team</td><td>57.3</td><td>55.4</td><td>21.7</td><td>17.2</td><td>18.4</td><td>16.4</td><td>51.0</td><td>66.0</td></tr><tr><td>Alyssa Buwalda</td><td>Simon Fraser</td><td>same team</td><td>21.4</td><td>19.3</td><td>10.8</td><td>15.7</td><td>5.5</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td>Capri Sims</td><td>Central Washington</td><td>same team</td><td>75.7</td><td>73.5</td><td>27.4</td><td>29.1</td><td>27.2</td><td>26.5</td><td>7.3</td><td>3.7</td></tr><tr><td>Mylee Anderson</td><td>Alaska Anchorage</td><td>same team</td><td>71.3</td><td>68.5</td><td>25.6</td><td>30.5</td><td>18.1</td><td>25.2</td><td>32.4</td><td>23.0</td></tr><tr><td>Avery Oaster</td><td>Saint Martin&#x27;s</td><td>same team</td><td>72.6</td><td>69.7</td><td>29.4</td><td>30.5</td><td>26.1</td><td>22.4</td><td>4.3</td><td>8.4</td></tr><tr><td>Oceanne Paradis</td><td>Simon Fraser</td><td>same team</td><td>37.0</td><td>34.0</td><td>9.8</td><td>12.0</td><td>5.5</td><td>7.4</td><td>18.6</td><td>0.0</td></tr><tr><td>Marney Rees</td><td>Alaska</td><td>same team</td><td>42.2</td><td>37.5</td><td>11.4</td><td>12.9</td><td>6.1</td><td>10.7</td><td>1.8</td><td>0.0</td></tr><tr><td>Kimberly Carrada Sanchez</td><td>Central Washington</td><td>from Alaska Anchorage</td><td>26.4</td><td>21.7</td><td>24.7</td><td>26.5</td><td>18.0</td><td>13.3</td><td>58.2</td><td>53.3</td></tr><tr><td>Alycia Shelley</td><td>Alaska</td><td>same team</td><td>27.3</td><td>22.5</td><td>17.2</td><td>16.0</td><td>9.4</td><td>7.8</td><td>29.6</td><td>50.0</td></tr><tr><td>Demi Dykstra</td><td>Western Washington</td><td>same team</td><td>86.9</td><td>81.6</td><td>23.3</td><td>32.8</td><td>19.0</td><td>29.4</td><td>39.8</td><td>30.7</td></tr><tr><td>Rachel Loukes</td><td>Simon Fraser</td><td>same team</td><td>81.7</td><td>76.1</td><td>32.5</td><td>31.7</td><td>26.4</td><td>27.3</td><td>22.8</td><td>18.7</td></tr><tr><td>Libby Stump</td><td>Western Washington</td><td>same team</td><td>82.5</td><td>74.5</td><td>28.5</td><td>24.9</td><td>25.6</td><td>25.4</td><td>32.2</td><td>32.7</td></tr><tr><td>Haley de Walle</td><td>Simon Fraser</td><td>same team</td><td>65.3</td><td>56.7</td><td>28.6</td><td>24.1</td><td>20.4</td><td>16.8</td><td>67.5</td><td>61.4</td></tr><tr><td>Haylie-Anne Ohta</td><td>Seattle Pacific</td><td>same team</td><td>83.4</td><td>74.8</td><td>16.3</td><td>16.1</td><td>10.8</td><td>11.6</td><td>53.4</td><td>50.0</td></tr><tr><td>Zoe Sharpe</td><td>Simon Fraser</td><td>same team</td><td>59.4</td><td>50.7</td><td>18.7</td><td>24.0</td><td>10.6</td><td>11.0</td><td>21.1</td><td>9.7</td></tr><tr><td>Brooklynn Brennan</td><td>MSU Billings</td><td>same team</td><td>54.8</td><td>45.7</td><td>15.5</td><td>19.0</td><td>10.6</td><td>12.1</td><td>33.1</td><td>51.8</td></tr><tr><td>Harper Wagner</td><td>Saint Martin&#x27;s</td><td>same team</td><td>59.6</td><td>49.8</td><td>16.8</td><td>20.4</td><td>9.5</td><td>9.7</td><td>29.9</td><td>21.4</td></tr><tr><td>Desiree Redfox</td><td>Alaska</td><td>same team</td><td>43.0</td><td>31.2</td><td>9.4</td><td>8.2</td><td>4.5</td><td>6.4</td><td>48.8</td><td>71.4</td></tr><tr><td>Lillee Duffin</td><td>Alaska Anchorage</td><td>same team</td><td>65.6</td><td>50.4</td><td>14.1</td><td>15.1</td><td>11.4</td><td>13.1</td><td>27.3</td><td>23.7</td></tr><tr><td>Fiona Snashall</td><td>Central Washington</td><td>same team</td><td>75.9</td><td>54.9</td><td>21.5</td><td>26.9</td><td>20.1</td><td>24.5</td><td>46.4</td><td>43.0</td></tr><tr><td>Rylee Leishman</td><td>Central Washington</td><td>same team</td><td>41.9</td><td>20.6</td><td>8.1</td><td>6.4</td><td>6.4</td><td>11.4</td><td>90.7</td><td>100.0</td></tr><tr><td>Bree Neufeld</td><td>Simon Fraser</td><td>same team</td><td>79.9</td><td>50.8</td><td>22.7</td><td>20.2</td><td>19.4</td><td>13.8</td><td>55.6</td><td>48.9</td></tr><tr><td>Kyla Momberg</td><td>Alaska Anchorage</td><td>from MSU Billings</td><td>73.5</td><td>22.3</td><td>24.7</td><td>17.6</td><td>17.9</td><td>9.3</td><td>29.5</td><td>26.1</td></tr></table></details></section><section class="card"><h2>Style changes vs last season</h2><p class="sub">Change in each team's style from last season (numbers in cells). A cell is shaded only when the change is bigger than early-season noise (90% level); darker = bigger compared with how much this measure usually moves from one season to the next. Neither direction is better or worse. Measured in close-game minutes where possible, but non-conference opponents still differ from GNAC ones; the GNAC row shows how much the whole conference shifted, which is partly the schedule.</p><div class="key"><span><svg width="22" height="14"><rect class="dz" x="1" y="1" width="20" height="12" rx="3"/></svg>within early-season noise</span><span><svg width="22" height="14"><rect class="sq2" x="1" y="1" width="20" height="12" rx="3"/></svg>beyond noise, about a normal year's change</span><span><svg width="22" height="14"><rect class="sq5" x="1" y="1" width="20" height="12" rx="3"/></svg>beyond noise, 2.5× a normal year's change or more</span></div><svg viewBox="0 0 864 384" style="max-width:1080px" role="img" aria-label="Style changes vs last season"><text transform="translate(182 84) rotate(-40)" class="lbl">Pace (poss/40, close games)</text><text transform="translate(246 84) rotate(-40)" class="lbl">3PA share of shots %</text><text transform="translate(310 84) rotate(-40)" class="lbl">Rim share of shots %</text><text transform="translate(374 84) rotate(-40)" class="lbl">FTA per 100 FGA</text><text transform="translate(438 84) rotate(-40)" class="lbl">Off. rebound %</text><text transform="translate(502 84) rotate(-40)" class="lbl">Def. rebound %</text><text transform="translate(566 84) rotate(-40)" class="lbl">Assisted FG %</text><text transform="translate(630 84) rotate(-40)" class="lbl">Steals per 100</text><text transform="translate(694 84) rotate(-40)" class="lbl">Fast-break share of pts %</text><text transform="translate(758 84) rotate(-40)" class="lbl">Bench share of minutes %</text><text transform="translate(822 84) rotate(-40)" class="lbl">Top-5 share of minutes %</text><g data-team="GNAC"><text class="lbl" x="140" y="109" text-anchor="end" style=&quot;font-weight:600&quot;>GNAC (all)</text><g data-tip="GNAC: Pace (poss/40, close games)
+Now 73.0, last season 71.9 (+1.1)
+Early-season noise ±2.2 → within noise
+Typical year-to-year change ±2.7
+87 games so far"><rect class="dz" x="151" y="93" width="62" height="24" rx="3"/><text class="cl" x="182" y="109" text-anchor="middle">+1.1</text></g><g data-tip="GNAC: 3PA share of shots %
+Now 34.7, last season 34.6 (+0.1)
+Early-season noise ±1.9 → within noise
+Typical year-to-year change ±5.7
+87 games so far"><rect class="dz" x="215" y="93" width="62" height="24" rx="3"/><text class="cl" x="246" y="109" text-anchor="middle">+0.1</text></g><g data-tip="GNAC: Rim share of shots %
+Now 39.4, last season 38.0 (+1.4)
+Early-season noise ±2.5 → within noise
+Typical year-to-year change ±7.4
+87 games so far"><rect class="dz" x="279" y="93" width="62" height="24" rx="3"/><text class="cl" x="310" y="109" text-anchor="middle">+1.4</text></g><g data-tip="GNAC: FTA per 100 FGA
+Now 25.5, last season 24.5 (+1.1)
+Early-season noise ±2.8 → within noise
+Typical year-to-year change ±5.1
+87 games so far"><rect class="dz" x="343" y="93" width="62" height="24" rx="3"/><text class="cl" x="374" y="109" text-anchor="middle">+1.1</text></g><g data-tip="GNAC: Off. rebound %
+Now 32.0, last season 30.4 (+1.6)
+Early-season noise ±2.6 → within noise
+Typical year-to-year change ±4.3
+87 games so far"><rect class="dz" x="407" y="93" width="62" height="24" rx="3"/><text class="cl" x="438" y="109" text-anchor="middle">+1.6</text></g><g data-tip="GNAC: Def. rebound %
+Now 69.7, last season 70.5 (-0.8)
+Early-season noise ±2.7 → within noise
+Typical year-to-year change ±4.0
+87 games so far"><rect class="dz" x="471" y="93" width="62" height="24" rx="3"/><text class="cl" x="502" y="109" text-anchor="middle">-0.8</text></g><g data-tip="GNAC: Assisted FG %
+Now 57.4, last season 59.4 (-2.0)
+Early-season noise ±4.0 → within noise
+Typical year-to-year change ±8.4
+87 games so far"><rect class="dz" x="535" y="93" width="62" height="24" rx="3"/><text class="cl" x="566" y="109" text-anchor="middle">-2.0</text></g><g data-tip="GNAC: Steals per 100
+Now 11.5, last season 11.8 (-0.3)
+Early-season noise ±1.2 → within noise
+Typical year-to-year change ±2.6
+87 games so far"><rect class="dz" x="599" y="93" width="62" height="24" rx="3"/><text class="cl" x="630" y="109" text-anchor="middle">-0.3</text></g><g data-tip="GNAC: Fast-break share of pts %
+Now 11.9, last season 9.7 (+2.2)
+Early-season noise ±1.9 → beyond noise
+Typical year-to-year change ±2.6
+87 games so far"><rect class="sq2" x="663" y="93" width="62" height="24" rx="3"/><text class="cl" x="694" y="109" text-anchor="middle">+2.2</text></g><g data-tip="GNAC: Bench share of minutes %
+Now 35.3, last season 30.9 (+4.4)
+Early-season noise ±1.9 → beyond noise
+Typical year-to-year change ±5.3
+87 games so far"><rect class="sq2" x="727" y="93" width="62" height="24" rx="3"/><text class="cl" x="758" y="109" text-anchor="middle">+4.4</text></g><g data-tip="GNAC: Top-5 share of minutes %
+Now 68.1, last season 72.8 (-4.7)
+Early-season noise ±1.8 → beyond noise
+Typical year-to-year change ±4.7
+87 games so far"><rect class="sq3" x="791" y="93" width="62" height="24" rx="3"/><text class="cl" x="822" y="109" text-anchor="middle">-4.7</text></g></g><g data-team="Alaska"><text class="lbl" x="140" y="135" text-anchor="end">UAF</text><g data-tip="Alaska: Pace (poss/40, close games)
+Now 98.8, last season 80.1 (+18.6)
+Early-season noise ±8.7 → beyond noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="sq5" x="151" y="119" width="62" height="24" rx="3"/><text class="sqt" x="182" y="135" text-anchor="middle">+18.6</text></g><g data-tip="Alaska: 3PA share of shots %
+Now 43.5, last season 41.2 (+2.3)
+Early-season noise ±7.7 → within noise
+Typical year-to-year change ±5.7
+8 games so far"><rect class="dz" x="215" y="119" width="62" height="24" rx="3"/><text class="cl" x="246" y="135" text-anchor="middle">+2.3</text></g><g data-tip="Alaska: Rim share of shots %
+Now 37.3, last season 24.4 (+12.9)
+Early-season noise ±9.2 → beyond noise
+Typical year-to-year change ±7.4
+8 games so far"><rect class="sq4" x="279" y="119" width="62" height="24" rx="3"/><text class="sqt" x="310" y="135" text-anchor="middle">+12.9</text></g><g data-tip="Alaska: FTA per 100 FGA
+Now 33.3, last season 13.6 (+19.7)
+Early-season noise ±10.1 → beyond noise
+Typical year-to-year change ±5.1
+8 games so far"><rect class="sq5" x="343" y="119" width="62" height="24" rx="3"/><text class="sqt" x="374" y="135" text-anchor="middle">+19.7</text></g><g data-tip="Alaska: Off. rebound %
+Now 31.7, last season 21.5 (+10.3)
+Early-season noise ±5.3 → beyond noise
+Typical year-to-year change ±4.3
+8 games so far"><rect class="sq5" x="407" y="119" width="62" height="24" rx="3"/><text class="sqt" x="438" y="135" text-anchor="middle">+10.3</text></g><g data-tip="Alaska: Def. rebound %
+Now 57.5, last season 57.9 (-0.4)
+Early-season noise ±9.3 → within noise
+Typical year-to-year change ±4.0
+8 games so far"><rect class="dz" x="471" y="119" width="62" height="24" rx="3"/><text class="cl" x="502" y="135" text-anchor="middle">-0.4</text></g><g data-tip="Alaska: Assisted FG %
+Now 65.9, last season 76.1 (-10.2)
+Early-season noise ±19.7 → within noise
+Typical year-to-year change ±8.4
+8 games so far"><rect class="dz" x="535" y="119" width="62" height="24" rx="3"/><text class="cl" x="566" y="135" text-anchor="middle">-10.2</text></g><g data-tip="Alaska: Steals per 100
+Now 19.8, last season 7.8 (+12.0)
+Early-season noise ±6.3 → beyond noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="sq5" x="599" y="119" width="62" height="24" rx="3"/><text class="sqt" x="630" y="135" text-anchor="middle">+12.0</text></g><g data-tip="Alaska: Fast-break share of pts %
+Now 19.5, last season 6.3 (+13.1)
+Early-season noise ±7.3 → beyond noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="sq5" x="663" y="119" width="62" height="24" rx="3"/><text class="sqt" x="694" y="135" text-anchor="middle">+13.1</text></g><g data-tip="Alaska: Bench share of minutes %
+Now 50.2, last season 38.7 (+11.5)
+Early-season noise ±4.6 → beyond noise
+Typical year-to-year change ±5.3
+8 games so far"><rect class="sq5" x="727" y="119" width="62" height="24" rx="3"/><text class="sqt" x="758" y="135" text-anchor="middle">+11.5</text></g><g data-tip="Alaska: Top-5 share of minutes %
+Now 52.8, last season 66.9 (-14.1)
+Early-season noise ±3.6 → beyond noise
+Typical year-to-year change ±4.7
+8 games so far"><rect class="sq5" x="791" y="119" width="62" height="24" rx="3"/><text class="sqt" x="822" y="135" text-anchor="middle">-14.1</text></g></g><g data-team="Alaska Anchorage"><text class="lbl" x="140" y="161" text-anchor="end">UAA</text><g data-tip="Alaska Anchorage: Pace (poss/40, close games)
+Now 72.1, last season 75.7 (-3.6)
+Early-season noise ±3.7 → within noise
+Typical year-to-year change ±2.7
+14 games so far"><rect class="dz" x="151" y="145" width="62" height="24" rx="3"/><text class="cl" x="182" y="161" text-anchor="middle">-3.6</text></g><g data-tip="Alaska Anchorage: 3PA share of shots %
+Now 30.0, last season 40.5 (-10.5)
+Early-season noise ±4.7 → beyond noise
+Typical year-to-year change ±5.7
+14 games so far"><rect class="sq4" x="215" y="145" width="62" height="24" rx="3"/><text class="sqt" x="246" y="161" text-anchor="middle">-10.5</text></g><g data-tip="Alaska Anchorage: Rim share of shots %
+Now 47.7, last season 36.5 (+11.2)
+Early-season noise ±7.3 → beyond noise
+Typical year-to-year change ±7.4
+14 games so far"><rect class="sq4" x="279" y="145" width="62" height="24" rx="3"/><text class="sqt" x="310" y="161" text-anchor="middle">+11.2</text></g><g data-tip="Alaska Anchorage: FTA per 100 FGA
+Now 27.4, last season 28.3 (-0.8)
+Early-season noise ±6.3 → within noise
+Typical year-to-year change ±5.1
+14 games so far"><rect class="dz" x="343" y="145" width="62" height="24" rx="3"/><text class="cl" x="374" y="161" text-anchor="middle">-0.8</text></g><g data-tip="Alaska Anchorage: Off. rebound %
+Now 30.2, last season 30.1 (+0.1)
+Early-season noise ±6.8 → within noise
+Typical year-to-year change ±4.3
+14 games so far"><rect class="dz" x="407" y="145" width="62" height="24" rx="3"/><text class="cl" x="438" y="161" text-anchor="middle">+0.1</text></g><g data-tip="Alaska Anchorage: Def. rebound %
+Now 72.3, last season 70.8 (+1.5)
+Early-season noise ±6.9 → within noise
+Typical year-to-year change ±4.0
+14 games so far"><rect class="dz" x="471" y="145" width="62" height="24" rx="3"/><text class="cl" x="502" y="161" text-anchor="middle">+1.5</text></g><g data-tip="Alaska Anchorage: Assisted FG %
+Now 55.4, last season 62.1 (-6.7)
+Early-season noise ±11.1 → within noise
+Typical year-to-year change ±8.4
+14 games so far"><rect class="dz" x="535" y="145" width="62" height="24" rx="3"/><text class="cl" x="566" y="161" text-anchor="middle">-6.7</text></g><g data-tip="Alaska Anchorage: Steals per 100
+Now 9.7, last season 13.0 (-3.3)
+Early-season noise ±2.5 → beyond noise
+Typical year-to-year change ±2.6
+14 games so far"><rect class="sq3" x="599" y="145" width="62" height="24" rx="3"/><text class="cl" x="630" y="161" text-anchor="middle">-3.3</text></g><g data-tip="Alaska Anchorage: Fast-break share of pts %
+Now 16.4, last season 15.6 (+0.8)
+Early-season noise ±5.5 → within noise
+Typical year-to-year change ±2.6
+14 games so far"><rect class="dz" x="663" y="145" width="62" height="24" rx="3"/><text class="cl" x="694" y="161" text-anchor="middle">+0.8</text></g><g data-tip="Alaska Anchorage: Bench share of minutes %
+Now 40.1, last season 24.6 (+15.5)
+Early-season noise ±4.4 → beyond noise
+Typical year-to-year change ±5.3
+14 games so far"><rect class="sq5" x="727" y="145" width="62" height="24" rx="3"/><text class="sqt" x="758" y="161" text-anchor="middle">+15.5</text></g><g data-tip="Alaska Anchorage: Top-5 share of minutes %
+Now 63.2, last season 77.3 (-14.1)
+Early-season noise ±3.8 → beyond noise
+Typical year-to-year change ±4.7
+14 games so far"><rect class="sq5" x="791" y="145" width="62" height="24" rx="3"/><text class="sqt" x="822" y="161" text-anchor="middle">-14.1</text></g></g><g data-team="Central Washington"><text class="lbl" x="140" y="187" text-anchor="end">CWU</text><g data-tip="Central Washington: Pace (poss/40, close games)
+Now 71.3, last season 67.1 (+4.1)
+Early-season noise ±2.8 → beyond noise
+Typical year-to-year change ±2.7
+11 games so far"><rect class="sq4" x="151" y="171" width="62" height="24" rx="3"/><text class="sqt" x="182" y="187" text-anchor="middle">+4.1</text></g><g data-tip="Central Washington: 3PA share of shots %
+Now 36.3, last season 38.2 (-2.0)
+Early-season noise ±4.5 → within noise
+Typical year-to-year change ±5.7
+11 games so far"><rect class="dz" x="215" y="171" width="62" height="24" rx="3"/><text class="cl" x="246" y="187" text-anchor="middle">-2.0</text></g><g data-tip="Central Washington: Rim share of shots %
+Now 42.1, last season 40.5 (+1.6)
+Early-season noise ±5.9 → within noise
+Typical year-to-year change ±7.4
+11 games so far"><rect class="dz" x="279" y="171" width="62" height="24" rx="3"/><text class="cl" x="310" y="187" text-anchor="middle">+1.6</text></g><g data-tip="Central Washington: FTA per 100 FGA
+Now 23.1, last season 24.4 (-1.3)
+Early-season noise ±5.4 → within noise
+Typical year-to-year change ±5.1
+11 games so far"><rect class="dz" x="343" y="171" width="62" height="24" rx="3"/><text class="cl" x="374" y="187" text-anchor="middle">-1.3</text></g><g data-tip="Central Washington: Off. rebound %
+Now 30.0, last season 34.4 (-4.4)
+Early-season noise ±7.3 → within noise
+Typical year-to-year change ±4.3
+11 games so far"><rect class="dz" x="407" y="171" width="62" height="24" rx="3"/><text class="cl" x="438" y="187" text-anchor="middle">-4.4</text></g><g data-tip="Central Washington: Def. rebound %
+Now 74.7, last season 73.2 (+1.5)
+Early-season noise ±5.6 → within noise
+Typical year-to-year change ±4.0
+11 games so far"><rect class="dz" x="471" y="171" width="62" height="24" rx="3"/><text class="cl" x="502" y="187" text-anchor="middle">+1.5</text></g><g data-tip="Central Washington: Assisted FG %
+Now 50.1, last season 66.2 (-16.1)
+Early-season noise ±8.8 → beyond noise
+Typical year-to-year change ±8.4
+11 games so far"><rect class="sq4" x="535" y="171" width="62" height="24" rx="3"/><text class="sqt" x="566" y="187" text-anchor="middle">-16.1</text></g><g data-tip="Central Washington: Steals per 100
+Now 6.6, last season 9.5 (-2.9)
+Early-season noise ±2.1 → beyond noise
+Typical year-to-year change ±2.6
+11 games so far"><rect class="sq3" x="599" y="171" width="62" height="24" rx="3"/><text class="cl" x="630" y="187" text-anchor="middle">-2.9</text></g><g data-tip="Central Washington: Fast-break share of pts %
+Now 9.1, last season 4.1 (+5.0)
+Early-season noise ±3.2 → beyond noise
+Typical year-to-year change ±2.6
+11 games so far"><rect class="sq4" x="663" y="171" width="62" height="24" rx="3"/><text class="sqt" x="694" y="187" text-anchor="middle">+5.0</text></g><g data-tip="Central Washington: Bench share of minutes %
+Now 31.5, last season 28.7 (+2.9)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±5.3
+11 games so far"><rect class="dz" x="727" y="171" width="62" height="24" rx="3"/><text class="cl" x="758" y="187" text-anchor="middle">+2.9</text></g><g data-tip="Central Washington: Top-5 share of minutes %
+Now 74.4, last season 76.2 (-1.8)
+Early-season noise ±3.9 → within noise
+Typical year-to-year change ±4.7
+11 games so far"><rect class="dz" x="791" y="171" width="62" height="24" rx="3"/><text class="cl" x="822" y="187" text-anchor="middle">-1.8</text></g></g><g data-team="MSU Billings"><text class="lbl" x="140" y="213" text-anchor="end">MSUB</text><g data-tip="MSU Billings: Pace (poss/40, close games)
+Now 69.2, last season 70.0 (-0.8)
+Early-season noise ±2.6 → within noise
+Typical year-to-year change ±2.7
+13 games so far"><rect class="dz" x="151" y="197" width="62" height="24" rx="3"/><text class="cl" x="182" y="213" text-anchor="middle">-0.8</text></g><g data-tip="MSU Billings: 3PA share of shots %
+Now 33.8, last season 28.2 (+5.7)
+Early-season noise ±4.9 → beyond noise
+Typical year-to-year change ±5.7
+13 games so far"><rect class="sq2" x="215" y="197" width="62" height="24" rx="3"/><text class="cl" x="246" y="213" text-anchor="middle">+5.7</text></g><g data-tip="MSU Billings: Rim share of shots %
+Now 35.9, last season 40.8 (-4.9)
+Early-season noise ±5.1 → within noise
+Typical year-to-year change ±7.4
+13 games so far"><rect class="dz" x="279" y="197" width="62" height="24" rx="3"/><text class="cl" x="310" y="213" text-anchor="middle">-4.9</text></g><g data-tip="MSU Billings: FTA per 100 FGA
+Now 21.0, last season 23.1 (-2.1)
+Early-season noise ±7.2 → within noise
+Typical year-to-year change ±5.1
+13 games so far"><rect class="dz" x="343" y="197" width="62" height="24" rx="3"/><text class="cl" x="374" y="213" text-anchor="middle">-2.1</text></g><g data-tip="MSU Billings: Off. rebound %
+Now 34.5, last season 32.6 (+1.9)
+Early-season noise ±7.1 → within noise
+Typical year-to-year change ±4.3
+13 games so far"><rect class="dz" x="407" y="197" width="62" height="24" rx="3"/><text class="cl" x="438" y="213" text-anchor="middle">+1.9</text></g><g data-tip="MSU Billings: Def. rebound %
+Now 71.2, last season 73.4 (-2.3)
+Early-season noise ±7.1 → within noise
+Typical year-to-year change ±4.0
+13 games so far"><rect class="dz" x="471" y="197" width="62" height="24" rx="3"/><text class="cl" x="502" y="213" text-anchor="middle">-2.3</text></g><g data-tip="MSU Billings: Assisted FG %
+Now 63.6, last season 52.8 (+10.8)
+Early-season noise ±11.1 → within noise
+Typical year-to-year change ±8.4
+13 games so far"><rect class="dz" x="535" y="197" width="62" height="24" rx="3"/><text class="cl" x="566" y="213" text-anchor="middle">+10.8</text></g><g data-tip="MSU Billings: Steals per 100
+Now 11.5, last season 12.3 (-0.9)
+Early-season noise ±2.5 → within noise
+Typical year-to-year change ±2.6
+13 games so far"><rect class="dz" x="599" y="197" width="62" height="24" rx="3"/><text class="cl" x="630" y="213" text-anchor="middle">-0.9</text></g><g data-tip="MSU Billings: Fast-break share of pts %
+Now 9.1, last season 9.3 (-0.2)
+Early-season noise ±3.9 → within noise
+Typical year-to-year change ±2.6
+13 games so far"><rect class="dz" x="663" y="197" width="62" height="24" rx="3"/><text class="cl" x="694" y="213" text-anchor="middle">-0.2</text></g><g data-tip="MSU Billings: Bench share of minutes %
+Now 29.3, last season 29.1 (+0.2)
+Early-season noise ±3.9 → within noise
+Typical year-to-year change ±5.3
+13 games so far"><rect class="dz" x="727" y="197" width="62" height="24" rx="3"/><text class="cl" x="758" y="213" text-anchor="middle">+0.2</text></g><g data-tip="MSU Billings: Top-5 share of minutes %
+Now 72.1, last season 73.9 (-1.8)
+Early-season noise ±3.5 → within noise
+Typical year-to-year change ±4.7
+13 games so far"><rect class="dz" x="791" y="197" width="62" height="24" rx="3"/><text class="cl" x="822" y="213" text-anchor="middle">-1.8</text></g></g><g data-team="Northwest Nazarene"><text class="lbl" x="140" y="239" text-anchor="end">NNU</text><g data-tip="Northwest Nazarene: Pace (poss/40, close games)
+Now 73.7, last season 74.1 (-0.4)
+Early-season noise ±4.0 → within noise
+Typical year-to-year change ±2.7
+9 games so far"><rect class="dz" x="151" y="223" width="62" height="24" rx="3"/><text class="cl" x="182" y="239" text-anchor="middle">-0.4</text></g><g data-tip="Northwest Nazarene: 3PA share of shots %
+Now 33.4, last season 39.9 (-6.5)
+Early-season noise ±7.1 → within noise
+Typical year-to-year change ±5.7
+9 games so far"><rect class="dz" x="215" y="223" width="62" height="24" rx="3"/><text class="cl" x="246" y="239" text-anchor="middle">-6.5</text></g><g data-tip="Northwest Nazarene: Rim share of shots %
+Now 42.2, last season 32.0 (+10.3)
+Early-season noise ±7.5 → beyond noise
+Typical year-to-year change ±7.4
+9 games so far"><rect class="sq3" x="279" y="223" width="62" height="24" rx="3"/><text class="cl" x="310" y="239" text-anchor="middle">+10.3</text></g><g data-tip="Northwest Nazarene: FTA per 100 FGA
+Now 25.0, last season 21.9 (+3.0)
+Early-season noise ±8.2 → within noise
+Typical year-to-year change ±5.1
+9 games so far"><rect class="dz" x="343" y="223" width="62" height="24" rx="3"/><text class="cl" x="374" y="239" text-anchor="middle">+3.0</text></g><g data-tip="Northwest Nazarene: Off. rebound %
+Now 41.0, last season 33.0 (+8.0)
+Early-season noise ±9.6 → within noise
+Typical year-to-year change ±4.3
+9 games so far"><rect class="dz" x="407" y="223" width="62" height="24" rx="3"/><text class="cl" x="438" y="239" text-anchor="middle">+8.0</text></g><g data-tip="Northwest Nazarene: Def. rebound %
+Now 67.5, last season 65.4 (+2.1)
+Early-season noise ±5.5 → within noise
+Typical year-to-year change ±4.0
+9 games so far"><rect class="dz" x="471" y="223" width="62" height="24" rx="3"/><text class="cl" x="502" y="239" text-anchor="middle">+2.1</text></g><g data-tip="Northwest Nazarene: Assisted FG %
+Now 49.9, last season 58.2 (-8.3)
+Early-season noise ±11.8 → within noise
+Typical year-to-year change ±8.4
+9 games so far"><rect class="dz" x="535" y="223" width="62" height="24" rx="3"/><text class="cl" x="566" y="239" text-anchor="middle">-8.3</text></g><g data-tip="Northwest Nazarene: Steals per 100
+Now 12.7, last season 16.7 (-3.9)
+Early-season noise ±3.2 → beyond noise
+Typical year-to-year change ±2.6
+9 games so far"><rect class="sq4" x="599" y="223" width="62" height="24" rx="3"/><text class="sqt" x="630" y="239" text-anchor="middle">-3.9</text></g><g data-tip="Northwest Nazarene: Fast-break share of pts %
+Now 13.9, last season 14.2 (-0.4)
+Early-season noise ±3.0 → within noise
+Typical year-to-year change ±2.6
+9 games so far"><rect class="dz" x="663" y="223" width="62" height="24" rx="3"/><text class="cl" x="694" y="239" text-anchor="middle">-0.4</text></g><g data-tip="Northwest Nazarene: Bench share of minutes %
+Now 36.6, last season 37.2 (-0.6)
+Early-season noise ±4.0 → within noise
+Typical year-to-year change ±5.3
+9 games so far"><rect class="dz" x="727" y="223" width="62" height="24" rx="3"/><text class="cl" x="758" y="239" text-anchor="middle">-0.6</text></g><g data-tip="Northwest Nazarene: Top-5 share of minutes %
+Now 65.7, last season 66.2 (-0.5)
+Early-season noise ±3.5 → within noise
+Typical year-to-year change ±4.7
+9 games so far"><rect class="dz" x="791" y="223" width="62" height="24" rx="3"/><text class="cl" x="822" y="239" text-anchor="middle">-0.5</text></g></g><g data-team="Saint Martin&#x27;s"><text class="lbl" x="140" y="265" text-anchor="end">SMU</text><g data-tip="Saint Martin&#x27;s: Pace (poss/40, close games)
+Now 63.8, last season 66.7 (-2.9)
+Early-season noise ±2.6 → beyond noise
+Typical year-to-year change ±2.7
+10 games so far"><rect class="sq3" x="151" y="249" width="62" height="24" rx="3"/><text class="cl" x="182" y="265" text-anchor="middle">-2.9</text></g><g data-tip="Saint Martin&#x27;s: 3PA share of shots %
+Now 35.4, last season 37.1 (-1.7)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±5.7
+10 games so far"><rect class="dz" x="215" y="249" width="62" height="24" rx="3"/><text class="cl" x="246" y="265" text-anchor="middle">-1.7</text></g><g data-tip="Saint Martin&#x27;s: Rim share of shots %
+Now 38.8, last season 42.2 (-3.5)
+Early-season noise ±8.7 → within noise
+Typical year-to-year change ±7.4
+10 games so far"><rect class="dz" x="279" y="249" width="62" height="24" rx="3"/><text class="cl" x="310" y="265" text-anchor="middle">-3.5</text></g><g data-tip="Saint Martin&#x27;s: FTA per 100 FGA
+Now 18.2, last season 25.9 (-7.6)
+Early-season noise ±7.9 → within noise
+Typical year-to-year change ±5.1
+10 games so far"><rect class="dz" x="343" y="249" width="62" height="24" rx="3"/><text class="cl" x="374" y="265" text-anchor="middle">-7.6</text></g><g data-tip="Saint Martin&#x27;s: Off. rebound %
+Now 28.0, last season 29.6 (-1.6)
+Early-season noise ±6.0 → within noise
+Typical year-to-year change ±4.3
+10 games so far"><rect class="dz" x="407" y="249" width="62" height="24" rx="3"/><text class="cl" x="438" y="265" text-anchor="middle">-1.6</text></g><g data-tip="Saint Martin&#x27;s: Def. rebound %
+Now 67.1, last season 70.0 (-2.9)
+Early-season noise ±10.8 → within noise
+Typical year-to-year change ±4.0
+10 games so far"><rect class="dz" x="471" y="249" width="62" height="24" rx="3"/><text class="cl" x="502" y="265" text-anchor="middle">-2.9</text></g><g data-tip="Saint Martin&#x27;s: Assisted FG %
+Now 70.9, last season 67.6 (+3.2)
+Early-season noise ±12.6 → within noise
+Typical year-to-year change ±8.4
+10 games so far"><rect class="dz" x="535" y="249" width="62" height="24" rx="3"/><text class="cl" x="566" y="265" text-anchor="middle">+3.2</text></g><g data-tip="Saint Martin&#x27;s: Steals per 100
+Now 13.6, last season 12.9 (+0.7)
+Early-season noise ±2.6 → within noise
+Typical year-to-year change ±2.6
+10 games so far"><rect class="dz" x="599" y="249" width="62" height="24" rx="3"/><text class="cl" x="630" y="265" text-anchor="middle">+0.7</text></g><g data-tip="Saint Martin&#x27;s: Fast-break share of pts %
+Now 14.3, last season 7.3 (+7.1)
+Early-season noise ±6.6 → beyond noise
+Typical year-to-year change ±2.6
+10 games so far"><rect class="sq5" x="663" y="249" width="62" height="24" rx="3"/><text class="sqt" x="694" y="265" text-anchor="middle">+7.1</text></g><g data-tip="Saint Martin&#x27;s: Bench share of minutes %
+Now 26.8, last season 31.0 (-4.3)
+Early-season noise ±3.3 → beyond noise
+Typical year-to-year change ±5.3
+10 games so far"><rect class="sq2" x="727" y="249" width="62" height="24" rx="3"/><text class="cl" x="758" y="265" text-anchor="middle">-4.3</text></g><g data-tip="Saint Martin&#x27;s: Top-5 share of minutes %
+Now 76.2, last season 73.1 (+3.1)
+Early-season noise ±2.9 → beyond noise
+Typical year-to-year change ±4.7
+10 games so far"><rect class="sq2" x="791" y="249" width="62" height="24" rx="3"/><text class="cl" x="822" y="265" text-anchor="middle">+3.1</text></g></g><g data-team="Seattle Pacific"><text class="lbl" x="140" y="291" text-anchor="end">SPU</text><g data-tip="Seattle Pacific: Pace (poss/40, close games)
+Now 75.0, last season 76.3 (-1.3)
+Early-season noise ±3.0 → within noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="dz" x="151" y="275" width="62" height="24" rx="3"/><text class="cl" x="182" y="291" text-anchor="middle">-1.3</text></g><g data-tip="Seattle Pacific: 3PA share of shots %
+Now 38.4, last season 36.0 (+2.4)
+Early-season noise ±5.0 → within noise
+Typical year-to-year change ±5.7
+8 games so far"><rect class="dz" x="215" y="275" width="62" height="24" rx="3"/><text class="cl" x="246" y="291" text-anchor="middle">+2.4</text></g><g data-tip="Seattle Pacific: Rim share of shots %
+Now 30.6, last season 32.1 (-1.5)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±7.4
+8 games so far"><rect class="dz" x="279" y="275" width="62" height="24" rx="3"/><text class="cl" x="310" y="291" text-anchor="middle">-1.5</text></g><g data-tip="Seattle Pacific: FTA per 100 FGA
+Now 29.8, last season 22.8 (+7.0)
+Early-season noise ±12.2 → within noise
+Typical year-to-year change ±5.1
+8 games so far"><rect class="dz" x="343" y="275" width="62" height="24" rx="3"/><text class="cl" x="374" y="291" text-anchor="middle">+7.0</text></g><g data-tip="Seattle Pacific: Off. rebound %
+Now 29.1, last season 25.0 (+4.2)
+Early-season noise ±8.2 → within noise
+Typical year-to-year change ±4.3
+8 games so far"><rect class="dz" x="407" y="275" width="62" height="24" rx="3"/><text class="cl" x="438" y="291" text-anchor="middle">+4.2</text></g><g data-tip="Seattle Pacific: Def. rebound %
+Now 63.8, last season 68.6 (-4.8)
+Early-season noise ±7.8 → within noise
+Typical year-to-year change ±4.0
+8 games so far"><rect class="dz" x="471" y="275" width="62" height="24" rx="3"/><text class="cl" x="502" y="291" text-anchor="middle">-4.8</text></g><g data-tip="Seattle Pacific: Assisted FG %
+Now 62.6, last season 56.7 (+5.9)
+Early-season noise ±12.2 → within noise
+Typical year-to-year change ±8.4
+8 games so far"><rect class="dz" x="535" y="275" width="62" height="24" rx="3"/><text class="cl" x="566" y="291" text-anchor="middle">+5.9</text></g><g data-tip="Seattle Pacific: Steals per 100
+Now 12.0, last season 12.7 (-0.7)
+Early-season noise ±3.9 → within noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="dz" x="599" y="275" width="62" height="24" rx="3"/><text class="cl" x="630" y="291" text-anchor="middle">-0.7</text></g><g data-tip="Seattle Pacific: Fast-break share of pts %
+Now 9.7, last season 12.4 (-2.7)
+Early-season noise ±5.1 → within noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="dz" x="663" y="275" width="62" height="24" rx="3"/><text class="cl" x="694" y="291" text-anchor="middle">-2.7</text></g><g data-tip="Seattle Pacific: Bench share of minutes %
+Now 32.5, last season 30.6 (+1.9)
+Early-season noise ±3.8 → within noise
+Typical year-to-year change ±5.3
+8 games so far"><rect class="dz" x="727" y="275" width="62" height="24" rx="3"/><text class="cl" x="758" y="291" text-anchor="middle">+1.9</text></g><g data-tip="Seattle Pacific: Top-5 share of minutes %
+Now 68.1, last season 71.9 (-3.8)
+Early-season noise ±3.5 → beyond noise
+Typical year-to-year change ±4.7
+8 games so far"><rect class="sq2" x="791" y="275" width="62" height="24" rx="3"/><text class="cl" x="822" y="291" text-anchor="middle">-3.8</text></g></g><g data-team="Simon Fraser"><text class="lbl" x="140" y="317" text-anchor="end">SFU</text><g data-tip="Simon Fraser: Pace (poss/40, close games)
+Now 68.8, last season 74.7 (-5.9)
+Early-season noise ±3.7 → beyond noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="sq5" x="151" y="301" width="62" height="24" rx="3"/><text class="sqt" x="182" y="317" text-anchor="middle">-5.9</text></g><g data-tip="Simon Fraser: 3PA share of shots %
+Now 32.3, last season 33.5 (-1.1)
+Early-season noise ±5.6 → within noise
+Typical year-to-year change ±5.7
+8 games so far"><rect class="dz" x="215" y="301" width="62" height="24" rx="3"/><text class="cl" x="246" y="317" text-anchor="middle">-1.1</text></g><g data-tip="Simon Fraser: Rim share of shots %
+Now 43.5, last season 43.6 (-0.1)
+Early-season noise ±8.2 → within noise
+Typical year-to-year change ±7.4
+8 games so far"><rect class="dz" x="279" y="301" width="62" height="24" rx="3"/><text class="cl" x="310" y="317" text-anchor="middle">-0.1</text></g><g data-tip="Simon Fraser: FTA per 100 FGA
+Now 29.4, last season 28.7 (+0.6)
+Early-season noise ±7.3 → within noise
+Typical year-to-year change ±5.1
+8 games so far"><rect class="dz" x="343" y="301" width="62" height="24" rx="3"/><text class="cl" x="374" y="317" text-anchor="middle">+0.6</text></g><g data-tip="Simon Fraser: Off. rebound %
+Now 34.9, last season 29.5 (+5.5)
+Early-season noise ±6.3 → within noise
+Typical year-to-year change ±4.3
+8 games so far"><rect class="dz" x="407" y="301" width="62" height="24" rx="3"/><text class="cl" x="438" y="317" text-anchor="middle">+5.5</text></g><g data-tip="Simon Fraser: Def. rebound %
+Now 71.8, last season 69.8 (+2.0)
+Early-season noise ±7.3 → within noise
+Typical year-to-year change ±4.0
+8 games so far"><rect class="dz" x="471" y="301" width="62" height="24" rx="3"/><text class="cl" x="502" y="317" text-anchor="middle">+2.0</text></g><g data-tip="Simon Fraser: Assisted FG %
+Now 54.5, last season 62.8 (-8.3)
+Early-season noise ±12.0 → within noise
+Typical year-to-year change ±8.4
+8 games so far"><rect class="dz" x="535" y="301" width="62" height="24" rx="3"/><text class="cl" x="566" y="317" text-anchor="middle">-8.3</text></g><g data-tip="Simon Fraser: Steals per 100
+Now 10.1, last season 12.2 (-2.0)
+Early-season noise ±3.8 → within noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="dz" x="599" y="301" width="62" height="24" rx="3"/><text class="cl" x="630" y="317" text-anchor="middle">-2.0</text></g><g data-tip="Simon Fraser: Fast-break share of pts %
+Now 9.7, last season 12.8 (-3.1)
+Early-season noise ±6.3 → within noise
+Typical year-to-year change ±2.6
+8 games so far"><rect class="dz" x="663" y="301" width="62" height="24" rx="3"/><text class="cl" x="694" y="317" text-anchor="middle">-3.1</text></g><g data-tip="Simon Fraser: Bench share of minutes %
+Now 40.7, last season 29.8 (+11.0)
+Early-season noise ±3.9 → beyond noise
+Typical year-to-year change ±5.3
+8 games so far"><rect class="sq5" x="727" y="301" width="62" height="24" rx="3"/><text class="sqt" x="758" y="317" text-anchor="middle">+11.0</text></g><g data-tip="Simon Fraser: Top-5 share of minutes %
+Now 68.1, last season 73.8 (-5.6)
+Early-season noise ±3.3 → beyond noise
+Typical year-to-year change ±4.7
+8 games so far"><rect class="sq3" x="791" y="301" width="62" height="24" rx="3"/><text class="cl" x="822" y="317" text-anchor="middle">-5.6</text></g></g><g data-team="Western Oregon"><text class="lbl" x="140" y="343" text-anchor="end">WOU</text><g data-tip="Western Oregon: Pace (poss/40, close games)
+Now 77.4, last season 70.1 (+7.3)
+Early-season noise ±3.2 → beyond noise
+Typical year-to-year change ±2.7
+5 games so far"><rect class="sq5" x="151" y="327" width="62" height="24" rx="3"/><text class="sqt" x="182" y="343" text-anchor="middle">+7.3</text></g><g data-tip="Western Oregon: 3PA share of shots %
+Now 40.0, last season 34.0 (+6.0)
+Early-season noise ±6.8 → within noise
+Typical year-to-year change ±5.7
+5 games so far"><rect class="dz" x="215" y="327" width="62" height="24" rx="3"/><text class="cl" x="246" y="343" text-anchor="middle">+6.0</text></g><g data-tip="Western Oregon: Rim share of shots %
+Now 33.1, last season 35.0 (-1.9)
+Early-season noise ±6.6 → within noise
+Typical year-to-year change ±7.4
+5 games so far"><rect class="dz" x="279" y="327" width="62" height="24" rx="3"/><text class="cl" x="310" y="343" text-anchor="middle">-1.9</text></g><g data-tip="Western Oregon: FTA per 100 FGA
+Now 30.7, last season 22.3 (+8.4)
+Early-season noise ±9.1 → within noise
+Typical year-to-year change ±5.1
+5 games so far"><rect class="dz" x="343" y="327" width="62" height="24" rx="3"/><text class="cl" x="374" y="343" text-anchor="middle">+8.4</text></g><g data-tip="Western Oregon: Off. rebound %
+Now 21.5, last season 22.0 (-0.5)
+Early-season noise ±8.1 → within noise
+Typical year-to-year change ±4.3
+5 games so far"><rect class="dz" x="407" y="327" width="62" height="24" rx="3"/><text class="cl" x="438" y="343" text-anchor="middle">-0.5</text></g><g data-tip="Western Oregon: Def. rebound %
+Now 78.6, last season 74.1 (+4.5)
+Early-season noise ±8.3 → within noise
+Typical year-to-year change ±4.0
+5 games so far"><rect class="dz" x="471" y="327" width="62" height="24" rx="3"/><text class="cl" x="502" y="343" text-anchor="middle">+4.5</text></g><g data-tip="Western Oregon: Assisted FG %
+Now 48.4, last season 50.3 (-1.9)
+Early-season noise ±17.3 → within noise
+Typical year-to-year change ±8.4
+5 games so far"><rect class="dz" x="535" y="327" width="62" height="24" rx="3"/><text class="cl" x="566" y="343" text-anchor="middle">-1.9</text></g><g data-tip="Western Oregon: Steals per 100
+Now 12.2, last season 9.1 (+3.1)
+Early-season noise ±6.7 → within noise
+Typical year-to-year change ±2.6
+5 games so far"><rect class="dz" x="599" y="327" width="62" height="24" rx="3"/><text class="cl" x="630" y="343" text-anchor="middle">+3.1</text></g><g data-tip="Western Oregon: Fast-break share of pts %
+Now 13.2, last season 9.4 (+3.7)
+Early-season noise ±5.9 → within noise
+Typical year-to-year change ±2.6
+5 games so far"><rect class="dz" x="663" y="327" width="62" height="24" rx="3"/><text class="cl" x="694" y="343" text-anchor="middle">+3.7</text></g><g data-tip="Western Oregon: Bench share of minutes %
+Now 28.3, last season 32.6 (-4.3)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±5.3
+5 games so far"><rect class="dz" x="727" y="327" width="62" height="24" rx="3"/><text class="cl" x="758" y="343" text-anchor="middle">-4.3</text></g><g data-tip="Western Oregon: Top-5 share of minutes %
+Now 76.0, last season 72.8 (+3.2)
+Early-season noise ±5.0 → within noise
+Typical year-to-year change ±4.7
+5 games so far"><rect class="dz" x="791" y="327" width="62" height="24" rx="3"/><text class="cl" x="822" y="343" text-anchor="middle">+3.2</text></g></g><g data-team="Western Washington"><text class="lbl" x="140" y="369" text-anchor="end">WWU</text><g data-tip="Western Washington: Pace (poss/40, close games)
+Now 69.0, last season 67.6 (+1.4)
+Early-season noise ±3.1 → within noise
+Typical year-to-year change ±2.7
+10 games so far"><rect class="dz" x="151" y="353" width="62" height="24" rx="3"/><text class="cl" x="182" y="369" text-anchor="middle">+1.4</text></g><g data-tip="Western Washington: 3PA share of shots %
+Now 28.6, last season 22.1 (+6.4)
+Early-season noise ±4.4 → beyond noise
+Typical year-to-year change ±5.7
+10 games so far"><rect class="sq3" x="215" y="353" width="62" height="24" rx="3"/><text class="cl" x="246" y="369" text-anchor="middle">+6.4</text></g><g data-tip="Western Washington: Rim share of shots %
+Now 37.5, last season 45.1 (-7.5)
+Early-season noise ±6.2 → beyond noise
+Typical year-to-year change ±7.4
+10 games so far"><rect class="sq3" x="279" y="353" width="62" height="24" rx="3"/><text class="cl" x="310" y="369" text-anchor="middle">-7.5</text></g><g data-tip="Western Washington: FTA per 100 FGA
+Now 23.7, last season 28.7 (-4.9)
+Early-season noise ±7.9 → within noise
+Typical year-to-year change ±5.1
+10 games so far"><rect class="dz" x="343" y="353" width="62" height="24" rx="3"/><text class="cl" x="374" y="369" text-anchor="middle">-4.9</text></g><g data-tip="Western Washington: Off. rebound %
+Now 35.2, last season 39.5 (-4.3)
+Early-season noise ±5.5 → within noise
+Typical year-to-year change ±4.3
+10 games so far"><rect class="dz" x="407" y="353" width="62" height="24" rx="3"/><text class="cl" x="438" y="369" text-anchor="middle">-4.3</text></g><g data-tip="Western Washington: Def. rebound %
+Now 72.3, last season 75.6 (-3.3)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±4.0
+10 games so far"><rect class="dz" x="471" y="353" width="62" height="24" rx="3"/><text class="cl" x="502" y="369" text-anchor="middle">-3.3</text></g><g data-tip="Western Washington: Assisted FG %
+Now 47.9, last season 48.7 (-0.8)
+Early-season noise ±9.6 → within noise
+Typical year-to-year change ±8.4
+10 games so far"><rect class="dz" x="535" y="353" width="62" height="24" rx="3"/><text class="cl" x="566" y="369" text-anchor="middle">-0.8</text></g><g data-tip="Western Washington: Steals per 100
+Now 10.4, last season 10.3 (+0.0)
+Early-season noise ±3.0 → within noise
+Typical year-to-year change ±2.6
+10 games so far"><rect class="dz" x="599" y="353" width="62" height="24" rx="3"/><text class="cl" x="630" y="369" text-anchor="middle">+0.0</text></g><g data-tip="Western Washington: Fast-break share of pts %
+Now 6.4, last season 5.4 (+1.0)
+Early-season noise ±2.7 → within noise
+Typical year-to-year change ±2.6
+10 games so far"><rect class="dz" x="663" y="353" width="62" height="24" rx="3"/><text class="cl" x="694" y="369" text-anchor="middle">+1.0</text></g><g data-tip="Western Washington: Bench share of minutes %
+Now 32.2, last season 27.6 (+4.6)
+Early-season noise ±4.4 → beyond noise
+Typical year-to-year change ±5.3
+10 games so far"><rect class="sq2" x="727" y="353" width="62" height="24" rx="3"/><text class="cl" x="758" y="369" text-anchor="middle">+4.6</text></g><g data-tip="Western Washington: Top-5 share of minutes %
+Now 70.2, last season 75.6 (-5.4)
+Early-season noise ±4.0 → beyond noise
+Typical year-to-year change ±4.7
+10 games so far"><rect class="sq3" x="791" y="353" width="62" height="24" rx="3"/><text class="cl" x="822" y="369" text-anchor="middle">-5.4</text></g></g></svg><details><summary>Table view</summary><table><tr><th>Team</th><th>Measure</th><th>Now</th><th>Last season</th><th>Change</th><th>Noise (SE)</th><th>Typical yearly change</th><th>Games</th></tr><tr><td>Alaska</td><td>Pace (poss/40, close games)</td><td>98.8</td><td>80.1</td><td>18.6</td><td>5.3</td><td>2.7</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Pace (poss/40, close games)</td><td>72.1</td><td>75.7</td><td>-3.6</td><td>2.2</td><td>2.7</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Pace (poss/40, close games)</td><td>71.3</td><td>67.1</td><td>4.1</td><td>1.7</td><td>2.7</td><td>11.0</td></tr><tr><td>GNAC</td><td>Pace (poss/40, close games)</td><td>73.0</td><td>71.9</td><td>1.1</td><td>1.4</td><td>2.7</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Pace (poss/40, close games)</td><td>69.2</td><td>70.0</td><td>-0.8</td><td>1.6</td><td>2.7</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Pace (poss/40, close games)</td><td>73.7</td><td>74.1</td><td>-0.4</td><td>2.4</td><td>2.7</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Pace (poss/40, close games)</td><td>63.8</td><td>66.7</td><td>-2.9</td><td>1.6</td><td>2.7</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Pace (poss/40, close games)</td><td>75.0</td><td>76.3</td><td>-1.3</td><td>1.8</td><td>2.7</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Pace (poss/40, close games)</td><td>68.8</td><td>74.7</td><td>-5.9</td><td>2.2</td><td>2.7</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Pace (poss/40, close games)</td><td>77.4</td><td>70.1</td><td>7.3</td><td>1.9</td><td>2.7</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Pace (poss/40, close games)</td><td>69.0</td><td>67.6</td><td>1.4</td><td>1.9</td><td>2.7</td><td>10.0</td></tr><tr><td>Alaska</td><td>3PA share of shots %</td><td>43.5</td><td>41.2</td><td>2.3</td><td>4.7</td><td>5.7</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>3PA share of shots %</td><td>30.0</td><td>40.5</td><td>-10.5</td><td>2.8</td><td>5.7</td><td>14.0</td></tr><tr><td>Central Washington</td><td>3PA share of shots %</td><td>36.3</td><td>38.2</td><td>-2.0</td><td>2.7</td><td>5.7</td><td>11.0</td></tr><tr><td>GNAC</td><td>3PA share of shots %</td><td>34.7</td><td>34.6</td><td>0.1</td><td>1.2</td><td>5.7</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>3PA share of shots %</td><td>33.8</td><td>28.2</td><td>5.7</td><td>3.0</td><td>5.7</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>3PA share of shots %</td><td>33.4</td><td>39.9</td><td>-6.5</td><td>4.3</td><td>5.7</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>3PA share of shots %</td><td>35.4</td><td>37.1</td><td>-1.7</td><td>3.2</td><td>5.7</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>3PA share of shots %</td><td>38.4</td><td>36.0</td><td>2.4</td><td>3.1</td><td>5.7</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>3PA share of shots %</td><td>32.3</td><td>33.5</td><td>-1.1</td><td>3.4</td><td>5.7</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>3PA share of shots %</td><td>40.0</td><td>34.0</td><td>6.0</td><td>4.1</td><td>5.7</td><td>5.0</td></tr><tr><td>Western Washington</td><td>3PA share of shots %</td><td>28.6</td><td>22.1</td><td>6.4</td><td>2.7</td><td>5.7</td><td>10.0</td></tr><tr><td>Alaska</td><td>Rim share of shots %</td><td>37.3</td><td>24.4</td><td>12.9</td><td>5.6</td><td>7.4</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Rim share of shots %</td><td>47.7</td><td>36.5</td><td>11.2</td><td>4.4</td><td>7.4</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Rim share of shots %</td><td>42.1</td><td>40.5</td><td>1.6</td><td>3.6</td><td>7.4</td><td>11.0</td></tr><tr><td>GNAC</td><td>Rim share of shots %</td><td>39.4</td><td>38.0</td><td>1.4</td><td>1.5</td><td>7.4</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Rim share of shots %</td><td>35.9</td><td>40.8</td><td>-4.9</td><td>3.1</td><td>7.4</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Rim share of shots %</td><td>42.2</td><td>32.0</td><td>10.3</td><td>4.6</td><td>7.4</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Rim share of shots %</td><td>38.8</td><td>42.2</td><td>-3.5</td><td>5.3</td><td>7.4</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Rim share of shots %</td><td>30.6</td><td>32.1</td><td>-1.5</td><td>3.3</td><td>7.4</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Rim share of shots %</td><td>43.5</td><td>43.6</td><td>-0.1</td><td>5.0</td><td>7.4</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Rim share of shots %</td><td>33.1</td><td>35.0</td><td>-1.9</td><td>4.0</td><td>7.4</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Rim share of shots %</td><td>37.5</td><td>45.1</td><td>-7.5</td><td>3.8</td><td>7.4</td><td>10.0</td></tr><tr><td>Alaska</td><td>FTA per 100 FGA</td><td>33.3</td><td>13.6</td><td>19.7</td><td>6.2</td><td>5.1</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>FTA per 100 FGA</td><td>27.4</td><td>28.3</td><td>-0.8</td><td>3.8</td><td>5.1</td><td>14.0</td></tr><tr><td>Central Washington</td><td>FTA per 100 FGA</td><td>23.1</td><td>24.4</td><td>-1.3</td><td>3.3</td><td>5.1</td><td>11.0</td></tr><tr><td>GNAC</td><td>FTA per 100 FGA</td><td>25.5</td><td>24.5</td><td>1.1</td><td>1.7</td><td>5.1</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>FTA per 100 FGA</td><td>21.0</td><td>23.1</td><td>-2.1</td><td>4.4</td><td>5.1</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>FTA per 100 FGA</td><td>25.0</td><td>21.9</td><td>3.0</td><td>5.0</td><td>5.1</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>FTA per 100 FGA</td><td>18.2</td><td>25.9</td><td>-7.6</td><td>4.8</td><td>5.1</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>FTA per 100 FGA</td><td>29.8</td><td>22.8</td><td>7.0</td><td>7.4</td><td>5.1</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>FTA per 100 FGA</td><td>29.4</td><td>28.7</td><td>0.6</td><td>4.4</td><td>5.1</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>FTA per 100 FGA</td><td>30.7</td><td>22.3</td><td>8.4</td><td>5.5</td><td>5.1</td><td>5.0</td></tr><tr><td>Western Washington</td><td>FTA per 100 FGA</td><td>23.7</td><td>28.7</td><td>-4.9</td><td>4.8</td><td>5.1</td><td>10.0</td></tr><tr><td>Alaska</td><td>Off. rebound %</td><td>31.7</td><td>21.5</td><td>10.3</td><td>3.2</td><td>4.3</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Off. rebound %</td><td>30.2</td><td>30.1</td><td>0.1</td><td>4.1</td><td>4.3</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Off. rebound %</td><td>30.0</td><td>34.4</td><td>-4.4</td><td>4.5</td><td>4.3</td><td>11.0</td></tr><tr><td>GNAC</td><td>Off. rebound %</td><td>32.0</td><td>30.4</td><td>1.6</td><td>1.6</td><td>4.3</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Off. rebound %</td><td>34.5</td><td>32.6</td><td>1.9</td><td>4.3</td><td>4.3</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Off. rebound %</td><td>41.0</td><td>33.0</td><td>8.0</td><td>5.8</td><td>4.3</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Off. rebound %</td><td>28.0</td><td>29.6</td><td>-1.6</td><td>3.7</td><td>4.3</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Off. rebound %</td><td>29.1</td><td>25.0</td><td>4.2</td><td>5.0</td><td>4.3</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Off. rebound %</td><td>34.9</td><td>29.5</td><td>5.5</td><td>3.9</td><td>4.3</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Off. rebound %</td><td>21.5</td><td>22.0</td><td>-0.5</td><td>5.0</td><td>4.3</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Off. rebound %</td><td>35.2</td><td>39.5</td><td>-4.3</td><td>3.3</td><td>4.3</td><td>10.0</td></tr><tr><td>Alaska</td><td>Def. rebound %</td><td>57.5</td><td>57.9</td><td>-0.4</td><td>5.7</td><td>4.0</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Def. rebound %</td><td>72.3</td><td>70.8</td><td>1.5</td><td>4.2</td><td>4.0</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Def. rebound %</td><td>74.7</td><td>73.2</td><td>1.5</td><td>3.4</td><td>4.0</td><td>11.0</td></tr><tr><td>GNAC</td><td>Def. rebound %</td><td>69.7</td><td>70.5</td><td>-0.8</td><td>1.7</td><td>4.0</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Def. rebound %</td><td>71.2</td><td>73.4</td><td>-2.3</td><td>4.3</td><td>4.0</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Def. rebound %</td><td>67.5</td><td>65.4</td><td>2.1</td><td>3.3</td><td>4.0</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Def. rebound %</td><td>67.1</td><td>70.0</td><td>-2.9</td><td>6.5</td><td>4.0</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Def. rebound %</td><td>63.8</td><td>68.6</td><td>-4.8</td><td>4.7</td><td>4.0</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Def. rebound %</td><td>71.8</td><td>69.8</td><td>2.0</td><td>4.4</td><td>4.0</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Def. rebound %</td><td>78.6</td><td>74.1</td><td>4.5</td><td>5.0</td><td>4.0</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Def. rebound %</td><td>72.3</td><td>75.6</td><td>-3.3</td><td>3.2</td><td>4.0</td><td>10.0</td></tr><tr><td>Alaska</td><td>Assisted FG %</td><td>65.9</td><td>76.1</td><td>-10.2</td><td>12.0</td><td>8.4</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Assisted FG %</td><td>55.4</td><td>62.1</td><td>-6.7</td><td>6.7</td><td>8.4</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Assisted FG %</td><td>50.1</td><td>66.2</td><td>-16.1</td><td>5.3</td><td>8.4</td><td>11.0</td></tr><tr><td>GNAC</td><td>Assisted FG %</td><td>57.4</td><td>59.4</td><td>-2.0</td><td>2.4</td><td>8.4</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Assisted FG %</td><td>63.6</td><td>52.8</td><td>10.8</td><td>6.7</td><td>8.4</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Assisted FG %</td><td>49.9</td><td>58.2</td><td>-8.3</td><td>7.2</td><td>8.4</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Assisted FG %</td><td>70.9</td><td>67.6</td><td>3.2</td><td>7.7</td><td>8.4</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Assisted FG %</td><td>62.6</td><td>56.7</td><td>5.9</td><td>7.4</td><td>8.4</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Assisted FG %</td><td>54.5</td><td>62.8</td><td>-8.3</td><td>7.3</td><td>8.4</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Assisted FG %</td><td>48.4</td><td>50.3</td><td>-1.9</td><td>10.5</td><td>8.4</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Assisted FG %</td><td>47.9</td><td>48.7</td><td>-0.8</td><td>5.8</td><td>8.4</td><td>10.0</td></tr><tr><td>Alaska</td><td>Steals per 100</td><td>19.8</td><td>7.8</td><td>12.0</td><td>3.8</td><td>2.6</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Steals per 100</td><td>9.7</td><td>13.0</td><td>-3.3</td><td>1.5</td><td>2.6</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Steals per 100</td><td>6.6</td><td>9.5</td><td>-2.9</td><td>1.3</td><td>2.6</td><td>11.0</td></tr><tr><td>GNAC</td><td>Steals per 100</td><td>11.5</td><td>11.8</td><td>-0.3</td><td>0.7</td><td>2.6</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Steals per 100</td><td>11.5</td><td>12.3</td><td>-0.9</td><td>1.5</td><td>2.6</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Steals per 100</td><td>12.7</td><td>16.7</td><td>-3.9</td><td>2.0</td><td>2.6</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Steals per 100</td><td>13.6</td><td>12.9</td><td>0.7</td><td>1.6</td><td>2.6</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Steals per 100</td><td>12.0</td><td>12.7</td><td>-0.7</td><td>2.4</td><td>2.6</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Steals per 100</td><td>10.1</td><td>12.2</td><td>-2.0</td><td>2.3</td><td>2.6</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Steals per 100</td><td>12.2</td><td>9.1</td><td>3.1</td><td>4.1</td><td>2.6</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Steals per 100</td><td>10.4</td><td>10.3</td><td>0.0</td><td>1.8</td><td>2.6</td><td>10.0</td></tr><tr><td>Alaska</td><td>Fast-break share of pts %</td><td>19.5</td><td>6.3</td><td>13.1</td><td>4.5</td><td>2.6</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Fast-break share of pts %</td><td>16.4</td><td>15.6</td><td>0.8</td><td>3.3</td><td>2.6</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Fast-break share of pts %</td><td>9.1</td><td>4.1</td><td>5.0</td><td>1.9</td><td>2.6</td><td>11.0</td></tr><tr><td>GNAC</td><td>Fast-break share of pts %</td><td>11.9</td><td>9.7</td><td>2.2</td><td>1.1</td><td>2.6</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Fast-break share of pts %</td><td>9.1</td><td>9.3</td><td>-0.2</td><td>2.4</td><td>2.6</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Fast-break share of pts %</td><td>13.9</td><td>14.2</td><td>-0.4</td><td>1.9</td><td>2.6</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Fast-break share of pts %</td><td>14.3</td><td>7.3</td><td>7.1</td><td>4.0</td><td>2.6</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Fast-break share of pts %</td><td>9.7</td><td>12.4</td><td>-2.7</td><td>3.1</td><td>2.6</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Fast-break share of pts %</td><td>9.7</td><td>12.8</td><td>-3.1</td><td>3.8</td><td>2.6</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Fast-break share of pts %</td><td>13.2</td><td>9.4</td><td>3.7</td><td>3.6</td><td>2.6</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Fast-break share of pts %</td><td>6.4</td><td>5.4</td><td>1.0</td><td>1.6</td><td>2.6</td><td>10.0</td></tr><tr><td>Alaska</td><td>Bench share of minutes %</td><td>50.2</td><td>38.7</td><td>11.5</td><td>2.8</td><td>5.3</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Bench share of minutes %</td><td>40.1</td><td>24.6</td><td>15.5</td><td>2.7</td><td>5.3</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Bench share of minutes %</td><td>31.5</td><td>28.7</td><td>2.9</td><td>3.2</td><td>5.3</td><td>11.0</td></tr><tr><td>GNAC</td><td>Bench share of minutes %</td><td>35.3</td><td>30.9</td><td>4.4</td><td>1.2</td><td>5.3</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Bench share of minutes %</td><td>29.3</td><td>29.1</td><td>0.2</td><td>2.4</td><td>5.3</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Bench share of minutes %</td><td>36.6</td><td>37.2</td><td>-0.6</td><td>2.4</td><td>5.3</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Bench share of minutes %</td><td>26.8</td><td>31.0</td><td>-4.3</td><td>2.0</td><td>5.3</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Bench share of minutes %</td><td>32.5</td><td>30.6</td><td>1.9</td><td>2.3</td><td>5.3</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Bench share of minutes %</td><td>40.7</td><td>29.8</td><td>11.0</td><td>2.4</td><td>5.3</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Bench share of minutes %</td><td>28.3</td><td>32.6</td><td>-4.3</td><td>3.2</td><td>5.3</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Bench share of minutes %</td><td>32.2</td><td>27.6</td><td>4.6</td><td>2.7</td><td>5.3</td><td>10.0</td></tr><tr><td>Alaska</td><td>Top-5 share of minutes %</td><td>52.8</td><td>66.9</td><td>-14.1</td><td>2.2</td><td>4.7</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Top-5 share of minutes %</td><td>63.2</td><td>77.3</td><td>-14.1</td><td>2.3</td><td>4.7</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Top-5 share of minutes %</td><td>74.4</td><td>76.2</td><td>-1.8</td><td>2.4</td><td>4.7</td><td>11.0</td></tr><tr><td>GNAC</td><td>Top-5 share of minutes %</td><td>68.1</td><td>72.8</td><td>-4.7</td><td>1.1</td><td>4.7</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Top-5 share of minutes %</td><td>72.1</td><td>73.9</td><td>-1.8</td><td>2.1</td><td>4.7</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Top-5 share of minutes %</td><td>65.7</td><td>66.2</td><td>-0.5</td><td>2.1</td><td>4.7</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Top-5 share of minutes %</td><td>76.2</td><td>73.1</td><td>3.1</td><td>1.8</td><td>4.7</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Top-5 share of minutes %</td><td>68.1</td><td>71.9</td><td>-3.8</td><td>2.1</td><td>4.7</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Top-5 share of minutes %</td><td>68.1</td><td>73.8</td><td>-5.6</td><td>2.0</td><td>4.7</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Top-5 share of minutes %</td><td>76.0</td><td>72.8</td><td>3.2</td><td>3.1</td><td>4.7</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Top-5 share of minutes %</td><td>70.2</td><td>75.6</td><td>-5.4</td><td>2.5</td><td>4.7</td><td>10.0</td></tr></table></details></section><section class="card"><h2>Shooting and turnovers vs last season</h2><p class="sub">Same layout for results. These depend heavily on opponent quality, so expect most GNAC teams to look better than last season against non-conference schedules; compare a team with the GNAC row.</p><div class="key"><span><svg width="22" height="14"><rect class="dz" x="1" y="1" width="20" height="12" rx="3"/></svg>within early-season noise</span><span><svg width="22" height="14"><rect class="sq2" x="1" y="1" width="20" height="12" rx="3"/></svg>beyond noise, about a normal year's change</span><span><svg width="22" height="14"><rect class="sq5" x="1" y="1" width="20" height="12" rx="3"/></svg>beyond noise, 2.5× a normal year's change or more</span></div><svg viewBox="0 0 416 384" style="max-width:520px" role="img" aria-label="Style changes vs last season"><text transform="translate(182 84) rotate(-40)" class="lbl">eFG %</text><text transform="translate(246 84) rotate(-40)" class="lbl">Turnover %</text><text transform="translate(310 84) rotate(-40)" class="lbl">Opponent eFG %</text><text transform="translate(374 84) rotate(-40)" class="lbl">Opponent turnover %</text><g data-team="GNAC"><text class="lbl" x="140" y="109" text-anchor="end" style=&quot;font-weight:600&quot;>GNAC (all)</text><g data-tip="GNAC: eFG %
+Now 45.4, last season 43.8 (+1.5)
+Early-season noise ±1.6 → within noise
+Typical year-to-year change ±2.7
+87 games so far"><rect class="dz" x="151" y="93" width="62" height="24" rx="3"/><text class="cl" x="182" y="109" text-anchor="middle">+1.5</text></g><g data-tip="GNAC: Turnover %
+Now 22.2, last season 22.1 (+0.0)
+Early-season noise ±1.4 → within noise
+Typical year-to-year change ±2.5
+87 games so far"><rect class="dz" x="215" y="93" width="62" height="24" rx="3"/><text class="cl" x="246" y="109" text-anchor="middle">+0.0</text></g><g data-tip="GNAC: Opponent eFG %
+Now 42.6, last season 43.8 (-1.2)
+Early-season noise ±1.9 → within noise
+Typical year-to-year change ±2.9
+87 games so far"><rect class="dz" x="279" y="93" width="62" height="24" rx="3"/><text class="cl" x="310" y="109" text-anchor="middle">-1.2</text></g><g data-tip="GNAC: Opponent turnover %
+Now 23.2, last season 22.2 (+1.1)
+Early-season noise ±1.7 → within noise
+Typical year-to-year change ±2.8
+87 games so far"><rect class="dz" x="343" y="93" width="62" height="24" rx="3"/><text class="cl" x="374" y="109" text-anchor="middle">+1.1</text></g></g><g data-team="Alaska"><text class="lbl" x="140" y="135" text-anchor="end">UAF</text><g data-tip="Alaska: eFG %
+Now 44.4, last season 37.8 (+6.6)
+Early-season noise ±5.6 → beyond noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="sq5" x="151" y="119" width="62" height="24" rx="3"/><text class="sqt" x="182" y="135" text-anchor="middle">+6.6</text></g><g data-tip="Alaska: Turnover %
+Now 19.8, last season 27.6 (-7.8)
+Early-season noise ±3.4 → beyond noise
+Typical year-to-year change ±2.5
+8 games so far"><rect class="sq5" x="215" y="119" width="62" height="24" rx="3"/><text class="sqt" x="246" y="135" text-anchor="middle">-7.8</text></g><g data-tip="Alaska: Opponent eFG %
+Now 50.6, last season 52.1 (-1.5)
+Early-season noise ±8.0 → within noise
+Typical year-to-year change ±2.9
+8 games so far"><rect class="dz" x="279" y="119" width="62" height="24" rx="3"/><text class="cl" x="310" y="135" text-anchor="middle">-1.5</text></g><g data-tip="Alaska: Opponent turnover %
+Now 33.1, last season 18.2 (+14.9)
+Early-season noise ±8.1 → beyond noise
+Typical year-to-year change ±2.8
+8 games so far"><rect class="sq5" x="343" y="119" width="62" height="24" rx="3"/><text class="sqt" x="374" y="135" text-anchor="middle">+14.9</text></g></g><g data-team="Alaska Anchorage"><text class="lbl" x="140" y="161" text-anchor="end">UAA</text><g data-tip="Alaska Anchorage: eFG %
+Now 48.2, last season 43.8 (+4.4)
+Early-season noise ±4.3 → beyond noise
+Typical year-to-year change ±2.7
+14 games so far"><rect class="sq4" x="151" y="145" width="62" height="24" rx="3"/><text class="sqt" x="182" y="161" text-anchor="middle">+4.4</text></g><g data-tip="Alaska Anchorage: Turnover %
+Now 21.9, last season 19.0 (+2.9)
+Early-season noise ±2.6 → beyond noise
+Typical year-to-year change ±2.5
+14 games so far"><rect class="sq3" x="215" y="145" width="62" height="24" rx="3"/><text class="cl" x="246" y="161" text-anchor="middle">+2.9</text></g><g data-tip="Alaska Anchorage: Opponent eFG %
+Now 43.6, last season 44.1 (-0.5)
+Early-season noise ±5.4 → within noise
+Typical year-to-year change ±2.9
+14 games so far"><rect class="dz" x="279" y="145" width="62" height="24" rx="3"/><text class="cl" x="310" y="161" text-anchor="middle">-0.5</text></g><g data-tip="Alaska Anchorage: Opponent turnover %
+Now 21.0, last season 23.2 (-2.3)
+Early-season noise ±3.3 → within noise
+Typical year-to-year change ±2.8
+14 games so far"><rect class="dz" x="343" y="145" width="62" height="24" rx="3"/><text class="cl" x="374" y="161" text-anchor="middle">-2.3</text></g></g><g data-team="Central Washington"><text class="lbl" x="140" y="187" text-anchor="end">CWU</text><g data-tip="Central Washington: eFG %
+Now 51.0, last season 51.0 (+0.1)
+Early-season noise ±4.7 → within noise
+Typical year-to-year change ±2.7
+11 games so far"><rect class="dz" x="151" y="171" width="62" height="24" rx="3"/><text class="cl" x="182" y="187" text-anchor="middle">+0.1</text></g><g data-tip="Central Washington: Turnover %
+Now 23.9, last season 22.6 (+1.3)
+Early-season noise ±2.8 → within noise
+Typical year-to-year change ±2.5
+11 games so far"><rect class="dz" x="215" y="171" width="62" height="24" rx="3"/><text class="cl" x="246" y="187" text-anchor="middle">+1.3</text></g><g data-tip="Central Washington: Opponent eFG %
+Now 37.8, last season 39.9 (-2.2)
+Early-season noise ±3.7 → within noise
+Typical year-to-year change ±2.9
+11 games so far"><rect class="dz" x="279" y="171" width="62" height="24" rx="3"/><text class="cl" x="310" y="187" text-anchor="middle">-2.2</text></g><g data-tip="Central Washington: Opponent turnover %
+Now 16.2, last season 19.1 (-2.9)
+Early-season noise ±2.5 → beyond noise
+Typical year-to-year change ±2.8
+11 games so far"><rect class="sq3" x="343" y="171" width="62" height="24" rx="3"/><text class="cl" x="374" y="187" text-anchor="middle">-2.9</text></g></g><g data-team="MSU Billings"><text class="lbl" x="140" y="213" text-anchor="end">MSUB</text><g data-tip="MSU Billings: eFG %
+Now 42.8, last season 43.2 (-0.4)
+Early-season noise ±3.9 → within noise
+Typical year-to-year change ±2.7
+13 games so far"><rect class="dz" x="151" y="197" width="62" height="24" rx="3"/><text class="cl" x="182" y="213" text-anchor="middle">-0.4</text></g><g data-tip="MSU Billings: Turnover %
+Now 20.5, last season 20.3 (+0.1)
+Early-season noise ±3.2 → within noise
+Typical year-to-year change ±2.5
+13 games so far"><rect class="dz" x="215" y="197" width="62" height="24" rx="3"/><text class="cl" x="246" y="213" text-anchor="middle">+0.1</text></g><g data-tip="MSU Billings: Opponent eFG %
+Now 39.9, last season 42.0 (-2.0)
+Early-season noise ±5.0 → within noise
+Typical year-to-year change ±2.9
+13 games so far"><rect class="dz" x="279" y="197" width="62" height="24" rx="3"/><text class="cl" x="310" y="213" text-anchor="middle">-2.0</text></g><g data-tip="MSU Billings: Opponent turnover %
+Now 24.3, last season 20.4 (+3.9)
+Early-season noise ±3.7 → beyond noise
+Typical year-to-year change ±2.8
+13 games so far"><rect class="sq3" x="343" y="197" width="62" height="24" rx="3"/><text class="cl" x="374" y="213" text-anchor="middle">+3.9</text></g></g><g data-team="Northwest Nazarene"><text class="lbl" x="140" y="239" text-anchor="end">NNU</text><g data-tip="Northwest Nazarene: eFG %
+Now 49.1, last season 46.5 (+2.6)
+Early-season noise ±5.8 → within noise
+Typical year-to-year change ±2.7
+9 games so far"><rect class="dz" x="151" y="223" width="62" height="24" rx="3"/><text class="cl" x="182" y="239" text-anchor="middle">+2.6</text></g><g data-tip="Northwest Nazarene: Turnover %
+Now 20.7, last season 23.6 (-2.9)
+Early-season noise ±3.0 → within noise
+Typical year-to-year change ±2.5
+9 games so far"><rect class="dz" x="215" y="223" width="62" height="24" rx="3"/><text class="cl" x="246" y="239" text-anchor="middle">-2.9</text></g><g data-tip="Northwest Nazarene: Opponent eFG %
+Now 44.6, last season 45.2 (-0.6)
+Early-season noise ±5.7 → within noise
+Typical year-to-year change ±2.9
+9 games so far"><rect class="dz" x="279" y="223" width="62" height="24" rx="3"/><text class="cl" x="310" y="239" text-anchor="middle">-0.6</text></g><g data-tip="Northwest Nazarene: Opponent turnover %
+Now 24.8, last season 27.9 (-3.0)
+Early-season noise ±4.6 → within noise
+Typical year-to-year change ±2.8
+9 games so far"><rect class="dz" x="343" y="223" width="62" height="24" rx="3"/><text class="cl" x="374" y="239" text-anchor="middle">-3.0</text></g></g><g data-team="Saint Martin&#x27;s"><text class="lbl" x="140" y="265" text-anchor="end">SMU</text><g data-tip="Saint Martin&#x27;s: eFG %
+Now 42.0, last season 42.9 (-0.9)
+Early-season noise ±5.2 → within noise
+Typical year-to-year change ±2.7
+10 games so far"><rect class="dz" x="151" y="249" width="62" height="24" rx="3"/><text class="cl" x="182" y="265" text-anchor="middle">-0.9</text></g><g data-tip="Saint Martin&#x27;s: Turnover %
+Now 24.3, last season 20.0 (+4.2)
+Early-season noise ±3.6 → beyond noise
+Typical year-to-year change ±2.5
+10 games so far"><rect class="sq4" x="215" y="249" width="62" height="24" rx="3"/><text class="sqt" x="246" y="265" text-anchor="middle">+4.2</text></g><g data-tip="Saint Martin&#x27;s: Opponent eFG %
+Now 42.8, last season 43.3 (-0.5)
+Early-season noise ±4.4 → within noise
+Typical year-to-year change ±2.9
+10 games so far"><rect class="dz" x="279" y="249" width="62" height="24" rx="3"/><text class="cl" x="310" y="265" text-anchor="middle">-0.5</text></g><g data-tip="Saint Martin&#x27;s: Opponent turnover %
+Now 25.1, last season 27.0 (-1.9)
+Early-season noise ±2.9 → within noise
+Typical year-to-year change ±2.8
+10 games so far"><rect class="dz" x="343" y="249" width="62" height="24" rx="3"/><text class="cl" x="374" y="265" text-anchor="middle">-1.9</text></g></g><g data-team="Seattle Pacific"><text class="lbl" x="140" y="291" text-anchor="end">SPU</text><g data-tip="Seattle Pacific: eFG %
+Now 38.9, last season 40.1 (-1.2)
+Early-season noise ±3.5 → within noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="dz" x="151" y="275" width="62" height="24" rx="3"/><text class="cl" x="182" y="291" text-anchor="middle">-1.2</text></g><g data-tip="Seattle Pacific: Turnover %
+Now 23.7, last season 24.5 (-0.8)
+Early-season noise ±5.4 → within noise
+Typical year-to-year change ±2.5
+8 games so far"><rect class="dz" x="215" y="275" width="62" height="24" rx="3"/><text class="cl" x="246" y="291" text-anchor="middle">-0.8</text></g><g data-tip="Seattle Pacific: Opponent eFG %
+Now 44.2, last season 45.2 (-1.0)
+Early-season noise ±5.2 → within noise
+Typical year-to-year change ±2.9
+8 games so far"><rect class="dz" x="279" y="275" width="62" height="24" rx="3"/><text class="cl" x="310" y="291" text-anchor="middle">-1.0</text></g><g data-tip="Seattle Pacific: Opponent turnover %
+Now 21.6, last season 22.5 (-0.9)
+Early-season noise ±5.5 → within noise
+Typical year-to-year change ±2.8
+8 games so far"><rect class="dz" x="343" y="275" width="62" height="24" rx="3"/><text class="cl" x="374" y="291" text-anchor="middle">-0.9</text></g></g><g data-team="Simon Fraser"><text class="lbl" x="140" y="317" text-anchor="end">SFU</text><g data-tip="Simon Fraser: eFG %
+Now 40.1, last season 40.2 (-0.1)
+Early-season noise ±5.7 → within noise
+Typical year-to-year change ±2.7
+8 games so far"><rect class="dz" x="151" y="301" width="62" height="24" rx="3"/><text class="cl" x="182" y="317" text-anchor="middle">-0.1</text></g><g data-tip="Simon Fraser: Turnover %
+Now 30.7, last season 23.3 (+7.5)
+Early-season noise ±4.8 → beyond noise
+Typical year-to-year change ±2.5
+8 games so far"><rect class="sq5" x="215" y="301" width="62" height="24" rx="3"/><text class="sqt" x="246" y="317" text-anchor="middle">+7.5</text></g><g data-tip="Simon Fraser: Opponent eFG %
+Now 46.2, last season 46.1 (+0.1)
+Early-season noise ±5.3 → within noise
+Typical year-to-year change ±2.9
+8 games so far"><rect class="dz" x="279" y="301" width="62" height="24" rx="3"/><text class="cl" x="310" y="317" text-anchor="middle">+0.1</text></g><g data-tip="Simon Fraser: Opponent turnover %
+Now 20.6, last season 24.2 (-3.7)
+Early-season noise ±4.1 → within noise
+Typical year-to-year change ±2.8
+8 games so far"><rect class="dz" x="343" y="301" width="62" height="24" rx="3"/><text class="cl" x="374" y="317" text-anchor="middle">-3.7</text></g></g><g data-team="Western Oregon"><text class="lbl" x="140" y="343" text-anchor="end">WOU</text><g data-tip="Western Oregon: eFG %
+Now 42.0, last season 44.6 (-2.7)
+Early-season noise ±5.6 → within noise
+Typical year-to-year change ±2.7
+5 games so far"><rect class="dz" x="151" y="327" width="62" height="24" rx="3"/><text class="cl" x="182" y="343" text-anchor="middle">-2.7</text></g><g data-tip="Western Oregon: Turnover %
+Now 15.8, last season 17.4 (-1.5)
+Early-season noise ±3.4 → within noise
+Typical year-to-year change ±2.5
+5 games so far"><rect class="dz" x="215" y="327" width="62" height="24" rx="3"/><text class="cl" x="246" y="343" text-anchor="middle">-1.5</text></g><g data-tip="Western Oregon: Opponent eFG %
+Now 38.9, last season 42.9 (-4.1)
+Early-season noise ±9.2 → within noise
+Typical year-to-year change ±2.9
+5 games so far"><rect class="dz" x="279" y="327" width="62" height="24" rx="3"/><text class="cl" x="310" y="343" text-anchor="middle">-4.1</text></g><g data-tip="Western Oregon: Opponent turnover %
+Now 26.5, last season 19.4 (+7.1)
+Early-season noise ±5.5 → beyond noise
+Typical year-to-year change ±2.8
+5 games so far"><rect class="sq5" x="343" y="327" width="62" height="24" rx="3"/><text class="sqt" x="374" y="343" text-anchor="middle">+7.1</text></g></g><g data-team="Western Washington"><text class="lbl" x="140" y="369" text-anchor="end">WWU</text><g data-tip="Western Washington: eFG %
+Now 50.2, last season 47.3 (+2.9)
+Early-season noise ±6.2 → within noise
+Typical year-to-year change ±2.7
+10 games so far"><rect class="dz" x="151" y="353" width="62" height="24" rx="3"/><text class="cl" x="182" y="369" text-anchor="middle">+2.9</text></g><g data-tip="Western Washington: Turnover %
+Now 20.0, last season 22.7 (-2.8)
+Early-season noise ±2.6 → beyond noise
+Typical year-to-year change ±2.5
+10 games so far"><rect class="sq3" x="215" y="353" width="62" height="24" rx="3"/><text class="cl" x="246" y="369" text-anchor="middle">-2.8</text></g><g data-tip="Western Washington: Opponent eFG %
+Now 37.1, last season 38.0 (-0.9)
+Early-season noise ±5.9 → within noise
+Typical year-to-year change ±2.9
+10 games so far"><rect class="dz" x="279" y="353" width="62" height="24" rx="3"/><text class="cl" x="310" y="369" text-anchor="middle">-0.9</text></g><g data-tip="Western Washington: Opponent turnover %
+Now 20.7, last season 20.3 (+0.4)
+Early-season noise ±2.7 → within noise
+Typical year-to-year change ±2.8
+10 games so far"><rect class="dz" x="343" y="353" width="62" height="24" rx="3"/><text class="cl" x="374" y="369" text-anchor="middle">+0.4</text></g></g></svg><details><summary>Table view</summary><table><tr><th>Team</th><th>Measure</th><th>Now</th><th>Last season</th><th>Change</th><th>Noise (SE)</th><th>Typical yearly change</th><th>Games</th></tr><tr><td>Alaska</td><td>eFG %</td><td>44.4</td><td>37.8</td><td>6.6</td><td>3.4</td><td>2.7</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>eFG %</td><td>48.2</td><td>43.8</td><td>4.4</td><td>2.6</td><td>2.7</td><td>14.0</td></tr><tr><td>Central Washington</td><td>eFG %</td><td>51.0</td><td>51.0</td><td>0.1</td><td>2.9</td><td>2.7</td><td>11.0</td></tr><tr><td>GNAC</td><td>eFG %</td><td>45.4</td><td>43.8</td><td>1.5</td><td>1.0</td><td>2.7</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>eFG %</td><td>42.8</td><td>43.2</td><td>-0.4</td><td>2.4</td><td>2.7</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>eFG %</td><td>49.1</td><td>46.5</td><td>2.6</td><td>3.5</td><td>2.7</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>eFG %</td><td>42.0</td><td>42.9</td><td>-0.9</td><td>3.2</td><td>2.7</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>eFG %</td><td>38.9</td><td>40.1</td><td>-1.2</td><td>2.1</td><td>2.7</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>eFG %</td><td>40.1</td><td>40.2</td><td>-0.1</td><td>3.5</td><td>2.7</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>eFG %</td><td>42.0</td><td>44.6</td><td>-2.7</td><td>3.4</td><td>2.7</td><td>5.0</td></tr><tr><td>Western Washington</td><td>eFG %</td><td>50.2</td><td>47.3</td><td>2.9</td><td>3.8</td><td>2.7</td><td>10.0</td></tr><tr><td>Alaska</td><td>Turnover %</td><td>19.8</td><td>27.6</td><td>-7.8</td><td>2.1</td><td>2.5</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Turnover %</td><td>21.9</td><td>19.0</td><td>2.9</td><td>1.6</td><td>2.5</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Turnover %</td><td>23.9</td><td>22.6</td><td>1.3</td><td>1.7</td><td>2.5</td><td>11.0</td></tr><tr><td>GNAC</td><td>Turnover %</td><td>22.2</td><td>22.1</td><td>0.0</td><td>0.8</td><td>2.5</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Turnover %</td><td>20.5</td><td>20.3</td><td>0.1</td><td>1.9</td><td>2.5</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Turnover %</td><td>20.7</td><td>23.6</td><td>-2.9</td><td>1.8</td><td>2.5</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Turnover %</td><td>24.3</td><td>20.0</td><td>4.2</td><td>2.2</td><td>2.5</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Turnover %</td><td>23.7</td><td>24.5</td><td>-0.8</td><td>3.3</td><td>2.5</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Turnover %</td><td>30.7</td><td>23.3</td><td>7.5</td><td>2.9</td><td>2.5</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Turnover %</td><td>15.8</td><td>17.4</td><td>-1.5</td><td>2.1</td><td>2.5</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Turnover %</td><td>20.0</td><td>22.7</td><td>-2.8</td><td>1.6</td><td>2.5</td><td>10.0</td></tr><tr><td>Alaska</td><td>Opponent eFG %</td><td>50.6</td><td>52.1</td><td>-1.5</td><td>4.9</td><td>2.9</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Opponent eFG %</td><td>43.6</td><td>44.1</td><td>-0.5</td><td>3.3</td><td>2.9</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Opponent eFG %</td><td>37.8</td><td>39.9</td><td>-2.2</td><td>2.3</td><td>2.9</td><td>11.0</td></tr><tr><td>GNAC</td><td>Opponent eFG %</td><td>42.6</td><td>43.8</td><td>-1.2</td><td>1.1</td><td>2.9</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Opponent eFG %</td><td>39.9</td><td>42.0</td><td>-2.0</td><td>3.0</td><td>2.9</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Opponent eFG %</td><td>44.6</td><td>45.2</td><td>-0.6</td><td>3.5</td><td>2.9</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Opponent eFG %</td><td>42.8</td><td>43.3</td><td>-0.5</td><td>2.7</td><td>2.9</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Opponent eFG %</td><td>44.2</td><td>45.2</td><td>-1.0</td><td>3.2</td><td>2.9</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Opponent eFG %</td><td>46.2</td><td>46.1</td><td>0.1</td><td>3.2</td><td>2.9</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Opponent eFG %</td><td>38.9</td><td>42.9</td><td>-4.1</td><td>5.6</td><td>2.9</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Opponent eFG %</td><td>37.1</td><td>38.0</td><td>-0.9</td><td>3.6</td><td>2.9</td><td>10.0</td></tr><tr><td>Alaska</td><td>Opponent turnover %</td><td>33.1</td><td>18.2</td><td>14.9</td><td>4.9</td><td>2.8</td><td>8.0</td></tr><tr><td>Alaska Anchorage</td><td>Opponent turnover %</td><td>21.0</td><td>23.2</td><td>-2.3</td><td>2.0</td><td>2.8</td><td>14.0</td></tr><tr><td>Central Washington</td><td>Opponent turnover %</td><td>16.2</td><td>19.1</td><td>-2.9</td><td>1.5</td><td>2.8</td><td>11.0</td></tr><tr><td>GNAC</td><td>Opponent turnover %</td><td>23.2</td><td>22.2</td><td>1.1</td><td>1.0</td><td>2.8</td><td>87.0</td></tr><tr><td>MSU Billings</td><td>Opponent turnover %</td><td>24.3</td><td>20.4</td><td>3.9</td><td>2.2</td><td>2.8</td><td>13.0</td></tr><tr><td>Northwest Nazarene</td><td>Opponent turnover %</td><td>24.8</td><td>27.9</td><td>-3.0</td><td>2.8</td><td>2.8</td><td>9.0</td></tr><tr><td>Saint Martin&#x27;s</td><td>Opponent turnover %</td><td>25.1</td><td>27.0</td><td>-1.9</td><td>1.8</td><td>2.8</td><td>10.0</td></tr><tr><td>Seattle Pacific</td><td>Opponent turnover %</td><td>21.6</td><td>22.5</td><td>-0.9</td><td>3.4</td><td>2.8</td><td>8.0</td></tr><tr><td>Simon Fraser</td><td>Opponent turnover %</td><td>20.6</td><td>24.2</td><td>-3.7</td><td>2.5</td><td>2.8</td><td>8.0</td></tr><tr><td>Western Oregon</td><td>Opponent turnover %</td><td>26.5</td><td>19.4</td><td>7.1</td><td>3.3</td><td>2.8</td><td>5.0</td></tr><tr><td>Western Washington</td><td>Opponent turnover %</td><td>20.7</td><td>20.3</td><td>0.4</td><td>1.7</td><td>2.8</td><td>10.0</td></tr></table></details></section>
+</div><div id="tip"></div><script>
+const tip=document.getElementById('tip');
+document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');
+ if(!t){tip.style.display='none';return}tip.textContent=t.getAttribute('data-tip');tip.style.display='block';
+ const x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+document.getElementById('hl').addEventListener('change',e=>{const v=e.target.value;
+ document.querySelectorAll('[data-team]').forEach(el=>{el.classList.toggle('dim',!!v&&el.getAttribute('data-team')!==v)})});
+document.getElementById('theme').addEventListener('click',()=>{const r=document.documentElement;
+ const dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+ r.setAttribute('data-theme',dark?'light':'dark')});
+const trait=document.getElementById('trait');if(trait){trait.addEventListener('change',e=>{
+ document.querySelectorAll('.trait-plot').forEach(p=>p.style.display=p.dataset.trait===e.target.value?'block':'none')})}
+</script></body></html>

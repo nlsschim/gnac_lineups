@@ -1,0 +1,9 @@
+start,possessions,share,per100,se,vs_all,lo90,hi90
+after opponent score,38267,40.93,89.32,0.61,-2.62,88.32,90.32
+after defensive rebound,31971,34.2,92.2,0.68,0.26,91.09,93.31
+after a steal,9624,10.29,104.73,1.15,12.78,102.84,106.62
+after dead-ball turnover,10876,11.63,90.36,1.14,-1.58,88.49,92.24
+start of period,2748,2.94,86.97,2.08,-4.97,83.56,90.39
+after own timeout,2880,3.08,100.87,2.18,8.92,97.28,104.46
+after opponent's timeout,1270,1.36,104.49,3.19,12.55,99.24,109.74
+all possessions,93486,100.0,91.94,0.41,0.0,91.27,92.61

@@ -1,0 +1,107 @@
+player_key,o_rapm,d_rapm,rapm,rapm_se,rapm_lo90,rapm_hi90,team,player,possessions,proj,proj_o,proj_d,o_cur,d_cur,poss_cur,prior_o,prior_d,kind,weight_on_projection,vs_proj,box_now,p_above_proj
+Northwest Nazarene|deharo|c,8.8,0.9,9.7,4.4,2.5,16.9,Northwest Nazarene,Chloe Deharo,900.0,4.472,3.138,1.334,7.183,0.99,900.12,4.393,1.227,returning,0.69,5.228,8.173,88.263
+Alaska|stanford|b,2.2,-2.3,-0.1,4.4,-7.4,7.1,Alaska,Brandi Stanford,713.0,-5.061,-2.155,-2.906,1.705,0.869,712.64,-1.141,-1.914,newcomer,0.737,4.961,2.574,87.024
+Alaska|rees|m,1.5,-2.3,-0.8,4.5,-8.2,6.6,Alaska,Marney Rees,558.0,-5.457,-3.052,-2.405,-0.215,-1.274,557.76,-2.433,-2.158,returning,0.782,4.657,-1.488,84.962
+Western Washington|loomis goltl|o,3.4,4.5,7.9,4.4,0.6,15.2,Western Washington,Olivia Loomis-Goltl,595.0,3.293,1.655,1.637,1.171,0.797,594.96,1.544,1.445,newcomer,0.771,4.607,1.969,85.247
+Alaska|parker|c,0.4,-0.9,-0.5,4.5,-7.9,7.0,Alaska,Chloe Parker,482.0,-5.061,-2.155,-2.906,0.902,1.437,482.24,-1.561,-2.062,newcomer,0.806,4.561,2.339,84.46
+Northwest Nazarene|clark|k,4.9,1.1,5.9,4.4,-1.3,13.2,Northwest Nazarene,Kendall Clark,811.0,2.058,1.456,0.602,1.964,1.01,810.52,1.603,0.719,returning,0.712,3.842,2.973,80.873
+Alaska Anchorage|tello|b,3.7,1.1,4.8,4.2,-2.1,11.8,Alaska Anchorage,Bridgette Tello,1241.0,1.097,0.911,0.186,2.967,0.889,1241.12,1.698,0.455,newcomer,0.617,3.703,3.856,81.103
+Western Washington|jackson|r,3.4,2.4,5.8,4.4,-1.4,13.1,Western Washington,Rakiyah Jackson,622.0,2.201,0.621,1.581,1.166,1.331,621.56,0.75,1.522,returning,0.763,3.599,2.496,79.328
+Western Washington|dykstra|d,3.7,4.0,7.8,4.3,0.6,14.9,Western Washington,Demi Dykstra,1126.0,4.32,2.649,1.671,2.958,2.333,1125.6,2.76,1.909,returning,0.64,3.48,5.291,79.084
+Seattle Pacific|ohta|h,1.6,1.3,2.9,4.4,-4.4,10.1,Seattle Pacific,Haylie-Anne Ohta,862.0,-0.392,-0.318,-0.073,1.688,0.033,861.88,0.286,-0.041,returning,0.699,3.292,1.721,77.28
+Central Washington|thornton|k,2.4,2.5,4.9,4.3,-2.2,12.0,Central Washington,Kayla Thornton,1177.0,1.704,1.117,0.587,0.5,0.898,1177.16,0.888,0.703,returning,0.629,3.196,1.399,77.132
+Alaska Anchorage|duffin|l,3.1,2.2,5.4,4.3,-1.7,12.5,Alaska Anchorage,Lillee Duffin,1032.0,2.249,1.753,0.496,1.564,0.034,1031.92,1.689,0.339,returning,0.66,3.151,1.599,76.816
+Alaska|prisciandaro|a,0.1,-2.1,-2.1,4.6,-9.6,5.5,Alaska,Addie Prisciandaro,396.0,-5.061,-2.155,-2.906,0.636,-0.69,395.88,-1.694,-2.54,newcomer,0.835,2.961,-0.054,74.012
+Central Washington|leishman|r,4.5,0.9,5.5,4.6,-2.1,13.1,Central Washington,Rylee Leishman,318.0,2.574,2.119,0.455,1.846,0.044,318.04,2.081,0.399,returning,0.863,2.926,1.891,73.763
+MSU Billings|chesnut|c,2.8,5.8,8.6,4.3,1.5,15.6,MSU Billings,Cassie Chesnut,1186.0,5.713,2.086,3.627,1.05,4.136,1186.16,1.701,3.816,returning,0.628,2.887,5.186,74.902
+Alaska|lindsey|s,-0.1,-2.3,-2.4,4.4,-9.6,4.9,Alaska,Siri Lindsey,839.0,-5.061,-2.155,-2.906,0.831,-0.053,838.88,-1.273,-2.063,newcomer,0.705,2.661,0.777,72.734
+Western Washington|roderick|r,3.2,2.4,5.6,4.4,-1.7,12.9,Western Washington,Rachel Roderick,778.0,3.293,1.655,1.637,2.808,3.205,778.08,1.978,2.076,newcomer,0.72,2.307,6.013,69.999
+Northwest Nazarene|sander|e,4.2,-1.4,2.7,4.4,-4.5,10.0,Northwest Nazarene,Eden Sander,795.0,0.495,1.156,-0.66,1.423,1.296,794.84,1.232,-0.104,transfer,0.716,2.205,2.719,69.183
+Alaska Anchorage|smallwood|j,2.2,1.0,3.2,4.3,-3.9,10.3,Alaska Anchorage,Jayden Smallwood,767.0,1.097,0.911,0.186,0.565,0.897,767.04,0.815,0.383,newcomer,0.723,2.103,1.463,68.761
+MSU Billings|baumann|l,2.3,2.1,4.4,4.3,-2.7,11.4,MSU Billings,Layla Baumann,1347.0,2.306,2.336,-0.03,-0.998,-1.185,1347.28,0.994,-0.495,returning,0.598,2.094,-2.183,68.684
+Seattle Pacific|lavigne|j,0.8,2.1,2.8,4.5,-4.7,10.3,Seattle Pacific,Julia Lavigne,460.0,0.707,0.281,0.425,-0.498,1.635,460.32,0.136,0.652,returning,0.813,2.093,1.137,67.908
+Western Washington|berrett|v,2.9,2.2,5.1,4.5,-2.3,12.5,Western Washington,Vivienne Berrett,496.0,3.234,2.184,1.05,4.25,2.084,496.32,2.595,1.256,returning,0.801,1.866,6.334,66.078
+MSU Billings|hays|m,2.1,1.3,3.4,4.3,-3.6,10.5,MSU Billings,Molly Hays,1321.0,1.57,0.761,0.809,2.109,0.704,1320.96,1.297,0.767,newcomer,0.602,1.83,2.813,66.483
+Alaska|pham|m,-0.9,-2.4,-3.3,4.5,-10.7,4.1,Alaska,Mandi Pham,540.0,-5.061,-2.155,-2.906,-2.701,0.019,540.0,-2.271,-2.284,newcomer,0.787,1.761,-2.682,65.223
+Seattle Pacific|mertes|g,0.2,-0.2,0.1,4.4,-7.2,7.4,Seattle Pacific,Grace Mertes,666.0,-1.604,-0.138,-1.466,-2.933,-0.604,666.4,-0.837,-1.25,returning,0.75,1.704,-3.536,65.071
+Alaska Anchorage|anderson|m,1.7,1.1,2.8,4.2,-4.1,9.7,Alaska Anchorage,Mylee Anderson,1411.0,1.203,1.301,-0.098,1.376,0.769,1410.92,1.332,0.261,returning,0.586,1.597,2.146,64.815
+Northwest Nazarene|lathrop|c,3.0,0.4,3.4,4.7,-4.4,11.2,Northwest Nazarene,Clare Lathrop,169.0,1.825,0.894,0.931,-0.148,0.393,168.52,0.813,0.889,newcomer,0.922,1.575,0.245,63.12
+Alaska|skelton|d,-0.5,-3.0,-3.5,4.4,-10.8,3.8,Alaska,Denae Skelton,830.0,-5.061,-2.155,-2.906,0.323,-0.047,830.44,-1.428,-2.067,newcomer,0.707,1.561,0.275,63.862
+Saint Martin's|brown|j,1.8,0.8,2.6,4.6,-5.1,10.2,Saint Martin's,Jaylah Brown,274.0,1.2,0.951,0.249,2.03,-0.813,274.32,1.081,0.12,returning,0.879,1.4,1.217,61.959
+Western Oregon|musson|s,1.2,0.7,2.0,4.7,-5.7,9.7,Western Oregon,Siena Musson,264.0,0.685,0.818,-0.133,0.929,0.366,263.96,0.831,-0.075,newcomer,0.883,1.315,1.296,61.02
+MSU Billings|harris|t,3.5,0.5,4.1,4.3,-2.9,11.1,MSU Billings,Tailey Harris,1232.0,2.805,2.349,0.456,1.32,-0.348,1232.4,1.957,0.149,returning,0.619,1.295,0.972,61.836
+Seattle Pacific|turley|g,-0.1,0.0,-0.1,4.4,-7.3,7.1,Seattle Pacific,Grace Turley,891.0,-1.293,-0.956,-0.337,-1.215,-0.439,890.72,-1.036,-0.368,returning,0.692,1.193,-1.653,60.684
+Seattle Pacific|wilson|k,-2.7,0.7,-2.0,4.5,-9.4,5.5,Seattle Pacific,Kara Wilson,456.0,-3.003,-2.312,-0.691,-4.0,-0.371,456.48,-2.626,-0.631,returning,0.814,1.003,-4.371,58.818
+Alaska|homer|o,-0.8,-3.3,-4.1,4.5,-11.5,3.3,Alaska,Oakley Homer,619.0,-5.061,-2.155,-2.906,0.021,-0.073,619.08,-1.64,-2.237,newcomer,0.764,0.961,-0.052,58.456
+Western Washington|stump|l,5.2,2.4,7.6,4.4,0.4,14.8,Western Washington,Libby Stump,1023.0,6.666,4.946,1.72,4.275,0.861,1022.8,4.719,1.429,returning,0.662,0.934,5.136,58.407
+Western Oregon|taliman|m,-0.2,1.8,1.6,4.5,-5.9,9.1,Western Oregon,Miquedah Taliman,572.0,0.685,0.818,-0.133,-0.271,0.614,571.88,0.576,0.033,newcomer,0.778,0.915,0.343,58.058
+Western Washington|swift|e,2.9,1.3,4.2,4.8,-3.7,12.0,Western Washington,Elizabeth Swift,125.0,3.293,2.107,1.186,1.515,1.751,125.16,2.072,1.219,returning,0.941,0.907,3.266,57.498
+Seattle Pacific|orcutt|t,0.5,-1.1,-0.6,4.7,-8.3,7.1,Seattle Pacific,Tessa Orcutt,211.0,-1.401,-0.767,-0.634,-0.85,-0.659,211.2,-0.775,-0.636,newcomer,0.904,0.801,-1.508,56.77
+Western Washington|haltom|j,2.4,2.9,5.3,4.4,-2.0,12.5,Western Washington,Joy Haltom,752.0,4.707,2.43,2.276,2.174,2.147,752.44,2.36,2.241,returning,0.727,0.593,4.321,55.364
+Saint Martin's|hollands|d,1.0,1.7,2.7,4.5,-4.8,10.2,Saint Martin's,Daeja Hollands,427.0,2.129,1.288,0.841,-1.23,-0.198,426.68,0.845,0.659,newcomer,0.824,0.571,-1.428,55.044
+Northwest Nazarene|edlefsen kessinger|r,0.9,0.0,0.9,4.5,-6.5,8.3,Northwest Nazarene,Rylie Edlefsen Kessinger,491.0,0.353,0.894,-0.542,1.054,0.007,491.08,0.926,-0.434,returning,0.803,0.547,1.06,54.84
+Western Oregon|lesueur|m,1.2,0.0,1.2,4.7,-6.5,9.0,Western Oregon,Malaya LeSueur,227.0,0.685,0.818,-0.133,1.683,-0.063,226.88,0.906,-0.126,newcomer,0.898,0.515,1.62,54.364
+Alaska Anchorage|hays|b,0.7,0.9,1.6,4.4,-5.6,8.8,Alaska Anchorage,Bella Hays,731.0,1.097,0.911,0.186,-0.12,0.039,731.16,0.635,0.146,newcomer,0.732,0.503,-0.081,54.552
+Seattle Pacific|hotchkiss|n,-2.3,-0.0,-2.4,4.7,-10.2,5.4,Seattle Pacific,Naomi Hotchkiss,170.0,-2.844,-2.425,-0.419,-0.571,-0.226,169.56,-2.28,-0.404,returning,0.922,0.444,-0.797,53.764
+Western Oregon|bello|j,1.4,-0.3,1.1,4.5,-6.4,8.6,Western Oregon,Jaylo Bello,615.0,0.685,0.818,-0.133,1.38,0.717,614.76,0.95,0.067,newcomer,0.765,0.415,2.098,53.676
+Central Washington|maldonado|b,1.3,1.9,3.2,4.3,-3.9,10.3,Central Washington,Baylee Maldonado,1102.0,2.802,2.048,0.753,1.359,-0.726,1102.16,1.803,0.228,newcomer,0.645,0.398,0.633,53.69
+Saint Martin's|moss|j,1.0,1.4,2.4,4.6,-5.1,9.9,Saint Martin's,Jordyn Moss,404.0,2.129,1.288,0.841,-1.747,-0.671,403.96,0.778,0.587,newcomer,0.832,0.271,-2.418,52.345
+Seattle Pacific|senderson|l,-0.8,-1.0,-1.8,4.5,-9.2,5.6,Seattle Pacific,Layla Senderson,504.0,-2.039,-0.978,-1.061,-0.871,-0.217,504.04,-0.957,-0.891,returning,0.799,0.239,-1.088,52.115
+Central Washington|sims|c,3.8,2.4,6.2,4.3,-0.9,13.3,Central Washington,Capri Sims,1119.0,5.962,4.466,1.497,1.691,0.423,1119.4,3.47,1.111,returning,0.641,0.238,2.114,52.203
+Northwest Nazarene|fischer|c,0.8,3.0,3.8,4.4,-3.5,11.1,Northwest Nazarene,Claire Fischer,598.0,3.666,0.978,2.688,0.569,2.234,597.96,0.884,2.584,returning,0.77,0.134,2.803,51.218
+Alaska|shelley|a,-2.1,-2.7,-4.7,4.6,-12.3,2.8,Alaska,Alycia Shelley,342.0,-4.766,-2.464,-2.303,-1.237,-0.573,342.32,-2.285,-2.05,returning,0.854,0.066,-1.81,50.576
+Seattle Pacific|kearns|l,-0.2,-0.4,-0.7,4.4,-7.9,6.5,Seattle Pacific,Layne Kearns,867.0,-0.749,-0.294,-0.456,-0.366,0.106,866.56,-0.316,-0.286,returning,0.698,0.049,-0.26,50.448
+Central Washington|wertenberger|n,3.4,-0.2,3.3,4.5,-4.2,10.7,Central Washington,Nicole Wertenberger,433.0,3.263,2.246,1.016,1.392,-0.53,433.24,2.094,0.741,returning,0.822,0.037,0.862,50.33
+Saint Martin's|booster|k,2.4,0.1,2.5,4.7,-5.3,10.2,Saint Martin's,Kasey Booster,201.0,2.542,2.568,-0.026,0.076,0.03,200.6,2.341,-0.021,returning,0.909,-0.042,0.106,49.641
+Saint Martin's|wagner|h,-0.6,1.4,0.8,4.4,-6.5,8.0,Saint Martin's,Harper Wagner,667.0,0.95,0.582,0.368,-2.341,0.146,666.72,-0.149,0.313,returning,0.75,-0.15,-2.195,48.637
+Western Washington|hollander|s,3.0,0.1,3.1,4.6,-4.4,10.6,Western Washington,Sadie Hollander,376.0,3.293,1.655,1.637,1.266,1.611,376.32,1.594,1.633,newcomer,0.842,-0.193,2.877,48.328
+Northwest Nazarene|garrity|k,2.9,0.3,3.2,4.3,-3.9,10.4,Northwest Nazarene,Kelly Garrity,1013.0,3.452,2.017,1.435,0.02,-0.117,1012.92,1.346,0.914,returning,0.664,-0.252,-0.096,47.663
+Alaska Anchorage|liggett|s,-0.8,1.5,0.7,4.3,-6.4,7.8,Alaska Anchorage,Sheridan Liggett,938.0,1.097,0.911,0.186,-1.621,-0.275,937.52,0.103,0.039,newcomer,0.681,-0.397,-1.896,46.323
+Alaska|gillespie|g,-3.0,-2.8,-5.9,4.8,-13.7,1.9,Alaska,Grace Gillespie,147.0,-5.491,-2.988,-2.503,-0.588,-1.205,146.52,-2.824,-2.415,returning,0.932,-0.409,-1.792,46.607
+Simon Fraser|toor|s,0.5,-1.0,-0.5,4.7,-8.3,7.3,Simon Fraser,Syra Toor,156.0,-0.033,-0.01,-0.023,-1.975,-0.955,156.12,-0.152,-0.091,newcomer,0.928,-0.467,-2.93,46.044
+Western Oregon|asiata|d,0.0,0.2,0.2,4.6,-7.3,7.7,Western Oregon,Danae Asiata,478.0,0.685,0.818,-0.133,-0.003,0.649,477.92,0.66,0.018,newcomer,0.807,-0.485,0.646,45.803
+Western Washington|coronado|a,0.9,-0.6,0.3,4.4,-6.9,7.4,Western Washington,Annalee Coronado,1012.0,0.953,1.68,-0.728,1.796,0.68,1012.36,1.719,-0.255,transfer,0.664,-0.653,2.476,44.105
+Central Washington|jarvis|a,3.5,-1.4,2.1,4.3,-5.0,9.2,Central Washington,Amaya Jarvis,1202.0,2.802,2.048,0.753,2.939,0.932,1201.68,2.383,0.821,newcomer,0.625,-0.702,3.871,43.519
+Northwest Nazarene|schaeffer|j,1.2,-0.1,1.1,4.4,-6.2,8.3,Northwest Nazarene,Jasmine Schaeffer,701.0,1.825,0.894,0.931,-0.582,0.049,701.32,0.511,0.702,newcomer,0.74,-0.725,-0.533,43.453
+MSU Billings|koester|c,1.0,0.6,1.6,4.7,-6.2,9.4,MSU Billings,Camryn Koester,159.0,2.336,1.523,0.813,-0.313,0.803,158.72,1.388,0.812,returning,0.926,-0.736,0.49,43.776
+MSU Billings|smart|r,0.4,1.1,1.6,4.3,-5.5,8.6,MSU Billings,Rae Smart,1264.0,2.444,1.965,0.479,0.331,0.523,1264.44,1.332,0.496,returning,0.613,-0.844,0.854,42.216
+Alaska Anchorage|larsen|k,2.5,-2.2,0.2,4.2,-6.7,7.2,Alaska Anchorage,Kinzley Larsen,972.0,1.097,0.911,0.186,2.205,-0.658,971.68,1.334,-0.09,newcomer,0.673,-0.897,1.547,41.545
+Saint Martin's|lyons|t,0.3,0.9,1.2,4.7,-6.5,8.8,Saint Martin's,Tezjahnai Lyons,245.0,2.129,1.288,0.841,-2.658,-0.179,244.84,0.858,0.73,newcomer,0.891,-0.929,-2.837,42.162
+Central Washington|burnside|l,-0.8,2.6,1.8,4.4,-5.4,9.0,Central Washington,Lauren Burnside,696.0,2.802,2.048,0.753,-1.194,2.673,696.2,1.211,1.249,newcomer,0.742,-1.002,1.479,40.996
+Simon Fraser|sharpe|z,-3.0,0.1,-2.8,4.5,-10.2,4.6,Simon Fraser,Zoe Sharpe,563.0,-1.753,-0.984,-0.768,-5.021,-1.663,562.6,-1.87,-0.965,returning,0.78,-1.047,-6.684,40.797
+Western Oregon|white|z,-0.4,-0.0,-0.4,4.5,-7.9,7.0,Western Oregon,Zada White,615.0,0.685,0.818,-0.133,0.29,-0.831,615.24,0.694,-0.297,newcomer,0.765,-1.085,-0.541,40.475
+Saint Martin's|lacanlale|k,0.3,0.8,1.1,4.4,-6.1,8.3,Saint Martin's,Karyss Lacanlale,1178.0,2.255,1.471,0.784,-0.022,-0.407,1177.52,0.918,0.343,returning,0.629,-1.155,-0.429,39.646
+Alaska Anchorage|kartchner|a,-0.2,-0.0,-0.2,4.2,-7.2,6.7,Alaska Anchorage,Amber Kartchner,1306.0,1.097,0.911,0.186,1.105,0.513,1306.24,0.988,0.315,newcomer,0.605,-1.297,1.618,37.874
+Saint Martin's|nelson|l,0.6,0.2,0.8,4.4,-6.4,8.1,Saint Martin's,Libby Nelson,798.0,2.129,1.288,0.841,-0.158,1.226,797.76,0.876,0.951,newcomer,0.715,-1.329,1.068,38.127
+Simon Fraser|neufeld|b,0.3,0.5,0.8,4.5,-6.6,8.1,Simon Fraser,Bree Neufeld,572.0,2.151,1.474,0.677,-1.016,-0.698,571.6,0.92,0.371,returning,0.778,-1.351,-1.714,38.204
+Seattle Pacific|yates|c,-2.1,-1.0,-3.1,4.6,-10.7,4.5,Seattle Pacific,Cascadia Yates,355.0,-1.748,-0.612,-1.136,-2.02,-0.685,354.6,-0.824,-1.068,returning,0.849,-1.352,-2.705,38.441
+Central Washington|schulz|m,1.1,0.3,1.4,4.6,-6.1,8.9,Central Washington,Mackenzie Schulz,391.0,2.77,0.611,2.159,-0.166,1.03,391.32,0.484,1.974,returning,0.836,-1.37,0.864,38.289
+MSU Billings|kuhbacher|l,0.2,-0.4,-0.2,4.4,-7.5,7.1,MSU Billings,Lauren Kuhbacher,595.0,1.206,1.253,-0.047,-0.411,-0.166,594.96,0.872,-0.075,returning,0.771,-1.406,-0.577,37.465
+MSU Billings|ligocki|a,0.8,-0.7,0.1,4.3,-7.0,7.2,MSU Billings,Alli Ligocki,799.0,1.583,1.043,0.54,0.047,0.157,799.12,0.759,0.431,returning,0.715,-1.483,0.204,36.51
+Saint Martin's|hill|l,1.1,-0.0,1.1,4.4,-6.1,8.3,Saint Martin's,Laiken Hill,1217.0,2.6,2.944,-0.345,0.539,-0.604,1216.88,2.034,-0.443,returning,0.622,-1.5,-0.065,36.66
+Saint Martin's|travis|j,1.9,1.5,3.5,4.8,-4.4,11.3,Saint Martin's,Jada Travis,128.0,5.039,2.863,2.176,0.052,0.309,128.0,2.694,2.064,returning,0.94,-1.539,0.361,37.427
+Alaska|wiley|a,-1.6,-5.1,-6.6,4.7,-14.3,1.0,Alaska,Ava Wiley,253.0,-5.061,-2.155,-2.906,-1.254,-0.455,252.88,-2.054,-2.631,newcomer,0.888,-1.539,-1.708,37.167
+Simon Fraser|quirke|r,-0.8,-0.8,-1.6,4.5,-9.0,5.7,Simon Fraser,Rilyn Quirke,664.0,-0.042,-1.135,1.093,-1.095,1.047,664.16,-1.125,1.082,returning,0.751,-1.558,-0.049,36.458
+Western Oregon|jackson|j,0.6,-1.1,-0.6,4.6,-8.1,6.9,Western Oregon,Jaelyn Jackson,475.0,0.989,0.781,0.208,-0.499,0.87,474.84,0.535,0.335,returning,0.808,-1.589,0.37,36.491
+Alaska Anchorage|momberg|k,-1.5,0.2,-1.3,4.5,-8.7,6.1,Alaska Anchorage,Kyla Momberg,458.0,0.559,0.212,0.347,-1.751,-0.597,458.04,-0.154,0.171,transfer,0.814,-1.859,-2.348,33.979
+Simon Fraser|buwalda|a,-2.0,-0.8,-2.8,4.7,-10.6,4.9,Simon Fraser,Alyssa Buwalda,211.0,-0.927,-0.5,-0.428,-4.35,-0.874,211.08,-0.867,-0.47,returning,0.905,-1.873,-5.225,34.516
+Northwest Nazarene|summers|b,0.2,-0.4,-0.1,4.6,-7.7,7.4,Northwest Nazarene,Brooklynn Summers,315.0,1.825,0.894,0.931,2.203,0.34,315.08,1.072,0.85,newcomer,0.864,-1.925,2.542,33.777
+Alaska|figuereo|m,-3.5,-3.5,-7.0,4.5,-14.3,0.4,Alaska,MaKayla Figuereo,699.0,-5.061,-2.155,-2.906,-2.211,-1.404,698.64,-2.169,-2.517,newcomer,0.741,-1.939,-3.614,33.328
+Simon Fraser|loukes|r,0.7,-0.1,0.6,4.4,-6.7,7.9,Simon Fraser,Rachel Loukes,846.0,2.754,1.798,0.956,-0.764,-0.336,845.96,1.036,0.572,returning,0.703,-2.154,-1.101,31.225
+Central Washington|snashall|f,2.8,1.4,4.2,4.4,-3.0,11.4,Central Washington,Fiona Snashall,851.0,6.643,4.087,2.556,1.741,0.827,850.96,3.387,2.04,returning,0.702,-2.443,2.568,28.937
+Northwest Nazarene|bruegman|b,0.3,-1.2,-0.9,4.4,-8.2,6.3,Northwest Nazarene,Beaux Bruegman,652.0,1.547,1.154,0.393,0.952,1.091,652.08,1.104,0.565,returning,0.754,-2.447,2.043,28.907
+Central Washington|carrada sanchez|k,-0.4,1.0,0.6,4.6,-6.9,8.2,Central Washington,Kimberly Carrada Sanchez,337.0,3.108,1.824,1.284,-1.365,0.853,336.72,1.364,1.222,transfer,0.856,-2.508,-0.512,29.281
+Simon Fraser|beck|a,-0.3,-2.4,-2.7,4.4,-10.0,4.5,Simon Fraser,Addison Beck,830.0,-0.033,-0.01,-0.023,-2.074,-1.195,829.92,-0.615,-0.367,newcomer,0.707,-2.667,-3.269,27.222
+Simon Fraser|matthiasdottir|a,-3.3,0.5,-2.8,4.5,-10.2,4.7,Simon Fraser,Arndis Matthiasdottir,450.0,-0.033,-0.01,-0.023,-5.228,-0.734,449.88,-0.968,-0.154,newcomer,0.816,-2.767,-5.962,26.932
+Western Oregon|davis|z,-1.0,-1.1,-2.1,4.6,-9.8,5.5,Western Oregon,Zoey Davis,343.0,0.685,0.818,-0.133,-1.432,0.231,343.04,0.488,-0.08,newcomer,0.854,-2.785,-1.201,27.246
+Seattle Pacific|senderson|j,-3.4,-2.7,-6.1,4.7,-13.7,1.6,Seattle Pacific,Jadlyn Senderson,256.0,-3.054,-1.629,-1.425,-2.334,0.373,255.88,-1.709,-1.221,returning,0.887,-3.046,-1.962,25.844
+MSU Billings|brennan|b,-2.0,0.5,-1.6,4.3,-8.6,5.5,MSU Billings,Brooklynn Brennan,823.0,1.802,1.197,0.605,-0.427,-0.042,823.2,0.723,0.416,returning,0.708,-3.402,-0.469,21.444
+Simon Fraser|beliveau|m,-2.6,-0.8,-3.5,4.7,-11.2,4.2,Simon Fraser,Mia Beliveau,218.0,-0.033,-0.01,-0.023,-4.23,-1.137,217.72,-0.424,-0.133,newcomer,0.902,-3.467,-5.367,23.037
+Alaska|redfox|d,-4.2,-5.8,-10.0,4.5,-17.4,-2.6,Alaska,Desiree Redfox,439.0,-6.507,-2.721,-3.785,-1.474,-1.746,438.68,-2.497,-3.419,returning,0.82,-3.493,-3.22,21.878
+Northwest Nazarene|sauvao|s,-1.0,-1.1,-2.1,4.7,-9.8,5.6,Northwest Nazarene,Siona Sauvao,216.0,1.825,0.894,0.931,-2.026,-0.335,215.76,0.61,0.808,newcomer,0.903,-3.925,-2.361,20.181
+Alaska Anchorage|stone|k,-1.2,-1.9,-3.1,4.3,-10.1,3.9,Alaska Anchorage,Kiara Stone,934.0,1.097,0.911,0.186,0.321,-0.923,934.28,0.723,-0.167,newcomer,0.682,-4.197,-0.602,16.453
+Alaska Anchorage|hamey|e,-2.0,-1.4,-3.3,4.6,-10.9,4.2,Alaska Anchorage,Evan Hamey,314.0,1.097,0.911,0.186,-2.43,-0.04,314.24,0.457,0.155,newcomer,0.864,-4.397,-2.47,16.957
+Alaska|hopkins|k,-4.5,-5.0,-9.5,4.5,-16.9,-2.1,Alaska,Khamryn Hopkins,509.0,-5.061,-2.155,-2.906,-2.604,-0.482,509.32,-2.246,-2.414,newcomer,0.797,-4.439,-3.086,16.196
+Simon Fraser|paradis|o,-4.4,-2.2,-6.5,4.6,-14.0,1.0,Simon Fraser,Oceanne Paradis,377.0,-1.884,-0.75,-1.134,-2.182,-1.192,376.64,-0.977,-1.143,returning,0.842,-4.616,-3.374,15.78
+Simon Fraser|de walle|h,-2.7,-2.3,-5.0,4.4,-12.3,2.4,Simon Fraser,Haley de Walle,631.0,-0.357,0.197,-0.555,-2.555,-1.531,630.6,-0.462,-0.789,returning,0.76,-4.643,-4.086,14.567
+Saint Martin's|oaster|a,-2.4,2.6,0.2,4.4,-7.0,7.4,Saint Martin's,Avery Oaster,920.0,5.77,2.737,3.032,-2.269,1.831,919.88,1.16,2.654,returning,0.685,-5.57,-0.438,10.279

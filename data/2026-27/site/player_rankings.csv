@@ -1,0 +1,26 @@
+player_key,o_rapm,d_rapm,rapm,rapm_se,rapm_lo90,rapm_hi90,team,player,possessions,proj,proj_o,proj_d,o_cur,d_cur,poss_cur,prior_o,prior_d,kind,weight_on_projection,week,rank,prev_rank,change
+Northwest Nazarene|deharo|c,8.8,0.9,9.7,4.4,2.5,16.9,Northwest Nazarene,Chloe Deharo,900.0,4.47,3.14,1.33,7.18,0.99,900.12,4.39,1.23,returning,0.69,2026-12-06,1,1.0,0.0
+MSU Billings|chesnut|c,2.8,5.8,8.6,4.3,1.5,15.6,MSU Billings,Cassie Chesnut,1186.0,5.71,2.09,3.63,1.05,4.14,1186.16,1.7,3.82,returning,0.63,2026-12-06,2,3.0,1.0
+Western Washington|loomis goltl|o,3.4,4.5,7.9,4.4,0.6,15.2,Western Washington,Olivia Loomis-Goltl,595.0,3.29,1.66,1.64,1.17,0.8,594.96,1.54,1.44,newcomer,0.77,2026-12-06,3,10.0,7.0
+Western Washington|dykstra|d,3.7,4.0,7.8,4.3,0.6,14.9,Western Washington,Demi Dykstra,1126.0,4.32,2.65,1.67,2.96,2.33,1125.6,2.76,1.91,returning,0.64,2026-12-06,4,5.0,1.0
+Western Washington|stump|l,5.2,2.4,7.6,4.4,0.4,14.8,Western Washington,Libby Stump,1023.0,6.67,4.95,1.72,4.27,0.86,1022.8,4.72,1.43,returning,0.66,2026-12-06,5,2.0,-3.0
+Central Washington|sims|c,3.8,2.4,6.2,4.3,-0.9,13.3,Central Washington,Capri Sims,1119.0,5.96,4.47,1.5,1.69,0.42,1119.4,3.47,1.11,returning,0.64,2026-12-06,6,9.0,3.0
+Northwest Nazarene|clark|k,4.9,1.1,5.9,4.4,-1.3,13.2,Northwest Nazarene,Kendall Clark,811.0,2.06,1.46,0.6,1.96,1.01,810.52,1.6,0.72,returning,0.71,2026-12-06,7,14.0,7.0
+Western Washington|jackson|r,3.4,2.4,5.8,4.4,-1.4,13.1,Western Washington,Rakiyah Jackson,622.0,2.2,0.62,1.58,1.17,1.33,621.56,0.75,1.52,returning,0.76,2026-12-06,8,8.0,0.0
+Western Washington|roderick|r,3.2,2.4,5.6,4.4,-1.7,12.9,Western Washington,Rachel Roderick,778.0,3.29,1.66,1.64,2.81,3.2,778.08,1.98,2.08,newcomer,0.72,2026-12-06,9,15.0,6.0
+Central Washington|leishman|r,4.5,0.9,5.5,4.6,-2.1,13.1,Central Washington,Rylee Leishman,318.0,2.57,2.12,0.46,1.85,0.04,318.04,2.08,0.4,returning,0.86,2026-12-06,10,4.0,-6.0
+Alaska Anchorage|duffin|l,3.1,2.2,5.4,4.3,-1.7,12.5,Alaska Anchorage,Lillee Duffin,1032.0,2.25,1.75,0.5,1.56,0.03,1031.92,1.69,0.34,returning,0.66,2026-12-06,11,7.0,-4.0
+Western Washington|haltom|j,2.4,2.9,5.3,4.4,-2.0,12.5,Western Washington,Joy Haltom,752.0,4.71,2.43,2.28,2.17,2.15,752.44,2.36,2.24,returning,0.73,2026-12-06,12,12.0,0.0
+Western Washington|berrett|v,2.9,2.2,5.1,4.5,-2.3,12.5,Western Washington,Vivienne Berrett,496.0,3.23,2.18,1.05,4.25,2.08,496.32,2.59,1.26,returning,0.8,2026-12-06,13,6.0,-7.0
+Central Washington|thornton|k,2.4,2.5,4.9,4.3,-2.2,12.0,Central Washington,Kayla Thornton,1177.0,1.7,1.12,0.59,0.5,0.9,1177.16,0.89,0.7,returning,0.63,2026-12-06,14,19.0,5.0
+Alaska Anchorage|tello|b,3.7,1.1,4.8,4.2,-2.1,11.8,Alaska Anchorage,Bridgette Tello,1241.0,1.1,0.91,0.19,2.97,0.89,1241.12,1.7,0.46,newcomer,0.62,2026-12-06,15,25.0,10.0
+MSU Billings|baumann|l,2.3,2.1,4.4,4.3,-2.7,11.4,MSU Billings,Layla Baumann,1347.0,2.31,2.34,-0.03,-1.0,-1.18,1347.28,0.99,-0.49,returning,0.6,2026-12-06,16,13.0,-3.0
+Central Washington|snashall|f,2.8,1.4,4.2,4.4,-3.0,11.4,Central Washington,Fiona Snashall,851.0,6.64,4.09,2.56,1.74,0.83,850.96,3.39,2.04,returning,0.7,2026-12-06,17,11.0,-6.0
+Western Washington|swift|e,2.9,1.3,4.2,4.8,-3.7,12.0,Western Washington,Elizabeth Swift,125.0,3.29,2.11,1.19,1.51,1.75,125.16,2.07,1.22,returning,0.94,2026-12-06,18,,
+MSU Billings|harris|t,3.5,0.5,4.1,4.3,-2.9,11.1,MSU Billings,Tailey Harris,1232.0,2.8,2.35,0.46,1.32,-0.35,1232.4,1.96,0.15,returning,0.62,2026-12-06,19,16.0,-3.0
+Northwest Nazarene|fischer|c,0.8,3.0,3.8,4.4,-3.5,11.1,Northwest Nazarene,Claire Fischer,598.0,3.67,0.98,2.69,0.57,2.23,597.96,0.88,2.58,returning,0.77,2026-12-06,20,17.0,-3.0
+Saint Martin's|travis|j,1.9,1.5,3.5,4.8,-4.4,11.3,Saint Martin's,Jada Travis,128.0,5.04,2.86,2.18,0.05,0.31,128.0,2.69,2.06,returning,0.94,2026-12-06,21,20.0,-1.0
+MSU Billings|hays|m,2.1,1.3,3.4,4.3,-3.6,10.5,MSU Billings,Molly Hays,1321.0,1.57,0.76,0.81,2.11,0.7,1320.96,1.3,0.77,newcomer,0.6,2026-12-06,22,34.0,12.0
+Northwest Nazarene|lathrop|c,3.0,0.4,3.4,4.7,-4.4,11.2,Northwest Nazarene,Clare Lathrop,169.0,1.83,0.89,0.93,-0.15,0.39,168.52,0.81,0.89,newcomer,0.92,2026-12-06,23,21.0,-2.0
+Central Washington|wertenberger|n,3.4,-0.2,3.3,4.5,-4.2,10.7,Central Washington,Nicole Wertenberger,433.0,3.26,2.25,1.02,1.39,-0.53,433.24,2.09,0.74,returning,0.82,2026-12-06,24,18.0,-6.0
+Alaska Anchorage|smallwood|j,2.2,1.0,3.2,4.3,-3.9,10.3,Alaska Anchorage,Jayden Smallwood,767.0,1.1,0.91,0.19,0.57,0.9,767.04,0.82,0.38,newcomer,0.72,2026-12-06,25,22.0,-3.0

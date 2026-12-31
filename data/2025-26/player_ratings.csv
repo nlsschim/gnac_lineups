@@ -1,0 +1,767 @@
+player_key,team,minutes,floor_share,rapm
+Central Washington|cai|a,Central Washington,1120.7,0.8687866290427609,11.9
+Colorado Mesa|reed|o,Colorado Mesa,192.1,0.8067360994456577,11.5
+Central Washington|snashall|f,Central Washington,974.5,0.7554497813885702,10.8
+Northwest Nazarene|clemons|s,Northwest Nazarene,597.1,0.5504341894208964,10.5
+Western Washington|stump|l,Western Washington,1060.4,0.8264359753721456,9.0
+Central Washington|sims|c,Central Washington,975.5,0.7562249992247821,8.8
+Saint Martin's|rios|k,Saint Martin's,764.4,0.656137339055794,8.7
+Western Oregon|wells|c,Western Oregon,769.7,0.7390302448391742,8.2
+Western Washington|hodges|o,Western Washington,1034.9,0.806562232094147,8.1
+St. Cloud St.|kottke|k,St. Cloud St.,20.3,0.5072463768115941,7.7
+MSU Billings|chesnut|c,MSU Billings,871.6,0.6741851147104778,7.4
+Colorado Mesa|rowland|m,Colorado Mesa,197.7,0.8302536536200236,7.1
+Point Loma|navarro|i,Point Loma,115.0,0.7188398549818728,6.9
+Point Loma|pascual|j,Point Loma,86.9,0.5431928991123891,6.7
+Northwest Nazarene|fischer|c,Northwest Nazarene,475.8,0.4386142812367485,6.1
+Saint Martin's|travis|j,Saint Martin's,930.6,0.7987982832618026,6.1
+St. Thomas (MN)|feuerbach|f,St. Thomas (MN),38.3,0.9575,6.0
+Alaska Anchorage|searcey|t,Alaska Anchorage,431.9,0.382212389380531,6.0
+Colorado Mesa|moore|m,Colorado Mesa,199.5,0.8378128674617841,6.0
+Cal Poly Humboldt|smith|j,Cal Poly Humboldt,141.1,0.881875,6.0
+Seattle Pacific|leasure|g,Seattle Pacific,666.3,0.6170015742198351,5.9
+Azusa Pacific|roderick|r,Azusa Pacific,52.2,0.435,5.6
+Saint Martin's|oaster|a,Saint Martin's,853.4,0.7325321888412017,5.6
+Western Washington|haltom|j,Western Washington,727.2,0.5667523965396306,5.4
+Mary|kinnebrew|b,Mary,106.2,0.8848525245792368,5.4
+Northwest Nazarene|nichols|t,Northwest Nazarene,795.1,0.7329596784601486,5.3
+Azusa Pacific|sayoc|a,Azusa Pacific,82.0,0.6833333333333333,5.2
+Montana Tech|humphreys|h,Montana Tech,28.3,0.7071464267866067,5.2
+MSU Billings|harris|t,MSU Billings,848.4,0.6562398477746322,5.1
+Vanguard|sii|h,Vanguard,39.5,0.32916666666666666,5.0
+Cal Poly Pomona|nelson|s,Cal Poly Pomona,71.4,0.5951983994664889,4.8
+Master's|forker|i,Master's,27.0,0.6756756756756757,4.7
+Hawaii Hilo|agonias|k,Hawaii Hilo,46.5,0.58125,4.7
+Cal St. San Marcos|haan|k,Cal St. San Marcos,88.5,0.7376229371561928,4.6
+Chico St.|aragon|m,Chico St.,35.2,0.88,4.4
+Cal Poly Pomona|moore|m,Cal Poly Pomona,89.1,0.7427475825275093,4.3
+Point Loma|mersch|m,Point Loma,84.1,0.5256907113389174,4.2
+New Mexico Highlands|anitielu|k,New Mexico Highlands,57.8,1.2838738338516216,4.1
+Westmont|kramer|s,Westmont,104.2,0.6511686039245094,4.1
+Cal Poly Pomona|fine|j,Cal Poly Pomona,19.5,0.16255418472824276,4.1
+New Mexico Highlands|johnson|a,New Mexico Highlands,30.0,0.6663705019991115,4.0
+Bowling Green|ellis|t,Bowling Green,15.1,0.3775,4.0
+St. Cloud St.|olson|b,St. Cloud St.,18.6,0.464767616191904,4.0
+St. Thomas (MN)|sand|a,St. Thomas (MN),25.6,0.64,4.0
+Vanguard|byon|k,Vanguard,102.1,0.8508333333333333,4.0
+Simon Fraser|neufeld|b,Simon Fraser,836.2,0.7963809523809524,3.9
+Westmont|knight|s,Westmont,80.9,0.5055618047744032,3.9
+Master's|miller|a,Master's,19.6,0.4904904904904905,3.8
+Vanguard|hanning|m,Vanguard,96.0,0.8,3.8
+Westmont|brown|m,Westmont,113.2,0.7074115735533059,3.8
+Western Washington|garrison|a,Western Washington,743.3,0.5793001324916218,3.8
+Biola|grider|l,Biola,23.6,0.59,3.7
+CUI|darcuiel|a,CUI,19.0,0.49427679500520294,3.7
+Westmont|shipp|j,Westmont,87.6,0.5474315710536183,3.6
+Westmont|garnand|m,Westmont,76.3,0.4768153980752406,3.5
+Hawaii|webb|k,Hawaii,25.7,0.5713650511338373,3.4
+Oregon St.|field|k,Oregon St.,21.4,0.535,3.4
+Master's|vankooten|a,Master's,28.2,0.7057057057057057,3.4
+Wis.-Parkside|nelson|p,Wis.-Parkside,63.3,0.7962264150943397,3.4
+MSU Moorhead|john|a,MSU Moorhead,21.4,0.535,3.3
+Chico St.|parry|m,Chico St.,37.1,0.9275,3.2
+MSU Billings|smart|r,MSU Billings,875.1,0.676892374808558,3.2
+Cal Poly Humboldt|barnes|j,Cal Poly Humboldt,73.8,0.46125,3.1
+Mary|pfau|c,Mary,87.1,0.7257123812697883,3.1
+Westmont|bariteau|n,Westmont,76.5,0.4780652418447694,3.1
+Oregon St.|bolden|t,Oregon St.,28.7,0.7175,3.0
+Northwest Nazarene|clark|k,Northwest Nazarene,511.2,0.4712476262467966,3.0
+Central Washington|eddie|s,Central Washington,480.0,0.37210456138174824,3.0
+Wis.-Parkside|hamill|k,Wis.-Parkside,63.8,0.8025157232704403,3.0
+Azusa Pacific|jones|l,Azusa Pacific,66.7,0.5558333333333333,3.0
+# Colorado Mesa|reed|o,# Colorado Mesa,34.6,0.8654327163581791,3.0
+Nova Southeastern|holland|m,Nova Southeastern,25.2,0.6296851574212894,2.9
+Western Oregon|brown|n,Western Oregon,588.1,0.5646663466154584,2.9
+Bowling Green|donahue|j,Bowling Green,27.3,0.6825,2.9
+Chico St.|edge|k,Chico St.,28.2,0.705,2.9
+Alaska Anchorage|anderson|m,Alaska Anchorage,816.1,0.722212389380531,2.8
+Vanguard|madsen|j,Vanguard,69.4,0.5783333333333334,2.8
+Mary|undlin|a,Mary,72.8,0.6065655724045992,2.7
+George Fox|hopkins|h,George Fox,57.4,0.7171414292853573,2.7
+Minot St.|hamling|t,Minot St.,91.4,0.761539743376104,2.7
+Biola|goldsmith|j,Biola,21.0,0.525,2.7
+St. Cloud St.|adamson|c,St. Cloud St.,16.8,0.41979010494752617,2.6
+Oregon St.|williamson|l,Oregon St.,16.2,0.405,2.6
+MSU Moorhead|safranski|a,MSU Moorhead,23.4,0.585,2.6
+St. Cloud St.|eggebrecht|j,St. Cloud St.,19.3,0.4822588705647176,2.6
+Daemen|pikett|c,Daemen,34.4,0.8595702148925537,2.5
+Nova Southeastern|simpson|t,Nova Southeastern,18.2,0.4547726136931534,2.5
+Alaska Anchorage|harrison|m,Alaska Anchorage,876.0,0.7752212389380531,2.4
+St. Cloud St.|kottke|r,St. Cloud St.,20.1,0.5022488755622189,2.4
+Colorado Mesa|eyre|b,Colorado Mesa,78.3,0.3288258021165799,2.3
+Point Loma|golan|h,Point Loma,113.6,0.710088761095137,2.3
+Alaska Anchorage|carrada sanchez|k,Alaska Anchorage,298.6,0.26424778761061946,2.3
+Wis.-Parkside|arni|c,Wis.-Parkside,47.2,0.5937106918238994,2.3
+Cal Poly Pomona|lloyd|k,Cal Poly Pomona,53.1,0.44264754918306104,2.3
+Alaska Anchorage|mack|e,Alaska Anchorage,992.7,0.8784955752212389,2.2
+Vanguard|boozer|k,Vanguard,35.1,0.2925,2.2
+Simon Fraser|mckay|l,Simon Fraser,26.0,0.024761904761904763,2.2
+Cal Poly Pomona|anderson|k,Cal Poly Pomona,17.7,0.14754918306102036,2.2
+Minot State|aguilar|m,Minot State,40.0,0.9995002498750625,2.2
+Point Loma|sales|e,Point Loma,63.4,0.39629953744218027,2.2
+Cal Poly Humboldt|satica|s,Cal Poly Humboldt,136.1,0.850625,2.2
+St. Thomas (MN)|hood|j,St. Thomas (MN),25.6,0.64,2.1
+Bowling Green|kohler|p,Bowling Green,32.6,0.815,2.1
+CUI|hopkins|g,CUI,21.8,0.5671175858480749,2.0
+CUI|kiernan|c,CUI,30.7,0.7986472424557752,2.0
+Eastern N.M.|moseberry|a,Eastern N.M.,35.8,0.7948490230905861,2.0
+Colorado Mesa|clark|h,Colorado Mesa,144.6,0.6072568452880901,2.0
+Cal State LA|cotton|m,Cal State LA,29.6,0.37,2.0
+Cal Poly Pomona|hudson|h,Cal Poly Pomona,58.2,0.4851617205735245,2.0
+Montana Tech|badovinac|b,Montana Tech,22.8,0.5697151424287856,1.9
+St. Thomas (MN)|werner|m,St. Thomas (MN),25.2,0.63,1.9
+Biola|nybo|h,Biola,24.5,0.6125,1.9
+Northwest Nazarene|deharo|c,Northwest Nazarene,150.0,0.13827688563579713,1.9
+St. Thomas (MN)|mcgowan|s,St. Thomas (MN),22.6,0.565,1.8
+Hawaii Hilo|samura|b,Hawaii Hilo,54.2,0.6775,1.8
+Cal St. San Marcos|tamashiro|t,Cal St. San Marcos,92.6,0.7717952992165361,1.8
+Ferris St.|blanchard|k,Ferris St.,28.7,0.7175,1.8
+Carroll (MT)|albrecht|w,Carroll (MT),31.3,0.7825,1.8
+N.M. Highlands|johnson|a,N.M. Highlands,33.0,0.825,1.8
+Western Washington|sander|e,Western Washington,554.5,0.4321564959862832,1.8
+Wis.-Parkside|bugajski|l,Wis.-Parkside,59.0,0.7421383647798742,1.8
+George Fox|macduff|p,George Fox,49.0,0.6121939030484758,1.8
+Seattle Pacific|kearns|l,Seattle Pacific,545.6,0.5052319659227706,1.7
+Cal Poly Pomona|minor|b,Cal Poly Pomona,101.4,0.8452817605868623,1.7
+Westmont|mallon|n,Westmont,34.0,0.2124734408198975,1.6
+CSU Pueblo|jones|w,CSU Pueblo,26.7,0.6675,1.6
+Central Washington|spring|l,Central Washington,66.8,0.051784551458959965,1.6
+MSU Moorhead|srejma|e,MSU Moorhead,9.2,0.23,1.6
+CUI|collins|m,CUI,20.0,0.5202913631633715,1.6
+Saint Martin's|hill|l,Saint Martin's,868.7,0.7456652360515021,1.6
+Cal Poly Pomona|eade|m,Cal Poly Pomona,57.5,0.4793264421473825,1.5
+Cal State LA|fidelus|s,Cal State LA,76.6,0.9575,1.5
+CUI|shumate|a,CUI,16.5,0.4292403746097815,1.5
+Central Washington|demott|j,Central Washington,154.6,0.11984867747837141,1.5
+Ferris St.|miller|c,Ferris St.,23.9,0.5975,1.5
+Eastern New Mexico|johnson|n,Eastern New Mexico,10.8,0.27013506753376687,1.5
+Bowling Green|fearne|j,Bowling Green,34.2,0.855,1.5
+Western Oregon|booker|d,Western Oregon,369.5,0.35477676428228516,1.5
+Western Oregon|rookstool|k,Western Oregon,869.8,0.8351416226596255,1.5
+Nova Southeastern|morales|k,Nova Southeastern,19.3,0.48225887056471767,1.5
+# Colorado Mesa|rowland|m,# Colorado Mesa,34.6,0.8654327163581791,1.5
+Rocky Mountain|linse|b,Rocky Mountain,14.2,0.355,1.5
+MSU Moorhead|macadams|j,MSU Moorhead,4.9,0.1225,1.4
+Wis.-Parkside|petersen|l,Wis.-Parkside,60.0,0.7547169811320755,1.4
+Master's|gorauskas|l,Master's,22.8,0.5705705705705706,1.4
+Eastern N.M.|smith|a,Eastern N.M.,27.9,0.6194493783303731,1.4
+Nova Southeastern|green|k,Nova Southeastern,18.5,0.4622688655672164,1.3
+MSU Moorhead|morrison|a,MSU Moorhead,22.3,0.5575,1.3
+Parkside|petersen|l,Parkside,34.6,0.865,1.3
+Cal St. San Marcos|yumul|k,Cal St. San Marcos,53.3,0.4442407067844641,1.3
+Chico St.|ortiz|n,Chico St.,32.3,0.8075,1.3
+MSU Moorhead|kelly|c,MSU Moorhead,27.3,0.6825,1.3
+Chico St.|reid|k,Chico St.,27.3,0.6825,1.3
+St. Thomas (MN)|hauge|l,St. Thomas (MN),13.4,0.335,1.2
+Vanguard|oneil|s,Vanguard,41.3,0.3441666666666667,1.2
+Vanguard|crabtree|a,Vanguard,24.2,0.20166666666666666,1.2
+St. Cloud St.|vande hey|h,St. Cloud St.,18.1,0.45227386306846573,1.2
+Colorado Mesa|king|c,Colorado Mesa,70.1,0.2943893835041156,1.2
+Cal State LA|fuentes|a,Cal State LA,53.8,0.6725,1.2
+Point Loma|vlahov|r,Point Loma,117.3,0.7332166520815102,1.2
+Palm Beach Atl.|mccallister|m,Palm Beach Atl.,12.2,0.305,1.2
+Hawaii|forsyth|i,Hawaii,11.3,0.2512227656736327,1.1
+Cal St. East Bay|carey|l,Cal St. East Bay,39.1,0.48887221805451364,1.1
+Parkside|hamill|k,Parkside,36.8,0.92,1.1
+Western Washington|dykstra|d,Western Washington,1108.3,0.8637674382355234,1.1
+San Fran. St.|blecha|l,San Fran. St.,50.4,0.6301575393848462,1.1
+Bowling Green|gerken|l,Bowling Green,11.7,0.2925,1.1
+New Mexico Highlands|salazar|a,New Mexico Highlands,38.6,0.8573967125721902,1.1
+Montana Tech|carlson|a,Montana Tech,24.4,0.6096951524237881,1.1
+# Cal St. Dom. Hills|sani|f,# Cal St. Dom. Hills,7.2,0.18,1.1
+# Colorado Mesa|krise|j,# Colorado Mesa,14.9,0.3726863431715858,1.1
+Hawaii|curtis|k,Hawaii,27.6,0.6136060471320587,1.0
+Eastern New Mexico|ceja|j,Eastern New Mexico,33.2,0.8304152076038018,1.0
+MSU Moorhead|maciej|k,MSU Moorhead,10.0,0.25,1.0
+Hawaii|neverson|s,Hawaii,35.6,0.7914628723877278,1.0
+Cal Poly Humboldt|gosney|k,Cal Poly Humboldt,29.1,0.181875,1.0
+Westminster (UT)|peaua|a,Westminster (UT),18.4,0.15338446148716237,1.0
+CSU Pueblo|owens|a,CSU Pueblo,13.2,0.33,1.0
+Northwest Nazarene|garrity|k,Northwest Nazarene,752.9,0.6940577813012777,1.0
+Cal Poly Humboldt|kantarevic|s,Cal Poly Humboldt,5.8,0.03625,1.0
+Master's|auble|c,Master's,34.4,0.8608608608608608,1.0
+Carroll (MT)|allen|k,Carroll (MT),30.3,0.7575,1.0
+Nova Southeastern|reed|c,Nova Southeastern,20.0,0.49975012493753124,0.9
+MSU Billings|labrie|s,MSU Billings,8.9,0.0068841756779752785,0.9
+Oregon St.|schimel|a,Oregon St.,23.1,0.5775,0.9
+Cal St. East Bay|eldredge|t,Cal St. East Bay,67.5,0.843960990247562,0.9
+George Fox|carbajal|s,George Fox,6.2,0.07746126936531735,0.9
+Biola|cruz|e,Biola,14.6,0.365,0.9
+Oregon St.|villa|j,Oregon St.,21.0,0.525,0.9
+Wis.-Parkside|wock|h,Wis.-Parkside,43.9,0.5522012578616352,0.9
+Vanguard|hudson|a,Vanguard,42.6,0.355,0.8
+St. Cloud St.|briggs|r,St. Cloud St.,11.2,0.27986006996501744,0.8
+Ferris St.|erickson|c,Ferris St.,18.0,0.45,0.8
+Fort Lewis|fonoti|a,Fort Lewis,17.5,0.4491786447638603,0.8
+Simon Fraser|de walle|h,Simon Fraser,678.9,0.6465714285714286,0.8
+Colorado Mesa|isenbart|s,Colorado Mesa,13.5,0.05669410381320343,0.8
+Cal St. San Marcos|morales|s,Cal St. San Marcos,112.6,0.938489748291382,0.8
+Montana State-Northern (MT)|agasiva|c,Montana State-Northern (MT),24.2,0.6053026513256629,0.8
+Adams St.|watson|e,Adams St.,31.0,0.775,0.7
+Westminster (UT)|nawahine|t,Westminster (UT),86.8,0.7235745248416138,0.7
+New Mexico Highlands|long|h,New Mexico Highlands,31.2,0.693025322079076,0.7
+CUI|vela|h,CUI,22.4,0.5827263267429761,0.7
+MSU Billings|kuhbacher|l,MSU Billings,142.9,0.11053356229018733,0.7
+Eastern N.M.|brown|m,Eastern N.M.,15.5,0.3441385435168739,0.7
+St. Thomas (MN)|gage|s,St. Thomas (MN),15.4,0.385,0.7
+Biola|kubo|a,Biola,27.6,0.69,0.7
+Seattle Pacific|rubino|m,Seattle Pacific,231.3,0.21418649874988424,0.7
+St. Cloud St.|lambe|p,St. Cloud St.,14.4,0.35982008995502246,0.7
+Alaska Anchorage|allen|t,Alaska Anchorage,23.0,0.020353982300884955,0.7
+Vanguard|schaaf|e,Vanguard,87.3,0.7275,0.7
+Alaska Anchorage|duffin|l,Alaska Anchorage,753.9,0.6671681415929204,0.6
+Westminster (UT)|evans|e,Westminster (UT),69.7,0.581027009003001,0.6
+Tampa|franklin|r,Tampa,28.2,0.7053526763381691,0.6
+Westminster (UT)|anderson|m,Westminster (UT),77.2,0.6435478492830943,0.6
+Tampa|palmieri|g,Tampa,40.0,1.0005002501250626,0.6
+Occidental|ikuma|k,Occidental,26.4,0.6596701649175413,0.6
+# Colorado Mesa|liggett|s,# Colorado Mesa,9.1,0.22761380690345173,0.6
+Eastern New Mexico|jensen|h,Eastern New Mexico,8.4,0.21010505252626313,0.6
+Hawaii|flavell|b,Hawaii,36.9,0.8203646064917741,0.6
+Minot State|hamling|t,Minot State,34.9,0.8720639680159921,0.6
+Concordia Irvine|williams|c,Concordia Irvine,3.0,0.075,0.6
+Ferris St.|schierbeek|e,Ferris St.,17.0,0.425,0.6
+MSU Moorhead|johnson|t,MSU Moorhead,13.3,0.3325,0.6
+Western Oregon|vaifanua|e,Western Oregon,591.8,0.5682189150264042,0.5
+Occidental|delgado|m,Occidental,5.2,0.12993503248375812,0.5
+Oregon St.|shuler|k,Oregon St.,15.3,0.3825,0.5
+Point Loma|tippins|e,Point Loma,40.7,0.25440680085010625,0.5
+Cal Poly Pomona|woodson|a,Cal Poly Pomona,36.6,0.30510170056685565,0.5
+MSU Moorhead|massaquoi|g,MSU Moorhead,12.8,0.32,0.5
+Master's|saguchi|k,Master's,4.4,0.1101101101101101,0.5
+MSU Billings|kunze|a,MSU Billings,413.7,0.3199981435930756,0.5
+Westmont|kiefer|l,Westmont,104.9,0.6555430571178602,0.5
+# Colorado Mesa|moore|m,# Colorado Mesa,37.2,0.9304652326163081,0.4
+Colorado Mesa|hamey|e,Colorado Mesa,12.0,0.050394758945069715,0.4
+Colorado Mesa|krise|j,Colorado Mesa,43.5,0.1826810011758777,0.4
+Daemen|beaver|r,Daemen,0.8,0.01999000499750125,0.4
+Daemen|auer|s,Daemen,33.6,0.8395802098950524,0.4
+Montana Tech|van blaricom|r,Montana Tech,24.4,0.6096951524237881,0.4
+Montana Tech|nielson|o,Montana Tech,12.7,0.3173413293353323,0.4
+Cal State LA|blake|m,Cal State LA,35.3,0.44125,0.4
+CUI|freeze|m,CUI,2.5,0.06503642039542144,0.4
+CSU Pueblo|martinez|s,CSU Pueblo,34.0,0.85,0.4
+CSU Pueblo|nesbit|d,CSU Pueblo,27.5,0.6875,0.4
+Cal Poly Pomona|stajic|a,Cal Poly Pomona,92.6,0.7719239746582195,0.4
+MSU Moorhead|hillukka|g,MSU Moorhead,10.5,0.2625,0.4
+Minot St.|nelson|l,Minot St.,50.7,0.42242959506748873,0.4
+Parkside|hampel|a,Parkside,18.0,0.45,0.3
+Saint Martin's|rios|j,Saint Martin's,38.6,0.03313304721030043,0.3
+N.M. Highlands|torrez|a,N.M. Highlands,11.1,0.2775,0.3
+Mary|erickson|c,Mary,65.1,0.5424095984002666,0.3
+Rocky Mountain|heggem|i,Rocky Mountain,19.5,0.4875,0.3
+Minot St.|trottier|t,Minot St.,75.3,0.6273954340943176,0.3
+CUI|klemp|e,CUI,2.4,0.06243496357960458,0.3
+Colo. Sch. of Mines|gage|m,Colo. Sch. of Mines,12.7,0.15871032241939514,0.3
+Eastern N.M.|lockett|n,Eastern N.M.,24.2,0.5373001776198935,0.3
+St. Cloud St.|peper|a,St. Cloud St.,9.4,0.23488255872063965,0.3
+Cal State LA|asiasi|n,Cal State LA,76.3,0.95375,0.3
+MSU Billings|grossman|k,MSU Billings,922.7,0.7137111121424482,0.3
+N.M. Highlands|anitielu|k,N.M. Highlands,53.9,1.3475,0.3
+St. Cloud St.|zarneke|a,St. Cloud St.,18.1,0.45227386306846573,0.3
+Eastern N.M.|salon|j,Eastern N.M.,4.2,0.09325044404973358,0.2
+# Colorado Mesa|larsen|m,# Colorado Mesa,5.9,0.14757378689344672,0.2
+# Colorado Mesa|clark|h,# Colorado Mesa,24.6,0.6153076538269134,0.2
+# Colorado Mesa|hamey|e,# Colorado Mesa,2.6,0.06503251625812906,0.2
+CSU Pueblo|bobb|j,CSU Pueblo,16.5,0.4125,0.2
+George Fox|hardy|s,George Fox,39.1,0.4885057471264368,0.2
+Fort Lewis|armendariz|l,Fort Lewis,0.8,0.02053388090349076,0.2
+Point Loma|morrow|m,Point Loma,100.6,0.6288286035754469,0.2
+Cal St. East Bay|dennis burch|s,Cal St. East Bay,19.1,0.23880970242560642,0.2
+Concordia Irvine|hopkins|g,Concordia Irvine,24.2,0.605,0.2
+Minot State|nelson|l,Minot State,19.4,0.4847576211894053,0.2
+Central Washington|schulz|m,Central Washington,34.2,0.026512449998449563,0.2
+CSU Pueblo|smith|d,CSU Pueblo,5.2,0.13,0.2
+San Fran. St.|gaines|t,San Fran. St.,36.2,0.4526131532883221,0.2
+Eastern New Mexico|montgomery|t,Eastern New Mexico,17.8,0.4452226113056528,0.1
+Saint Martin's|lacanlale|k,Saint Martin's,537.9,0.46171673819742487,0.1
+Hawaii Pacific|roberts|a,Hawaii Pacific,56.3,0.7033983008495752,0.1
+Bowling Green|moschen|s,Bowling Green,5.2,0.13,0.1
+Colorado Mesa|spires|j,Colorado Mesa,14.0,0.05879388543591467,0.1
+Eastern N.M.|platonova|t,Eastern N.M.,35.3,0.7837477797513321,0.1
+Vanguard|scherzer|n,Vanguard,22.1,0.18416666666666667,0.1
+Seattle Pacific|voellger|e,Seattle Pacific,7.4,0.0068524863413279005,0.1
+Alaska Anchorage|sanz|a,Alaska Anchorage,276.6,0.2447787610619469,0.1
+Minot State|skeggs|j,Minot State,14.2,0.3548225887056472,0.1
+Hawaii Pacific|hyatt|v,Hawaii Pacific,1.6,0.01999000499750125,0.1
+Northwest (WA)|monte|h,Northwest (WA),16.4,0.20489755122438782,0.1
+Central Washington|shaw|e,Central Washington,296.7,0.23000713200409315,0.1
+Northwest Nazarene|herber|a,Northwest Nazarene,16.1,0.014841719058242225,0.1
+Bowling Green|siesel|e,Bowling Green,33.4,0.835,0.1
+Oregon St.|yepes|s,Oregon St.,16.2,0.405,0.1
+Colorado Mesa|schlueter|t,Colorado Mesa,1.4,0.005879388543591467,-0.0
+Hawaii Hilo|sua godinet|n,Hawaii Hilo,43.4,0.5425,0.0
+Simon Fraser|bergeron|s,Simon Fraser,722.4,0.688,0.0
+Daemen|caliri|b,Daemen,5.7,0.1424287856071964,-0.0
+Eastern New Mexico|jaksic|t,Eastern New Mexico,3.4,0.08504252126063032,0.0
+Hawaii Hilo|macias|k,Hawaii Hilo,30.8,0.385,-0.0
+Montana State-Northern (MT)|melcher|b,Montana State-Northern (MT),20.6,0.5152576288144072,-0.0
+New Mexico Highlands|contreaz|e,New Mexico Highlands,3.8,0.0844069302532208,0.0
+Saint Martin's|brown|m,Saint Martin's,614.8,0.527725321888412,0.0
+Colorado Mesa|harding|b,Colorado Mesa,23.8,0.09994960524105494,-0.1
+Walla Walla|dietrich|m,Walla Walla,9.3,0.11622094476380904,-0.1
+Ferris St.|garner|k,Ferris St.,5.2,0.13,-0.1
+Westminster (UT)|mendez|b,Westminster (UT),6.9,0.05751917305768589,-0.1
+St. Thomas (MN)|vallance|a,St. Thomas (MN),4.4,0.11,-0.1
+Biola|bantolina|a,Biola,19.7,0.4925,-0.1
+Concordia Irvine|cassell|a,Concordia Irvine,12.5,0.3125,-0.1
+# Cal St. Dom. Hills|sadler|l,# Cal St. Dom. Hills,4.7,0.1175,-0.1
+CSU Pueblo|sweeney spitzeck|r,CSU Pueblo,21.7,0.5425,-0.1
+Biola|weber|l,Biola,10.2,0.255,-0.1
+Oregon St.|mehyar|e,Oregon St.,8.9,0.2225,-0.1
+Nova Southeastern|chiles|h,Nova Southeastern,19.5,0.487256371814093,-0.1
+CUI|counts|a,CUI,2.5,0.06503642039542144,-0.1
+MSU Billings|burkhart|a,MSU Billings,48.8,0.037746940796089166,-0.1
+Minot St.|kent|g,Minot St.,5.1,0.042492917847025496,-0.1
+Northwest (WA)|febo santiag|k,Northwest (WA),9.9,0.12368815592203898,-0.1
+Westminster (UT)|ika|m,Westminster (UT),73.6,0.6135378459486495,-0.2
+Montana Tech|haber|h,Montana Tech,24.3,0.6071964017991005,-0.2
+St. Cloud St.|oreilly|a,St. Cloud St.,17.8,0.44477761119440273,-0.2
+Eastern N.M.|jaksic|t,Eastern N.M.,5.2,0.11545293072824157,-0.2
+Azusa Pacific|falcocchia|r,Azusa Pacific,66.4,0.5533333333333333,-0.2
+Cal St. San Marcos|alaman|t,Cal St. San Marcos,1.2,0.010001666944490749,-0.2
+Montana Tech|wangerin|l,Montana Tech,25.5,0.6371814092953524,-0.2
+Western Washington|jackson|r,Western Washington,455.6,0.35507754656690826,-0.2
+Minot St.|mogen|j,Minot St.,86.2,0.7182136310614897,-0.2
+Palm Beach Atl.|wallhoff|m,Palm Beach Atl.,11.2,0.28,-0.2
+Ferris St.|riley|m,Ferris St.,20.5,0.5125,-0.2
+Occidental|vanegas|n,Occidental,6.6,0.16491754122938532,-0.2
+CUI|williams|c,CUI,1.8,0.046826222684703434,-0.2
+Mary|lenzen|a,Mary,85.6,0.7132144642559574,-0.2
+# Cal St. Dom. Hills|hurst|z,# Cal St. Dom. Hills,19.1,0.4775,-0.2
+CUI|cabaccang|k,CUI,15.9,0.4136316337148804,-0.3
+Hawaii Hilo|huihui|k,Hawaii Hilo,54.7,0.68375,-0.3
+Oregon St.|sow|n,Oregon St.,6.9,0.1725,-0.3
+Parkside|wock|h,Parkside,10.2,0.255,-0.3
+Westminster (UT)|ellis|n,Westminster (UT),47.0,0.3917972657552517,-0.3
+Hawaii|filemu|k,Hawaii,23.7,0.52690084481992,-0.3
+Minot State|beckman|k,Minot State,2.3,0.05747126436781609,-0.3
+Oregon St.|shivers|m,Oregon St.,3.5,0.0875,-0.3
+CUI|tarrant|c,CUI,3.6,0.09365244536940687,-0.3
+Tampa|butler|b,Tampa,21.4,0.5352676338169085,-0.3
+Eastern New Mexico|moseberry|a,Eastern New Mexico,17.4,0.4352176088044022,-0.3
+Tampa|oberski|m,Tampa,5.2,0.13006503251625812,-0.3
+Concordia Irvine|mcwatt|s,Concordia Irvine,2.0,0.05,-0.3
+St. Cloud St.|groppoli|e,St. Cloud St.,8.8,0.2198900549725137,-0.3
+Biola|goode|a,Biola,5.2,0.13,-0.3
+Seattle Pacific|mai|a,Seattle Pacific,27.6,0.025557922029817576,-0.3
+Colo. Sch. of Mines|baum|q,Colo. Sch. of Mines,53.5,0.6685828542864284,-0.3
+Fort Lewis|martinez|a,Fort Lewis,21.4,0.5492813141683778,-0.3
+Daemen|fontanillo|j,Daemen,17.5,0.43728135932033985,-0.3
+Adams St.|hill|t,Adams St.,32.9,0.8225,-0.4
+Cal State LA|jackson|r,Cal State LA,25.3,0.31625,-0.4
+Carroll (MT)|erickson|i,Carroll (MT),30.8,0.77,-0.4
+Master's|mullins|a,Master's,28.8,0.7207207207207207,-0.4
+# Cal St. Dom. Hills|washington|a,# Cal St. Dom. Hills,7.5,0.1875,-0.4
+# Cal St. Dom. Hills|ferrel|a,# Cal St. Dom. Hills,4.9,0.1225,-0.4
+CSU Pueblo|sweetwine|g,CSU Pueblo,27.4,0.685,-0.4
+Ferris St.|lyons|g,Ferris St.,10.0,0.25,-0.4
+Parkside|wendler|e,Parkside,0.5,0.0125,-0.4
+Ferris St.|wirth|a,Ferris St.,2.0,0.05,-0.4
+Fort Lewis|lamb|k,Fort Lewis,30.1,0.7725872689938398,-0.4
+Bowling Green|cook|j,Bowling Green,3.4,0.085,-0.4
+Fort Lewis|palacio gamez|c,Fort Lewis,33.6,0.8624229979466118,-0.4
+Fort Lewis|gonzalez docampo|a,Fort Lewis,11.6,0.297741273100616,-0.4
+San Fran. St.|mayfield|d,San Fran. St.,51.5,0.6439109777444362,-0.4
+Eastern New Mexico|smith|d,Eastern New Mexico,0.1,0.0025012506253126563,-0.4
+St. Thomas (MN)|aalsma|l,St. Thomas (MN),0.4,0.01,-0.4
+Simon Fraser|loukes|r,Simon Fraser,855.6,0.8148571428571428,-0.4
+Tampa|thompson|a,Tampa,37.5,0.9379689844922461,-0.4
+Vanguard|kubi|a,Vanguard,33.6,0.28,-0.4
+Tampa|pickens|f,Tampa,3.1,0.07753876938469234,-0.4
+St. Thomas (MN)|mccall|a,St. Thomas (MN),15.1,0.3775,-0.4
+Oregon St.|navarro|l,Oregon St.,8.0,0.2,-0.4
+Nova Southeastern|hagy|k,Nova Southeastern,11.8,0.29485257371314344,-0.4
+Hawaii|moors|r,Hawaii,12.3,0.2734548688305914,-0.4
+MSU Moorhead|teko folly|a,MSU Moorhead,7.5,0.1875,-0.4
+Cal State LA|thomas|b,Cal State LA,2.8,0.035,-0.4
+Parkside|nelson|p,Parkside,38.6,0.965,-0.4
+Montana State-Northern (MT)|king|m,Montana State-Northern (MT),3.9,0.09754877438719359,-0.5
+Cal Poly Pomona|scott|k,Cal Poly Pomona,2.7,0.022507502500833613,-0.5
+Westmont|fong|b,Westmont,100.3,0.6267966504186977,-0.5
+Westminster (UT)|pike|k,Westminster (UT),81.2,0.6768922974324774,-0.5
+Mary|mooijekind|s,Mary,2.2,0.018330278286952172,-0.5
+# Colorado Mesa|isenbart|s,# Colorado Mesa,0.9,0.022511255627813906,-0.5
+N.M. Highlands|bates|j,N.M. Highlands,22.6,0.565,-0.5
+Carroll (MT)|niemann|k,Carroll (MT),23.5,0.5875,-0.5
+George Fox|boehm|e,George Fox,27.7,0.3460769615192404,-0.5
+Bowling Green|bland fitzpatrick|j,Bowling Green,9.6,0.24,-0.5
+Concordia Irvine|tarrant|c,Concordia Irvine,5.3,0.1325,-0.5
+Alaska Anchorage|mersburgh|f,Alaska Anchorage,455.7,0.4032743362831858,-0.5
+Tampa|davis|o,Tampa,37.3,0.9329664832416208,-0.5
+Wis.-Parkside|wendler|e,Wis.-Parkside,13.1,0.16477987421383647,-0.5
+St. Thomas (MN)|ludwig|k,St. Thomas (MN),11.0,0.275,-0.5
+Eastern New Mexico|barrera|v,Eastern New Mexico,10.0,0.25012506253126565,-0.5
+Eastern New Mexico|lockett|n,Eastern New Mexico,20.2,0.5052526263131566,-0.5
+San Fran. St.|garner|t,San Fran. St.,18.6,0.23255813953488375,-0.5
+Bowling Green|harrison|l,Bowling Green,6.2,0.155,-0.5
+New Mexico Highlands|mcclure|k,New Mexico Highlands,6.4,0.14215904042647712,-0.5
+Palm Beach Atl.|allen|n,Palm Beach Atl.,9.1,0.2275,-0.5
+Oregon St.|lindemans|k,Oregon St.,0.8,0.02,-0.5
+N.M. Highlands|salazar|a,N.M. Highlands,27.5,0.6875,-0.5
+Adams St.|long|b,Adams St.,3.2,0.08,-0.6
+Western Oregon|robertson|k,Western Oregon,73.4,0.07047527604416706,-0.6
+St. Cloud St.|meister|l,St. Cloud St.,7.2,0.17991004497751123,-0.6
+Carroll (MT)|smith|s,Carroll (MT),3.9,0.0975,-0.6
+George Fox|case|a,George Fox,3.8,0.04747626186906547,-0.6
+Parkside|bugajski|l,Parkside,31.1,0.7775,-0.6
+Montana Tech|chirrick|t,Montana Tech,1.4,0.03498250874562719,-0.6
+Oregon St.|alonso|l,Oregon St.,23.0,0.575,-0.6
+Chaminade|weaver|m,Chaminade,46.9,0.5861034741314671,-0.6
+Fort Lewis|guanella|n,Fort Lewis,24.0,0.6160164271047227,-0.6
+Nova Southeastern|mccann|b,Nova Southeastern,22.0,0.5497251374312844,-0.6
+# Colorado Mesa|spires|j,# Colorado Mesa,7.6,0.19009504752376188,-0.6
+Simon Fraser|karpow|t,Simon Fraser,194.6,0.18533333333333332,-0.6
+Colorado Mesa|blom|t,Colorado Mesa,116.9,0.49092894338988746,-0.6
+Eastern N.M.|ceja|j,Eastern N.M.,23.6,0.5239786856127887,-0.6
+# Cal St. Dom. Hills|love|j,# Cal St. Dom. Hills,7.9,0.1975,-0.7
+St. Thomas (MN)|schliewe|a,St. Thomas (MN),3.0,0.075,-0.7
+Eastern N.M.|smith|d,Eastern N.M.,2.6,0.05772646536412079,-0.7
+Concordia Irvine|collins|m,Concordia Irvine,20.6,0.515,-0.7
+Seattle Pacific|lavigne|j,Seattle Pacific,155.3,0.14380961200111123,-0.7
+Biola|delahoz|m,Biola,18.6,0.465,-0.7
+Eastern New Mexico|brooks|m,Eastern New Mexico,20.2,0.5052526263131566,-0.7
+Colo. Sch. of Mines|sixta|e,Colo. Sch. of Mines,21.0,0.26243439140214947,-0.7
+Concordia Irvine|klemp|e,Concordia Irvine,16.7,0.4175,-0.7
+Cal Poly Humboldt|acuna|l,Cal Poly Humboldt,14.1,0.088125,-0.7
+Hawaii Pacific|angel|d,Hawaii Pacific,1.6,0.01999000499750125,-0.7
+Point Loma|malla|a,Point Loma,15.1,0.09438679834979373,-0.7
+Northwest Nazarene|hueckman|a,Northwest Nazarene,560.0,0.5162337063736426,-0.7
+Cal St. East Bay|morris|s,Cal St. East Bay,36.8,0.46011502875718935,-0.7
+N.M. Highlands|mcclure|k,N.M. Highlands,14.1,0.3525,-0.7
+Carroll (MT)|fitzgerald|h,Carroll (MT),3.0,0.075,-0.7
+Cal St. East Bay|gilbertson|m,Cal St. East Bay,33.6,0.42010502625656415,-0.7
+Cal State LA|smith|a,Cal State LA,59.2,0.74,-0.7
+Wis.-Parkside|abdul|s,Wis.-Parkside,2.2,0.027672955974842768,-0.7
+# Colorado Mesa|eyre|b,# Colorado Mesa,5.8,0.14507253626813407,-0.7
+# Cal St. Dom. Hills|washington|c,# Cal St. Dom. Hills,5.2,0.13,-0.8
+Wis.-Parkside|hampel|a,Wis.-Parkside,42.8,0.5383647798742138,-0.8
+Hawaii Hilo|cruz|k,Hawaii Hilo,41.4,0.5175,-0.8
+George Fox|ushiro|t,George Fox,32.0,0.399800099950025,-0.8
+New Mexico Highlands|bates|j,New Mexico Highlands,16.1,0.3576188360728565,-0.8
+Carroll (MT)|kanduch|j,Carroll (MT),17.0,0.425,-0.8
+Mary|nuss|c,Mary,33.4,0.27828695217463756,-0.8
+Westmont|gibbons|a,Westmont,22.2,0.13873265841769777,-0.8
+Occidental|ko|e,Occidental,28.3,0.7071464267866067,-0.8
+Saint Martin's|wagner|h,Saint Martin's,692.7,0.5945922746781116,-0.8
+CSU Pueblo|byrne|m,CSU Pueblo,5.2,0.13,-0.8
+Bowling Green|moxey|k,Bowling Green,4.3,0.1075,-0.8
+Hawaii|peacock|j,Hawaii,5.7,0.1267229879946643,-0.8
+Colo. Sch. of Mines|loveland|l,Colo. Sch. of Mines,4.1,0.051237190702324416,-0.8
+Colo. Sch. of Mines|hensley|i,Colo. Sch. of Mines,3.7,0.04623844038990252,-0.8
+Daemen|lapertosa|c,Daemen,38.3,0.9570214892553723,-0.8
+# Cal St. Dom. Hills|sanders|j,# Cal St. Dom. Hills,22.5,0.5625,-0.9
+MSU Moorhead|fisher|k,MSU Moorhead,24.0,0.6,-0.9
+Seattle Pacific|durbin|n,Seattle Pacific,3.7,0.0034262431706639502,-0.9
+Ferris St.|schultz|a,Ferris St.,11.8,0.295,-0.9
+Hawaii Pacific|santos|s,Hawaii Pacific,13.7,0.17116441779110445,-0.9
+Nova Southeastern|williams|b,Nova Southeastern,10.0,0.24987506246876562,-0.9
+Northwest (WA)|eyman|g,Northwest (WA),30.8,0.3848075962018991,-0.9
+George Fox|dippel|a,George Fox,4.0,0.04997501249375313,-0.9
+Alaska|rogers|a,Alaska,26.0,0.024099065697760644,-0.9
+Montana State-Northern (MT)|williamson|m,Montana State-Northern (MT),13.8,0.34517258629314657,-0.9
+San Fran. St.|thompson|a,San Fran. St.,5.3,0.06626656664166042,-0.9
+Biola|taylor|a,Biola,19.0,0.475,-0.9
+Minot St.|beckman|k,Minot St.,10.6,0.08831861356440593,-0.9
+Concordia Irvine|counts|a,Concordia Irvine,3.4,0.085,-0.9
+Minot St.|hight|t,Minot St.,14.6,0.12164639226795533,-0.9
+Vanguard|cabine|n,Vanguard,6.8,0.056666666666666664,-0.9
+San Fran. St.|scobie|m,San Fran. St.,16.7,0.20880220055013754,-0.9
+Rocky Mountain|cavanaugh|a,Rocky Mountain,16.3,0.4075,-0.9
+Colorado Mesa|miller|d,Colorado Mesa,8.8,0.03695615655971779,-1.0
+New Mexico Highlands|torrez|a,New Mexico Highlands,10.3,0.22878720568636163,-1.0
+Westminster (UT)|copeland|a,Westminster (UT),4.1,0.034178059353117705,-1.0
+Cal St. East Bay|sheaffer|k,Cal St. East Bay,20.5,0.2563140785196299,-1.0
+Ferris St.|glysch|m,Ferris St.,4.0,0.1,-1.0
+Seattle Pacific|krieger|p,Seattle Pacific,3.9,0.003611445504213353,-1.0
+Simon Fraser|aasland|g,Simon Fraser,30.0,0.02857142857142857,-1.0
+Daemen|chapman|k,Daemen,12.9,0.32233883058470764,-1.0
+Tampa|diaz|a,Tampa,27.2,0.6803401700850426,-1.0
+Eastern N.M.|johnson|n,Eastern N.M.,9.4,0.20870337477797515,-1.0
+Parkside|arni|c,Parkside,30.2,0.755,-1.0
+Cal St. San Marcos|beall|k,Cal St. San Marcos,35.6,0.29671611935322556,-1.0
+# Colorado Mesa|king|c,# Colorado Mesa,6.8,0.17008504252126064,-1.1
+Master's|weede|g,Master's,3.7,0.09259259259259259,-1.1
+Minot State|mogen|j,Minot State,31.2,0.7796101949025488,-1.1
+Carroll (MT)|kraft|a,Carroll (MT),9.7,0.2425,-1.1
+Colorado Mesa|liggett|s,Colorado Mesa,13.5,0.05669410381320343,-1.1
+Colorado Mesa|page|k,Colorado Mesa,13.2,0.055434234839576685,-1.1
+Hawaii Hilo|roach|e,Hawaii Hilo,3.6,0.045,-1.1
+Cal St. San Marcos|noa|k,Cal St. San Marcos,36.1,0.3008834805800967,-1.1
+Bowling Green|woods|k,Bowling Green,7.0,0.175,-1.1
+Colorado Mesa|mansanares|b,Colorado Mesa,11.5,0.048294977322358476,-1.1
+Palm Beach Atl.|whoodley|k,Palm Beach Atl.,11.4,0.285,-1.1
+Montana Tech|morrell|s,Montana Tech,1.4,0.03498250874562719,-1.1
+Montana Tech|ketcham|k,Montana Tech,1.4,0.03498250874562719,-1.1
+MSU Billings|hamilton|k,MSU Billings,139.2,0.10767160161507401,-1.1
+Cal State LA|walter|k,Cal State LA,27.1,0.33875,-1.1
+MSU Billings|baumann|l,MSU Billings,103.7,0.08021224919168948,-1.1
+Colo. Sch. of Mines|leon|j,Colo. Sch. of Mines,69.6,0.8697825543614096,-1.1
+Cal St. East Bay|estrada|h,Cal St. East Bay,72.9,0.9114778694673669,-1.1
+Adams St.|ervin|m,Adams St.,6.8,0.17,-1.2
+Eastern N.M.|montgomery|t,Eastern N.M.,12.0,0.2664298401420959,-1.2
+MSU Billings|ligocki|a,MSU Billings,339.3,0.2624495289367429,-1.2
+# Colorado Mesa|blom|t,# Colorado Mesa,15.3,0.3826913456728364,-1.2
+Azusa Pacific|glorioso|n,Azusa Pacific,43.3,0.36083333333333334,-1.2
+Rocky Mountain|biittner|g,Rocky Mountain,13.8,0.345,-1.2
+Colo. Sch. of Mines|jones|l,Colo. Sch. of Mines,33.3,0.4161459635091227,-1.2
+Eastern New Mexico|brown|m,Eastern New Mexico,6.5,0.16258129064532265,-1.2
+San Fran. St.|darte|g,San Fran. St.,32.8,0.41010252563140787,-1.2
+Palm Beach Atl.|whitley|d,Palm Beach Atl.,29.9,0.7475,-1.2
+New Mexico Highlands|samia|m,New Mexico Highlands,26.7,0.5930697467792092,-1.2
+George Fox|arrisgado|b,George Fox,25.2,0.3148425787106447,-1.2
+Hawaii Pacific|forgue|r,Hawaii Pacific,4.6,0.05747126436781609,-1.2
+Nova Southeastern|horton|u,Nova Southeastern,13.3,0.33233383308345826,-1.2
+Cal Poly Humboldt|sanz|r,Cal Poly Humboldt,81.1,0.506875,-1.2
+Wis.-Parkside|hafferkamp|s,Wis.-Parkside,2.2,0.027672955974842768,-1.2
+Western Washington|swift|e,Western Washington,69.0,0.05377601122281973,-1.2
+Chaminade|parado|j,Chaminade,46.8,0.5848537865533616,-1.3
+Nova Southeastern|adams|z,Nova Southeastern,5.4,0.13493253373313344,-1.3
+Cal Poly Humboldt|cherwinski|s,Cal Poly Humboldt,140.8,0.88,-1.3
+Central Washington|wertenberger|n,Central Washington,107.8,0.08356848274365096,-1.3
+Palm Beach Atl.|toualeu|b,Palm Beach Atl.,28.8,0.72,-1.3
+Oregon St.|vecina|c,Oregon St.,7.0,0.175,-1.3
+Rocky Mountain|labrador hallett|j,Rocky Mountain,18.5,0.4625,-1.3
+Saint Martin's|koki|l,Saint Martin's,33.0,0.02832618025751073,-1.3
+Chico St.|gonzalez|i,Chico St.,7.7,0.1925,-1.3
+Saint Martin's|patzer|m,Saint Martin's,11.4,0.009785407725321889,-1.3
+Minot State|trottier|t,Minot State,19.9,0.4972513743128436,-1.3
+Simon Fraser|tjernagel|a,Simon Fraser,20.1,0.019142857142857142,-1.3
+# Cal St. Dom. Hills|abraham|l,# Cal St. Dom. Hills,13.4,0.335,-1.3
+MSU Billings|brennan|b,MSU Billings,691.2,0.5346451942265744,-1.4
+Cal St. East Bay|campbell|n,Cal St. East Bay,11.4,0.14253563390847712,-1.4
+New Mexico Highlands|ford|j,New Mexico Highlands,4.2,0.09329187027987561,-1.4
+Eastern New Mexico|smith|a,Eastern New Mexico,14.4,0.3601800900450225,-1.4
+Azusa Pacific|lucas|k,Azusa Pacific,71.3,0.5941666666666666,-1.4
+Colo. Sch. of Mines|baldessari|s,Colo. Sch. of Mines,27.0,0.33741564608847785,-1.4
+Montana State-Northern (MT)|kiefer|a,Montana State-Northern (MT),14.4,0.3601800900450225,-1.4
+Montana Tech|arave|i,Montana Tech,11.5,0.28735632183908044,-1.4
+Rocky Mountain|morris|i,Rocky Mountain,10.9,0.2725,-1.4
+Western Washington|vanderyacht|a,Western Washington,208.6,0.1625750136388434,-1.4
+Chaminade|holen|a,Chaminade,24.7,0.30867283179205196,-1.4
+Western Oregon|youngblood|s,Western Oregon,617.1,0.5925108017282765,-1.4
+Westminster (UT)|daw|a,Westminster (UT),14.9,0.12420806935645214,-1.4
+Mary|fridley|e,Mary,88.1,0.7340443259456757,-1.4
+Azusa Pacific|mitchell|e,Azusa Pacific,38.3,0.31916666666666665,-1.4
+Walla Walla|jimenez|n,Walla Walla,3.4,0.0424893776555861,-1.4
+Concordia Irvine|freeze|m,Concordia Irvine,4.4,0.11,-1.4
+Alaska|lachenmayer|s,Alaska,41.1,0.038095061545306244,-1.4
+Biola|dykstra|d,Biola,7.8,0.195,-1.4
+Warner Pacific|groesbeck|s,Warner Pacific,19.2,0.48,-1.4
+# Cal St. Dom. Hills|edgar|k,# Cal St. Dom. Hills,35.4,0.885,-1.4
+Colo. Sch. of Mines|campbell|o,Colo. Sch. of Mines,25.2,0.31492126968257933,-1.5
+Mary|jaenke|e,Mary,59.6,0.49658390268288616,-1.5
+Montana Tech|konen|k,Montana Tech,6.1,0.15242378810594703,-1.5
+Seattle Pacific|pho|j,Seattle Pacific,30.4,0.028150754699509214,-1.5
+Adams St.|martinez|a,Adams St.,8.7,0.2175,-1.5
+Biola|jones|k,Biola,8.2,0.205,-1.5
+Nova Southeastern|zoerb|s,Nova Southeastern,5.6,0.13993003498250875,-1.5
+Ferris St.|irwin|e,Ferris St.,26.9,0.6725,-1.5
+Hawaii|serra|f,Hawaii,6.6,0.1467318808359271,-1.5
+Nova Southeastern|cannon|l,Nova Southeastern,3.6,0.08995502248875563,-1.5
+Cal St. East Bay|alexandre|f,Cal St. East Bay,4.4,0.05501375343835959,-1.5
+Montana Tech|neibauer|h,Montana Tech,15.9,0.39730134932533734,-1.5
+Rocky Mountain|wasson|p,Rocky Mountain,17.2,0.43,-1.5
+Saint Martin's|booster|k,Saint Martin's,159.9,0.13725321888412018,-1.5
+Point Loma|bartolotto|c,Point Loma,63.2,0.3950493811726466,-1.5
+# Cal St. Dom. Hills|jones|t,# Cal St. Dom. Hills,24.0,0.6,-1.5
+CUI|cassell|a,CUI,22.4,0.5827263267429761,-1.5
+Hawaii Hilo|febo santiago|k,Hawaii Hilo,4.7,0.05875,-1.6
+Hawaii Pacific|torres|a,Hawaii Pacific,23.6,0.29485257371314344,-1.6
+Cal St. East Bay|vaasili|m,Cal St. East Bay,11.3,0.14128532133033259,-1.6
+N.M. Highlands|samia|m,N.M. Highlands,13.0,0.325,-1.6
+Rocky Mountain|black|t,Rocky Mountain,13.3,0.3325,-1.6
+MSU Moorhead|wagner|a,MSU Moorhead,13.4,0.335,-1.6
+Minot State|dobbins|l,Minot State,38.2,0.9545227386306847,-1.6
+Master's|serra|e,Master's,8.1,0.2027027027027027,-1.6
+Warner Pacific|schultz|j,Warner Pacific,11.0,0.275,-1.6
+Westminster (UT)|nielson|k,Westminster (UT),5.7,0.04751583861287095,-1.6
+Daemen|raposo|j,Daemen,6.4,0.15992003998001,-1.6
+Warner Pacific|hicks|s,Warner Pacific,9.3,0.2325,-1.6
+Eastern New Mexico|salon|j,Eastern New Mexico,17.1,0.4277138569284642,-1.7
+Concordia Irvine|cabaccang|k,Concordia Irvine,15.0,0.375,-1.7
+Adams St.|anitielu|k,Adams St.,29.8,0.745,-1.7
+Rocky Mountain|foran|k,Rocky Mountain,23.4,0.585,-1.7
+Adams St.|price|j,Adams St.,23.1,0.5775,-1.7
+Westminster (UT)|mitchell|e,Westminster (UT),92.5,0.7710903634544848,-1.7
+Adams St.|arroyo gillcrese|b,Adams St.,11.2,0.28,-1.7
+Alaska Anchorage|nash|j,Alaska Anchorage,140.5,0.12433628318584071,-1.7
+Minot St.|aguilar|m,Minot St.,117.0,0.9748375270788202,-1.7
+Warner Pacific|woolf|m,Warner Pacific,13.6,0.34,-1.7
+Occidental|yasukochi|p,Occidental,25.6,0.63968015992004,-1.8
+Chico St.|creswell|j,Chico St.,16.4,0.41,-1.8
+CUI|mcwatt|s,CUI,10.7,0.27835587929240374,-1.8
+Cal St. East Bay|lowenberg|l,Cal St. East Bay,49.2,0.6151537884471118,-1.8
+Ferris St.|hiram|m,Ferris St.,20.0,0.5,-1.8
+MSU Billings|momberg|k,MSU Billings,949.9,0.734750390618957,-1.8
+Occidental|giblin|i,Occidental,25.3,0.632183908045977,-1.8
+George Fox|skoro|m,George Fox,46.8,0.5847076461769115,-1.8
+Cal Poly Humboldt|kanoho|k,Cal Poly Humboldt,95.7,0.598125,-1.9
+Eastern N.M.|brooks|m,Eastern N.M.,16.6,0.3685612788632327,-1.9
+Azusa Pacific|pierce|s,Azusa Pacific,51.4,0.42833333333333334,-1.9
+Bowling Green|miller|k,Bowling Green,10.0,0.25,-1.9
+Chaminade|hein|l,Chaminade,36.9,0.46113471632091974,-1.9
+Palm Beach Atl.|hadley|k,Palm Beach Atl.,29.2,0.73,-1.9
+N.M. Highlands|long|h,N.M. Highlands,24.8,0.62,-1.9
+Eastern N.M.|jensen|h,Eastern N.M.,6.6,0.14653641207815277,-1.9
+Minot St.|skeggs|j,Minot St.,48.6,0.4049325112481253,-1.9
+Hawaii|kujovic|d,Hawaii,14.5,0.3223654957759004,-1.9
+Fort Lewis|porter|m,Fort Lewis,22.1,0.5672484599589322,-1.9
+Hawaii Pacific|hatchett|m,Hawaii Pacific,51.3,0.6409295352323838,-1.9
+Cal St. San Marcos|polo|p,Cal St. San Marcos,10.7,0.08918153025504251,-2.0
+San Fran. St.|murray|s,San Fran. St.,42.4,0.5301325331332833,-2.0
+San Fran. St.|myhr|s,San Fran. St.,12.9,0.16129032258064516,-2.0
+Cal St. San Marcos|hani|s,Cal St. San Marcos,79.7,0.6642773795632606,-2.0
+Azusa Pacific|garcia|a,Azusa Pacific,14.5,0.12083333333333333,-2.0
+Ferris St.|mitchell|m,Ferris St.,12.0,0.3,-2.0
+Fort Lewis|davis|j,Fort Lewis,13.2,0.3388090349075975,-2.1
+Chico St.|peterson|s,Chico St.,15.8,0.395,-2.1
+Montana State-Northern (MT)|gunn|l,Montana State-Northern (MT),32.9,0.822911455727864,-2.1
+Northwest (WA)|mcgehee|j,Northwest (WA),51.8,0.647176411794103,-2.1
+Rocky Mountain|burnham|l,Rocky Mountain,18.0,0.45,-2.1
+Western Washington|berrett|v,Western Washington,334.4,0.26061881381030316,-2.1
+Cal State LA|oberg|m,Cal State LA,14.0,0.175,-2.1
+Alaska|green|p,Alaska,503.4,0.4665949873943349,-2.2
+CSU Pueblo|roffle|l,CSU Pueblo,22.6,0.565,-2.2
+Carroll (MT)|oakland|a,Carroll (MT),14.9,0.3725,-2.2
+Rocky Mountain|strachan|m,Rocky Mountain,15.2,0.38,-2.2
+Fort Lewis|dotray|s,Fort Lewis,20.5,0.5261806981519507,-2.2
+# Cal St. Dom. Hills|lopez wood|b,# Cal St. Dom. Hills,24.9,0.6225,-2.2
+Colo. Sch. of Mines|thomas|e,Colo. Sch. of Mines,59.1,0.7385653586603349,-2.2
+Hawaii Pacific|ricci|l,Hawaii Pacific,28.6,0.35732133933033483,-2.2
+Colorado Mesa|larsen|m,Colorado Mesa,36.2,0.15202418948429364,-2.2
+Northwest Nazarene|edlefsen|r,Northwest Nazarene,222.0,0.20464979074097975,-2.2
+Azusa Pacific|parilla|v,Azusa Pacific,41.8,0.34833333333333333,-2.2
+Evergreen St.|cepeda|a,Evergreen St.,40.6,0.5076269067266816,-2.2
+Hawaii Pacific|tanabe|k,Hawaii Pacific,45.6,0.5697151424287856,-2.3
+MSU Billings|koester|c,MSU Billings,24.3,0.018796120109528008,-2.3
+Northwest (WA)|whitaker|e,Northwest (WA),50.8,0.6346826586706646,-2.3
+Western Oregon|youngblood|t,Western Oregon,657.1,0.6309169467114738,-2.3
+Eastern N.M.|barrera|v,Eastern N.M.,6.3,0.13987566607460036,-2.3
+MSU Billings|browning|i,MSU Billings,56.1,0.04339351185779923,-2.3
+Central Washington|finch|a,Central Washington,205.7,0.15946230890880336,-2.3
+Warner Pacific|layton|r,Warner Pacific,9.6,0.24,-2.3
+Carroll (MT)|millimen|g,Carroll (MT),17.2,0.43,-2.4
+Seattle Pacific|turley|g,Seattle Pacific,849.8,0.7869247152514122,-2.4
+Concordia Irvine|shumate|a,Concordia Irvine,10.3,0.2575,-2.4
+Warner Pacific|lapray|m,Warner Pacific,17.6,0.44,-2.4
+MSU Billings|neary|k,MSU Billings,28.3,0.021890131650191054,-2.4
+Montana State-Northern (MT)|moran|l,Montana State-Northern (MT),15.7,0.39269634817408705,-2.5
+Cal Poly Humboldt|lloyd|k,Cal Poly Humboldt,82.4,0.515,-2.5
+Adams St.|blakley|n,Adams St.,16.7,0.4175,-2.5
+Northwest Nazarene|bruegman|b,Northwest Nazarene,513.0,0.4729069488744262,-2.5
+Hawaii Hilo|hiu|m,Hawaii Hilo,21.8,0.2725,-2.6
+Chaminade|buttery|s,Chaminade,50.4,0.6298425393651587,-2.6
+Hawaii Pacific|frye|m,Hawaii Pacific,48.9,0.610944527736132,-2.6
+George Fox|schumacher|m,George Fox,24.4,0.30484757621189407,-2.6
+Carroll (MT)|karstetter|m,Carroll (MT),18.4,0.46,-2.6
+# Cal St. Dom. Hills|thomas|a,# Cal St. Dom. Hills,23.3,0.5825,-2.6
+Concordia Irvine|kiernan|c,Concordia Irvine,31.8,0.795,-2.6
+Warner Pacific|saunders|a,Warner Pacific,13.2,0.33,-2.6
+Central Washington|coronado|a,Central Washington,553.6,0.4291605941269497,-2.6
+Montana State-Northern (MT)|trottier|t,Montana State-Northern (MT),29.3,0.7328664332166083,-2.6
+Occidental|cabading|d,Occidental,25.4,0.6346826586706646,-2.7
+Montana State-Northern (MT)|lawrence|l,Montana State-Northern (MT),19.5,0.48774387193596797,-2.7
+San Fran. St.|cavness|m,San Fran. St.,26.2,0.3275818954738685,-2.7
+Palm Beach Atl.|schuler|b,Palm Beach Atl.,32.4,0.81,-2.7
+Hawaii Pacific|ng|k,Hawaii Pacific,31.0,0.3873063468265867,-2.7
+Northwest (WA)|medeiros|k,Northwest (WA),68.6,0.8570714642678661,-2.7
+Nova Southeastern|mattair|c,Nova Southeastern,7.7,0.19240379810094954,-2.7
+Northwest (WA)|auwae|t,Northwest (WA),34.3,0.42853573213393303,-2.7
+San Fran. St.|brombacher|a,San Fran. St.,52.8,0.6601650412603152,-2.7
+Northwest Nazarene|craig|h,Northwest Nazarene,279.5,0.25765593023470196,-2.8
+George Fox|snelling|l,George Fox,29.4,0.36731634182908546,-2.8
+Simon Fraser|sharpe|z,Simon Fraser,628.0,0.5980952380952381,-2.8
+Eastern New Mexico|platonova|t,Eastern New Mexico,20.4,0.5102551275637819,-2.8
+Warner Pacific|katyryniuk|l,Warner Pacific,16.6,0.415,-2.8
+Hawaii Hilo|kawaha|m,Hawaii Hilo,50.3,0.62875,-2.8
+Concordia Irvine|vela|h,Concordia Irvine,24.8,0.62,-2.9
+Daemen|montgomery|s,Daemen,22.5,0.5622188905547226,-2.9
+Master's|brooks|m,Master's,22.8,0.5705705705705706,-2.9
+Northwest (WA)|waard|e,Northwest (WA),54.2,0.6771614192903549,-2.9
+Westminster (UT)|reed|m,Westminster (UT),21.8,0.181727242414138,-2.9
+Cal St. East Bay|akaka|a,Cal St. East Bay,34.1,0.42635658914728686,-2.9
+Montana State-Northern (MT)|hisbadhorse|c,Montana State-Northern (MT),25.6,0.64032016008004,-3.0
+Simon Fraser|gill|s,Simon Fraser,95.4,0.09085714285714286,-3.0
+Saint Martin's|lopez|s,Saint Martin's,60.1,0.05158798283261803,-3.0
+Alaska Anchorage|carrada|k,Alaska Anchorage,405.9,0.35920353982300884,-3.0
+Rocky Mountain|timm|e,Rocky Mountain,19.7,0.4925,-3.0
+Cal St. San Marcos|bobadilla|k,Cal St. San Marcos,51.0,0.4250708451408568,-3.0
+Northwest Nazarene|edlefsen kessinger|r,Northwest Nazarene,99.0,0.0912627445196261,-3.0
+Northwest (WA)|milanez|a,Northwest (WA),23.4,0.29235382308845576,-3.0
+Chaminade|sirianni|a,Chaminade,23.7,0.2961759560109972,-3.1
+Warner Pacific|gumke|b,Warner Pacific,19.3,0.4825,-3.2
+Evergreen St.|jacobs|m,Evergreen St.,19.4,0.24256064016004,-3.2
+Warner Pacific|mee|a,Warner Pacific,20.7,0.5175,-3.2
+Minot St.|dobbins|l,Minot St.,100.6,0.8381936343942676,-3.2
+Hawaii Pacific|samuel|j,Hawaii Pacific,54.0,0.6746626686656672,-3.3
+Daemen|buntley|n,Daemen,28.0,0.6996501749125438,-3.3
+Hawaii Pacific|hopton|k,Hawaii Pacific,39.4,0.4922538730634683,-3.4
+Hawaii Hilo|oda|k,Hawaii Hilo,10.8,0.135,-3.4
+Occidental|tokeshi|d,Occidental,39.1,0.9770114942528736,-3.4
+Northwest (WA)|dumlao|f,Northwest (WA),9.0,0.11244377811094453,-3.4
+Simon Fraser|quirke|r,Simon Fraser,544.4,0.5184761904761904,-3.4
+Alaska|novelli|j,Alaska,352.4,0.32663502891887886,-3.4
+Alaska Anchorage|reid|j,Alaska Anchorage,119.5,0.10575221238938053,-3.5
+Alaska Anchorage|leo|b,Alaska Anchorage,59.6,0.05274336283185841,-3.5
+Warner Pacific|nagai|e,Warner Pacific,15.3,0.3825,-3.5
+Colo. Sch. of Mines|baal|s,Colo. Sch. of Mines,29.3,0.36615846038490374,-3.5
+Evergreen St.|glenzel|j,Evergreen St.,73.9,0.9239809952488122,-3.5
+Cal St. San Marcos|leiva|m,Cal St. San Marcos,38.6,0.3217202867144524,-3.5
+Alaska|velasquez|g,Alaska,570.2,0.5285110484947353,-3.6
+Concordia Irvine|darcuiel|a,Concordia Irvine,26.0,0.65,-3.6
+Western Oregon|jackson|j,Western Oregon,66.1,0.06346615458473356,-3.7
+Simon Fraser|buwalda|a,Simon Fraser,235.2,0.224,-3.7
+Walla Walla|haslam|a,Walla Walla,46.2,0.5773556610847288,-3.7
+George Fox|ritter|k,George Fox,55.2,0.6896551724137931,-3.7
+Western Oregon|thomas|m,Western Oregon,373.6,0.3587133941430629,-3.7
+Northwest Nazarene|wells|j,Northwest Nazarene,452.2,0.4168587178967164,-3.7
+Northwest (WA)|bost|e,Northwest (WA),51.0,0.6371814092953524,-3.7
+Azusa Pacific|arzaga|c,Azusa Pacific,47.1,0.3925,-3.8
+Alaska|nevison|a,Alaska,29.2,0.027065104552869645,-3.8
+Occidental|daggett|m,Occidental,18.2,0.4547726136931534,-3.8
+Central Washington|thornton|k,Central Washington,920.7,0.7137430618003658,-3.9
+Chaminade|schuetze|a,Chaminade,50.4,0.6298425393651587,-3.9
+Evergreen St.|afatasi|a,Evergreen St.,64.9,0.8114528632158039,-4.0
+Western Oregon|mora lopez|d,Western Oregon,166.7,0.1600576092174748,-4.0
+Warner Pacific|custer|k,Warner Pacific,20.8,0.52,-4.1
+Azusa Pacific|falcocchia|p,Azusa Pacific,25.0,0.20833333333333334,-4.1
+Warner Pacific|brooks|k,Warner Pacific,13.8,0.345,-4.2
+Hawaii Hilo|harris|t,Hawaii Hilo,37.8,0.4725,-4.2
+Evergreen St.|kahananui|s,Evergreen St.,69.3,0.8664666166541635,-4.3
+Seattle Pacific|wilson|k,Seattle Pacific,301.6,0.2792851189924993,-4.4
+Evergreen St.|harder|b,Evergreen St.,71.2,0.8902225556389096,-4.5
+Hawaii|bond|t,Hawaii,25.0,0.5558025789239662,-4.5
+Adams St.|hunter|a,Adams St.,36.6,0.915,-4.5
+Walla Walla|gunther|d,Walla Walla,36.6,0.4573856535866033,-4.6
+Seattle Pacific|ohta|h,Seattle Pacific,895.7,0.8294286508010001,-4.7
+Palm Beach Atl.|smith|a,Palm Beach Atl.,35.8,0.895,-4.8
+San Fran. St.|bradley|g,San Fran. St.,54.1,0.676419104776194,-4.9
+Chaminade|squier|k,Chaminade,60.1,0.7510622344413896,-4.9
+Colo. Sch. of Mines|shandy|j,Colo. Sch. of Mines,61.6,0.7698075481129717,-5.0
+Seattle Pacific|mertes|g,Seattle Pacific,612.7,0.5673673488285952,-5.0
+Alaska|waggoner|a,Alaska,176.4,0.16350289188788375,-5.2
+Seattle Pacific|senderson|l,Seattle Pacific,249.9,0.2314103157699787,-5.7
+Central Washington|leishman|r,Central Washington,559.0,0.4333467704424943,-5.8
+Western Oregon|niu|s,Western Oregon,64.6,0.062025924147863655,-5.9
+Chaminade|dolny|h,Chaminade,60.2,0.752311922019495,-6.1
+Seattle Pacific|yates|c,Seattle Pacific,285.3,0.264191128808223,-6.4
+Alaska|gillespie|g,Alaska,148.4,0.13755005190567998,-6.4
+Alaska|mancuso|t,Alaska,665.0,0.6163799495773395,-6.5
+Walla Walla|rasmussen|m,Walla Walla,63.4,0.7923019245188703,-6.9
+Evergreen St.|victocastillo|j,Evergreen St.,60.6,0.7576894223555888,-7.2
+Seattle Pacific|senderson|j,Seattle Pacific,232.8,0.21557551625150476,-7.2
+Simon Fraser|paradis|o,Simon Fraser,383.2,0.364952380952381,-7.3
+Alaska|redfox|d,Alaska,470.3,0.4359150229868012,-7.3
+Western Washington|nguyen|v,Western Washington,119.3,0.09297794404177383,-7.7
+Alaska|rees|m,Alaska,453.0,0.4198798754263681,-7.8
+Walla Walla|coe|b,Walla Walla,64.8,0.8097975506123468,-8.0
+Alaska|shelley|a,Alaska,278.8,0.2584161352513718,-8.0
+Saint Martin's|brown|j,Saint Martin's,259.5,0.22274678111587984,-8.2
+Walla Walla|duncan|t,Walla Walla,32.6,0.40739815046238437,-8.4
+Walla Walla|bello|j,Walla Walla,76.0,0.9497625593601599,-9.1
+Seattle Pacific|hotchkiss|n,Seattle Pacific,300.2,0.27798870265765346,-9.3
+Walla Walla|folkenberg|s,Walla Walla,67.8,0.847288177955511,-9.3
+Alaska|brady|a,Alaska,442.2,0.4098694942903752,-10.6
+Alaska|horn young|c,Alaska,419.7,0.38901453359039007,-11.9
+Alaska|freeman|e,Alaska,818.3,0.7584717484799052,-12.5

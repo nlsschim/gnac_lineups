@@ -1,0 +1,287 @@
+game,date,away,home,away_pts,home_pts,events,away_subs,home_subs,segments,issues,status
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/texas-permian-basin/boxscore/4151,11/19/21,Tex. Permian Basin,Alaska,69,71,621,116,72,56,2,ok
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/hillsdale-college/boxscore/4152,11/20/21,Hillsdale,Alaska,81,69,528,66,52,34,0,ok
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/university-of-tampa/boxscore/4056,11/25/21,Tampa,Alaska,77,69,491,58,50,39,0,ok
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/northwood-university/boxscore/4058,11/26/21,Northwood,Alaska,76,61,496,68,50,38,0,ok
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/southern-nazarene-university/boxscore/4060,11/27/21,Southern Nazarene,Alaska,87,62,573,70,70,39,0,ok
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/3941,01/01/22,Seattle Pacific,Alaska,67,45,532,76,56,31,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/3943,01/01/22,Seattle Pacific,Alaska,67,45,532,76,56,31,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/4162,01/04/22,Alaska,Saint Martin's,43,51,550,90,56,38,2,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/alaska/boxscore/4740,01/04/22,Alaska,Saint Martin's,43,51,550,90,56,38,2,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/3942,01/06/22,Alaska,Northwest Nazarene,75,81,622,76,80,35,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/7360,01/06/22,Alaska,Northwest Nazarene,75,81,622,76,80,35,1,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/4163,01/11/22,Alaska,Western Oregon,68,80,537,48,58,38,9,EXCLUDED: 7% of time without exactly 5 per side
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/5619,01/11/22,Alaska,Western Oregon,68,80,537,48,58,38,9,duplicate (other site's copy used) - this copy had: 7% of time without exactly 5 per side
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/university-of-alaska-anchorage/boxscore/3944,01/15/22,Alaska,Alaska Anchorage,50,76,655,78,166,58,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/5922,01/15/22,Alaska,Alaska Anchorage,50,76,655,78,166,58,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/western-washington-university/boxscore/3946,01/22/22,Western Washington,Alaska,79,67,523,80,66,38,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/8659,01/22/22,Western Washington,Alaska,79,67,491,64,50,37,8,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/3947,01/27/22,Alaska,Seattle Pacific,48,68,490,62,74,37,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/3944,01/27/22,Alaska,Seattle Pacific,48,68,490,62,74,37,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/3948,01/29/22,Alaska,MSU Billings,61,59,541,58,68,47,18,EXCLUDED: 2 players' minutes differ from box score by >4
+https://msubsports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/8768,01/29/22,Alaska,MSU Billings,61,59,541,58,68,47,18,duplicate (other site's copy used) - this copy had: 2 players' minutes differ from box score by >4
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/4165,01/30/22,Alaska,MSU Billings,71,77,563,53,81,49,14,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/8760,01/30/22,Alaska,MSU Billings,71,77,563,53,81,49,14,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/4170,02/02/22,Central Washington,Alaska,67,52,531,62,90,35,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/6787,02/02/22,Central Washington,Alaska,67,52,531,62,90,35,1,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/3949,02/03/22,Central Washington,Alaska,80,67,482,58,72,34,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/6632,02/03/22,Central Washington,Alaska,80,67,482,58,72,34,1,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/3950,02/05/22,Northwest Nazarene,Alaska,87,73,575,94,56,44,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/7368,02/05/22,Northwest Nazarene,Alaska,87,73,575,94,56,44,1,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/university-of-alaska-anchorage/boxscore/3951,02/12/22,Alaska Anchorage,Alaska,74,62,602,152,44,43,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/alaska-fairbanks/boxscore/5929,02/12/22,Alaska Anchorage,Alaska,74,62,602,152,44,43,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/3953,02/19/22,Alaska,Simon Fraser,58,83,532,62,73,39,16,EXCLUDED: 4 players' minutes differ from box score by >4
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/alaska/boxscore/3299,02/19/22,Alaska,Simon Fraser,58,83,532,62,73,39,16,duplicate (other site's copy used) - this copy had: 4 players' minutes differ from box score by >4
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/4171,02/22/22,Simon Fraser,Alaska,78,80,524,58,56,34,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/alaska/boxscore/3581,02/22/22,Simon Fraser,Alaska,78,80,524,58,56,34,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/3954,02/24/22,Saint Martin's,Alaska,78,69,490,50,56,30,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/alaska/boxscore/4755,02/24/22,Saint Martin's,Alaska,78,69,490,50,56,30,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/3955,02/26/22,Western Oregon,Alaska,82,70,468,46,56,32,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/university-of-alaska-fairbanks/boxscore/5639,02/26/22,Western Oregon,Alaska,82,70,468,46,56,32,0,duplicate (other site's copy used)
+https://alaskananooks.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/4177,03/02/22,Alaska,Seattle Pacific,48,78,483,56,82,36,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/-7-seattle-pacific-vs-10-alaska-fairbanks-br-1st-round-/boxscore/4072,03/02/22,Alaska,Seattle Pacific,48,78,483,56,82,36,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/johnson-wales-n-c-/boxscore/5906,11/05/21,Alaska Anchorage,Johnson & Wales (NC),100,43,732,218,80,73,62,EXCLUDED: 2 players' minutes differ from box score by >4
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/hillsdale/boxscore/5909,11/19/21,Hillsdale,Alaska Anchorage,61,69,531,54,134,39,9,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/texas-permian-basin/boxscore/5910,11/20/21,Tex. Permian Basin,Alaska Anchorage,53,73,630,138,142,58,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/winston-salem-state/boxscore/5911,11/26/21,Winston-Salem,Alaska Anchorage,46,73,645,64,168,54,7,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/winston-salem-state/boxscore/5912,11/27/21,Winston-Salem,Alaska Anchorage,53,62,540,60,130,57,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/5916,12/02/21,Alaska Anchorage,Saint Martin's,66,58,570,128,68,48,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/-1-alaska-anchorage/boxscore/4739,12/02/21,Alaska Anchorage,Saint Martin's,66,58,570,128,68,48,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/hawaii-pacific/boxscore/5913,12/14/21,Alaska Anchorage,Hawaii Pacific,70,55,590,148,90,59,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/concord/boxscore/5914,12/17/21,Concord,Alaska Anchorage,41,69,632,74,180,50,0,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/hawaii-hilo/boxscore/5915,12/19/21,Alaska Anchorage,Hawaii Hilo,73,76,652,172,104,64,3,ok
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/5921,01/08/22,Alaska Anchorage,Northwest Nazarene,76,72,573,98,92,52,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-anchorage/boxscore/7361,01/08/22,Alaska Anchorage,Northwest Nazarene,76,72,573,98,92,52,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/6008,01/17/22,MSU Billings,Alaska Anchorage,72,48,567,76,146,42,0,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/-9-university-of-alaska-anchorage/boxscore/8761,01/17/22,MSU Billings,Alaska Anchorage,72,48,543,68,130,43,10,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5923,01/20/22,Western Washington,Alaska Anchorage,53,45,569,74,148,46,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/8658,01/20/22,Western Washington,Alaska Anchorage,53,45,569,74,148,46,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/5925,01/27/22,Alaska Anchorage,MSU Billings,67,74,582,142,88,50,16,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/-19-university-of-alaska-anchorage/boxscore/8767,01/27/22,Alaska Anchorage,MSU Billings,67,74,582,142,88,50,16,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/5926,01/29/22,Alaska Anchorage,Seattle Pacific,60,58,660,184,90,59,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/3942,01/29/22,Alaska Anchorage,Seattle Pacific,60,58,660,184,90,59,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/6007,01/30/22,Alaska Anchorage,Seattle Pacific,69,61,551,158,80,44,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/alaska-anchorage-make-up-from-dec-30-/boxscore/4059,01/30/22,Alaska Anchorage,Seattle Pacific,69,61,551,158,80,44,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/5927,02/03/22,Northwest Nazarene,Alaska Anchorage,69,74,713,118,154,60,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/university-of-alaska-anchorage/boxscore/7367,02/03/22,Northwest Nazarene,Alaska Anchorage,69,74,713,118,154,60,1,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/5928,02/05/22,Central Washington,Alaska Anchorage,68,78,499,22,142,34,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/6633,02/05/22,Central Washington,Alaska Anchorage,68,78,499,22,142,34,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/6004,02/08/22,Alaska Anchorage,Western Oregon,73,65,596,146,56,45,2,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/-rv-university-of-alaska-anchorage/boxscore/5620,02/08/22,Alaska Anchorage,Western Oregon,73,65,596,146,56,45,2,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/5930,02/17/22,Alaska Anchorage,Simon Fraser,76,55,586,163,48,57,16,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/3298,02/17/22,Alaska Anchorage,Simon Fraser,76,55,586,163,48,57,16,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5931,02/19/22,Alaska Anchorage,Western Washington,50,63,581,150,80,52,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/8667,02/19/22,Alaska Anchorage,Western Washington,50,63,581,150,80,52,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/6012,02/21/22,Alaska Anchorage,Central Washington,89,81,523,132,46,34,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/6788,02/21/22,Alaska Anchorage,Central Washington,89,81,523,132,46,34,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/5932,02/24/22,Western Oregon,Alaska Anchorage,65,66,545,38,168,45,1,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/university-of-alaska-anchorage/boxscore/5638,02/24/22,Western Oregon,Alaska Anchorage,65,66,545,38,168,45,1,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/6015,03/03/22,Seattle Pacific,Alaska Anchorage,50,57,588,86,148,49,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/-2-alaska-anchorage-vs-7-spu-br-quarterfinal-/boxscore/4076,03/03/22,Seattle Pacific,Alaska Anchorage,50,57,588,86,148,49,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/6016,03/04/22,Central Washington,Alaska Anchorage,80,65,537,52,148,47,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/6823,03/04/22,Central Washington,Alaska Anchorage,80,65,537,52,148,47,0,duplicate (other site's copy used)
+https://goseawolves.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5935,03/11/22,Alaska Anchorage,Western Washington,64,76,580,132,80,45,4,EXCLUDED: 9% of time without exactly 5 per side
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/alaska-anchorage/boxscore/8969,03/11/22,Alaska Anchorage,Western Washington,64,76,580,132,80,45,4,duplicate (other site's copy used) - this copy had: 9% of time without exactly 5 per side
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/stanislaus/boxscore/6610,11/12/21,Central Washington,Stanislaus St.,67,66,541,68,80,46,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/6611,11/13/21,Central Washington,Cal St. East Bay,68,55,472,50,40,27,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/westminster-college-utah-/boxscore/6612,11/19/21,Westminster (UT),Central Washington,78,71,426,32,58,30,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/west-texas-am/boxscore/6613,11/20/21,Central Washington,West Tex. A&M,79,63,453,76,48,34,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/westminster-college-utah-/boxscore/6614,11/26/21,Westminster (UT),Central Washington,71,83,439,54,58,33,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/msu-denver/boxscore/6615,11/27/21,MSU Denver,Central Washington,76,54,474,70,68,42,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/6616,12/02/21,Central Washington,Seattle Pacific,65,69,462,40,86,35,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/3934,12/02/21,Central Washington,Seattle Pacific,65,69,462,40,86,35,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/6617,12/04/21,Central Washington,MSU Billings,79,68,513,70,90,40,0,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/8754,12/04/21,Central Washington,MSU Billings,79,68,487,56,78,40,14,duplicate (other site's copy used) - this copy had: 5% of time without exactly 5 per side
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/6619,12/11/21,Central Washington,Northwest Nazarene,59,61,501,50,96,42,12,EXCLUDED: 7% of time without exactly 5 per side
+https://nnusports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/7359,12/11/21,Central Washington,Northwest Nazarene,59,61,501,50,96,42,12,duplicate (other site's copy used) - this copy had: 7% of time without exactly 5 per side
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/concordia-irvine/boxscore/6620,12/18/21,Central Washington,CUI,75,63,505,48,82,41,3,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/cal-state-los-angeles/boxscore/6621,12/20/21,Central Washington,Cal State LA,70,62,405,50,18,21,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/whitworth/boxscore/6622,12/30/21,Whitworth,Central Washington,63,89,457,62,72,34,0,ok
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/6626,01/13/22,Central Washington,Western Washington,76,68,541,48,114,43,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/8656,01/13/22,Central Washington,Western Washington,76,68,541,48,114,43,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/6628,01/20/22,Saint Martin's,Central Washington,75,90,466,50,58,33,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/4746,01/20/22,Saint Martin's,Central Washington,75,90,466,50,58,33,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/6630,01/22/22,Western Oregon,Central Washington,55,74,484,76,58,36,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/5630,01/22/22,Western Oregon,Central Washington,55,74,468,62,56,36,11,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/6790,01/25/22,Central Washington,Simon Fraser,72,60,451,38,53,32,15,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/central-washington/boxscore/3289,01/25/22,Central Washington,Simon Fraser,72,60,451,38,53,32,15,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/6631,01/29/22,Northwest Nazarene,Central Washington,65,71,526,100,46,37,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/7366,01/29/22,Northwest Nazarene,Central Washington,65,71,526,100,46,37,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/simon-fraser-b-c-/boxscore/6634,02/10/22,Simon Fraser,Central Washington,69,92,482,64,48,28,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/central-washington/boxscore/3296,02/10/22,Simon Fraser,Central Washington,69,92,482,64,48,28,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/6636,02/12/22,Western Washington,Central Washington,74,72,483,72,46,33,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/8665,02/12/22,Western Washington,Central Washington,74,72,0,0,0,0,2,duplicate (other site's copy used) - this copy had: no play-by-play found
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/6637,02/17/22,Central Washington,Western Oregon,66,46,425,50,68,28,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/5636,02/17/22,Central Washington,Western Oregon,66,46,425,50,68,28,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/6638,02/19/22,Central Washington,Saint Martin's,78,73,409,34,42,28,4,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/4754,02/19/22,Central Washington,Saint Martin's,78,73,409,34,42,28,4,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/6639,02/24/22,MSU Billings,Central Washington,77,81,538,92,50,36,4,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/8774,02/24/22,MSU Billings,Central Washington,77,81,538,92,50,36,4,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/6640,02/26/22,Seattle Pacific,Central Washington,55,63,431,72,46,26,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/3935,02/26/22,Seattle Pacific,Central Washington,55,63,431,72,46,26,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/simon-fraser-b-c-/boxscore/6641,03/03/22,Simon Fraser,Central Washington,85,91,503,56,48,29,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/-3-central-washington/boxscore/3312,03/03/22,Simon Fraser,Central Washington,85,91,503,56,48,29,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/6824,03/05/22,Central Washington,Western Washington,57,46,440,42,74,34,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/8968,03/05/22,Central Washington,Western Washington,57,46,440,42,74,34,0,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/6642,03/11/22,Northwest Nazarene,Central Washington,74,79,543,100,48,45,5,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/central-washington-university/boxscore/7559,03/11/22,Northwest Nazarene,Central Washington,74,79,543,100,48,45,5,duplicate (other site's copy used)
+https://wildcatsports.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/6825,03/12/22,Western Washington,Central Washington,64,58,442,72,48,35,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/central-washington/boxscore/8970,03/12/22,Western Washington,Central Washington,64,58,442,72,48,35,0,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/montana-tech-exh-/boxscore/8744,11/01/21,Montana Tech,MSU Billings,54,67,455,39,66,43,35,EXCLUDED: 4 players' minutes differ from box score by >4; 18 substitutions name no known player
+https://msubsports.com/sports/womens-basketball/stats/2021-22/minot-state-university/boxscore/8745,11/05/21,Minot St.,MSU Billings,66,72,458,36,84,37,23,EXCLUDED: 8% of time without exactly 5 per side
+https://msubsports.com/sports/womens-basketball/stats/2021-22/-1-lubbock-christian-university/boxscore/8746,11/06/21,Lubbock Christian,MSU Billings,67,61,420,38,82,38,10,EXCLUDED: 5% of time without exactly 5 per side
+https://msubsports.com/sports/womens-basketball/stats/2021-22/kutztown-university/boxscore/8747,11/07/21,Kutztown,MSU Billings,55,66,465,69,84,43,13,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/holy-names-university/boxscore/8748,11/12/21,MSU Billings,Holy Names,88,58,466,86,53,39,9,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/san-francisco-state-university/boxscore/8749,11/13/21,San Fran. St.,MSU Billings,51,64,0,0,0,0,2,EXCLUDED: no play-by-play found
+https://msubsports.com/sports/womens-basketball/stats/2021-22/south-dakota-mines/boxscore/8750,11/20/21,South Dakota Mines,MSU Billings,44,81,442,51,74,29,16,EXCLUDED: 3 players' minutes differ from box score by >4
+https://msubsports.com/sports/womens-basketball/stats/2021-22/-6-carroll-college/boxscore/8751,11/21/21,Carroll (MT),MSU Billings,70,53,441,46,76,34,14,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/northern-state-university/boxscore/8752,11/26/21,MSU Billings,Northern St.,63,76,498,108,53,37,6,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/minnesota-state-university-moorhead/boxscore/8753,11/27/21,MSU Moorhead,MSU Billings,69,60,469,66,86,42,8,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/8755,12/02/21,Northwest Nazarene,MSU Billings,67,71,589,102,104,68,30,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/7357,12/02/21,Northwest Nazarene,MSU Billings,67,71,589,102,104,68,32,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/montana-state-university-exh-/boxscore/8756,12/09/21,MSU Billings,Montana St.,81,82,638,106,72,52,2,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/rocky-mountain-college/boxscore/8757,12/11/21,Rocky Mountain,MSU Billings,73,65,397,28,71,33,8,EXCLUDED: 3 players' minutes differ from box score by >4
+https://msubsports.com/sports/womens-basketball/stats/2021-22/west-texas-am-university/boxscore/8758,12/17/21,West Tex. A&M,MSU Billings,59,46,496,64,94,44,6,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/university-of-wisconsin-parkside/boxscore/8759,12/18/21,MSU Billings,Wis.-Parkside,72,58,533,96,88,38,6,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/simon-fraser-university/boxscore/8763,01/08/22,Simon Fraser,MSU Billings,66,78,455,38,74,36,4,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/3287,01/08/22,Simon Fraser,MSU Billings,66,78,455,38,74,36,4,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/8764,01/14/22,MSU Billings,Western Oregon,57,66,526,113,56,50,1,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/5627,01/14/22,MSU Billings,Western Oregon,57,66,526,113,56,50,1,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/4745,01/15/22,MSU Billings,Saint Martin's,55,31,466,78,58,41,5,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/8765,01/15/22,MSU Billings,Saint Martin's,55,31,439,64,45,37,19,duplicate (other site's copy used) - this copy had: 2 players' minutes differ from box score by >4
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/3953,01/22/22,Seattle Pacific,MSU Billings,55,81,498,80,90,37,0,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/8766,01/22/22,Seattle Pacific,MSU Billings,55,81,472,68,76,36,16,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/8771,02/10/22,Saint Martin's,MSU Billings,50,52,436,44,70,38,15,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/4751,02/10/22,Saint Martin's,MSU Billings,50,52,436,44,70,38,15,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/8772,02/12/22,Western Oregon,MSU Billings,52,72,527,52,104,47,18,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/5635,02/12/22,Western Oregon,MSU Billings,52,72,527,52,104,47,18,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/8773,02/19/22,MSU Billings,Seattle Pacific,56,53,482,90,78,38,3,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/montana-state-billings/boxscore/3954,02/19/22,MSU Billings,Seattle Pacific,56,53,482,90,78,38,3,duplicate (other site's copy used)
+https://msubsports.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/8775,02/26/22,MSU Billings,Northwest Nazarene,76,86,580,94,112,50,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/7374,02/26/22,MSU Billings,Northwest Nazarene,76,86,580,94,111,50,2,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/montana-state-university-billings/boxscore/7486,03/03/22,MSU Billings,Northwest Nazarene,69,56,581,86,124,52,3,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/quarterfinals-vs-no-4-seed-northwest-nazarene/boxscore/8776,03/03/22,MSU Billings,Northwest Nazarene,69,56,552,72,108,49,8,duplicate (other site's copy used)
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/msu-billings/boxscore/8967,03/04/22,MSU Billings,Western Washington,63,69,528,94,82,48,0,ok
+https://msubsports.com/sports/womens-basketball/stats/2021-22/semifinals-vs-no-1-seed-22-western-washington/boxscore/9042,03/04/22,MSU Billings,Western Washington,63,69,507,85,70,45,13,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/washington-state-university/boxscore/7387,11/05/21,Northwest Nazarene,Washington St.,46,113,566,104,64,43,12,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/university-of-montana/boxscore/7397,11/09/21,Northwest Nazarene,Montana,46,84,551,90,70,34,1,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/7388,11/12/21,Northwest Nazarene,Cal St. East Bay,54,60,476,90,44,50,20,EXCLUDED: 14% of time without exactly 5 per side
+https://nnusports.com/sports/womens-basketball/stats/2021-22/stanislaus-state/boxscore/7389,11/13/21,Northwest Nazarene,Stanislaus St.,67,76,556,94,50,50,3,EXCLUDED: 5% of time without exactly 5 per side
+https://nnusports.com/sports/womens-basketball/stats/2021-22/west-texas-am-university/boxscore/7391,11/19/21,West Tex. A&M,Northwest Nazarene,73,77,578,78,110,47,2,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/westminster-college-utah-/boxscore/7393,11/20/21,Westminster (UT),Northwest Nazarene,54,61,454,30,86,38,1,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/point-loma/boxscore/7394,11/26/21,Northwest Nazarene,Point Loma,71,64,561,102,62,50,1,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/concordia-university-calif-/boxscore/7395,11/27/21,Northwest Nazarene,CUI,75,62,457,98,68,44,3,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/3936,12/04/21,Northwest Nazarene,Seattle Pacific,63,54,514,88,64,43,3,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/7358,12/04/21,Northwest Nazarene,Seattle Pacific,63,54,514,88,64,43,4,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/the-college-of-idaho/boxscore/7396,12/14/21,Northwest Nazarene,College of Idaho,76,61,588,110,52,46,11,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/lincoln-university-ca/boxscore/7488,12/17/21,Lincoln (CA),Northwest Nazarene,47,99,721,50,106,37,3,EXCLUDED: running score not found
+https://nnusports.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/7364,01/20/22,Western Oregon,Northwest Nazarene,66,73,511,58,80,40,4,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/5629,01/20/22,Western Oregon,Northwest Nazarene,66,73,485,44,68,37,6,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/7365,01/22/22,Saint Martin's,Northwest Nazarene,65,78,525,50,98,50,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/4747,01/22/22,Saint Martin's,Northwest Nazarene,65,78,525,50,98,50,0,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/western-washington-university/boxscore/7369,02/10/22,Western Washington,Northwest Nazarene,70,77,682,120,96,62,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/8664,02/10/22,Western Washington,Northwest Nazarene,70,77,682,120,96,62,0,duplicate (other site's copy used)
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/northwest-nazarene-idaho-/boxscore/3297,02/12/22,Simon Fraser,Northwest Nazarene,96,86,660,84,96,56,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/7370,02/12/22,Simon Fraser,Northwest Nazarene,96,86,660,84,95,56,4,duplicate (other site's copy used)
+https://nnusports.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/7362,02/15/22,Northwest Nazarene,Simon Fraser,79,90,623,91,76,56,9,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/northwest-nazarene-idaho-/boxscore/3288,02/15/22,Northwest Nazarene,Simon Fraser,79,90,623,91,76,56,9,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/4753,02/17/22,Northwest Nazarene,Saint Martin's,66,58,565,160,78,50,42,EXCLUDED: 4 players' minutes differ from box score by >4
+https://nnusports.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/7371,02/17/22,Northwest Nazarene,Saint Martin's,66,58,565,160,78,50,43,duplicate (other site's copy used) - this copy had: 4 players' minutes differ from box score by >4
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/northwest-nazarene-university/boxscore/5637,02/19/22,Northwest Nazarene,Western Oregon,64,63,539,106,64,44,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/western-oregon-university/boxscore/7372,02/19/22,Northwest Nazarene,Western Oregon,64,63,539,106,64,44,1,duplicate (other site's copy used)
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/8882,02/21/22,Northwest Nazarene,Western Washington,87,76,693,176,92,76,13,EXCLUDED: 8% of time without exactly 5 per side
+https://nnusports.com/sports/womens-basketball/stats/2021-22/western-washington-university/boxscore/7363,02/21/22,Northwest Nazarene,Western Washington,87,76,693,176,92,76,14,duplicate (other site's copy used) - this copy had: 8% of time without exactly 5 per side
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/northwest-nazarene/boxscore/3937,02/24/22,Seattle Pacific,Northwest Nazarene,54,57,536,86,110,46,0,ok
+https://nnusports.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/7373,02/24/22,Seattle Pacific,Northwest Nazarene,54,57,536,86,110,46,1,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/hawaii-pacific/boxscore/4730,11/13/21,Hawaii Pacific,Saint Martin's,53,62,474,34,56,38,3,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/pacific-lutheran/boxscore/4731,11/16/21,Pacific Lutheran,Saint Martin's,41,64,437,58,70,32,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/sonoma-state/boxscore/4732,11/19/21,Sonoma State,Saint Martin's,63,68,520,82,60,50,3,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/chico-state/boxscore/4733,11/20/21,Saint Martin's,Chico State,55,54,423,34,50,28,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/st-mary-s/boxscore/4734,11/23/21,Saint Martin's,St. Mary's (TX),63,61,466,58,64,30,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/texas-am-international/boxscore/4735,11/25/21,Saint Martin's,Tex. A&M Int'l,82,91,568,102,70,57,1,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/the-evergreen-state-college/boxscore/4736,12/11/21,Evergreen St.,Saint Martin's,56,75,437,40,54,36,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/pacific/boxscore/4737,12/16/21,Pacific (OR),Saint Martin's,49,71,455,68,52,35,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/simpson/boxscore/4738,12/17/21,Simpson (CA),Saint Martin's,65,76,502,62,64,35,0,ok
+https://smusaints.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/4743,01/08/22,Saint Martin's,Western Oregon,64,68,508,62,60,36,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/5626,01/08/22,Saint Martin's,Western Oregon,64,68,508,62,60,36,0,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/4749,01/29/22,Simon Fraser,Saint Martin's,74,86,489,68,46,34,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/saint-martins-wash-/boxscore/3293,01/29/22,Simon Fraser,Saint Martin's,74,86,489,68,46,34,0,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/4741,02/01/22,Saint Martin's,Simon Fraser,61,66,476,54,64,42,2,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/saint-martins-wash-/boxscore/3534,02/01/22,Saint Martin's,Simon Fraser,61,66,476,54,64,42,2,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/4750,02/05/22,Western Oregon,Saint Martin's,49,47,484,52,58,45,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/5633,02/05/22,Western Oregon,Saint Martin's,49,47,458,35,49,44,17,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/4744,02/08/22,Seattle Pacific,Saint Martin's,63,43,478,86,68,40,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/saint-martins-univ-make-up-from-jan-13-/boxscore/4061,02/08/22,Seattle Pacific,Saint Martin's,63,43,478,86,68,40,0,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/4752,02/12/22,Saint Martin's,Seattle Pacific,58,51,496,48,86,45,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/3950,02/12/22,Saint Martin's,Seattle Pacific,58,51,496,48,86,45,0,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/4742,02/22/22,Saint Martin's,Western Washington,48,81,445,48,80,40,10,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/8877,02/22/22,Saint Martin's,Western Washington,48,81,445,48,80,40,10,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/5127,03/02/22,Saint Martin's,Western Oregon,71,62,494,44,54,37,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/saint-martins-university/boxscore/5640,03/02/22,Saint Martin's,Western Oregon,71,62,494,44,54,37,0,duplicate (other site's copy used)
+https://smusaints.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/5129,03/03/22,Saint Martin's,Western Washington,54,60,476,62,78,38,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/saint-martin-s/boxscore/8669,03/03/22,Saint Martin's,Western Washington,54,60,476,62,78,38,0,duplicate (other site's copy used)
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/corban-university/boxscore/3926,11/12/21,Corban,Seattle Pacific,38,63,492,74,92,39,1,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/humboldt-state/boxscore/3928,11/13/21,Humboldt St.,Seattle Pacific,52,54,426,44,64,35,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/hawaii-pacific/boxscore/3955,11/15/21,Hawaii Pacific,Seattle Pacific,69,60,429,46,74,31,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/cal-state-san-marcos/boxscore/3930,11/19/21,Seattle Pacific,Cal St. San Marcos,50,71,485,80,64,37,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/azusa-pacific/boxscore/3931,11/20/21,Azusa Pacific,Seattle Pacific,67,61,464,42,60,34,3,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/metro-state/boxscore/3932,11/26/21,MSU Denver,Seattle Pacific,60,55,416,62,56,28,4,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/westminster-college/boxscore/3933,11/27/21,Westminster (UT),Seattle Pacific,60,70,415,42,68,31,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/stanislaus-state/boxscore/3938,12/09/21,Seattle Pacific,Stanislaus St.,55,57,436,62,46,37,7,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/3939,12/11/21,Seattle Pacific,Cal St. East Bay,55,57,450,76,46,32,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/puget-sound/boxscore/3940,12/18/21,Puget Sound,Seattle Pacific,56,66,523,96,84,40,0,ok
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/3945,01/06/22,Simon Fraser,Seattle Pacific,64,66,548,68,76,41,1,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/3286,01/06/22,Simon Fraser,Seattle Pacific,64,66,548,68,76,41,1,duplicate (other site's copy used)
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/western-washington/boxscore/3948,02/03/22,Seattle Pacific,Western Washington,40,59,531,78,88,43,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/8662,02/03/22,Seattle Pacific,Western Washington,40,59,531,78,88,43,0,duplicate (other site's copy used)
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/3946,02/05/22,Seattle Pacific,Simon Fraser,57,64,498,72,72,44,9,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/3295,02/05/22,Seattle Pacific,Simon Fraser,57,64,498,72,72,44,9,duplicate (other site's copy used)
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/3952,02/10/22,Western Oregon,Seattle Pacific,54,67,462,48,72,32,2,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/5634,02/10/22,Western Oregon,Seattle Pacific,54,67,424,32,50,33,12,duplicate (other site's copy used) - this copy had: 2 players' minutes differ from box score by >4
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/western-washington-make-up-from-jan-8-/boxscore/4060,02/15/22,Western Washington,Seattle Pacific,75,54,460,78,86,37,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/seattle-pacific/boxscore/8879,02/15/22,Western Washington,Seattle Pacific,75,54,460,78,86,37,0,duplicate (other site's copy used)
+https://spufalcons.com/sports/womens-basketball/stats/2021-22/western-oregon-make-up-from-jan-15-/boxscore/4062,02/21/22,Seattle Pacific,Western Oregon,61,59,535,86,64,48,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/seattle-pacific-university/boxscore/5628,02/21/22,Seattle Pacific,Western Oregon,61,59,535,86,64,48,0,duplicate (other site's copy used)
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/nova-southeastern-fla-/boxscore/3275,11/05/21,Simon Fraser,Nova Southeastern,45,58,488,72,84,43,2,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/seton-hill-pa-/boxscore/3276,11/06/21,Seton Hill,Simon Fraser,67,71,504,68,52,39,4,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/montevallo-ala-/boxscore/3277,11/07/21,Montevallo,Simon Fraser,79,72,523,44,78,27,3,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/san-francisco-state/boxscore/3278,11/12/21,Simon Fraser,San Fran. St.,68,83,502,75,88,49,1,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/holy-names-calif-/boxscore/3279,11/13/21,Simon Fraser,Holy Names,79,59,511,50,92,38,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/academy-of-art-calif-/boxscore/3280,11/15/21,Simon Fraser,Academy of Art,56,59,541,62,40,28,0,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/concordia-calif-/boxscore/3281,11/26/21,Simon Fraser,CUI,85,75,482,58,58,29,2,ok
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/point-loma-calif-/boxscore/3282,11/27/21,Simon Fraser,Point Loma,75,81,456,46,60,37,7,EXCLUDED: 3 players' minutes differ from box score by >4
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-washington/boxscore/3283,12/04/21,Simon Fraser,Western Washington,60,82,492,62,76,43,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/8651,12/04/21,Simon Fraser,Western Washington,60,82,492,62,76,43,0,duplicate (other site's copy used)
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/capilano/boxscore/594,12/17/21,Capilano,Simon Fraser,45,111,517,62,54,31,5,EXCLUDED: 2 players' minutes differ from box score by >4
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/3285,01/01/22,Western Oregon,Simon Fraser,71,84,505,66,66,47,11,EXCLUDED: 7% of time without exactly 5 per side
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/5625,01/01/22,Western Oregon,Simon Fraser,71,84,505,66,66,47,11,duplicate (other site's copy used) - this copy had: 7% of time without exactly 5 per side
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/3292,01/27/22,Simon Fraser,Western Oregon,62,59,517,58,72,45,2,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/simon-fraser-university-b-c-/boxscore/5631,01/27/22,Simon Fraser,Western Oregon,62,59,517,58,72,45,2,duplicate (other site's copy used)
+https://athletics.sfu.ca/sports/womens-basketball/stats/2021-22/western-washington/boxscore/3300,02/26/22,Western Washington,Simon Fraser,67,69,551,92,72,42,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/simon-fraser/boxscore/8668,02/26/22,Western Washington,Simon Fraser,67,69,555,92,72,42,0,duplicate (other site's copy used)
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/lewis-clark-college-exhibition-/boxscore/5611,11/02/21,Lewis & Clark,Western Oregon,61,71,591,94,77,50,6,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/-25-hawaii-pacific-university/boxscore/5641,11/12/21,Western Oregon,Hawaii Pacific,61,85,462,54,34,44,18,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/willamette-university/boxscore/5612,11/14/21,Western Oregon,Willamette,72,39,424,61,64,51,22,EXCLUDED: 6% of time without exactly 5 per side
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/chico-state/boxscore/5614,11/19/21,Chico State,Western Oregon,60,68,528,54,70,37,3,EXCLUDED: 2 players' minutes differ from box score by >4
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/sonoma-state-university/boxscore/5616,11/20/21,Sonoma State,Western Oregon,56,81,499,66,70,38,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/texas-am-university-kingsville/boxscore/5617,11/24/21,Western Oregon,Tex. A&M-Kingsville,56,66,533,55,102,45,11,EXCLUDED: 2 players' minutes differ from box score by >4
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/texas-am-international-university/boxscore/5618,11/26/21,Western Oregon,Tex. A&M Int'l,59,83,522,83,39,49,22,EXCLUDED: 12% of time without exactly 5 per side
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/corban-university-ore-/boxscore/5621,12/11/21,Corban,Western Oregon,39,77,508,64,64,27,1,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/seattle-university-exhibition-/boxscore/5623,12/20/21,Western Oregon,Seattle U,38,61,537,70,123,36,12,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/8652,12/30/21,Western Oregon,Western Washington,52,70,537,76,94,42,0,ok
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/-6-7-western-washington-university-no-fans-permitted-/boxscore/5763,12/30/21,Western Oregon,Western Washington,52,70,513,66,80,39,8,duplicate (other site's copy used)
+https://wouwolves.com/sports/womens-basketball/stats/2021-22/-9-10-western-washington-university/boxscore/5632,02/01/22,Western Washington,Western Oregon,77,59,542,81,92,40,3,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/western-oregon/boxscore/8883,02/01/22,Western Washington,Western Oregon,77,59,542,81,92,40,3,duplicate (other site's copy used)
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/humboldt-state/boxscore/8690,11/12/21,Humboldt St.,Western Washington,56,68,478,48,94,45,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/corban/boxscore/8691,11/13/21,Western Washington,Corban,57,63,525,98,86,47,1,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/azusa-pacific/boxscore/8692,11/19/21,Western Washington,Azusa Pacific,73,57,520,90,54,42,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/cal-state-san-marcos/boxscore/8693,11/20/21,Western Washington,Cal St. San Marcos,78,73,478,78,48,40,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/regis/boxscore/8694,11/26/21,Western Washington,Regis (CO),60,47,498,84,84,44,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/colorado-christian/boxscore/8695,11/27/21,Western Washington,Colo. Christian,58,51,556,90,126,61,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/lincoln-ca-/boxscore/8707,12/02/21,Lincoln (CA),Western Washington,26,89,439,52,48,28,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/academy-of-art/boxscore/8696,12/14/21,Western Washington,Academy of Art,57,43,494,82,48,37,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/holy-names/boxscore/8698,12/17/21,Western Washington,Holy Names,83,32,409,64,62,29,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/cal-state-east-bay/boxscore/8971,03/14/22,Western Washington,Cal St. East Bay,73,59,506,70,60,42,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/valdosta-state/boxscore/8671,03/21/22,Western Washington,Valdosta St.,58,55,457,76,42,36,2,EXCLUDED: 2 players' minutes differ from box score by >4
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/north-georgia/boxscore/8973,03/23/22,Western Washington,North Georgia,74,68,562,84,70,49,0,ok
+https://wwuvikings.com/sports/womens-basketball/stats/2021-22/glenville-state/boxscore/8975,03/25/22,Western Washington,Glenville St.,72,85,734,94,260,46,3,ok
