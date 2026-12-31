@@ -1,9 +1,9 @@
 {
  "_first_build": "2026-12-30",
  "reports/early.html": {
-  "digest": "dad625cacbc279ad",
+  "digest": "487efc438dae4346",
   "updated": "2026-12-30",
-  "baseline": true
+  "baseline": false
  },
  "reports/team-trends.html": {
   "digest": "746feae53a6f6ac8",
@@ -27,6 +27,11 @@
  },
  "reports/team/saint_martin_s.html": {
   "digest": "a20761ff7a38e551",
+  "updated": "2026-12-30",
+  "baseline": true
+ },
+ "reports/team/seattle_pacific.html": {
+  "digest": "c2b042a9518dacc9",
   "updated": "2026-12-30",
   "baseline": true
  }
