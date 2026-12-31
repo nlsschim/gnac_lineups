@@ -1,0 +1,28 @@
+{
+ "_first_build": "2026-12-30",
+ "reports/early.html": {
+  "digest": "dad625cacbc279ad",
+  "updated": "2026-12-30",
+  "baseline": true
+ },
+ "reports/team-trends.html": {
+  "digest": "746feae53a6f6ac8",
+  "updated": "2026-12-30",
+  "baseline": true
+ },
+ "reports/stability.html": {
+  "digest": "3fdb4f9a79a952f5",
+  "updated": "2026-12-30",
+  "baseline": true
+ },
+ "reports/momentum.html": {
+  "digest": "4657c8f788b2256f",
+  "updated": "2026-12-30",
+  "baseline": true
+ },
+ "reports/possessions.html": {
+  "digest": "1f0ae1467ed59658",
+  "updated": "2026-12-30",
+  "baseline": true
+ }
+}
